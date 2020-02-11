@@ -105,3 +105,110 @@
 |-
 | フォールノクターン || Fall Nocturne || ???
 |}
+
+==Double Saber==
+{|
+! JP !! Fan Translation !! NA Official
+|-
+| トルネードダンス || Tornado Dance || Tornado Dance
+|-
+| シザーエッジ || Scissor Edge || Scissor Slash
+|-
+| ランブリングムーン || Rumbling Moon || Rumbling Moon
+|-
+| イリュージョンレイヴ || Illusion Rave || ???
+|-
+| フェイクキャプチャ || Fake Capture || Lure Strike
+|-
+| デッドリーアーチャー || Deadly Archer || Turbine Toss
+|-
+| アクロエフェクト || Acro Effect || Acroblitz
+|-
+| デッドリーサークル || Deadly Circle || ??
+|-
+| ケイオスライザー || Chaos Riser || ??
+|-
+| ハリケーンセンダー || Hurricane Sender || ??
+|}
+
+==Knuckles==
+{|
+! JP !! Fan Translation !! NA Official
+|-
+| ダッキングブロウ || Ducking Blow || ??
+|-
+| フリッカージャブ || Flicker Jab || ??
+|-
+| ペンデュラムロール || Pendulum Roll || Pendulum Combo
+|-
+| スライドアッパー || Slide Upper || Sliding Uppercut
+|-
+| ストレイトチャージ || Straight Charge || Overhand Straight
+|-
+| クエイクハウリング || Quake Howling || ??
+|-
+| サプライズナックル || Surprise Knuckle || ??
+|-
+| フラッシュサウザンド || Flash Thousand || Burst Infinity
+|-
+| バックハンドスマッシュ || Backhand Smash || Decimator
+|-
+| メテオフィスト || Meteor Fist || ??
+|-
+| ハートレスインパクト || Heartless Impact || Advancing Charge
+|-
+|}
+
+==Gunslash==
+{|
+! JP !! Fan Translation !! NA Official
+|-
+| トライインパクト || Tri-Impact || Tri-Impact
+|-
+| レイジダンス || Rage Dance || Rage Dance
+|-
+| エインラケーテン || Ein Raketen || Rayblade Shot
+|-
+| サーペントエア || Serpent Air || Writhing Serpent
+|-
+| エイミングショット || Aiming Shot || Aimed Fire
+|-
+| スリラープロード || Thrillsplosion || ??
+|-
+| スラッシュレイヴ || Slash Rave || ??
+|-
+| アディションバレット || Additional Bullet || ??
+|-
+| クライゼンシュラーク || Kreisenschlag || ??
+|-
+| レーゲンシュラーク || Regenschlag || ??
+|-
+| シュトレツヴァイ || Strezwei || ??
+|}
+
+==Katana==
+{|
+! JP !! Fan Translation !! NA Official
+|-
+| ツキミサザンカ || Tsukimi-sazanka || Nocturnal Blossom
+|-
+| ゲッカザクロ || Gekka-zakuro || Lunar Flourishing
+|-
+| カンランキキョウ|| Kanran-kikyou || Thriving Bellflower
+|-
+| サクラエンド || Sakura-endo || Cherry Blossom Finale
+|-
+| ヒエンツバキ || Hien-tsubaki || Soaring Camellia
+|-
+| アサギリレンダン || Asagiri-rendan || Morning Mistreaver
+|-
+| ハトウリンドウ || Hatou-rindou || ??
+|-
+| シュンカシュンラン || Shunka-shunran || Spring Flowerstorm
+|-
+| カザンナデシコ || Kazan-nadeshiko || Volcanic Carnation
+|-
+| フドウクチナシ || Fudou-kuchinashi || Unspoken Barbarity
+|-
+| グレンテッセン || Guren-tessen || Flash of the Lotus
+|}
