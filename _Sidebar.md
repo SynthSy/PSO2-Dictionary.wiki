@@ -2,7 +2,7 @@
 * [Stat Names](https://github.com/SynthSy/PSO2-Dictionary/wiki/Stat-Names)
 * [Skill Tree]
 * [Weapon Types]
-* [Photon Arts]
+* [Photon Arts](https://github.com/SynthSy/PSO2-Dictionary/wiki/Photon-Arts)
 * [Weapon & Unit]
 * [Enemy Type & Names]
 * [Miscellaneous]
