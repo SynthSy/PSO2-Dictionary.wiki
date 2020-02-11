@@ -1,0 +1,106 @@
+==Swords==
+{|
+! JP !! Fan Translation !! NA Official
+|-
+| ライジングエッジ || Rising Edge || Rising Edge
+|-
+| ノヴァストライク || Nova Strike || Nova Strike
+|-
+| スタンコンサイド || Stun Concido || Blade Bash
+|-
+| クルーエルスロー || Cruel Throw || Merciless Throw 
+|-
+| ツイスターフォール || Twister Fall || Twister Drop
+|-
+| ライドスラッシャー || Ride Slasher || Ride Slash
+|-
+| オーバーエンド || Over End || Cross Cut
+|-
+| ソニックアロウ || Sonic Arrow || ???
+|-
+| ギルティブレイク || Guilty Break || ???
+|-
+| サクリファイスバイト || Sacrifice Bite || ???
+|-
+| イグナイトパリング || Ignition Parry || ???
+|}
+
+==Wired Lances==
+{| 
+! JP !! Fan Translation !! NA Official
+|-
+| アザースピン || Other Spin || Twist Driver
+|-
+| エアポケットスイング || Air Pocket Swing || Fulcrum Swing
+|-
+| グラップルチャージ || Grapple Charge || Grapple Kick
+|-
+| バインドスルー || Bind Through || Wire Driver
+|-
+| ヘブンリーフォール || Heavenly Fall || Heavenly Drop
+|-
+| アザーサイクロン || Other Cyclone || Cyclone Driver
+|-
+| サーベラスダンス || Cerberus Dance || Cerberus Dance
+|-
+| ホールディングカレント || Holding Current || ???
+|-
+| ワイルドラウンド || Wild Round || ???
+|-
+| カイザーライズ || Kaiser Rise || ???
+|-
+| アダプトスピン || Adapt Spin || ???
+|}
+
+==Partisan==
+{|
+! JP !! Fan Translation !! NA Official
+|-
+| バンタースナッチ || Bandersnatch || Bandersnatch
+|-
+| セイクリッドスキュア || Sacred Skewer || Sacred Skewer
+|-
+| スピードレイン || Speed Rain || Sudden Tempest
+|-
+| スライドシェイカー || Slide Shaker || Whirlwind Sweep
+|-
+| ライジングフラッグ || Rising Flag || Impact Rise
+|-
+| ピークアップスロー || Zenith Throw || Zenith Throw
+|-
+| トリックレイヴ || Trick Rave || Rave Drop
+|-
+| スライドエンド || Slide End || Decisive Sweep
+|-
+| アサルトバスター || Assault Buster || Assault Buster
+|-
+| ヴォルグラプター || Vol Graptor || ???
+| ティアーズグリッド || Tear Grid || ???
+|}
+
+==Twin Dagger==
+{| 
+! JP !! Fan Translation !! NA Official
+|-
+| レイジングワルツ || Raging Waltz || Raging Waltz
+|-
+| シュートポルカ || Shoot Polka || ???
+|-
+| ブラッディサラバンド || Bloody Sarabande || Sarabande Shredder
+|-
+| シンフォニックドライブ || Symphonic Drive || Symphonic Driver
+|-
+| オウルケストラー || Ooorchestraaa || Orchestral Conductor
+|-
+| クイックマーチ || Quick March || Juggle March
+|-
+| ワイルドラプソディ || Wild Rhapsody || Wild Rhapsody
+|-
+| ダークスケルツォ || Dark Scherzo || Dark Scherzo
+|-
+| スケアフーガ || Scar Fugue || Terror Fugue
+|-
+| ファセットフォリア || Facet Folia || ???
+|-
+| フォールノクターン || Fall Nocturne || ???
+|}
