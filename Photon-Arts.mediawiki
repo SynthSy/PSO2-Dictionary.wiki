@@ -75,6 +75,7 @@
 | アサルトバスター || Assault Buster || Assault Buster
 |-
 | ヴォルグラプター || Vol Graptor || ???
+|-
 | ティアーズグリッド || Tear Grid || ???
 |}
 
