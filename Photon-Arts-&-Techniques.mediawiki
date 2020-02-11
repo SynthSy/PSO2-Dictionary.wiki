@@ -334,7 +334,7 @@ Compound Bow
 |-
 | トリットシューター || Tritt Shooter || Kickshot Combo
 |-
-| バニッシュアロウ || Banishing Arrow || Banishing Arrow
+| バニッシュアロウ || Banish Arrow || Banishing Arrow
 |-
 | ミリオンストーム || Million Storm || ??
 |-
