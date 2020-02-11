@@ -159,7 +159,7 @@
 |-
 |}
 
-==Gunslash==
+==Gunslash/Gunblade==
 {|
 ! JP !! Fan Translation !! NA Official
 |-
@@ -211,4 +211,152 @@
 | フドウクチナシ || Fudou-kuchinashi || Unspoken Barbarity
 |-
 | グレンテッセン || Guren-tessen || Flash of the Lotus
+|}
+
+==Dual Blades/Soaring Blades==
+{| 
+! JP !! Fan Translation !! NA Official
+|-
+| ディストラクトウィング || Distraction Wing || Dash Wing
+|-
+| ディスパースシュライク || Dispersion Shrike || Disperser Shrike
+|-
+| ヘブンリーカイト || Heavenly Kite || ??
+|-
+| ジャスティスクロウ || Justice Crow || Justice Crow
+|-
+| スターリングフォール ||Starling Fall || Starling Fall
+|-
+| ケストレルランページ || Kestrel Rampage || Kestrel Rampage
+|-
+| イモータルダーヴ || Immortal Dove || ??
+|}
+
+==Assault Rifle==
+{|
+! JP !! Fan Translation !! NA Official
+|-
+| ピアッシングシェル || Piercing Shot || Piercing Round
+|-
+| グレネードシェル || Grenade Shell || ??
+|-
+| ワンポイント || One Point || Steady Shot
+|-
+| ディフューズシェル || Diffuse Shell || ??
+|-
+| ホーミングエミッション || Homing Emission || ??
+|-
+| インパクトスライダー || Impact Slider || Impact Slider
+|-
+| スニークシューター || Sneak Shooter || Stealth Shot
+|-
+| グローリーレイン || Glorious Rain || Skyfire Salvo
+|-
+| パラレルスライダー || Parallel Slider || Slideburst
+|-
+| サテライトカノン || Satellite Cannon || ??
+|-
+| エンドアトラクト || End Attract || Positron Blast
+|-
+|}
+
+==Launcher==
+{|
+! JP !! Fan Translation !! NA Official
+|-
+| ディバインランチャー || Divine Launcher || Divine Launcher
+|-
+| コンセントレイトワン || Concentrate One || ??
+|-
+| クラスターバレット || Cluster Bullet || ??
+|-
+| クラッカーバレット || Cracker Bullet || ??
+|-
+| ゼロディスタンス || Zero Distance || ??
+|-
+| ロデオドライブ || Rodeo Drive || Rocket Rodeo
+|-
+| クレイジースマッシュ || Crazy Smash || Wild Wallop
+|-
+| フェイクシルエット || Fake Silhouette || ??
+|-
+| フレイムバレット || Flame Bullet || Flame Round
+|-
+| コスモスブレイカー || Cosmos Breaker || ??
+|-
+| スフィアイレイザー || Sphere Eraser || ??
+|}
+
+==Twin Machineguns==
+{| 
+! JP !! Fan Translation !! NA Official
+|-
+| エリアルシューティング || Aerial Shooting || Aerial Fire
+|-
+| バレットスコール || Bullet Squall || Bullet Hall
+|-
+| デッドアプローチ || Dead Approach || Contact Blast
+|-
+| メシアタイム || Messiah Time || Chronolapse
+|-
+| インフィニティファイア || Infinity Fire || Infinite Storm
+|-
+| サテライトエイム || Satellite Aim || ??
+|-
+| エルダーリベリオン || Elder Rebellion || True Equilibrium
+|-
+| リバースタップ || Reverse Tap || ??
+|-
+| ヒールスタッブ || Heel Stab || Heel Stab
+|-
+| シフトピリオド || Shift Period || ??
+|-
+| グリムバラージュ || Grim Barrage || ??
+|}
+
+Compound Bow
+{| 
+! JP !! Fan Translation !! NA Official
+|-
+| マスターシュート || Master Shot || Master Shot
+|-
+| ペネトレイトアロウ || Penetrating Arrow || ??
+|-
+| トレンシャルアロウ || Torrential Arrow || ??
+|-
+| グラヴィティポイント || Gravity Point || Gravitic Vortex
+|-
+| カミカゼアロウ || Kamikaze Arrow || Kamikaze Arrow
+|-
+| シャープボマー || Sharp Bomber || Strike Bomber
+|-
+| ラストネメシス || Final Nemesis || Final Nemesis
+|-
+| トリットシューター || Tritt Shooter || Kickshot Combo
+|-
+| バニッシュアロウ || Banishing Arrow || Banishing Arrow
+|-
+| ミリオンストーム || Million Storm || ??
+|-
+| チェイスアロウ || Chase Arrow || ??
+|}
+
+==Jet Boots==
+{| 
+! JP !! Fan Translation !! NA Official
+|-
+| ストライクガスト || Strike Gust || Strike Gust
+|-
+| グランウェイヴ || Gran Wave || Gran Wave
+|-
+| モーメントゲイル || Moment Gale || Surging Gale
+|-
+| ヴィントジーカー || Vinto Gigue || Jetsweep Kick
+|}
+
+==Wand==
+{| 
+! JP !! Fan Translation !! NA Official
+|-
+| ヘヴィーハンマー || Heavy Hammer || ??
 |}
