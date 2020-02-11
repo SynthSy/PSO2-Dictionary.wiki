@@ -4,4 +4,5 @@
 * [Weapon Types]
 * [Photon Arts]
 * [Weapon & Unit]
+* [Enemy Type & Names]
 * [Miscellaneous]
