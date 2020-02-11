@@ -16,11 +16,11 @@
 |-
 | オーバーエンド || Over End || Cross Cut
 |-
-| ソニックアロウ || Sonic Arrow || ???
+| ソニックアロウ || Sonic Arrow || Sonic Arrow
 |-
-| ギルティブレイク || Guilty Break || ???
+| ギルティブレイク || Guilty Break || Guilty Break
 |-
-| サクリファイスバイト || Sacrifice Bite || ???
+| サクリファイスバイト || Sacrifice Bite || Sacrificial Bite
 |-
 | イグナイトパリング || Ignition Parry || ???
 |}
@@ -43,13 +43,13 @@
 |-
 | サーベラスダンス || Cerberus Dance || Cerberus Dance
 |-
-| ホールディングカレント || Holding Current || ???
+| ホールディングカレント || Holding Current || Shocktether
 |-
-| ワイルドラウンド || Wild Round || ???
+| ワイルドラウンド || Wild Round || Wild Round
 |-
-| カイザーライズ || Kaiser Rise || ???
+| カイザーライズ || Kaiser Rise || Rising Kaiser
 |-
-| アダプトスピン || Adapt Spin || ???
+| アダプトスピン || Adapt Spin || Spin Dance
 |}
 
 ==Partisan==
@@ -74,9 +74,9 @@
 |-
 | アサルトバスター || Assault Buster || Assault Buster
 |-
-| ヴォルグラプター || Vol Graptor || ???
+| ヴォルグラプター || Vol Graptor || Volkraptor
 |-
-| ティアーズグリッド || Tear Grid || ???
+| ティアーズグリッド || Tear Grid || ??
 |}
 
 ==Twin Dagger==
@@ -101,7 +101,7 @@
 |-
 | スケアフーガ || Scar Fugue || Terror Fugue
 |-
-| ファセットフォリア || Facet Folia || ???
+| ファセットフォリア || Facet Folia || Fcet Folia
 |-
 | フォールノクターン || Fall Nocturne || ???
 |}
@@ -116,7 +116,7 @@
 |-
 | ランブリングムーン || Rumbling Moon || Rumbling Moon
 |-
-| イリュージョンレイヴ || Illusion Rave || ???
+| イリュージョンレイヴ || Illusion Rave || Illusion Flurry
 |-
 | フェイクキャプチャ || Fake Capture || Lure Strike
 |-
@@ -124,11 +124,11 @@
 |-
 | アクロエフェクト || Acro Effect || Acroblitz
 |-
-| デッドリーサークル || Deadly Circle || ??
+| デッドリーサークル || Deadly Circle || Baleful Circle
 |-
-| ケイオスライザー || Chaos Riser || ??
+| ケイオスライザー || Chaos Riser || Chaos Slicer
 |-
-| ハリケーンセンダー || Hurricane Sender || ??
+| ハリケーンセンダー || Hurricane Sender || Hurricane Hurl
 |}
 
 ==Knuckles==
