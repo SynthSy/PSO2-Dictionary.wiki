@@ -360,3 +360,123 @@ Compound Bow
 |-
 | ヘヴィーハンマー || Heavy Hammer || ??
 |}
+
+==Hero==
+===Swords===
+{| 
+! JP !! Fan Translation !! NA Official
+|-
+| ライジングスラッシュ || Rising Slash || ??
+|-
+| ブライトネスエンド || Brightness End || ??
+|-
+| フラッシュオブトリック || Flash Trick || ??
+|-
+| ヴェイパーオブバレット || Vapor Bullet || ??
+|}
+
+===Twin Machineguns===
+{| 
+! JP !! Fan Translation !! NA Official
+|-
+| ブランニュースター || Brand New Star || ??
+|-
+| ファイナルストーム || Final Storm || ??
+|-
+| セカンドオブエッジ || Second Edge || ??
+|-
+| モーメントオブトリック || Moment Trick || ??
+|}
+
+===Talis===
+{| 
+! JP !! Fan Translation !! NA Official
+|-
+| ジェットホイール || Jet Wheel || ??
+|-
+| ワイズハウンド || Wise Hound || ??
+|-
+| ダイブオブバレット || Dive Bullet || ??
+|-
+| レーサーオブエッジ || Racer Edge || ??
+|}
+
+==Phantom==
+===Katanas===
+{| 
+! JP !! Fan Translation !! NA Official
+|-
+| シュメッターリング || Schmetterling || ??
+|-
+| フォルターツァイト || Folterzeit || ??
+|-
+| ヴォルケンクラッツァー || Wolkenkratzer || ??
+|-
+| ローゼシュヴェルト || Rose Schwert || ??
+|}
+
+===Rifles===
+{| 
+! JP !! Fan Translation !! NA Official
+|-
+| クーゲルシュトゥルム || Kugelsturm || ??
+|-
+| ナハトアングリフ || Nachtangriff || ??
+|-
+| フェアブレッヒェン || Verbrechen || ??
+|-
+| シュトラーフェ || Strafe || ??
+|}
+
+===Rods===
+{| 
+! JP !! Fan Translation !! NA Official
+|-
+| ルーフコンツェルト || Ruf Konzert || ??
+|-
+| フォルカーモル || Voelkermord || ??
+|-
+| シュヴァルツカッツ || Schwartze Katze || ??
+|-
+| アイゼンフリューゲル || Eisen Fluegel || ??
+|}
+
+==Etoile==
+===Dual Blades/Soaring Blades===
+{| 
+! JP !! Fan Translation !! NA Official
+|-
+| ディストーションピアス || Distortion Pierce || ??
+|-
+| ラディアントスティング || Radiant Sting || ??
+|-
+| バーティカルフロウ || Vertical Flow || ??
+|-
+| ライトウェーブ || Light Wave || ??
+|}
+
+===Double Sabers===
+{| 
+! JP !! Fan Translation !! NA Official
+|-
+| アブソリュートクエーサー || Absolute Quasar || ??
+|-
+| セイバーデストラクション || Saber Destruction || ??
+|-
+| シューティングスター || Shooting Star || ??
+|-
+| セレスティアルコライド || Celestial Collide || ??
+|}
+
+===Wands===
+{| 
+! JP !! Fan Translation !! NA Official
+|-
+| プリズムサーキュラー || Prism Circular || ??
+|-
+| グリッターストライプ || Glitter Stripe || ??
+|-
+| ブラックホールラプチャー || Black Hole Rupture || ??
+|-
+| ルミナスフレア || Luminous Flare || ??
+|}
