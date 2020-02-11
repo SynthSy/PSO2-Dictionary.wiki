@@ -1,5 +1,6 @@
 * [Home](https://github.com/SynthSy/PSO2-Dictionary/wiki)
 * [Stat Names](https://github.com/SynthSy/PSO2-Dictionary/wiki/Stat-Names)
+* [Skill Tree]
 * [Weapon Types]
 * [Photon Arts]
 * [Weapon & Unit]
