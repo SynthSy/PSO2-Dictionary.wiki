@@ -244,7 +244,7 @@
 |-
 | ディフューズシェル || Diffuse Shell || Diffusion Round
 |-
-| ホーミングエミッション || Homing Emission || ??
+| ホーミングエミッション || Homing Emission || Homing Volley
 |-
 | インパクトスライダー || Impact Slider || Impact Slider
 |-
