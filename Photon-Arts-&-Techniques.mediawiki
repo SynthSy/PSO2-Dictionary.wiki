@@ -101,7 +101,7 @@
 |-
 | スケアフーガ || Scar Fugue || Terror Fugue
 |-
-| ファセットフォリア || Facet Folia || Fcet Folia
+| ファセットフォリア || Facet Folia || Facet Folia
 |-
 | フォールノクターン || Fall Nocturne || ???
 |}
@@ -322,7 +322,7 @@ Compound Bow
 |-
 | ペネトレイトアロウ || Penetrating Arrow || ??
 |-
-| トレンシャルアロウ || Torrential Arrow || ??
+| トレンシャルアロウ || Torrential Arrow || Torrential Arrow
 |-
 | グラヴィティポイント || Gravity Point || Gravitic Vortex
 |-
