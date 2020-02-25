@@ -314,7 +314,7 @@
 | グリムバラージュ || Grim Barrage || ??
 |}
 
-Compound Bow
+==Compound Bow==
 {| 
 ! JP !! Fan Translation !! NA Official
 |-
