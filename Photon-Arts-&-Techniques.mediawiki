@@ -268,7 +268,7 @@
 |-
 | コンセントレイトワン || Concentrate One || ??
 |-
-| クラスターバレット || Cluster Bullet || ??
+| クラスターバレット || Cluster Bullet || Cluster Shot
 |-
 | クラッカーバレット || Cracker Bullet || Nova Blast
 |-
