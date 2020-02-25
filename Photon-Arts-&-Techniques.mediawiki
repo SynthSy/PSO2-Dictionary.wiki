@@ -320,7 +320,7 @@
 |-
 | マスターシュート || Master Shot || Master Shot
 |-
-| ペネトレイトアロウ || Penetrating Arrow || ??
+| ペネトレイトアロウ || Penetrating Arrow || Piercing Arrow
 |-
 | トレンシャルアロウ || Torrential Arrow || Torrential Arrow
 |-
