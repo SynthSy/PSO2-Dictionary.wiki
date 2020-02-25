@@ -173,7 +173,7 @@
 |-
 | エイミングショット || Aiming Shot || Aimed Fire
 |-
-| スリラープロード || Thrillsplosion || ??
+| スリラープロード || Thrillsplosion || Bomber Toss
 |-
 | スラッシュレイヴ || Slash Rave || ??
 |-
