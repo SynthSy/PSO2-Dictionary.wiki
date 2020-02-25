@@ -238,11 +238,11 @@
 |-
 | ピアッシングシェル || Piercing Shot || Piercing Round
 |-
-| グレネードシェル || Grenade Shell || ??
+| グレネードシェル || Grenade Shell || Grenade Round
 |-
 | ワンポイント || One Point || Steady Shot
 |-
-| ディフューズシェル || Diffuse Shell || ??
+| ディフューズシェル || Diffuse Shell || Diffusion Round
 |-
 | ホーミングエミッション || Homing Emission || ??
 |-
@@ -270,7 +270,7 @@
 |-
 | クラスターバレット || Cluster Bullet || ??
 |-
-| クラッカーバレット || Cracker Bullet || ??
+| クラッカーバレット || Cracker Bullet || Nova Blast
 |-
 | ゼロディスタンス || Zero Distance || ??
 |-
