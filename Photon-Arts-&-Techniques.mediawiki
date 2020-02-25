@@ -266,7 +266,7 @@
 |-
 | ディバインランチャー || Divine Launcher || Divine Launcher
 |-
-| コンセントレイトワン || Concentrate One || ??
+| コンセントレイトワン || Concentrate One || Triple Shot
 |-
 | クラスターバレット || Cluster Bullet || Cluster Shot
 |-
