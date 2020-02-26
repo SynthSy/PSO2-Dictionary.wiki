@@ -1,0 +1,56 @@
+# Page is currently a WIP.
+
+## Stat Enhancements
+#### These will not include the numbers `I~V` as I find them redundant
+|Japanese|Fan Translation|NA Official|
+|--------|---------------|-----------|
+| パワー | Power | Might |
+| シュート | Shoot | ?? |
+| テクニック | Tech | Casting |
+| アーム | Arm | Deftness |
+| ボディ | Body | ?? |
+| リアクト | React | ?? |
+| マインド | Mind | ?? |
+| アビリティ | Ability | ?? |
+| スタミナ | Stamina | ?? |
+| スピリタ | Spirita | ?? |
+
+## Resistance
+|Japanese|Fan Translation|NA Official|
+|--------|---------------|-----------|
+| オールレジスト | All Resist | Sovereign Ward |
+| ブロウレジスト | Blow Resist | Impact Ward |
+| ショットレジスト | Shot Resist | Projectile Ward |
+| マインドレジスト | Mind Resist | ?? |
+| フレイムレジスト | Flame Resist | Wildfire Ward |
+| アイスレジスト | Ice Resist | Frost Ward |
+| ショックレジスト | Shock Resist | ?? |
+| ウィンドレジスト | Wind Resist | Gale Ward |
+| グルームレジスト | Gloom Resist | Umbral Ward |
+| ライトレジスト | Light Resist | ?? |
+
+## Monster Souls
+|Japanese|Fan Translation|NA Official|
+|--------|---------------|-----------|
+| | Rockbear Soul | Rockbear Soul |
+
+## Status Infliction
+|Japanese|Fan Translation|NA Official|
+|--------|---------------|-----------|
+| バーン | Burn | ?? |
+| フリーズ | Freeze | ?? |
+| ショック | Shock | ?? |
+| ミラージュ | Mirage | ?? |
+| ポイズン | Poison | ?? |
+| パニック | Panic | ?? |
+
+## Special
+|Japanese|Fan Translation|NA Official|
+|--------|---------------|-----------|
+| メセタフィーバー | Meseta Fever | ?? |
+| ＥＸＰブースト | EXP Fever | ?? |
+| アナザーヒストリー | Another History | ?? |
+| ラッキーライズ | Lucky Rise | Lucky Charm |
+| テンプテーション | Temptation | ?? |
+| フレッシュ・サイン | Fresh Sign | ?? |
+| エンペ・エンブレイス | Emper Embrace | ?? |
