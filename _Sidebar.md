@@ -4,6 +4,6 @@
 * [Affix Names]
 * [Weapon Types]
 * [Photon Arts & Techniques](https://github.com/SynthSy/PSO2-Dictionary/wiki/Photon-Arts-&-Techniques)
-* [Weapon & Unit]
+* [Weapons, Units, & Rings]
 * [Enemy Type & Names]
 * [Miscellaneous]
