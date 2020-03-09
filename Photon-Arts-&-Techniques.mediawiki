@@ -401,9 +401,137 @@
 | レーサーオブエッジ || Racer Edge || ??
 |}
 
-==Summoner Pets==
+==Techniques==
 To be added
 
+==Summoner Pets==
+===Wanda===
+{|
+! JP !! Fan Translation !! NA Official
+|-
+| ワンダスライサー || Wanda Slicer|| ??
+|-
+| ワンダブレイク || Wanda Break || ??
+|-
+| ワンダアサルト || Wanda Assault || ??
+|-
+| ワンダショック || Wanda Shock || ??
+|-
+| ワンダパルサー || Wanda Pulsar || ??
+|-
+|}
+
+===Torim/Trim===
+{|
+! JP !! Fan Translation !! NA Official
+|-
+| トリムスタッブ || Torim Stab || ??
+|-
+| トリムスラッシュ || Torim Slash || ??
+|-
+| トリムバレット || Torim Bullet || ??
+|-
+| トリムシャウト	|| Torim Shout || ??
+|-
+| トリムスパイラル || Torim Spiral || ??
+|-
+|}
+
+===Cery/Sally===
+{|
+! JP !! Fan Translation !! NA Official
+|-
+| サリィプロード || Cery Plode || ??
+|-
+| サリィフォール || Cery Fall || ??
+|-
+| サリィテリトリー || Cery Territory || ??
+|-
+| サリィチェイサー || Cery Chaser || ??
+|-
+| サリィカース || Cery Curse || ??
+|-
+|}
+
+===Jinga===
+{|
+! JP !! Fan Translation !! NA Official
+|-
+| ジンガスライサー || Jinga Slicer|| ??
+|-
+| ジンガブレイク || Jinga Break || ??
+|-
+| ジンガアサルト || Jinga Assault || ??
+|-
+| ジンガショック || Jinga Shock || ??
+|-
+| ジンガパルサー || Jinga Pulsar || ??
+|-
+|}
+
+===Aero===
+{|
+! JP !! Fan Translation !! NA Official
+|-
+| エアロスタッブ || Aero Stab || ??
+|-
+| エアロスラッシュ || Aero Slash || ??
+|-
+| エアロバレット || Aero Bullet || ??
+|-
+| エアロシャウト	|| Aero Shout || ??
+|-
+| エアロスパイラル || Aero Spiral || ??
+|-
+|}
+
+===Popple===
+{|
+! JP !! Fan Translation !! NA Official
+|-
+| ポップルプロード || Popple Plode || ??
+|-
+| ポップルフォール || Popple Fall || ??
+|-
+| ポップルテリトリー || Popple Territory || ??
+|-
+| ポップルチェイサー || Popple Chaser || ??
+|-
+| ポップルカース || Popple Curse || ??
+|-
+|}
+
+===Maron/Marron===
+{| 
+! JP !! Fan Translation !! NA Official
+|-
+| マロンストライク || Maron Strike || Marron Strike
+|-
+| マロンブレイク || Maron Break || ??
+|-
+| || Maron Chaser || ??
+|-
+| || Maron Shield || ??
+|-
+| || Maron Curse || ??
+|-
+|}
+
+===Melon===
+{| 
+! JP !! Fan Translation !! NA Official
+|-
+| メロンストライク || Melon Strike || Melon Strike
+|-
+| メロンブレイク || Melon Break || ??
+|-
+| メロンチェイサー || Melon Chaser || ??
+|- 
+| メロンシールド || Melon Shield || ??
+|-
+| メロンカース || Melon Curse || ??
+|-
+|}
 ==Phantom==
 ===Katanas===
 {| 
@@ -484,5 +612,3 @@ To be added
 | ルミナスフレア || Luminous Flare || ??
 |}
 
-==Techniques==
-To be added
