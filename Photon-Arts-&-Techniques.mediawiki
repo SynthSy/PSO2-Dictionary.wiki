@@ -509,11 +509,11 @@ To be added
 |-
 | マロンブレイク || Maron Break || ??
 |-
-| || Maron Chaser || ??
+| マロンチェイサー || Maron Chaser || ??
 |-
-| || Maron Shield || ??
+| マロンシールド || Maron Shield || ??
 |-
-| || Maron Curse || ??
+| マロンカース || Maron Curse || ??
 |-
 |}
 
