@@ -532,6 +532,71 @@ To be added
 | メロンカース || Melon Curse || ??
 |-
 |}
+
+===Viola===
+{| 
+! JP !! Fan Translation !! NA Official
+|-
+| ヴィオラスライサー || Viola Slicer || ??
+|-
+| ヴィオラスタンプ || Viola Stamp || ??
+|-
+| ヴィオラアサルト || Viola Assault || ??
+|-
+| ヴィオラパルサー || Viola Pulsar || ??
+|-
+| ヴィオラチェンジ || Viola Change || ??
+|-
+|}
+
+===Synchro/Shinkuro===
+{| 
+! JP !! Fan Translation !! NA Official
+|-
+| シンクロウザン || Synchro Zan
+|-
+| シンクロウダン || Synchro Dan || ??
+|-
+| シンクロウケン || Synchro Ken || ??
+|-
+| シンクロウキャク || Synchro Kyaku || ??
+|-
+| シンクロウゲキ || Synchro Geki || ??
+|-
+|}
+
+===Redran===
+{| 
+! JP !! Fan Translation !! NA Official
+|-
+| レドランレーザー || Redran Laser || ??
+|-
+| レドランスラッシュ || Redran Slash || ??
+|-
+| レドランバースト || Redran Burst || Redran Burst
+|-
+| レドラングラビティ || Redran Gravity || ??
+|-
+| レドランマイン || Redran Mine || ??
+|-
+|}
+
+===Rappy===
+{| 
+! JP !! Fan Translation !! NA Official
+|-
+| ラッピーメロディー || Rappy Melody || ??
+|-
+| ラッピードロップ || Rappy Drop || ??
+|-
+| ラッピーキャノン || Rappy Cannon || ??
+|-
+| ラッピーソニック || Rappy Sonic || ??
+|-
+| ラッピーエンド || Rappy End || ??
+|-
+|}
+
 ==Phantom==
 ===Katanas===
 {| 
