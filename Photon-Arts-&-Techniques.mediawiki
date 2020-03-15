@@ -181,7 +181,7 @@
 |-
 | クライゼンシュラーク || Kreisenschlag || ??
 |-
-| レーゲンシュラーク || Regenschlag || ??
+| レーゲンシュラーク || Regenschlag || Kickdance Dash
 |-
 | シュトレツヴァイ || Strezwei || ??
 |}
@@ -202,7 +202,7 @@
 |-
 | アサギリレンダン || Asagiri-rendan || Morning Mistreaver
 |-
-| ハトウリンドウ || Hatou-rindou || ??
+| ハトウリンドウ || Hatou-rindou || Eviscerating Bloom
 |-
 | シュンカシュンラン || Shunka-shunran || Spring Flowerstorm
 |-
@@ -409,7 +409,7 @@ To be added
 {|
 ! JP !! Fan Translation !! NA Official
 |-
-| ワンダスライサー || Wanda Slicer|| ??
+| ワンダスライサー || Wanda Slicer || Wanda Slicer
 |-
 | ワンダブレイク || Wanda Break || ??
 |-
@@ -569,9 +569,9 @@ To be added
 {| 
 ! JP !! Fan Translation !! NA Official
 |-
-| レドランレーザー || Redran Laser || ??
+| レドランレーザー || Redran Laser || Redran Laser 
 |-
-| レドランスラッシュ || Redran Slash || ??
+| レドランスラッシュ || Redran Slash || Redran Slash
 |-
 | レドランバースト || Redran Burst || Redran Burst
 |-
