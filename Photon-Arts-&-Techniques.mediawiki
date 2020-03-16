@@ -221,11 +221,11 @@
 |-
 | ディスパースシュライク || Dispersion Shrike || Disperser Shrike
 |-
-| ヘブンリーカイト || Heavenly Kite || ??
+| ヘブンリーカイト || Heavenly Kite || Heavenly Kite
 |-
 | ジャスティスクロウ || Justice Crow || Justice Crow
 |-
-| スターリングフォール ||Starling Fall || Starling Fall
+| スターリングフォール ||Starling Fall || Starlings Fall
 |-
 | ケストレルランページ || Kestrel Rampage || Kestrel Rampage
 |-
@@ -347,7 +347,7 @@
 |-
 | ストライクガスト || Strike Gust || Strike Gust
 |-
-| グランウェイヴ || Gran Wave || Gran Wave
+| グランウェイヴ || Gran Wave || Grand Wave
 |-
 | モーメントゲイル || Moment Gale || Surging Gale
 |-
@@ -411,7 +411,7 @@ To be added
 |-
 | ワンダスライサー || Wanda Slicer || Wanda Slicer
 |-
-| ワンダブレイク || Wanda Break || ??
+| ワンダブレイク || Wanda Break || Wanda Break
 |-
 | ワンダアサルト || Wanda Assault || ??
 |-
@@ -553,7 +553,7 @@ To be added
 {| 
 ! JP !! Fan Translation !! NA Official
 |-
-| シンクロウザン || Synchro Zan
+| シンクロウザン || Synchro Zan || ??
 |-
 | シンクロウダン || Synchro Dan || ??
 |-
