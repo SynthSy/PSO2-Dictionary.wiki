@@ -127,6 +127,7 @@
 | ダーガッシュ・ネロ | Dagash Nero | Dhargash Nero |
 | クラバーダ | Krabahda | Krabahda |
 | キュクロナーダ | Kuklonahda | Cuchronahda |
+| サイクロネーダ | Cyclonehda | Cychronahda |
 | ゼッシュレイダ | Zeshrayda | Zeshraider |
 
 ### Bird
