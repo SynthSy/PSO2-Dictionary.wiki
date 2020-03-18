@@ -18,3 +18,4 @@
 | ダガン | Dagan | Dagan |
 | クラーダ | Krahda | Krahda |
 | グワナーダ | Gwanahda | Gwanada |
+| ゼッシュレイダ | Zeshrayda | Zeshraider |
