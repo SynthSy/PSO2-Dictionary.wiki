@@ -1,6 +1,7 @@
 ### Natives
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
+| | Oodan | Udan |
 | ガロンゴ | Garongo | Garongo |
 
 ### Lillipa Mechs/Automata
@@ -10,12 +11,13 @@
 | ヴィントバルガー | Vinto Vargr | Vint Balgers |
 | ビッグヴァーダー | Big Vardha | Big Varder |
 | キングヴァーダー | King Vardha | King Varder |
-
+| ヴァーダーソーマ | Vardha Soma | Vardersoma |
+| エンブリオヴァーダー | Embryo Vardha | Embryo Varder |
 
 ### Wopal Oceanids
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
-| オルグブラン | Org Blan | ?? |
+| オルグブラン | Org Blan | Orgblan |
 | バル・ロドス | Bal Rodos | Bar Lodos |
 | バル・ドミヌスト | Bal Dominus | Bar Dominus |
 | レオマドゥラード | Rheo Madullard | Leomaduraad |
