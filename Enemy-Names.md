@@ -35,3 +35,8 @@
 | ブリュンダール | Blundarl | Broondarl |
 | グワナーダ | Gwanahda | Gwanada |
 | ゼッシュレイダ | Zeshrayda | Zeshraider |
+
+### Kuronites/Nightfallers
+| Japanese | Fan Translations | NA Official |
+|----------|------------------|-------------|
+| グアル・ジグモルデ | Guar Zigmorde | Gwahl Jigmolde |
