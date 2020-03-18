@@ -92,7 +92,7 @@
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
 
-
+## Harukotan
 ### Kuronites/Nightfallers
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
