@@ -295,7 +295,7 @@
 |-
 | バレットスコール || Bullet Squall || Bullet Hall
 |-
-| デッドアプローチ || Dead Approach || Contact Blast
+| デッドアプローチ || Dead Approach || Assault Advance
 |-
 | メシアタイム || Messiah Time || Chronolapse
 |-
@@ -311,7 +311,7 @@
 |-
 | シフトピリオド || Shift Period || ??
 |-
-| グリムバラージュ || Grim Barrage || ??
+| グリムバラージュ || Grim Barrage || Contact Blast
 |}
 
 ==Compound Bow==
