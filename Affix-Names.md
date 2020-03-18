@@ -18,7 +18,10 @@
 ## Stat Special
 |Japanese|Fan Translation|NA Official|
 |--------|---------------|-----------|
-| | Mark Couragena | Mark Courage|
+| マーク・カレジナ | Mark Couragena | Mark Courage |
+| マーク・ジョイオ | Mark Joyo | ?? |
+| マーク・アンガル | Mark Angar | ?? |
+| マーク・グリフ | Mark Grif | ?? |
 
 ## Resistance
 |Japanese|Fan Translation|NA Official|
@@ -37,7 +40,7 @@
 ## Monster Souls
 |Japanese|Fan Translation|NA Official|
 |--------|---------------|-----------|
-| | Rockbear Soul | Rockbear Soul |
+| ロックベア・ソール | Rockbear Soul | Rockbear Soul |
 
 ## Status Infliction
 |Japanese|Fan Translation|NA Official|
