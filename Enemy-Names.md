@@ -23,7 +23,7 @@
 | キングイエーデ | King Yede | King Yeti |
 | ガルフル | Gulfur | ?? |
 | フォンガルフル | Fangulfur | ?? |
-|
+
 
 ## Lillipa Mechs/Automata
 ### Desert
