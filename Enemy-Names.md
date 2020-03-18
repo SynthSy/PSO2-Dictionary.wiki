@@ -17,5 +17,8 @@
 |----------|------------------|-------------|
 | ダガン | Dagan | Dagan |
 | クラーダ | Krahda | Krahda |
+| ミクダ | Micda | Mikda |
+| オル・ミクダ | Ol Micda | Ahl Mikda |
+| ミ・ミクダ | Mi Micda | Mee Mikda |
 | グワナーダ | Gwanahda | Gwanada |
 | ゼッシュレイダ | Zeshrayda | Zeshraider |
