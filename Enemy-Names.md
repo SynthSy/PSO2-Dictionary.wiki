@@ -1,7 +1,13 @@
+### Natives
+| Japanese | Fan Translations | NA Official |
+|----------|------------------|-------------|
+| ガロンゴ | Garongo | Garongo |
+
 ### Lillipa Mechs/Automata
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
 | スパルガン | Spargun | Spargun |
+| ヴィントバルガー | Vinto Vargr | Vint Balgers |
 | ビッグヴァーダー | Big Vardha | Big Varder |
 | キングヴァーダー | King Vardha | King Varder |
 
@@ -9,6 +15,7 @@
 ### Wopal Oceanids
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
+| レオマドゥラード | Rheo Madullard | Leomaduraad |
 | ネプト・キャサドーラ | Nepto Cassadora | Nept Casadohra |
 | キャサド・バドゥール | Cassado Badool | Casado Badoohl |
 
@@ -16,9 +23,11 @@
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
 | ダガン | Dagan | Dagan |
+| ブリアーダ | Breeahda | Briarda |
 | クラーダ | Krahda | Krahda |
 | ミクダ | Micda | Mikda |
 | オル・ミクダ | Ol Micda | Ahl Mikda |
 | ミ・ミクダ | Mi Micda | Mee Mikda |
+| プレディカーダ | Predicahda | Predicahdr |
 | グワナーダ | Gwanahda | Gwanada |
 | ゼッシュレイダ | Zeshrayda | Zeshraider |
