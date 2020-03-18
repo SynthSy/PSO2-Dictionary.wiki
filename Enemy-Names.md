@@ -1,10 +1,32 @@
-### Natives
+## Natives
+### Forest
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
+| ナヴ・ラッピー | Nab Rappy | Nav Rappy |
 | ウーダン | Oodan | Udan |
+| ザウーダン | Za Oodan | Za Udan |
+| ガルフ | Gulf | Galph |
+| フォンガルフ | Fangulf | Phongalph |
+| アギニス | Aginis | Agnis |
 | ガロンゴ | Garongo | Garongo |
+| ロックベア | Rockbear | Rockbear |
+| ログベルト | Rogbelt | Rahgbelt |
+| ファングバンシー | Fang Banshee | Fang Banshee|
+| バンサ・ドンナ | Bantha Donna | ?? |
+| ファングバンサー | Fang Banther | Fang Banser |
+| バンサ・オング | Bantha Ong | ?? |
 
-### Lillipa Mechs/Automata
+### Tundra
+| Japanese | Fan Translations | NA Official |
+|----------|------------------|-------------|
+| イエーデー | Yede | Yeti |
+| キングイエーデ | King Yede | King Yeti |
+| ガルフル | Gulfur | ?? |
+| フォンガルフル | Fangulfur | ?? |
+|
+
+## Lillipa Mechs/Automata
+### Desert
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
 | スパルガン | Spargun | Spargun |
@@ -15,7 +37,8 @@
 | ヴァーダーソーマ | Vardha Soma | Vardersoma |
 | エンブリオヴァーダー | Embryo Vardha | Embryo Varder |
 
-### Wopal Oceanids
+## Wopal Oceanids
+### Coast
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
 | オルグブラン | Org Blan | Orgbran |
@@ -25,7 +48,10 @@
 | ネプト・キャサドーラ | Nepto Cassadora | Nept Casadohra |
 | キャサド・バドゥール | Cassado Badool | Casado Badoohl |
 
-### Darkers/Falspawn
+### Seabeds
+
+## Darkers/Falspawn
+### Insect
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
 | ダガン | Dagan | Dagan |
@@ -36,6 +62,15 @@
 | クラーダ | Krahda | Krahda |
 | クラーダ・ネロ | Krahda Nero | Krahda Nero |
 | カルターゴ | Kartagot | Carthago |
+| プレディカーダ | Predicahda | Predicahdr |
+| プレディカーダ・ネロ | Predicahda Nero | Predicahdr Nero |
+| ディカーダ | Dicahda | Dicahdr |
+| グワナーダ | Gwanahda | Gwanada |
+| グワナーダ・ネロ | Gwanahda Nero | Gwanada Nero |
+
+### Aquatic
+| Japanese | Fan Translations | NA Official |
+|----------|------------------|-------------|
 | ミクダ | Micda | Mikda |
 | オル・ミクダ | Ol Micda | Ahl Mikda |
 | ミ・ミクダ | Mi Micda | Mee Mikda |
@@ -44,15 +79,19 @@
 | ダガッチャ | Dagacha | Dhargacha |
 | ダーガッシュ | Dagash | Dhargash |
 | ダーガッシュ・ネロ | Dagash Nero | Dhargash Nero |
-| プレディカーダ | Predicahda | Predicahdr |
-| プレディカーダ・ネロ | Predicahda Nero | Predicahdr Nero |
-| ディカーダ | Dicahda | Dicahdr |
 | クラバーダ | Krabahda | Krabahda |
 | キュクロナーダ | Kuklonahda | Cuchronahda |
-| ブリュンダール | Blundarl | Broondarl |
-| グワナーダ | Gwanahda | Gwanada |
-| グワナーダ・ネロ | Gwanahda Nero | Gwanada Nero |
 | ゼッシュレイダ | Zeshrayda | Zeshraider |
+
+### Bird
+| Japanese | Fan Translations | NA Official |
+|----------|------------------|-------------|
+| ブリュンダール | Blundarl | Broondarl |
+
+### Toy
+| Japanese | Fan Translations | NA Official |
+|----------|------------------|-------------|
+
 
 ### Kuronites/Nightfallers
 | Japanese | Fan Translations | NA Official |
