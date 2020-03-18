@@ -1,3 +1,5 @@
+
+===Oceanids===
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
 | ネプト・キャサドーラ | Nepto Cassadora | Nept Casadohra |
