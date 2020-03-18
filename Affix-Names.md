@@ -15,6 +15,11 @@
 | スタミナ | Stamina | ?? |
 | スピリタ | Spirita | ?? |
 
+## Stat Special
+|Japanese|Fan Translation|NA Official|
+|--------|---------------|-----------|
+| | Mark Couragena | Mark Courage|
+
 ## Resistance
 |Japanese|Fan Translation|NA Official|
 |--------|---------------|-----------|
