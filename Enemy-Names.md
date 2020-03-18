@@ -1,13 +1,14 @@
 ### Natives
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
-| | Oodan | Udan |
+| ウーダン | Oodan | Udan |
 | ガロンゴ | Garongo | Garongo |
 
 ### Lillipa Mechs/Automata
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
 | スパルガン | Spargun | Spargun |
+| トランマイザー | Tranmizer | Tranmizer |
 | ヴィントバルガー | Vinto Vargr | Vint Balgers |
 | ビッグヴァーダー | Big Vardha | Big Varder |
 | キングヴァーダー | King Vardha | King Varder |
