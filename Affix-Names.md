@@ -27,7 +27,7 @@
 | ショックレジスト | Shock Resist | ?? |
 | ウィンドレジスト | Wind Resist | Gale Ward |
 | グルームレジスト | Gloom Resist | Umbral Ward |
-| ライトレジスト | Light Resist | ?? |
+| ライトレジスト | Light Resist | Radiant Ward |
 
 ## Monster Souls
 |Japanese|Fan Translation|NA Official|
