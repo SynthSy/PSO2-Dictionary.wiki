@@ -53,4 +53,4 @@
 | ラッキーライズ | Lucky Rise | Lucky Charm |
 | テンプテーション | Temptation | ?? |
 | フレッシュ・サイン | Fresh Sign | ?? |
-| エンペ・エンブレイス | Emper Embrace | ?? |
+| エンペ・エンブレイス | Emper Embrace | Empy Embrace |
