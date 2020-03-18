@@ -34,6 +34,7 @@
 | ミクダ | Micda | Mikda |
 | オル・ミクダ | Ol Micda | Ahl Mikda |
 | ミ・ミクダ | Mi Micda | Mee Mikda |
+| ダーガッシュ | Dagash | Dhargash |
 | プレディカーダ | Predicahda | Predicahdr |
 | ブリュンダール | Blundarl | Broondarl |
 | グワナーダ | Gwanahda | Gwanada |
