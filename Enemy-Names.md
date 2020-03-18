@@ -29,15 +29,29 @@
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
 | ダガン | Dagan | Dagan |
+| ダガン・ネロ | Dagan Nero | Dagan Nero |
 | ブリアーダ | Breeahda | Briarda |
+| エル・アーダ | El Ahda | ?? |
+| エル・アーダ・ネロ | El Ahda Nero | ?? |
 | クラーダ | Krahda | Krahda |
+| クラーダ・ネロ | Krahda Nero | Krahda Nero |
+| カルターゴ | Kartagot | Carthago |
 | ミクダ | Micda | Mikda |
 | オル・ミクダ | Ol Micda | Ahl Mikda |
 | ミ・ミクダ | Mi Micda | Mee Mikda |
+| ガウォンダ | Gu Wonda | Guwonda | 
+| ガウォンダ・ネロ | Gu Wonda Nero | Guwonda Nero |
+| ダガッチャ | Dagacha | Dhargacha |
 | ダーガッシュ | Dagash | Dhargash |
+| ダーガッシュ・ネロ | Dagash Nero | Dhargash Nero |
 | プレディカーダ | Predicahda | Predicahdr |
+| プレディカーダ・ネロ | Predicahda Nero | Predicahdr Nero |
+| ディカーダ | Dicahda | Dicahdr |
+| クラバーダ | Krabahda | Krabahda |
+| キュクロナーダ | Kuklonahda | Cuchronahda |
 | ブリュンダール | Blundarl | Broondarl |
 | グワナーダ | Gwanahda | Gwanada |
+| グワナーダ・ネロ | Gwanahda Nero | Gwanada Nero |
 | ゼッシュレイダ | Zeshrayda | Zeshraider |
 
 ### Kuronites/Nightfallers
