@@ -11,7 +11,7 @@
 | ボディ | Body | ?? |
 | リアクト | React | ?? |
 | マインド | Mind | ?? |
-| アビリティ | Ability | ?? |
+| アビリティ | Ability | Mastery |
 | スタミナ | Stamina | ?? |
 | スピリタ | Spirita | ?? |
 
