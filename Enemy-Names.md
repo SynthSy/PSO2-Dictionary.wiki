@@ -15,6 +15,9 @@
 ### Wopal Oceanids
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
+| オルグブラン | Org Blan | ?? |
+| バル・ロドス | Bal Rodos | Bar Lodos |
+| バル・ドミヌスト | Bal Dominus | Bar Dominus |
 | レオマドゥラード | Rheo Madullard | Leomaduraad |
 | ネプト・キャサドーラ | Nepto Cassadora | Nept Casadohra |
 | キャサド・バドゥール | Cassado Badool | Casado Badoohl |
