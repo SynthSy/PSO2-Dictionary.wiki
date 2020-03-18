@@ -32,5 +32,6 @@
 | オル・ミクダ | Ol Micda | Ahl Mikda |
 | ミ・ミクダ | Mi Micda | Mee Mikda |
 | プレディカーダ | Predicahda | Predicahdr |
+| ブリュンダール | Blundarl | Broondarl |
 | グワナーダ | Gwanahda | Gwanada |
 | ゼッシュレイダ | Zeshrayda | Zeshraider |
