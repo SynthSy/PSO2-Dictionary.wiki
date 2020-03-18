@@ -1,6 +1,7 @@
 ### Lillipa Mechs/Automata
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
+| | Spargun | Spardun |
 | ビッグヴァーダー | Big Vardha | Big Varder |
 | キングヴァーダー | King Vardha | King Varder |
 
