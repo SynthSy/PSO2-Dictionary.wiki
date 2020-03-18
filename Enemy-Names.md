@@ -18,7 +18,7 @@
 ### Wopal Oceanids
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
-| オルグブラン | Org Blan | Orgblan |
+| オルグブラン | Org Blan | Orgbran |
 | バル・ロドス | Bal Rodos | Bar Lodos |
 | バル・ドミヌスト | Bal Dominus | Bar Dominus |
 | レオマドゥラード | Rheo Madullard | Leomaduraad |
