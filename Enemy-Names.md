@@ -1,5 +1,11 @@
+### Lillipa Mechs/Automata
+| Japanese | Fan Translations | NA Official |
+|----------|------------------|-------------|
+| ビッグヴァーダー | Big Vardha | Big Varder |
+| キングヴァーダー | King Vardha | King Varder |
 
-### Oceanids
+
+### Wopal Oceanids
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
 | ネプト・キャサドーラ | Nepto Cassadora | Nept Casadohra |
