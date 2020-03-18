@@ -26,7 +26,7 @@
 | オールレジスト | All Resist | Sovereign Ward |
 | ブロウレジスト | Blow Resist | Impact Ward |
 | ショットレジスト | Shot Resist | Projectile Ward |
-| マインドレジスト | Mind Resist | ?? |
+| マインドレジスト | Mind Resist | Technique Ward |
 | フレイムレジスト | Flame Resist | Wildfire Ward |
 | アイスレジスト | Ice Resist | Frost Ward |
 | ショックレジスト | Shock Resist | ?? |
