@@ -1,5 +1,4 @@
 ## Natives
-### Forest
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
 | ナヴ・ラッピー | Nab Rappy | Nav Rappy |
@@ -15,40 +14,85 @@
 | バンサ・ドンナ | Bantha Donna | ?? |
 | ファングバンサー | Fang Banther | Fang Banser |
 | バンサ・オング | Bantha Ong | ?? |
-
-### Tundra
-| Japanese | Fan Translations | NA Official |
-|----------|------------------|-------------|
 | イエーデー | Yede | Yeti |
 | キングイエーデ | King Yede | King Yeti |
 | ガルフル | Gulfur | ?? |
 | フォンガルフル | Fangulfur | ?? |
-
+| マルモス | Malmoth | ?? |
+| デ・マルモス | De Malmoth | ?? |
+| ダル・マルリ | Dal Malri | ?? |
+| スノウバンシー | Snow Banshee | Snow Banshee |
+| バンサ・エレナ | Bantha Elena | ?? |
+| スノウバンサー | Snow Banther | Snow Banser |
+| バンサ・オラン | Bantha Oran | ?? |
 
 ## Lillipa Mechs/Automata
-### Desert
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
+| スパルダンＡ | Spardan A | ?? |
 | スパルガン | Spargun | Spargun |
+| スパルザイル | Sparzyle | ?? |
+| シグノガン | Signo Gun | ?? |
+| ギルナス | Gilnas | ?? |
+| ギルナッチ | Gilnach | ?? |
 | トランマイザー | Tranmizer | Tranmizer |
-| ヴィントバルガー | Vinto Vargr | Vint Balgers |
+| トランゼクシア | Tranzexia | Tranzexia |
+| シグノビート | Signo Beat | ?? |
+| シグノブルー | Signo Blue | ?? |
+| ガーディン | Guardine | ?? |
+| ガーディナン | Guardinane | ?? |
 | ビッグヴァーダー | Big Vardha | Big Varder |
 | キングヴァーダー | King Vardha | King Varder |
+| カストガーディナン | Custom Guardinane | ?? |
+| カストキンディッド | Custom Kindidd | ?? |
+| バトラガン | Batra Gun | ?? |
+| シュタークガン | Stark Gun | ?? |
+| ヴィントバルガー | Vinto Vargr | Vint Balgers |
+| ガノンバルガー | Ganon Vargr | ?? |
+| ヤクトバルガー | Jagd Vargr | ?? |
+| ディンゲール | Dingell | ?? |
+| ディンガポルス | Jagd Dingell | ?? |
+| ディンガノーチェ | Dinga Noche | ?? |
 | ヴァーダーソーマ | Vardha Soma | Vardersoma |
 | エンブリオヴァーダー | Embryo Vardha | Embryo Varder |
 
 ## Wopal Oceanids
-### Coast
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
+| トルボン | Torbon | ?? |
+| セグレズン | Seglez'n | ?? |
+| デギレズン | Degilz'n | ?? |
+| アクルプス | Aqulupus | ?? |
+| ブルメッタ | Blumetta | ?? |
+| ブルメガーラ | Blumegalla | ?? |
+| フィオルガーラ | Fjorgalla | ?? |
 | オルグブラン | Org Blan | Orgbran |
+| オルグケラトス | Org Keratos | ?? |
 | バル・ロドス | Bal Rodos | Bar Lodos |
 | バル・ドミヌスト | Bal Dominus | Bar Dominus |
+| タロベッコ | Talobecko | ?? |
+| ジグルベッコ | Siglubecko | ?? |
+| ブルトルボン | Blutorbon |
+| タグ・アクルプス | Tag Aqulupus | ?? |
+| セヴァニアン | Sevanian | ?? |
+| タグ・セヴァニアン | Tag Sevanian | ?? |
+| ファルカボネ | Falcabone | ?? |
+| ヴィド・ギロス | Vid Gilos | ?? |
+| ビオル・メデューナ | Biol Meduna | ?? |
+| マギサ・メデューナ | Magisa Meduna | ?? |
+| ファルガルボン | Falgarbon | ?? |
+| ガボナロッグ | Gabonarogg | ?? |
+| タルボルプス | Tarvolpus | ?? |
+| ヴァラディナン | Varadinan | ?? |
+| オ・ヴァラディナン | O Varadinan | ?? |
+| ス・ヴァラディナン | Su Varadinan | ?? |
+| ブラナディアン | Vlanadian | ?? |
+| シルト・グリミアン | Schilt Grimian | ?? |
+| バノリディアン | Banoridian | ?? |
 | レオマドゥラード | Rheo Madullard | Leomaduraad |
+| マルドゥザリード | Malduzareed | ?? |
 | ネプト・キャサドーラ | Nepto Cassadora | Nept Casadohra |
 | キャサド・バドゥール | Cassado Badool | Casado Badoohl |
-
-### Seabeds
 
 ## Darkers/Falspawn
 ### Insect
@@ -92,7 +136,7 @@
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
 
-## Harukotan
+## Titans
 ### Kuronites/Nightfallers
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
