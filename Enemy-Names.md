@@ -49,11 +49,11 @@
 | カストキンディッド | Custom Kindidd | ?? |
 | バトラガン | Batra Gun | ?? |
 | シュタークガン | Stark Gun | ?? |
-| ヴィントバルガー | Vinto Vargr | Vint Balgers |
+| ヴィントバルガー | Vinto Vargr | Vint Balger |
 | ガノンバルガー | Ganon Vargr | ?? |
-| ヤクトバルガー | Jagd Vargr | ?? |
-| ディンゲール | Dingell | ?? |
-| ディンガポルス | Jagd Dingell | ?? |
+| ヤクトバルガー | Jagd Vargr | Jagd Balger |
+| ディンゲール | Dingell | Dingale |
+| ディンガポルス | Jagd Dingell | Jagd Dingale |
 | ディンガノーチェ | Dinga Noche | ?? |
 | ヴァーダーソーマ | Vardha Soma | Vardersoma |
 | エンブリオヴァーダー | Embryo Vardha | Embryo Varder |
@@ -61,10 +61,10 @@
 ## Wopal Oceanids
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
-| トルボン | Torbon | ?? |
+| トルボン | Torbon | Turbon |
 | セグレズン | Seglez'n | ?? |
 | デギレズン | Degilz'n | ?? |
-| アクルプス | Aqulupus | ?? |
+| アクルプス | Aqulupus | Aqualupus |
 | ブルメッタ | Blumetta | ?? |
 | ブルメガーラ | Blumegalla | ?? |
 | フィオルガーラ | Fjorgalla | ?? |
@@ -101,6 +101,7 @@
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
 | ダガン | Dagan | Dagan |
+| エル・ダガン | El Dagan | El Dagan |
 | ダガン・ネロ | Dagan Nero | Dagan Nero |
 | ブリアーダ | Breeahda | Briarda |
 | エル・アーダ | El Ahda | ?? |
@@ -113,6 +114,8 @@
 | ディカーダ | Dicahda | Dicahdr |
 | グワナーダ | Gwanahda | Gwanada |
 | グワナーダ・ネロ | Gwanahda Nero | Gwanada Nero |
+| ダーク・ラグネ | Dark Ragne | Dark Ragne |
+| ダーク・アグラニ | Dark Agrani | Dark Agrahni |
 
 ### Aquatic
 | Japanese | Fan Translations | NA Official |
@@ -128,6 +131,7 @@
 | クラバーダ | Krabahda | Krabahda |
 | キュクロナーダ | Kuklonahda | Cuchronahda |
 | サイクロネーダ | Cyclonehda | Cychronahda |
+| ウォルガーダ | Wolgadha | Wolguarda |
 | ゼッシュレイダ | Zeshrayda | Zeshraider |
 
 ### Bird
@@ -138,6 +142,7 @@
 ### Toy
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
+| ボンタ・ベアッダ | Bonta Bearadda | Bonta Beadda |
 
 ## Titans
 ### Kuronites/Nightfallers
