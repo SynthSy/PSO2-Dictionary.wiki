@@ -74,8 +74,8 @@
 | バル・ドミヌスト | Bal Dominus | Bar Dominus |
 | タロベッコ | Talobecko | ?? |
 | ジグルベッコ | Siglubecko | ?? |
-| ブルトルボン | Blutorbon |
-| タグ・アクルプス | Tag Aqulupus | ?? |
+| ブルトルボン | Blutorbon | ?? |
+| タグ・アクルプス | Tag Aqulupus | Tag Aqualupus |
 | セヴァニアン | Sevanian | ?? |
 | タグ・セヴァニアン | Tag Sevanian | ?? |
 | ファルカボネ | Falcabone | ?? |
@@ -95,6 +95,8 @@
 | マルドゥザリード | Malduzareed | ?? |
 | ネプト・キャサドーラ | Nepto Cassadora | Nept Casadohra |
 | キャサド・バドゥール | Cassado Badool | Casado Badoohl |
+| ビオル・メデューナ | Biol Meduna | ?? |
+| マギサ・メデューナ | Magisa Meduna | Magisa Meduna |
 
 ## Darkers/Falspawn
 ### Insect
@@ -144,6 +146,13 @@
 | ブリュンダール | Blundarl | Broondarl |
 | バル・ブリュンダール | Bal Blundarl | Bal Broondarl |
 | リューダソーサラー | Luda Sorcerer | Luda Sorcerer |
+| バル・ダブリューネ | Bal Doublune | ?? |
+| ダブリュンダ | Doublunda | ?? |
+| ソルダ・カピタ | Solda Kapita | ?? |
+| グル・ソルダ | Gul Solda | ?? |
+| ドゥエ・ソルダ | Deue Solda | ?? |
+| ランズ・ヴァレーダ | Lanz Vareda | ?? |
+| ヴァダ・ランズーネ | Vada Lanzune | ?? |
 | デコル・マリューダ | Decol Malluda | Dekor Maryuda |
 | ノーヴ・マリダール | Nove Mallidarl | Nove Maryudahl |
 | ブリュー・リンガーダ | Blu Ringahda | ?? |
