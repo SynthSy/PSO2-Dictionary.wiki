@@ -266,8 +266,8 @@
 | オロタ・ビケッタ | Orota Biketta | ?? |
 | ロタ・ビロケッタ | Rota Biroketta | ?? |
 | マーダ・トカッタ | Marda Tocatta | Mudr Toykatta |
-| コドッタ・イーデッタ | Codotta Idetta | ?? |
-| バレッタ・イーデッタ | Baretta Idetta | ?? |
+| コドッタ・イーデッタ | Codotta Idetta | Kodotta Idihta |
+| バレッタ・イーデッタ | Baretta Idetta | Baretta Idihta |
 
 ### Profound Darkness
 | Japanese | Fan Translations | NA Official |
