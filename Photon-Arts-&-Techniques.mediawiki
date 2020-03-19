@@ -179,7 +179,7 @@
 |-
 | アディションバレット || Additional Bullet || ??
 |-
-| クライゼンシュラーク || Kreisenschlag || ??
+| クライゼンシュラーク || Kreisenschlag || Blitzfire Barrage
 |-
 | レーゲンシュラーク || Regenschlag || Kickdance Dash
 |-
