@@ -140,8 +140,6 @@
 | マルドゥザリード | Malduzareed | ?? |
 | ネプト・キャサドーラ | Nepto Cassadora | Nept Casadohra |
 | キャサド・バドゥール | Cassado Badool | Casado Badoohl |
-| ビオル・メデューナ | Biol Meduna | Biol Meduna |
-| マギサ・メデューナ | Magisa Meduna | Magisa Meduna |
 
 ## Titans
 ### Kuronites/Nightfallers
