@@ -80,9 +80,9 @@
 | ノーディラン | Nordiran | Nordeeran |
 | フォードランサ | Fordoransa | Fodransa |
 | ノーディランサ | Nordiransa | Nordeeransa |
-| ペンドラン | Pendran | ?? |
-| ディガーラ | Deegalla | ?? |
-| ソル・ディガーラ | Sol Deegalla | ?? |
+| ペンドラン | Pendran | Pendran |
+| ディガーラ | Deegalla | Deegahla |
+| ソル・ディガーラ | Sol Deegalla | Sol Deegahla |
 | ディランダール | Dirandal | Dirandahl |
 | ソル・ディランダール | Sol Dirandal | Sol Dirandahl |
 | キャタドラン | Caterdra'n | Catredran |
