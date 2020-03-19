@@ -238,6 +238,7 @@
 | マトイ・ヴィエル | Matoi Viel | ?? |
 | ヴィエル・ヒューナル | Viel Hunar | ?? |
 | 【深遠なる闇】 | [Profound Darkness] | ?? |
+| アンガ・ファンダージ | Anga Fundarge | ?? |
 
 ### Infected Weapons
 | Japanese | Fan Translations | NA Official |
@@ -248,7 +249,41 @@
 ### Kuronites/Nightfallers
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
+| パジギッリ | Paji-ghiry | ?? |
+| イザオガル | Iza-ogar | ?? |
+| アドオガル | Ado-ogar | ?? |
+| ガンナガム | Ganna-gam | ?? |
+| ギムナガムリ | Gimna-gamri | ?? |
+| レランガム | Leran-gam | ?? |
+| オルナガムリ | Orna-gamri | ?? |
+| アヌシザグリ | Anushi-zagri | ?? |
+| ヨムナザグリ | Yomna-zagri | ?? |
+| アンジャドゥリリ | Anjhadu-lili | ?? |
+| ヨグジャドゥリリ | Yog'jhadu-lili | ?? |
+| パジャドゥリン | Pajhadu-lin | ?? |
+| ギグル・グンネガム | Gigur Gunne-gam | ?? |
+| グンネ・ギンナガム | Gunne Ginna-gam | ?? |
+| パジゴワン | Paji-gowan | ?? |
+| コドニアガリ | Godoni-agari | ?? |
+| イタギザクリ | Itagi-zakri | ?? |
+| オロオガル | Oro-ogar | ?? |
+| バン・オガキバル | Ban Ogaki-baru | ?? |
+| ボル・オガキバル | Bol Ogaki-baru | ?? |
+| ガウ・オガキバル | Gau Ogaki-baru | ?? |
+| ゴル・オガバーレ | Gol Ogabaure | ?? |
 | グアル・ジグモルデ | Guar Zigmorde | Gwahl Jigmolde |
+| アガタ・ジグモリンデ | Agata Zigmorinda | ?? |
+| マガ・パジギッリ | Maga Paji-ghiry | ?? |
+| マガ・イザオガル | Maga Iza-ogar | ?? |
+| マガ・アヌシザグリ | Maga Anushi-zagri | ?? |
+
+### Evil Deity
+| Japanese | Fan Translations | NA Official |
+|----------|------------------|-------------|
+| マガツ | Magatsu | ?? |
+| マガツ・シガン | Magatsu Shigan | ?? |
+| マガツ・ヒガン | Magatsu Higan | ?? |
+| マガツ・サイ | Magatsu Sai | ?? |
 
 ## Special Enemies
 | Japanese | Fan Translations | NA Official |
