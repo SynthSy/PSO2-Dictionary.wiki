@@ -8,7 +8,7 @@
 | シュート | Shoot | ?? |
 | テクニック | Tech | Casting |
 | アーム | Arm | Deftness |
-| ボディ | Body | ?? |
+| ボディ | Body | Toughness |
 | リアクト | React | ?? |
 | マインド | Mind | ?? |
 | アビリティ | Ability | Mastery |
