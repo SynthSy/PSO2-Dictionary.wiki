@@ -33,24 +33,24 @@
 |----------|------------------|-------------|
 | スパルダンＡ | Spardan A | Spardun A |
 | スパルガン | Spargun | Spargun |
-| スパルザイル | Sparzyle | ?? |
-| シグノガン | Signo Gun | ?? |
+| スパルザイル | Sparzyle | Sparzile |
+| シグノガン | Signo Gun | Signo Gun |
 | ギルナス | Gilnas | ?? |
 | ギルナッチ | Gilnach | ?? |
 | ギルナッチ・コア | Gilnach Core | ?? |
 | トランマイザー | Tranmizer | Tranmizer |
 | トランゼクシア | Tranzexia | Tranzexia |
-| シグノビート | Signo Beat | ?? |
-| シグノブルー | Signo Blue | ?? |
+| シグノビート | Signo Beat | Signo Beat |
+| シグノブルー | Signo Blue | Signo Blue |
 | ガーディン | Guardine | ?? |
-| ガーディナン | Guardinane | ?? |
+| ガーディナン | Guardinane | Guardinan |
 | ビッグヴァーダー | Big Vardha | Big Varder |
 | キングヴァーダー | King Vardha | King Varder |
 | キンディッド | Kindidd | Kindidd |
 | ウィンヴィッド | Winvidd | ?? |
-| カストガーディナン | Custom Guardinane | ?? |
-| カストキンディッド | Custom Kindidd | ?? |
-| バトラガン | Batra Gun | ?? |
+| カストガーディナン | Custom Guardinane | Guardinan Custom |
+| カストキンディッド | Custom Kindidd | Kindidd Custom |
+| バトラガン | Batra Gun | Batragun |
 | シュタークガン | Stark Gun | ?? |
 | ヴィントバルガー | Vinto Vargr | Vint Balger |
 | ガノンバルガー | Ganon Vargr | ?? |
@@ -71,7 +71,7 @@
 | シル・ディーニアン | Sil Dinian | Sil Deenian |
 | ソル・ディーニアン | Sol Dinian | Sol Deenian |
 | ウィンディラ | Windira | Wyndila |
-| バリドラン | Baridran | ?? |
+| バリドラン | Baridran | Baridran |
 | サディニアン | Sadinian | Sadeenian |
 | シル・サディニアン | Sil Sadinian | Sil Sadeenian |
 | ソル・サディニアン | Sol Sadinian | Sol Sadeenian |
@@ -110,8 +110,8 @@
 | セグレズン | Seglez'n | Segrezun |
 | デギレズン | Degilz'n | ?? |
 | アクルプス | Aqulupus | Aqualupus |
-| ブルメッタ | Blumetta | ?? |
-| ブルメガーラ | Blumegalla | ?? |
+| ブルメッタ | Blumetta | Bloometta |
+| ブルメガーラ | Blumegalla | Bloomegara |
 | フィオルガーラ | Fjorgalla | ?? |
 | オルグブラン | Org Blan | Orgbran |
 | オルグケラトス | Org Keratos | Orgceratos |
@@ -238,7 +238,7 @@
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
 | シュトゥラーダ | Strahda | Shutrahda |
-| ティラルーダ | Tyraluda | ?? |
+| ティラルーダ | Tyraluda | Tyraluda |
 | バル・シュトゥラーダ | Bal Strahda | Bal Shutrahda |
 | ブリュンダール | Blundarl | Broondarl |
 | バル・ブリュンダール | Bal Blundarl | Bal Broondarl |
