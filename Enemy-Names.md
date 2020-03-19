@@ -141,6 +141,47 @@
 | ビオル・メデューナ | Biol Meduna | ?? |
 | マギサ・メデューナ | Magisa Meduna | Magisa Meduna |
 
+## Titans
+### Kuronites/Nightfallers
+| Japanese | Fan Translations | NA Official |
+|----------|------------------|-------------|
+| パジギッリ | Paji-ghiry | ?? |
+| イザオガル | Iza-ogar | ?? |
+| アドオガル | Ado-ogar | ?? |
+| ガンナガム | Ganna-gam | ?? |
+| ギムナガムリ | Gimna-gamri | ?? |
+| レランガム | Leran-gam | ?? |
+| オルナガムリ | Orna-gamri | ?? |
+| アヌシザグリ | Anushi-zagri | ?? |
+| ヨムナザグリ | Yomna-zagri | ?? |
+| アンジャドゥリリ | Anjhadu-lili | ?? |
+| ヨグジャドゥリリ | Yog'jhadu-lili | ?? |
+| パジャドゥリン | Pajhadu-lin | ?? |
+| ギグル・グンネガム | Gigur Gunne-gam | ?? |
+| グンネ・ギンナガム | Gunne Ginna-gam | ?? |
+| パジゴワン | Paji-gowan | Pajigwan |
+| コドニアガリ | Godoni-agari | Kodoniagari |
+| イタギザクリ | Itagi-zakri | Itagizakri |
+| オロオガル | Oro-ogar | Orogrel |
+| バン・オガキバル | Ban Ogaki-baru | Ban Ogakibar |
+| ボル・オガキバル | Bol Ogaki-baru | Bol Ogakibar |
+| ガウ・オガキバル | Gau Ogaki-baru | ?? |
+| ゴル・オガバーレ | Gol Ogabaure | ?? |
+| グアル・ジグモルデ | Guar Zigmorde | Gwahl Jigmolde |
+| アガタ・ジグモリンデ | Agata Zigmorinda | ?? |
+| マガ・パジギッリ | Maga Paji-ghiry | ?? |
+| マガ・イザオガル | Maga Iza-ogar | ?? |
+| マガ・アヌシザグリ | Maga Anushi-zagri | ?? |
+
+### Evil Deity
+| Japanese | Fan Translations | NA Official |
+|----------|------------------|-------------|
+| マガツ | Magatsu | ?? |
+| マガツ・シガン | Magatsu Shigan | ?? |
+| マガツ・ヒガン | Magatsu Higan | ?? |
+| マガツ・サイ | Magatsu Sai | ?? |
+
+
 ## Darkers/Falspawn
 ### Insect
 | Japanese | Fan Translations | NA Official |
@@ -218,13 +259,13 @@
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
 | ピッタ・ワッダ | Pitta Wadda | ?? |
-| パラタ・ピコーダ | Parata Picoda | ?? |
-| ボンタ・バクタ | Bonta Bakuta | ?? |
+| パラタ・ピコーダ | Parata Picoda | Prata Picohda |
+| ボンタ・バクタ | Bonta Bakuta | Bomta Bakuta |
 | ボンタ・ベアッダ | Bonta Bearadda | Bonta Beadda |
 | ビクダ・ラビッタ | Bikuda Rabitta | ?? |
 | オロタ・ビケッタ | Orota Biketta | ?? |
 | ロタ・ビロケッタ | Rota Biroketta | ?? |
-| マーダ・トカッタ | Marda Tocatta | ?? |
+| マーダ・トカッタ | Marda Tocatta | Mudr Toykatta |
 | コドッタ・イーデッタ | Codotta Idetta | ?? |
 | バレッタ・イーデッタ | Baretta Idetta | ?? |
 
@@ -256,46 +297,6 @@
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
 | A.I.Sエクソーダ | A.I.S. Exoda | ?? |
-
-## Titans
-### Kuronites/Nightfallers
-| Japanese | Fan Translations | NA Official |
-|----------|------------------|-------------|
-| パジギッリ | Paji-ghiry | ?? |
-| イザオガル | Iza-ogar | ?? |
-| アドオガル | Ado-ogar | ?? |
-| ガンナガム | Ganna-gam | ?? |
-| ギムナガムリ | Gimna-gamri | ?? |
-| レランガム | Leran-gam | ?? |
-| オルナガムリ | Orna-gamri | ?? |
-| アヌシザグリ | Anushi-zagri | ?? |
-| ヨムナザグリ | Yomna-zagri | ?? |
-| アンジャドゥリリ | Anjhadu-lili | ?? |
-| ヨグジャドゥリリ | Yog'jhadu-lili | ?? |
-| パジャドゥリン | Pajhadu-lin | ?? |
-| ギグル・グンネガム | Gigur Gunne-gam | ?? |
-| グンネ・ギンナガム | Gunne Ginna-gam | ?? |
-| パジゴワン | Paji-gowan | ?? |
-| コドニアガリ | Godoni-agari | ?? |
-| イタギザクリ | Itagi-zakri | ?? |
-| オロオガル | Oro-ogar | ?? |
-| バン・オガキバル | Ban Ogaki-baru | ?? |
-| ボル・オガキバル | Bol Ogaki-baru | ?? |
-| ガウ・オガキバル | Gau Ogaki-baru | ?? |
-| ゴル・オガバーレ | Gol Ogabaure | ?? |
-| グアル・ジグモルデ | Guar Zigmorde | Gwahl Jigmolde |
-| アガタ・ジグモリンデ | Agata Zigmorinda | ?? |
-| マガ・パジギッリ | Maga Paji-ghiry | ?? |
-| マガ・イザオガル | Maga Iza-ogar | ?? |
-| マガ・アヌシザグリ | Maga Anushi-zagri | ?? |
-
-### Evil Deity
-| Japanese | Fan Translations | NA Official |
-|----------|------------------|-------------|
-| マガツ | Magatsu | ?? |
-| マガツ・シガン | Magatsu Shigan | ?? |
-| マガツ・ヒガン | Magatsu Higan | ?? |
-| マガツ・サイ | Magatsu Sai | ?? |
 
 ## Special Enemies
 | Japanese | Fan Translations | NA Official |
