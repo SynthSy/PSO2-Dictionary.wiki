@@ -28,6 +28,27 @@
 | スノウバンサー | Snow Banther | Snow Banser |
 | バンサ・オラン | Bantha Oran | ?? |
 
+### Tainted Area
+| Japanese | Fan Translations | NA Official |
+|----------|------------------|-------------|
+| フォルギニス | Folginis | ?? |
+| ジェラゴダン | Geragodan | ?? |
+| ギブルーダン | Gibbloodan | ?? |
+| ズグラフ | Zugruff | ?? |
+| ズグラフ・グー | Zugruff Gue | ?? |
+| バルグラフ | Bargruff | ?? |
+| バルグラフ・グー | Bargruff Gue | ?? |
+| グランディルガ | Grandilga | ?? |
+| フォエーゴ | Fuehgo | ?? |
+| カイズフォエーゴ | Kaisefuehgo | ?? |
+| ジャーマグルス | Jarmagles | ?? |
+| プロジオーグルス | Plosiorgles | ?? |
+| イグニジオグルス | Ignitiogles | ?? |
+| ベーアリブルス | Bayaribbles | ?? |
+| ベルガリブルーサ | Bergaribruisa | ?? |
+| ディアボイグリシス | Diabo Igrithys | ?? |
+| ヴォモスブロドシス | Vomos Brodothys | ?? |
+
 ## Lillipa Mechs/Automata
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
@@ -60,6 +81,24 @@
 | ディンガノーチェ | Dinga Noche | ?? |
 | ヴァーダーソーマ | Vardha Soma | Vardersoma |
 | エンブリオヴァーダー | Embryo Vardha | Embryo Varder |
+
+### Tainted Area
+| Japanese | Fan Translations | NA Official |
+|----------|------------------|-------------|
+| ヤクトスパルダン | Jagd Spardan | ?? |
+| ガンカイザー | Gunkaiser | ?? |
+| シノワラピドゥス | Sinow Rapidus | ?? |
+| シノワロッゾ | Sinow Rozzo | ?? |
+| カイザーバルガー | Kaiser Vagr | ?? |
+| ラピドギルナス | Rapid Gilnas | ?? |
+| ブレードディンゲール | Blade Dingell | ?? |
+| ディンガブルーゼ | Dingabruze | ?? |
+| ゼータ・グランゾ | Zeta Guranz | ?? |
+| イプシロン・グランゾ | Epsilon Guranz | ?? |
+| ファルケ・レオーネ | Falke Leone | ?? |
+| レオーネ・ファロッゾ | Leone Falozzo | ?? |
+| ヴリマ・レオパード | Vlima Leopard | ?? |
+| レオパード・ヴロッゾ | Leopard Vlozzo | ?? |
 
 ## Dragons
 ### Dragonkin/Draconians
