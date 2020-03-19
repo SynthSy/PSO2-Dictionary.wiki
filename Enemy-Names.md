@@ -90,6 +90,8 @@
 | バーン・ドラール | Burn Draal | ?? |
 | クォーツ・ドラゴン | Quartz Dragon | ?? |
 | クリス・ドラール | Crys Draal | ?? |
+| ゴロンゾラン | Goronzoron | ?? |
+| ゾロン・ゴラール | Zoron Goraal | ?? |
 | ドラゴン・エクス | Dragon Ex | Dragon X |
 | ノワル・ドラール | Noire Draal | ?? |
 
