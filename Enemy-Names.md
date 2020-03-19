@@ -241,7 +241,7 @@
 | ブリュンダール | Blundarl | Broondarl |
 | バル・ブリュンダール | Bal Blundarl | Bal Broondarl |
 | リューダソーサラー | Luda Sorcerer | Luda Sorcerer |
-| バル・ダブリューネ | Bal Doublune | Bal Davrunda |
+| バル・ダブリューネ | Bal Doublune | Bal Davrune |
 | ダブリュンダ | Doublunda | Davrunda |
 | ダブリューネ | Doublune | Davrune |
 | ソルダ・カピタ | Solda Kapita | Solda Capita |
