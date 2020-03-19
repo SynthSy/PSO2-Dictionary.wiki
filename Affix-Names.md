@@ -10,7 +10,7 @@
 | アーム | Arm | Deftness |
 | ボディ | Body | Toughness |
 | リアクト | React | ?? |
-| マインド | Mind | ?? |
+| マインド | Mind | Genius |
 | アビリティ | Ability | Mastery |
 | スタミナ | Stamina | ?? |
 | スピリタ | Spirita | ?? |
