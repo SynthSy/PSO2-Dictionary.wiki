@@ -5,7 +5,7 @@
 |----------|------------------|-------------|
 | ナヴ・ラッピー | Nab Rappy | Nav Rappy |
 | ウーダン | Oodan | Udan |
-| ザウーダン | Za Oodan | Za Udan |
+| ザウーダン | Za Oodan | Za'udan |
 | ガルフ | Gulf | Grulf |
 | フォンガルフ | Fangulf | Phongrulf |
 | アギニス | Aginis | Agnis |
@@ -16,12 +16,12 @@
 | バンサ・ドンナ | Bantha Donna | ?? |
 | ファングバンサー | Fang Banther | Fang Banser |
 | バンサ・オング | Bantha Ong | ?? |
-| イエーデー | Yede | Yeti |
-| キングイエーデ | King Yede | King Yeti |
-| ガルフル | Gulfur | Grulfur |
-| フォンガルフル | Fangulfur | Phongrulfur |
-| マルモス | Malmoth | ?? |
-| デ・マルモス | De Malmoth | ?? |
+| イエーデー | Yede | Yedi |
+| キングイエーデ | King Yede | King Yedi |
+| ガルフル | Gulfur | Grulfer |
+| フォンガルフル | Fangulfur | Phongrulfer |
+| マルモス | Malmoth | Marmoth |
+| デ・マルモス | De Malmoth | De Marmoth |
 | ダル・マルリ | Dal Malri | ?? |
 | スノウバンシー | Snow Banshee | Snow Banshee |
 | バンサ・エレナ | Bantha Elena | ?? |
@@ -31,7 +31,7 @@
 ## Lillipa Mechs/Automata
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
-| スパルダンＡ | Spardan A | ?? |
+| スパルダンＡ | Spardan A | Spardun A |
 | スパルガン | Spargun | Spargun |
 | スパルザイル | Sparzyle | ?? |
 | シグノガン | Signo Gun | ?? |
@@ -46,7 +46,7 @@
 | ガーディナン | Guardinane | ?? |
 | ビッグヴァーダー | Big Vardha | Big Varder |
 | キングヴァーダー | King Vardha | King Varder |
-| キンディッド | Kindidd | ?? |
+| キンディッド | Kindidd | Kindidd |
 | ウィンヴィッド | Winvidd | ?? |
 | カストガーディナン | Custom Guardinane | ?? |
 | カストキンディッド | Custom Kindidd | ?? |
@@ -68,12 +68,12 @@
 | ディッグ | Digg | Deeg |
 | ディグナッツ | Diggnutts | Deegnuts |
 | ディーニアン | Dinian | Deenian |
-| シル・ディーニアン | Sil Dinian | ?? |
+| シル・ディーニアン | Sil Dinian | Sil Deenian |
 | ソル・ディーニアン | Sol Dinian | Sol Deenian |
 | ウィンディラ | Windira | Wyndila |
-| バリドラン | Baridran |  |
+| バリドラン | Baridran | ?? |
 | サディニアン | Sadinian | Sadeenian |
-| シル・サディニアン | Sil Sadinian | ?? |
+| シル・サディニアン | Sil Sadinian | Sil Sadeenian |
 | ソル・サディニアン | Sol Sadinian | Sol Sadeenian |
 | セト・サディニアン | Set Sadinian | Ceto Sadeenian |
 | フォードラン | Fordoran | Fodran |
@@ -83,6 +83,8 @@
 | ペンドラン | Pendran | ?? |
 | ディガーラ | Deegalla | ?? |
 | ソル・ディガーラ | Sol Deegalla | ?? |
+| ディランダール | Dirandal | Dirandahl |
+| ソル・ディランダール | Sol Dirandal | Sol Dirandahl |
 | キャタドラン | Caterdra'n | Catredran |
 | キャタドランサ | Caterdra'nsa | Catredransa |
 | カタドラール | Catadraal | ?? |
@@ -90,8 +92,8 @@
 | バーン・ドラール | Burn Draal | Burn Drahl |
 | クォーツ・ドラゴン | Quartz Dragon | Quartz Dragon |
 | クリス・ドラール | Crys Draal | ?? |
-| ゴロンゾラン | Goron Zoron | ?? |
-| ゾロン・ゴラール | Zoron Goraal | ?? |
+| ゴロンゾラン | Goronzoron | Goron Zran |
+| ゾロン・ゴラール | Zoron Goraal | Zran Grahl |
 | ドラゴン・エクス | Dragon Ex | Dragon X |
 | ノワル・ドラール | Noire Draal | Noire Drahl |
 
@@ -117,20 +119,20 @@
 | バル・ドミヌスト | Bal Dominus | Bar Dominus |
 | タロベッコ | Talobecko | Tarobekko |
 | ジグルベッコ | Siglubecko | Jigrubekko |
-| ブルトルボン | Blutorbon | ?? |
+| ブルトルボン | Blutorbon | Bluturbon |
 | タグ・アクルプス | Tag Aqulupus | Tag Aqualupus |
-| セヴァニアン | Sevanian | ?? |
-| タグ・セヴァニアン | Tag Sevanian | ?? |
-| ファルカボネ | Falcabone | ?? |
-| ヴィド・ギロス | Vid Gilos | ?? |
-| ビオル・メデューナ | Biol Meduna | ?? |
-| マギサ・メデューナ | Magisa Meduna | ?? |
+| セヴァニアン | Sevanian | Sevanian |
+| タグ・セヴァニアン | Tag Sevanian | Tag Sevanian |
+| ファルカボネ | Falcabone | Falcabone |
+| ヴィド・ギロス | Vid Gilos | Vid Giros |
+| ビオル・メデューナ | Biol Meduna | Biol Meduna |
+| マギサ・メデューナ | Magisa Meduna | Magisa Meduna |
 | ファルガルボン | Falgarbon | ?? |
 | ガボナロッグ | Gabonarogg | ?? |
 | タルボルプス | Tarvolpus | ?? |
-| ヴァラディナン | Varadinan | ?? |
-| オ・ヴァラディナン | O Varadinan | ?? |
-| ス・ヴァラディナン | Su Varadinan | ?? |
+| ヴァラディナン | Varadinan | Valadinan |
+| オ・ヴァラディナン | O Varadinan | O Valadinan |
+| ス・ヴァラディナン | Su Varadinan | Su Valadinan |
 | ブラナディアン | Vlanadian | ?? |
 | シルト・グリミアン | Schilt Grimian | ?? |
 | バノリディアン | Banoridian | ?? |
@@ -164,7 +166,7 @@
 | イタギザクリ | Itagi-zakri | Itagizakri |
 | オロオガル | Oro-ogar | Orogrel |
 | バン・オガキバル | Ban Ogaki-baru | Ban Ogakibar |
-| ボル・オガキバル | Bol Ogaki-baru | Bol Ogakibar |
+| ボル・オガキバル | Bol Ogaki-baru | Bor Ogakibar |
 | ガウ・オガキバル | Gau Ogaki-baru | ?? |
 | ゴル・オガバーレ | Gol Ogabaure | ?? |
 | グアル・ジグモルデ | Guar Zigmorde | Gwahl Jigmolde |
@@ -180,7 +182,6 @@
 | マガツ・シガン | Magatsu Shigan | ?? |
 | マガツ・ヒガン | Magatsu Higan | ?? |
 | マガツ・サイ | Magatsu Sai | ?? |
-
 
 ## Darkers/Falspawn
 ### Insect
@@ -244,15 +245,15 @@
 | リューダソーサラー | Luda Sorcerer | Luda Sorcerer |
 | バル・ダブリューネ | Bal Doublune | ?? |
 | ダブリュンダ | Doublunda | ?? |
-| ソルダ・カピタ | Solda Kapita | ?? |
-| グル・ソルダ | Gul Solda | ?? |
-| ドゥエ・ソルダ | Deue Solda | ?? |
+| ソルダ・カピタ | Solda Kapita | Solda Capita |
+| グル・ソルダ | Gul Solda | Guru Solda |
+| ドゥエ・ソルダ | Deue Solda | Dwe Solda |
 | ソルザ・ブラーダ | Sorza Brahda | ?? |
 | ランズ・ヴァレーダ | Lanz Vareda | ?? |
 | ヴァダ・ランズーネ | Vada Lanzune | ?? |
 | デコル・マリューダ | Decol Malluda | Dekor Maryuda |
 | ノーヴ・マリダール | Nove Mallidarl | Nove Maryudahl |
-| ブリュー・リンガーダ | Blu Ringahda | ?? |
+| ブリュー・リンガーダ | Blu Ringahda | Bryu Ringahda |
 | ノーヴ・リンガダール | Nove Ringadarl | ?? |
 
 ### Toy
