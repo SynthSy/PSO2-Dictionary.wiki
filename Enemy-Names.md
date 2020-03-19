@@ -72,8 +72,8 @@
 | オルグケラトス | Org Keratos | ?? |
 | バル・ロドス | Bal Rodos | Bar Lodos |
 | バル・ドミヌスト | Bal Dominus | Bar Dominus |
-| タロベッコ | Talobecko | ?? |
-| ジグルベッコ | Siglubecko | ?? |
+| タロベッコ | Talobecko | Tarobekko |
+| ジグルベッコ | Siglubecko | Jigrubekko |
 | ブルトルボン | Blutorbon | ?? |
 | タグ・アクルプス | Tag Aqulupus | Tag Aqualupus |
 | セヴァニアン | Sevanian | ?? |
