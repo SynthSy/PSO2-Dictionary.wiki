@@ -132,6 +132,7 @@
 | キュクロナーダ | Kuklonahda | Cuchronahda |
 | サイクロネーダ | Cyclonehda | Cychronahda |
 | ウォルガーダ | Wolgadha | Wolguarda |
+| アロナガーダ | Alonagahda | Alonaguarda |
 | ゼッシュレイダ | Zeshrayda | Zeshraider |
 
 ### Bird
