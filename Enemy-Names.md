@@ -69,17 +69,17 @@
 | ディグナッツ | Diggnutts | Deegnuts |
 | ディーニアン | Dinian | Deenian |
 | シル・ディーニアン | Sil Dinian | ?? |
-| ソル・ディーニアン | Sol Dinian | ?? |
+| ソル・ディーニアン | Sol Dinian | Sol Deenian |
 | ウィンディラ | Windira | Wyndila |
 | バリドラン | Baridran | ?? |
 | サディニアン | Sadinian | Sadeenian |
 | シル・サディニアン | Sil Sadinian | ?? |
-| ソル・サディニアン | Sol Sadinian | ?? |
+| ソル・サディニアン | Sol Sadinian | Sol Sadeenian |
 | セト・サディニアン | Set Sadinian | Seto Sadeenian |
 | フォードラン | Fordoran | ?? |
-| ノーディラン | Nordiran | ?? |
+| ノーディラン | Nordiran | Nordeeran |
 | フォードランサ | Fordoransa | ?? |
-| ノーディランサ | Nordoransa | ?? |
+| ノーディランサ | Nordiransa | Nordeeransa |
 | ペンドラン | Pendran | ?? |
 | ディガーラ | Deegalla | ?? |
 | ソル・ディガーラ | Sol Deegalla | ?? |
