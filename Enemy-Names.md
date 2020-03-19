@@ -37,6 +37,7 @@
 | シグノガン | Signo Gun | ?? |
 | ギルナス | Gilnas | ?? |
 | ギルナッチ | Gilnach | ?? |
+| ギルナッチ・コア | Gilnach Core | ?? |
 | トランマイザー | Tranmizer | Tranmizer |
 | トランゼクシア | Tranzexia | Tranzexia |
 | シグノビート | Signo Beat | ?? |
@@ -45,6 +46,8 @@
 | ガーディナン | Guardinane | ?? |
 | ビッグヴァーダー | Big Vardha | Big Varder |
 | キングヴァーダー | King Vardha | King Varder |
+| キンディッド | Kindidd | ?? |
+| ウィンヴィッド | Winvidd | ?? |
 | カストガーディナン | Custom Guardinane | ?? |
 | カストキンディッド | Custom Kindidd | ?? |
 | バトラガン | Batra Gun | ?? |
@@ -58,11 +61,49 @@
 | ヴァーダーソーマ | Vardha Soma | Vardersoma |
 | エンブリオヴァーダー | Embryo Vardha | Embryo Varder |
 
+## Dragons
+### Dragonkin/Draconians
+| Japanese | Fan Translations | NA Official |
+|----------|------------------|-------------|
+| ディッグ | Digg | Deeg |
+| ディグナッツ | Diggnutts | Deegnuts |
+| ディーニアン | Dinian | ?? |
+| シル・ディーニアン | Sil Dinian | ?? |
+| ソル・ディーニアン | Sol Dinian | ?? |
+| ウィンディラ | Windira | Wyndila |
+| バリドラン | Baridran | ?? |
+| サディニアン | Sadinian | ?? |
+| シル・サディニアン | Sil Sadinian | ?? |
+| ソル・サディニアン | Sol Sadinian | ?? |
+| セト・サディニアン | Set Sadinian | ?? |
+| フォードラン | Fordoran | ?? |
+| ノーディラン | Nordiran | ?? |
+| フォードランサ | Fordoransa | ?? |
+| ノーディランサ | Nordoransa | ?? |
+| ペンドラン | Pendran | ?? |
+| ディガーラ | Deegalla | ?? |
+| ソル・ディガーラ | Sol Deegalla | ?? |
+| キャタドラン | Caterdra'n | ?? |
+| キャタドランサ | Caterdra'nsa | ?? |
+| カタドラール | Catadraal | ?? |
+| ヴォル・ドラゴン | Vol Dragon | Vol Dragon |
+| バーン・ドラール | Burn Draal | ?? |
+| クォーツ・ドラゴン | Quartz Dragon | ?? |
+| クリス・ドラール | Crys Draal | ?? |
+| ドラゴン・エクス | Dragon Ex | Dragon X |
+| ノワル・ドラール | Noire Draal | ?? |
+
+### Special
+| Japanese | Fan Translations | NA Official |
+|----------|------------------|-------------|
+| クローム・ドラゴン | Chrome Dragon | Chrome Dragon |
+| ヘイズ・ドラール | Haze Draal | ?? |
+
 ## Wopal Oceanids
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
 | トルボン | Torbon | Turbon |
-| セグレズン | Seglez'n | ?? |
+| セグレズン | Seglez'n | Segrezun |
 | デギレズン | Degilz'n | ?? |
 | アクルプス | Aqulupus | Aqualupus |
 | ブルメッタ | Blumetta | ?? |
@@ -140,8 +181,9 @@
 | ウォルガーダ | Wolgadha | Wolguarda |
 | アロナガーダ | Alonagahda | Alonaguarda |
 | ゼッシュレイダ | Zeshrayda | Zeshraider |
+| リグシュレイダ | Rigshrayda | Rigshraider |
 
-### Bird
+### Winged
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
 | シュトゥラーダ | Strahda | Shutrahda |
@@ -166,7 +208,16 @@
 ### Toy
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
+| ピッタ・ワッダ | Pitta Wadda | ?? |
+| パラタ・ピコーダ | Parata Picoda | ?? |
+| ボンタ・バクタ | Bonta Bakuta | ?? |
 | ボンタ・ベアッダ | Bonta Bearadda | Bonta Beadda |
+| ビクダ・ラビッタ | Bikuda Rabitta | ?? |
+| オロタ・ビケッタ | Orota Biketta | ?? |
+| ロタ・ビロケッタ | Rota Biroketta | ?? |
+| マーダ・トカッタ | Marda Tocatta | ?? |
+| コドッタ・イーデッタ | Codotta Idetta | ?? |
+| バレッタ・イーデッタ | Baretta Idetta | ?? |
 
 ### Profound Darkness
 | Japanese | Fan Translations | NA Official |
@@ -203,3 +254,4 @@
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
 | Mr.ボワン | Mr. Boing | Mr. Bwomf |
+| ニャウ | Nyau | Nyau |
