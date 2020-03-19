@@ -123,8 +123,8 @@
 | ミクダ | Micda | Mikda |
 | オル・ミクダ | Ol Micda | Ahl Mikda |
 | ミ・ミクダ | Mi Micda | Mee Mikda |
-| ガウォンダ | Gu Wonda | Guwonda | 
-| ガウォンダ・ネロ | Gu Wonda Nero | Guwonda Nero |
+| グウォンダ | Gu Wonda | Guwonda | 
+| ガウォンダ | Ga Wonda | Gawonda | 
 | ダガッチャ | Dagacha | Dhargacha |
 | ダーガッシュ | Dagash | Dhargash |
 | ダーガッシュ・ネロ | Dagash Nero | Dhargash Nero |
@@ -138,6 +138,7 @@
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
 | ブリュンダール | Blundarl | Broondarl |
+| リューダソーサラー | Luda Sorcerer | Luda Sorcerer |
 
 ### Toy
 | Japanese | Fan Translations | NA Official |
