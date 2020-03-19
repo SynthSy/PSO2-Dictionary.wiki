@@ -101,7 +101,7 @@
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
 | クローム・ドラゴン | Chrome Dragon | Chrome Dragon |
-| ヘイズ・ドラール | Haze Draal | ?? |
+| ヘイズ・ドラール | Haze Draal | Haze Drahl |
 
 ## Wopal Oceanids
 | Japanese | Fan Translations | NA Official |
