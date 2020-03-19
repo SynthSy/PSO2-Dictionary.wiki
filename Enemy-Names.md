@@ -34,7 +34,7 @@
 | スパルダンＡ | Spardan A | Spardun A |
 | スパルガン | Spargun | Spargun |
 | スパルザイル | Sparzyle | Sparzile |
-| シグノガン | Signo Gun | Signo Gun |
+| シグノガン | Signo Gun | Signogun |
 | ギルナス | Gilnas | Gillnas |
 | ギルナス ・コア | Gilnas Core | Gillnas Core |
 | ギルナッチ | Gilnach | Gillnach |
