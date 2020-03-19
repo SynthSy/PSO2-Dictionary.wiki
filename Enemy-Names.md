@@ -87,13 +87,13 @@
 | キャタドランサ | Caterdra'nsa | ?? |
 | カタドラール | Catadraal | ?? |
 | ヴォル・ドラゴン | Vol Dragon | Vol Dragon |
-| バーン・ドラール | Burn Draal | ?? |
-| クォーツ・ドラゴン | Quartz Dragon | ?? |
+| バーン・ドラール | Burn Draal | Burn Drahl |
+| クォーツ・ドラゴン | Quartz Dragon | Quartz Dragon |
 | クリス・ドラール | Crys Draal | ?? |
-| ゴロンゾラン | Goronzoron | ?? |
+| ゴロンゾラン | Goron Zoron | ?? |
 | ゾロン・ゴラール | Zoron Goraal | ?? |
 | ドラゴン・エクス | Dragon Ex | Dragon X |
-| ノワル・ドラール | Noire Draal | ?? |
+| ノワル・ドラール | Noire Draal | Noire Drahl |
 
 ### Special
 | Japanese | Fan Translations | NA Official |
@@ -112,7 +112,7 @@
 | ブルメガーラ | Blumegalla | ?? |
 | フィオルガーラ | Fjorgalla | ?? |
 | オルグブラン | Org Blan | Orgbran |
-| オルグケラトス | Org Keratos | ?? |
+| オルグケラトス | Org Keratos | Orgceratos |
 | バル・ロドス | Bal Rodos | Bar Lodos |
 | バル・ドミヌスト | Bal Dominus | Bar Dominus |
 | タロベッコ | Talobecko | Tarobekko |
