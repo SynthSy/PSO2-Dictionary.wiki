@@ -118,6 +118,10 @@
 | グワナーダ・ネロ | Gwanahda Nero | Gwanada Nero |
 | ダーク・ラグネ | Dark Ragne | Dark Ragne |
 | ダーク・アグラニ | Dark Agrani | Dark Agrahni |
+| ダーク・ビブラス | Dark Vibrace | ?? |
+| ダーク・リンゼス | Dark Rinzece | ?? |
+| ダーク・ビブラス・ユガ | Dark Vibrace Yuga | ?? |
+| ダーク・リンゼス・ユガ | Dark Rinzece Yuga | ?? |
 
 ### Aquatic
 | Japanese | Fan Translations | NA Official |
@@ -151,6 +155,7 @@
 | ソルダ・カピタ | Solda Kapita | ?? |
 | グル・ソルダ | Gul Solda | ?? |
 | ドゥエ・ソルダ | Deue Solda | ?? |
+| ソルザ・ブラーダ | Sorza Brahda | ?? |
 | ランズ・ヴァレーダ | Lanz Vareda | ?? |
 | ヴァダ・ランズーネ | Vada Lanzune | ?? |
 | デコル・マリューダ | Decol Malluda | Dekor Maryuda |
@@ -162,6 +167,31 @@
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
 | ボンタ・ベアッダ | Bonta Bearadda | Bonta Beadda |
+
+### Profound Darkness
+| Japanese | Fan Translations | NA Official |
+|----------|------------------|-------------|
+| ファルス・ヒューナル | Falz Hunar | Falz Hyunal |
+| ダークファルス・エルダー | Dark Falz Elder | Dark Falz Elder |
+| ファルス・アーム | Falz Arm | Falz Arm |
+| ダークファルス・ルーサー | Dark Falz Loser | Dark Falz Luther |
+| DFアプレンティス・ジア | Dark Falz Apprentice Gia | ?? |
+| ファルス・ダラン | Falz Douran | ?? |
+| ファルス・ダリル | Falz Dourill | ?? |
+| ファルス・ダランブル | Falz Dourumble | ?? |
+| ダークファルス・ダブル | Dark Falz Double | Dark Falz Gemini |
+| 【巨躯】複製体 | [Elder] Doppelganger | ?? |
+| 【敗者】複製体 | [Loser] Doppelganger | ?? |
+| 【若人】複製体 | [Apprentice] Doppelganger | ?? |
+| 【仮面】 | [Persona] | Persona the Masked |
+| マトイ・ヴィエル | Matoi Viel | ?? |
+| ヴィエル・ヒューナル | Viel Hunar | ?? |
+| 【深遠なる闇】 | [Profound Darkness] | ?? |
+
+### Infected Weapons
+| Japanese | Fan Translations | NA Official |
+|----------|------------------|-------------|
+| A.I.Sエクソーダ | A.I.S. Exoda | ?? |
 
 ## Titans
 ### Kuronites/Nightfallers
