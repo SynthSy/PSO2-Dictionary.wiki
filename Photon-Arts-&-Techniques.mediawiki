@@ -278,7 +278,7 @@
 |-
 | クレイジースマッシュ || Crazy Smash || Wild Wallop
 |-
-| フェイクシルエット || Fake Silhouette || ??
+| フェイクシルエット || Fake Silhouette || Deceptor Double
 |-
 | フレイムバレット || Flame Bullet || Flame Round
 |-
