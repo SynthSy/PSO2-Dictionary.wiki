@@ -42,7 +42,7 @@
 | トランゼクシア | Tranzexia | Tranzexia |
 | シグノビート | Signo Beat | Signo Beat |
 | シグノブルー | Signo Blue | Signo Blue |
-| ガーディン | Guardine | ?? |
+| ガーディン | Guardine | Guardine |
 | ガーディナン | Guardinane | Guardinan |
 | ビッグヴァーダー | Big Vardha | Big Varder |
 | キングヴァーダー | King Vardha | King Varder |
@@ -127,20 +127,20 @@
 | ヴィド・ギロス | Vid Gilos | Vid Giros |
 | ビオル・メデューナ | Biol Meduna | Biol Meduna |
 | マギサ・メデューナ | Magisa Meduna | Magisa Meduna |
-| ファルガルボン | Falgarbon | ?? |
-| ガボナロッグ | Gabonarogg | ?? |
-| タルボルプス | Tarvolpus | ?? |
+| ファルガルボン | Falgarbon | Falgurbon |
+| ガボナロッグ | Gabonarogg | Gabonarog |
+| タルボルプス | Tarvolpus | Dalbolupus |
 | ヴァラディナン | Varadinan | Valadinan |
 | オ・ヴァラディナン | O Varadinan | O Valadinan |
 | ス・ヴァラディナン | Su Varadinan | Su Valadinan |
 | ブラナディアン | Vlanadian | Branadian |
 | シルト・グリミアン | Schilt Grimian | Silt Grimian |
-| バノリディアン | Banoridian | ?? |
+| バノリディアン | Banoridian | Banoridian  |
 | レオマドゥラード | Rheo Madullard | Leomaduraad |
 | マルドゥザリード | Malduzareed | ?? |
 | ネプト・キャサドーラ | Nepto Cassadora | Nept Casadohra |
 | キャサド・バドゥール | Cassado Badool | Casado Badoohl |
-| ビオル・メデューナ | Biol Meduna | ?? |
+| ビオル・メデューナ | Biol Meduna | Biol Meduna |
 | マギサ・メデューナ | Magisa Meduna | Magisa Meduna |
 
 ## Titans
@@ -243,18 +243,19 @@
 | ブリュンダール | Blundarl | Broondarl |
 | バル・ブリュンダール | Bal Blundarl | Bal Broondarl |
 | リューダソーサラー | Luda Sorcerer | Luda Sorcerer |
-| バル・ダブリューネ | Bal Doublune | ?? |
-| ダブリュンダ | Doublunda | ?? |
+| バル・ダブリューネ | Bal Doublune | Bal Davrunda |
+| ダブリュンダ | Doublunda | Davrunda |
+| ダブリューネ | Doublune | Davrune |
 | ソルダ・カピタ | Solda Kapita | Solda Capita |
 | グル・ソルダ | Gul Solda | Guru Solda |
 | ドゥエ・ソルダ | Deue Solda | Dwe Solda |
 | ソルザ・ブラーダ | Sorza Brahda | ?? |
-| ランズ・ヴァレーダ | Lanz Vareda | ?? |
+| ランズ・ヴァレーダ | Lanz Vareda | Lanz Valehda |
 | ヴァダ・ランズーネ | Vada Lanzune | ?? |
 | デコル・マリューダ | Decol Malluda | Dekor Maryuda |
 | ノーヴ・マリダール | Nove Mallidarl | Nove Maryudahl |
 | ブリュー・リンガーダ | Blu Ringahda | Bryu Ringahda |
-| ノーヴ・リンガダール | Nove Ringadarl | ?? |
+| ノーヴ・リンガダール | Nove Ringadarl | Nove Ringahdahl |
 
 ### Toy
 | Japanese | Fan Translations | NA Official |
