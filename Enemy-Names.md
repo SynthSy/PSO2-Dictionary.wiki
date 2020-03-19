@@ -13,18 +13,18 @@
 | ロックベア | Rockbear | Rockbear |
 | ログベルト | Rogbelt | Rahgbelt |
 | ファングバンシー | Fang Banshee | Fang Banshee|
-| バンサ・ドンナ | Bantha Donna | ?? |
+| バンサ・ドンナ | Bantha Donna | Banser Donna |
 | ファングバンサー | Fang Banther | Fang Banser |
 | バンサ・オング | Bantha Ong | ?? |
 | イエーデー | Yede | Yedi |
 | キングイエーデ | King Yede | King Yedi |
 | ガルフル | Gulfur | Grulfer |
-| フォンガルフル | Fangulfur | Phongrulfer |
+| フォンガルフル | Fangulfur | Phangrulfer |
 | マルモス | Malmoth | Marmoth |
 | デ・マルモス | De Malmoth | De Marmoth |
-| ダル・マルリ | Dal Malri | ?? |
+| ダル・マルリ | Dal Malri | Dal Malri |
 | スノウバンシー | Snow Banshee | Snow Banshee |
-| バンサ・エレナ | Bantha Elena | ?? |
+| バンサ・エレナ | Bantha Elena | Banser Elna |
 | スノウバンサー | Snow Banther | Snow Banser |
 | バンサ・オラン | Bantha Oran | ?? |
 
@@ -35,9 +35,9 @@
 | スパルガン | Spargun | Spargun |
 | スパルザイル | Sparzyle | Sparzile |
 | シグノガン | Signo Gun | Signo Gun |
-| ギルナス | Gilnas | ?? |
-| ギルナッチ | Gilnach | ?? |
-| ギルナッチ・コア | Gilnach Core | ?? |
+| ギルナス | Gilnas | Gillnas |
+| ギルナス ・コア | Gilnas Core | Gillnas Core |
+| ギルナッチ | Gilnach | Gillnach |
 | トランマイザー | Tranmizer | Tranmizer |
 | トランゼクシア | Tranzexia | Tranzexia |
 | シグノビート | Signo Beat | Signo Beat |
@@ -51,9 +51,9 @@
 | カストガーディナン | Custom Guardinane | Guardinan Custom |
 | カストキンディッド | Custom Kindidd | Kindidd Custom |
 | バトラガン | Batra Gun | Batragun |
-| シュタークガン | Stark Gun | ?? |
+| シュタークガン | Stark Gun | Starkgun |
 | ヴィントバルガー | Vinto Vargr | Vint Balger |
-| ガノンバルガー | Ganon Vargr | ?? |
+| ガノンバルガー | Ganon Vargr | Ganon Balger |
 | ヤクトバルガー | Jagd Vargr | Jagd Balger |
 | ディンゲール | Dingell | Dingale |
 | ディンガポルス | Jagd Dingell | Jagd Dingale |
@@ -133,8 +133,8 @@
 | ヴァラディナン | Varadinan | Valadinan |
 | オ・ヴァラディナン | O Varadinan | O Valadinan |
 | ス・ヴァラディナン | Su Varadinan | Su Valadinan |
-| ブラナディアン | Vlanadian | ?? |
-| シルト・グリミアン | Schilt Grimian | ?? |
+| ブラナディアン | Vlanadian | Branadian |
+| シルト・グリミアン | Schilt Grimian | Silt Grimian |
 | バノリディアン | Banoridian | ?? |
 | レオマドゥラード | Rheo Madullard | Leomaduraad |
 | マルドゥザリード | Malduzareed | ?? |
@@ -147,19 +147,19 @@
 ### Kuronites/Nightfallers
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
-| パジギッリ | Paji-ghiry | ?? |
-| イザオガル | Iza-ogar | ?? |
-| アドオガル | Ado-ogar | ?? |
-| ガンナガム | Ganna-gam | ?? |
+| パジギッリ | Paji-ghiry | Pajigeeri |
+| イザオガル | Iza-ogar | Izaogal |
+| アドオガル | Ado-ogar | Adaogal |
+| ガンナガム | Ganna-gam | Gannagam |
 | ギムナガムリ | Gimna-gamri | ?? |
-| レランガム | Leran-gam | ?? |
+| レランガム | Leran-gam | Rerangam |
 | オルナガムリ | Orna-gamri | ?? |
-| アヌシザグリ | Anushi-zagri | ?? |
+| アヌシザグリ | Anushi-zagri | Anshizagri |
 | ヨムナザグリ | Yomna-zagri | ?? |
 | アンジャドゥリリ | Anjhadu-lili | ?? |
 | ヨグジャドゥリリ | Yog'jhadu-lili | ?? |
 | パジャドゥリン | Pajhadu-lin | ?? |
-| ギグル・グンネガム | Gigur Gunne-gam | ?? |
+| ギグル・グンネガム | Gigur Gunne-gam | Gigur Gunnegam |
 | グンネ・ギンナガム | Gunne Ginna-gam | ?? |
 | パジゴワン | Paji-gowan | Pajigwan |
 | コドニアガリ | Godoni-agari | Kodoniagari |
@@ -281,9 +281,9 @@
 | アポス・ドリオス | Apos Dorios | ?? |
 | アポストル・トリッツァー | Apostle Dritzer | ?? |
 | DFアプレンティス・ジア | Dark Falz Apprentice Gia | ?? |
-| ファルス・ダラン | Falz Douran | ?? |
-| ファルス・ダリル | Falz Dourill | ?? |
-| ファルス・ダランブル | Falz Dourumble | ?? |
+| ファルス・ダラン | Falz Douran | Falz Dran |
+| ファルス・ダリル | Falz Dourill | Falz Daril |
+| ファルス・ダランブル | Falz Dourumble | Falz Dranble |
 | ダークファルス・ダブル | Dark Falz Double | Dark Falz Gemini |
 | 【巨躯】複製体 | [Elder] Doppelganger | Replica of Elder |
 | 【敗者】複製体 | [Loser] Doppelganger | Replica of Luther |
