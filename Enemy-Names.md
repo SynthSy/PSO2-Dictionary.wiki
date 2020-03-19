@@ -67,15 +67,15 @@
 |----------|------------------|-------------|
 | ディッグ | Digg | Deeg |
 | ディグナッツ | Diggnutts | Deegnuts |
-| ディーニアン | Dinian | ?? |
+| ディーニアン | Dinian | Deenian |
 | シル・ディーニアン | Sil Dinian | ?? |
 | ソル・ディーニアン | Sol Dinian | ?? |
 | ウィンディラ | Windira | Wyndila |
 | バリドラン | Baridran | ?? |
-| サディニアン | Sadinian | ?? |
+| サディニアン | Sadinian | Sadeenian |
 | シル・サディニアン | Sil Sadinian | ?? |
 | ソル・サディニアン | Sol Sadinian | ?? |
-| セト・サディニアン | Set Sadinian | ?? |
+| セト・サディニアン | Set Sadinian | Seto Sadeenian |
 | フォードラン | Fordoran | ?? |
 | ノーディラン | Nordiran | ?? |
 | フォードランサ | Fordoransa | ?? |
