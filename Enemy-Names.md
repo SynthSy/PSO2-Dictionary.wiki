@@ -156,13 +156,20 @@
 | プレディカーダ・ネロ | Predicahda Nero | Predicahdr Nero |
 | ディカーダ | Dicahda | Dicahdr |
 | グワナーダ | Gwanahda | Gwanada |
+| グワナーダ・ビット | Gwanahda Bit | Gwanada Bit |
 | グワナーダ・ネロ | Gwanahda Nero | Gwanada Nero |
+| グワナーダ・ビット・ネロ | Gwanahda Bit Nero | Gwanada Bit Nero |
 | ダーク・ラグネ | Dark Ragne | Dark Ragne |
 | ダーク・アグラニ | Dark Agrani | Dark Agrahni |
 | ダーク・ビブラス | Dark Vibrace | ?? |
 | ダーク・リンゼス | Dark Rinzece | ?? |
 | ダーク・ビブラス・ユガ | Dark Vibrace Yuga | ?? |
 | ダーク・リンゼス・ユガ | Dark Rinzece Yuga | ?? |
+| ダモス | Damoth | ?? |
+| ヴィドルーダ | Vidoluda | ?? |
+| ゴルドラーダ | Goldrahda | ?? |
+| リンゼ・ドラーダ | Rinze Drahda | ?? |
+| ソルザ・ブラーダ | Sorza Brahda | ?? |
 
 ### Aquatic
 | Japanese | Fan Translations | NA Official |
@@ -226,6 +233,9 @@
 | ダークファルス・エルダー | Dark Falz Elder | Dark Falz Elder |
 | ファルス・アーム | Falz Arm | Falz Arm |
 | ダークファルス・ルーサー | Dark Falz Loser | Dark Falz Luther |
+| ファルス・アンゲル | Dark Falz Angel | Dark Falz Angel |
+| アポス・ドリオス | Apos Dorios | ?? |
+| アポストル・トリッツァー | Apostle Dritzer | ?? |
 | DFアプレンティス・ジア | Dark Falz Apprentice Gia | ?? |
 | ファルス・ダラン | Falz Douran | ?? |
 | ファルス・ダリル | Falz Dourill | ?? |
@@ -288,5 +298,24 @@
 ## Special Enemies
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
+| ラッピー | Rappy | Rappy |
+| サマー・ラッピー | Summer Rappy | ?? |
+| ラタン・ラッピー | Latan Rappy | ?? |
+| セント・ラッピー | Saint Rappy | ?? |
+| ラブ・ラッピー | Love Rappy | ?? |
+| ラヴィ・ラッピー | Lovey Rappy | ?? |
+| エグ・ラッピー | Egg Rappy | ?? |
+| フログ・ラッピー | Frog Rappy | ?? |
+| エンペ・ラッピー | Emperappy | Emperappy |
+| ラタン・エンペラッピー | Latan Emperappy | ?? |
+| ラタン・エンペラッピー | Love Emperappy | ?? |
+| バルバリリーパ | Barbarillipan | ?? |
 | Mr.ボワン | Mr. Boing | Mr. Bwomf |
 | ニャウ | Nyau | Nyau |
+| Mr.アンブラ | Mr. Umblla | Mr. Umbra |
+| セント・アンブラ | Saint Umblla | ?? |
+| メセタン | Mesetan | ?? |
+| タガミカヅチ | Tagami Kazuchi | ?? |
+| イザネカヅチ | Izane Kazuchi | ?? |
+| ガル・グリフォン | Gal Gryphon | Gal Gryphon |
+| グリフォン・ゲルス | Gryphon Gels | ?? |
