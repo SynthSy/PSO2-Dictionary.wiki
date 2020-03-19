@@ -144,6 +144,8 @@
 | ブリュンダール | Blundarl | Broondarl |
 | バル・ブリュンダール | Bal Blundarl | Bal Broondarl |
 | リューダソーサラー | Luda Sorcerer | Luda Sorcerer |
+| デコル・マリューダ | Decol Malluda | Dekor Maryuda |
+| ノーヴ・マリダール | Nove Mallidarl | Nove Maryudahl |
 | ブリュー・リンガーダ | Blu Ringahda | ?? |
 | ノーヴ・リンガダール | Nove Ringadarl | ?? |
 
@@ -157,3 +159,8 @@
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
 | グアル・ジグモルデ | Guar Zigmorde | Gwahl Jigmolde |
+
+## Special Enemies
+| Japanese | Fan Translations | NA Official |
+|----------|------------------|-------------|
+| Mr.ボワン | Mr. Boing | Mr. Bwomf |
