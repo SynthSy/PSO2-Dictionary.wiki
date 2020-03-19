@@ -6,8 +6,8 @@
 | ナヴ・ラッピー | Nab Rappy | Nav Rappy |
 | ウーダン | Oodan | Udan |
 | ザウーダン | Za Oodan | Za Udan |
-| ガルフ | Gulf | Galph |
-| フォンガルフ | Fangulf | Phongalph |
+| ガルフ | Gulf | Grulf |
+| フォンガルフ | Fangulf | Phongrulf |
 | アギニス | Aginis | Agnis |
 | ガロンゴ | Garongo | Garongo |
 | ロックベア | Rockbear | Rockbear |
@@ -18,8 +18,8 @@
 | バンサ・オング | Bantha Ong | ?? |
 | イエーデー | Yede | Yeti |
 | キングイエーデ | King Yede | King Yeti |
-| ガルフル | Gulfur | ?? |
-| フォンガルフル | Fangulfur | ?? |
+| ガルフル | Gulfur | Grulfur |
+| フォンガルフル | Fangulfur | Phongrulfur |
 | マルモス | Malmoth | ?? |
 | デ・マルモス | De Malmoth | ?? |
 | ダル・マルリ | Dal Malri | ?? |
