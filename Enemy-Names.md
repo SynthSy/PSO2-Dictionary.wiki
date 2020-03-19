@@ -71,20 +71,20 @@
 | シル・ディーニアン | Sil Dinian | ?? |
 | ソル・ディーニアン | Sol Dinian | Sol Deenian |
 | ウィンディラ | Windira | Wyndila |
-| バリドラン | Baridran | ?? |
+| バリドラン | Baridran |  |
 | サディニアン | Sadinian | Sadeenian |
 | シル・サディニアン | Sil Sadinian | ?? |
 | ソル・サディニアン | Sol Sadinian | Sol Sadeenian |
-| セト・サディニアン | Set Sadinian | Seto Sadeenian |
-| フォードラン | Fordoran | ?? |
+| セト・サディニアン | Set Sadinian | Ceto Sadeenian |
+| フォードラン | Fordoran | Fodran |
 | ノーディラン | Nordiran | Nordeeran |
-| フォードランサ | Fordoransa | ?? |
+| フォードランサ | Fordoransa | Fodransa |
 | ノーディランサ | Nordiransa | Nordeeransa |
 | ペンドラン | Pendran | ?? |
 | ディガーラ | Deegalla | ?? |
 | ソル・ディガーラ | Sol Deegalla | ?? |
-| キャタドラン | Caterdra'n | ?? |
-| キャタドランサ | Caterdra'nsa | ?? |
+| キャタドラン | Caterdra'n | Catredran |
+| キャタドランサ | Caterdra'nsa | Catredransa |
 | カタドラール | Catadraal | ?? |
 | ヴォル・ドラゴン | Vol Dragon | Vol Dragon |
 | バーン・ドラール | Burn Draal | Burn Drahl |
@@ -149,8 +149,8 @@
 | エル・ダガン | El Dagan | El Dagan |
 | ダガン・ネロ | Dagan Nero | Dagan Nero |
 | ブリアーダ | Breeahda | Briarda |
-| エル・アーダ | El Ahda | ?? |
-| エル・アーダ・ネロ | El Ahda Nero | ?? |
+| エル・アーダ | El Ahda | El Arda |
+| エル・アーダ・ネロ | El Ahda Nero | El Arda Nero |
 | クラーダ | Krahda | Krahda |
 | クラーダ・ネロ | Krahda Nero | Krahda Nero |
 | カルターゴ | Kartagot | Carthago |
