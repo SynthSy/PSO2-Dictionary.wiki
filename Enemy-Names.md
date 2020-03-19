@@ -138,8 +138,14 @@
 ### Bird
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
+| シュトゥラーダ | Strahda | Shutrahda |
+| ティラルーダ | Tyraluda | ?? |
+| バル・シュトゥラーダ | Bal Strahda | Bal Shutrahda |
 | ブリュンダール | Blundarl | Broondarl |
+| バル・ブリュンダール | Bal Blundarl | Bal Broondarl |
 | リューダソーサラー | Luda Sorcerer | Luda Sorcerer |
+| ブリュー・リンガーダ | Blu Ringahda | ?? |
+| ノーヴ・リンガダール | Nove Ringadarl | ?? |
 
 ### Toy
 | Japanese | Fan Translations | NA Official |
