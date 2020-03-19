@@ -243,9 +243,9 @@
 | ファルス・ダリル | Falz Dourill | ?? |
 | ファルス・ダランブル | Falz Dourumble | ?? |
 | ダークファルス・ダブル | Dark Falz Double | Dark Falz Gemini |
-| 【巨躯】複製体 | [Elder] Doppelganger | ?? |
-| 【敗者】複製体 | [Loser] Doppelganger | ?? |
-| 【若人】複製体 | [Apprentice] Doppelganger | ?? |
+| 【巨躯】複製体 | [Elder] Doppelganger | Replica of Elder |
+| 【敗者】複製体 | [Loser] Doppelganger | Replica of Luther |
+| 【若人】複製体 | [Apprentice] Doppelganger | Replica of Apprentice |
 | 【仮面】 | [Persona] | Persona the Masked |
 | マトイ・ヴィエル | Matoi Viel | ?? |
 | ヴィエル・ヒューナル | Viel Hunar | ?? |
