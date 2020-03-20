@@ -1,5 +1,5 @@
 ## Swords
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ライジングエッジ | Rising Edge | Rising Edge |
 | ノヴァストライク | Nova Strike | Nova Strike |
@@ -14,7 +14,7 @@
 | イグナイトパリング | Ignition Parry | ???
 
 ## Wired Lances
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | アザースピン | Other Spin | Twist Driver
 | エアポケットスイング | Air Pocket Swing | Fulcrum Swing
@@ -29,7 +29,7 @@
 | アダプトスピン | Adapt Spin | Spin Dance
 
 ## Partisan
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | バンタースナッチ | Bandersnatch | Bandersnatch
 | セイクリッドスキュア | Sacred Skewer | Sacred Skewer
@@ -44,7 +44,7 @@
 | ティアーズグリッド | Tear Grid | ??
 
 ## Twin Dagger
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | レイジングワルツ | Raging Waltz | Raging Waltz
 | シュートポルカ | Shoot Polka | ???
@@ -59,7 +59,7 @@
 | フォールノクターン | Fall Nocturne | ???
 
 ## Double Saber
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | トルネードダンス | Tornado Dance | Tornado Dance
 | シザーエッジ | Scissor Edge | Scissor Slash
@@ -73,7 +73,7 @@
 | ハリケーンセンダー | Hurricane Sender | Hurricane Hurl
 
 ## Knuckles
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ダッキングブロウ | Ducking Blow | ??
 | フリッカージャブ | Flicker Jab | ??
@@ -88,7 +88,7 @@
 | ハートレスインパクト | Heartless Impact | Advancing Charge
 
 ## Gunslash/Gunblade
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | トライインパクト | Tri-Impact | Tri-Impact
 | レイジダンス | Rage Dance | Rage Dance
@@ -103,7 +103,7 @@
 | シュトレツヴァイ | Strezwei | Strezwei
 
 ## Katana
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ツキミサザンカ | Tsukimi-sazanka | Nocturnal Blossom
 | ゲッカザクロ | Gekka-zakuro | Lunar Flourishing
@@ -118,7 +118,7 @@
 | グレンテッセン | Guren-tessen | Flash of the Lotus
 
 ## Dual Blades/Soaring Blades
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ディストラクトウィング | Distraction Wing | Dash Wing
 | ディスパースシュライク | Dispersion Shrike | Disperser Shrike
@@ -129,7 +129,7 @@
 | イモータルダーヴ | Immortal Dove | ??
 
 ## Assault Rifle
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ピアッシングシェル | Piercing Shot | Piercing Round
 | グレネードシェル | Grenade Shell | Grenade Round
@@ -144,7 +144,7 @@
 | エンドアトラクト | End Attract | Positron Blast
 
 ## Launcher
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ディバインランチャー | Divine Launcher | Divine Launcher
 | コンセントレイトワン | Concentrate One | Triple Shot
@@ -159,7 +159,7 @@
 | スフィアイレイザー | Sphere Eraser | ??
 
 ## Twin Machineguns
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | エリアルシューティング | Aerial Shooting | Aerial Fire
 | バレットスコール | Bullet Squall | Bullet Hall
@@ -174,7 +174,7 @@
 | グリムバラージュ | Grim Barrage | Contact Blast
 
 ## Compound Bow
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | マスターシュート | Master Shot | Master Shot
 | ペネトレイトアロウ | Penetrating Arrow | Piercing Arrow
@@ -189,7 +189,7 @@
 | チェイスアロウ | Chase Arrow | ??
 
 ## Jet Boots
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ストライクガスト | Strike Gust | Strike Gust
 | グランウェイヴ | Gran Wave | Grand Wave
@@ -197,13 +197,13 @@
 | ヴィントジーカー | Vinto Gigue | Jetsweep Kick
 
 ## Wand
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ヘヴィーハンマー | Heavy Hammer | ??
 
 ## Hero
 ## =Swords=
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ライジングスラッシュ | Rising Slash | ??
 | ブライトネスエンド | Brightness End | ??
@@ -211,7 +211,7 @@
 | ヴェイパーオブバレット | Vapor Bullet | ??
 
 ## =Twin Machineguns=
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ブランニュースター | Brand New Star | ??
 | ファイナルストーム | Final Storm | ??
@@ -219,7 +219,7 @@
 | モーメントオブトリック | Moment Trick | ??
 
 ## =Talis=
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ジェットホイール | Jet Wheel | ??
 | ワイズハウンド | Wise Hound | ??
@@ -231,7 +231,7 @@ To be added
 
 ## Summoner Pets
 ## =Wanda=
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ワンダスライサー | Wanda Slicer | Wanda Slicer
 | ワンダブレイク | Wanda Break | Wanda Break
@@ -240,7 +240,7 @@ To be added
 | ワンダパルサー | Wanda Pulsar | ??
 
 ## =Torim/Trim=
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | トリムスタッブ | Torim Stab | ??
 | トリムスラッシュ | Torim Slash | ??
@@ -249,7 +249,7 @@ To be added
 | トリムスパイラル | Torim Spiral | ??
 
 ## =Cery/Sally=
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | サリィプロード | Cery Plode | ??
 | サリィフォール | Cery Fall | ??
@@ -258,7 +258,7 @@ To be added
 | サリィカース | Cery Curse | ??
 
 ## =Jinga=
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ジンガスライサー | Jinga Slicer| ??
 | ジンガブレイク | Jinga Break | ??
@@ -267,7 +267,7 @@ To be added
 | ジンガパルサー | Jinga Pulsar | ??
 
 ## =Aero=
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | エアロスタッブ | Aero Stab | ??
 | エアロスラッシュ | Aero Slash | ??
@@ -276,7 +276,7 @@ To be added
 | エアロスパイラル | Aero Spiral | ??
 
 ## =Popple=
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ポップルプロード | Popple Plode | ??
 | ポップルフォール | Popple Fall | ??
@@ -285,7 +285,7 @@ To be added
 | ポップルカース | Popple Curse | ??
 
 ## =Maron/Marron=
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | マロンストライク | Maron Strike | Marron Strike
 | マロンブレイク | Maron Break | ??
@@ -294,7 +294,7 @@ To be added
 | マロンカース | Maron Curse | ??
 
 ## =Melon=
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | メロンストライク | Melon Strike | Melon Strike
 | メロンブレイク | Melon Break | ??
@@ -304,7 +304,7 @@ To be added
 | メロンカース | Melon Curse | ??
 
 ## =Viola=
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ヴィオラスライサー | Viola Slicer | ??
 | ヴィオラスタンプ | Viola Stamp | ??
@@ -313,7 +313,7 @@ To be added
 | ヴィオラチェンジ | Viola Change | ??
 
 ## =Synchro/Shinkuro=
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | シンクロウザン | Synchro Zan | ??
 | シンクロウダン | Synchro Dan | ??
@@ -322,7 +322,7 @@ To be added
 | シンクロウゲキ | Synchro Geki | ??
 
 ## =Redran=
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | レドランレーザー | Redran Laser | Redran Laser 
 | レドランスラッシュ | Redran Slash | Redran Slash
@@ -331,7 +331,7 @@ To be added
 | レドランマイン | Redran Mine | ??
 
 ## =Rappy=
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ラッピーメロディー | Rappy Melody | ??
 | ラッピードロップ | Rappy Drop | ??
@@ -341,7 +341,7 @@ To be added
 
 ## Phantom
 ## =Katanas=
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | シュメッターリング | Schmetterling | ??
 | フォルターツァイト | Folterzeit | ??
@@ -349,7 +349,7 @@ To be added
 | ローゼシュヴェルト | Rose Schwert | ??
 
 ## =Rifles=
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | クーゲルシュトゥルム | Kugelsturm | ??
 | ナハトアングリフ | Nachtangriff | ??
@@ -357,7 +357,7 @@ To be added
 | シュトラーフェ | Strafe | ??
 
 ## =Rods=
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ルーフコンツェルト | Ruf Konzert | ??
 | フォルカーモル | Voelkermord | ??
@@ -366,7 +366,7 @@ To be added
 
 ## Etoile
 ## =Dual Blades/Soaring Blades=
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ディストーションピアス | Distortion Pierce | ??
 | ラディアントスティング | Radiant Sting | ??
@@ -374,7 +374,7 @@ To be added
 | ライトウェーブ | Light Wave | ??
 
 ## =Double Sabers=
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | アブソリュートクエーサー | Absolute Quasar | ??
 | セイバーデストラクション | Saber Destruction | ??
@@ -382,7 +382,7 @@ To be added
 | セレスティアルコライド | Celestial Collide | ??
 
 ## =Wands=
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | プリズムサーキュラー | Prism Circular | ??
 | グリッターストライプ | Glitter Stripe | ??
