@@ -1,9 +1,10 @@
 * [Home](https://github.com/SynthSy/PSO2-Dictionary/wiki)
+* [Affix Names](https://github.com/SynthSy/PSO2-Dictionary/wiki/Affix-Names)
+* [Enemy Type & Names](https://github.com/SynthSy/PSO2-Dictionary/wiki/Enemy-Names)
+* [Items & Consumables](https://github.com/SynthSy/PSO2-Dictionary/wiki/Items-&-Consumables)
+* [Miscellaneous & Other](https://github.com/SynthSy/PSO2-Dictionary/wiki/Miscellaneous-&-Other)
 * [Stat Names](https://github.com/SynthSy/PSO2-Dictionary/wiki/Stat-Names)
 * [Skill Tree](https://github.com/SynthSy/PSO2-Dictionary/wiki/Skill-Tree)
-* [Affix Names]
-* [Weapon Types]
+* [Weapon Types](https://github.com/SynthSy/PSO2-Dictionary/wiki/Weapon-Types)
 * [Photon Arts & Techniques](https://github.com/SynthSy/PSO2-Dictionary/wiki/Photon-Arts-&-Techniques)
-* [Weapons, Units, & Rings]
-* [Enemy Type & Names](https://github.com/SynthSy/PSO2-Dictionary/wiki/Enemy-Names)
-* [Miscellaneous]
+* [Weapons, Units, & Rings](https://github.com/SynthSy/PSO2-Dictionary/wiki/Weapons-Units-&-Rings)
