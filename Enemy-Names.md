@@ -32,8 +32,8 @@
 | Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | フォルギニス | Folginis | ?? |
-| ジェラゴダン | Geragodan | ?? |
-| ギブルーダン | Gibbloodan | ?? |
+| ジェラゴダン | Geragodan | Geragodan |
+| ギブルーダン | Gibbloodan | Gibludan |
 | ズグラフ | Zugruff | ?? |
 | ズグラフ・グー | Zugruff Gue | ?? |
 | バルグラフ | Bargruff | ?? |
