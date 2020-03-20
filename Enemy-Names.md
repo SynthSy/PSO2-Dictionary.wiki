@@ -31,7 +31,7 @@
 ### Tainted Area
 | Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
-| フォルギニス | Folginis | ?? |
+| フォルギニス | Folginis | Folgnis |
 | ジェラゴダン | Geragodan | Geragodan |
 | ギブルーダン | Gibbloodan | Gibludan |
 | ズグラフ | Zugruff | ?? |
@@ -41,8 +41,8 @@
 | グランディルガ | Grandilga | ?? |
 | フォエーゴ | Fuehgo | Foehgo |
 | カイズフォエーゴ | Kaisefuehgo | Kaisfoehgo |
-| ジャーマグルス | Jarmagles | ?? |
-| プロジオーグルス | Plosiorgles | ?? |
+| ジャーマグルス | Jarmagles | Jahmagrs |
+| プロジオーグルス | Plosiorgles | Plosiogrs |
 | イグニジオグルス | Ignitiogles | ?? |
 | ベーアリブルス | Bayaribbles | Bearabos |
 | ベルガリブルーサ | Bergaribruisa | ?? |
@@ -301,7 +301,7 @@
 | パラタ・ピコーダ | Parata Picoda | Prata Picohda |
 | ボンタ・バクタ | Bonta Bakuta | Bomta Bakuta |
 | ボンタ・ベアッダ | Bonta Bearadda | Bonta Beadda |
-| ビクダ・ラビッタ | Bikuda Rabitta | ?? |
+| ビクダ・ラビッタ | Bikuda Rabitta | Bichda Rabitta |
 | オロタ・ビケッタ | Orota Biketta | Orota Bikehta |
 | ロタ・ビロケッタ | Rota Biroketta | ?? |
 | マーダ・トカッタ | Marda Tocatta | Mudr Toykatta |
