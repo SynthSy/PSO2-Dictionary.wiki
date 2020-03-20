@@ -38,7 +38,7 @@
 | ズグラフ・グー | Zugruff Gue | ?? |
 | バルグラフ | Bargruff | ?? |
 | バルグラフ・グー | Bargruff Gue | ?? |
-| グランディルガ | Grandilga | ?? |
+| グランディルガ | Grandilga | Grandilga |
 | フォエーゴ | Fuehgo | Foehgo |
 | カイズフォエーゴ | Kaisefuehgo | Kaisfoehgo |
 | ジャーマグルス | Jarmagles | Jahmagrs |
