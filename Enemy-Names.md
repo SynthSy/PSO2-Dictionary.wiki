@@ -344,7 +344,7 @@
 | マトイ・ヴィエル | Matoi Viel | Matoi Viel |
 | ヴィエル・ヒューナル | Viel Hunar | Viel Hyunal |
 | 【深遠なる闇】 | [Profound Darkness] | Profound Darkness |
-| アンガ・ファンダージ | Anga Fundarge | ?? |
+| アンガ・ファンダージ | Anga Fundarge | Anga Phandaj |
 
 ### Infected Weapons
 | Japanese | Fan Translation | NA Official |
