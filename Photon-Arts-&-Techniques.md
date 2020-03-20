@@ -81,7 +81,7 @@
 | スライドアッパー | Slide Upper | Sliding Uppercut
 | ストレイトチャージ | Straight Charge | Overhand Straight
 | クエイクハウリング | Quake Howling | ??
-| サプライズナックル | Surprise Knuckle | ??
+| サプライズナックル | Surprise Knuckle | Nonplussing Knuckle
 | フラッシュサウザンド | Flash Thousand | Burst Infinity
 | バックハンドスマッシュ | Backhand Smash | Decimator
 | メテオフィスト | Meteor Fist | ??
@@ -96,7 +96,7 @@
 | サーペントエア | Serpent Air | Writhing Serpent
 | エイミングショット | Aiming Shot | Aimed Fire
 | スリラープロード | Thrillsplosion | Bomber Toss
-| スラッシュレイヴ | Slash Rave | ??
+| スラッシュレイヴ | Slash Rave | Sideswiper Slash
 | アディションバレット | Additional Bullet | ??
 | クライゼンシュラーク | Kreisenschlag | Blitzfire Barrage
 | レーゲンシュラーク | Regenschlag | Kickdance Dash
