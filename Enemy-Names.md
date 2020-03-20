@@ -248,7 +248,7 @@
 | ダーク・リンゼス・ユガ | Dark Rinzece Yuga | ?? |
 | ダモス | Damoth | ?? |
 | ヴィドルーダ | Vidoluda | ?? |
-| ゴルドラーダ | Goldrahda | ?? |
+| ゴルドラーダ | Goldrahda | Goldrahda |
 | リンゼ・ドラーダ | Rinze Drahda | ?? |
 | ソルザ・ブラーダ | Sorza Brahda | ?? |
 
