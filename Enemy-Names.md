@@ -87,7 +87,7 @@
 |----------|------------------|-------------|
 | ヤクトスパルダン | Jagd Spardan | Jadgspardan |
 | ガンカイザー | Gunkaiser | Gunkaiser |
-| シノワラピドゥス | Sinow Rapidus | ?? |
+| シノワラピドゥス | Sinow Rapidus | Sinow Rapidus |
 | シノワロッゾ | Sinow Rozzo | ?? |
 | カイザーバルガー | Kaiser Vagr | Kaiser Balger |
 | ラピドギルナス | Rapid Gilnas | Rapid Gillnas |
@@ -95,7 +95,7 @@
 | ディンガブルーゼ | Dingabruze | ?? |
 | ゼータ・グランゾ | Zeta Guranz | ?? |
 | イプシロン・グランゾ | Epsilon Guranz | ?? |
-| ファルケ・レオーネ | Falke Leone | ?? |
+| ファルケ・レオーネ | Falke Leone | Falke Leone |
 | レオーネ・ファロッゾ | Leone Falozzo | ?? |
 | ヴリマ・レオパード | Vlima Leopard | ?? |
 | レオパード・ヴロッゾ | Leopard Vlozzo | ?? |
@@ -242,7 +242,7 @@
 | グワナーダ・ビット・ネロ | Gwanahda Bit Nero | Gwanada Bit Nero |
 | ダーク・ラグネ | Dark Ragne | Dark Ragne |
 | ダーク・アグラニ | Dark Agrani | Dark Agrahni |
-| ダーク・ビブラス | Dark Vibrace | ?? |
+| ダーク・ビブラス | Dark Vibrace | Fal Vibras |
 | ダーク・リンゼス | Dark Rinzece | ?? |
 | ダーク・ビブラス・ユガ | Dark Vibrace Yuga | ?? |
 | ダーク・リンゼス・ユガ | Dark Rinzece Yuga | ?? |
@@ -307,6 +307,20 @@
 | マーダ・トカッタ | Marda Tocatta | Mudr Toykatta |
 | コドッタ・イーデッタ | Codotta Idetta | Kodotta Idihta |
 | バレッタ・イーデッタ | Baretta Idetta | Baretta Idihta |
+
+### Tainted
+| Japanese | Fan Translation | NA Official |
+|----------|------------------|-------------|
+| ダガン・ユガ | Dagan Yuga | ?? |
+| ユガール・ダガン | Yugarl Dagan | ?? |
+| ユーガディカーダ | Yugadicahda | Yugadicahdr |
+| ネルガディカーダ | Nergadicahda | ?? |
+| ユリスガドラーダ | Yurisgadrahda | Yuguldrahda |
+| ガウォンダ・ユガ | Ga Wonda Yuga | ?? |
+| グウォンダ・ユガ | Gu Wonda Yuga | ?? |
+| キュクロナーダ・ユガ | Kuklonahda Yuga | ?? |
+| サイクロネーダ・ユガ | Cyclonehda Yuga | ?? |
+| ユグダソーサラー | Yugada Sorcerer | ?? |
 
 ### Profound Darkness
 | Japanese | Fan Translation | NA Official |
