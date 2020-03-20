@@ -215,7 +215,7 @@
 ### Evil Deity
 | Japanese | Fan Translations | NA Official |
 |----------|------------------|-------------|
-| マガツ | Magatsu | ?? |
+| マガツ | Magatsu | Magatsu |
 | マガツ・シガン | Magatsu Shigan | ?? |
 | マガツ・ヒガン | Magatsu Higan | ?? |
 | マガツ・サイ | Magatsu Sai | ?? |
