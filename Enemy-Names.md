@@ -324,7 +324,7 @@
 | ファルス・ダランブル | Falz Dourumble | Falz Dranble |
 | ダークファルス・ダブル | Dark Falz Double | Dark Falz Gemini |
 | 【巨躯】複製体 | [Elder] Doppelganger | Replica of [Elder] |
-| 【敗者】複製体 | [Loser] Doppelganger | Replica of [The Fallen] |
+| 【敗者】複製体 | [Loser] Doppelganger | Replica of [Luther] |
 | 【若人】複製体 | [Apprentice] Doppelganger | Replica of [Apprentice] |
 | 【仮面】 | [Persona] | Persona the Masked |
 | マトイ・ヴィエル | Matoi Viel | Matoi Viel |
