@@ -39,12 +39,12 @@
 | バルグラフ | Bargruff | ?? |
 | バルグラフ・グー | Bargruff Gue | ?? |
 | グランディルガ | Grandilga | ?? |
-| フォエーゴ | Fuehgo | ?? |
-| カイズフォエーゴ | Kaisefuehgo | ?? |
+| フォエーゴ | Fuehgo | Foehgo |
+| カイズフォエーゴ | Kaisefuehgo | Kaisfoehgo |
 | ジャーマグルス | Jarmagles | ?? |
 | プロジオーグルス | Plosiorgles | ?? |
 | イグニジオグルス | Ignitiogles | ?? |
-| ベーアリブルス | Bayaribbles | ?? |
+| ベーアリブルス | Bayaribbles | Bearabos |
 | ベルガリブルーサ | Bergaribruisa | ?? |
 | ディアボイグリシス | Diabo Igrithys | ?? |
 | ヴォモスブロドシス | Vomos Brodothys | ?? |
@@ -286,7 +286,7 @@
 | ソルダ・カピタ | Solda Kapita | Solda Capita |
 | グル・ソルダ | Gul Solda | Guru Solda |
 | ドゥエ・ソルダ | Deue Solda | Dwe Solda |
-| ソルザ・ブラーダ | Sorza Brahda | ?? |
+| ソルザ・ブラーダ | Sorza Brahda | Solza Brahda |
 | ランズ・ヴァレーダ | Lanz Vareda | Lanz Valehda |
 | ヴァダ・ランズーネ | Vada Lanzune | ?? |
 | デコル・マリューダ | Decol Malluda | Dekor Maryuda |
