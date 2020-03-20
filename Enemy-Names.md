@@ -297,7 +297,7 @@
 ### Toy
 | Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
-| ピッタ・ワッダ | Pitta Wadda | ?? |
+| ピッタ・ワッダ | Pitta Wadda | Pata Wadda |
 | パラタ・ピコーダ | Parata Picoda | Prata Picohda |
 | ボンタ・バクタ | Bonta Bakuta | Bomta Bakuta |
 | ボンタ・ベアッダ | Bonta Bearadda | Bonta Beadda |
