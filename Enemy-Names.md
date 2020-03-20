@@ -15,7 +15,7 @@
 | ファングバンシー | Fang Banshee | Fang Banshee|
 | バンサ・ドンナ | Bantha Donna | Banser Donna |
 | ファングバンサー | Fang Banther | Fang Banser |
-| バンサ・オング | Bantha Ong | ?? |
+| バンサ・オング | Bantha Ong | Banser Ong |
 | イエーデー | Yede | Yedi |
 | キングイエーデ | King Yede | King Yedi |
 | ガルフル | Gulfur | Grulfer |
