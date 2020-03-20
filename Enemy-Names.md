@@ -315,7 +315,7 @@
 | ダークファルス・エルダー | Dark Falz Elder | Dark Falz Elder |
 | ファルス・アーム | Falz Arm | Falz Arm |
 | ダークファルス・ルーサー | Dark Falz Loser | Dark Falz Luther |
-| ファルス・アンゲル | Dark Falz Angel | Falz Angel |
+| ファルス・アンゲル | Falz Angel | Falz Angel |
 | アポス・ドリオス | Apos Dorios | ?? |
 | アポストル・トリッツァー | Apostle Dritzer | ?? |
 | DFアプレンティス・ジア | Dark Falz Apprentice Gia | ?? |
