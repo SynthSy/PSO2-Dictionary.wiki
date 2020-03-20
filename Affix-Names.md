@@ -19,7 +19,7 @@
 |Japanese|Fan Translation|NA Official|
 |--------|---------------|-----------|
 | マーク・カレジナ | Mark Couragena | Mark Courage |
-| マーク・ジョイオ | Mark Joyo | ?? |
+| マーク・ジョイオ | Mark Joyo | Mark Joy |
 | マーク・アンガル | Mark Angar | ?? |
 | マーク・グリフ | Mark Grif | ?? |
 
