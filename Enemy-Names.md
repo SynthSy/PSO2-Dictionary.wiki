@@ -302,7 +302,7 @@
 | ボンタ・バクタ | Bonta Bakuta | Bomta Bakuta |
 | ボンタ・ベアッダ | Bonta Bearadda | Bonta Beadda |
 | ビクダ・ラビッタ | Bikuda Rabitta | ?? |
-| オロタ・ビケッタ | Orota Biketta | ?? |
+| オロタ・ビケッタ | Orota Biketta | Orota Bikehta |
 | ロタ・ビロケッタ | Rota Biroketta | ?? |
 | マーダ・トカッタ | Marda Tocatta | Mudr Toykatta |
 | コドッタ・イーデッタ | Codotta Idetta | Kodotta Idihta |
