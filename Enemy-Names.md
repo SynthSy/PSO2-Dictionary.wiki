@@ -327,8 +327,8 @@
 | 【敗者】複製体 | [Loser] Doppelganger | Replica of [Luther] |
 | 【若人】複製体 | [Apprentice] Doppelganger | Replica of [Apprentice] |
 | 【仮面】 | [Persona] | Persona the Masked |
-| マトイ・ヴィエル | Matoi Viel | ?? |
-| ヴィエル・ヒューナル | Viel Hunar | ?? |
+| マトイ・ヴィエル | Matoi Viel | Matoi Viel |
+| ヴィエル・ヒューナル | Viel Hunar | Viel Hyunal |
 | 【深遠なる闇】 | [Profound Darkness] | ?? |
 | アンガ・ファンダージ | Anga Fundarge | ?? |
 
