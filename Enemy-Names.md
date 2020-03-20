@@ -193,7 +193,7 @@
 | オルナガムリ | Orna-gamri | ?? |
 | アヌシザグリ | Anushi-zagri | Anshizagri |
 | ヨムナザグリ | Yomna-zagri | ?? |
-| アンジャドゥリリ | Anjhadu-lili | ?? |
+| アンジャドゥリリ | Anjhadu-lili | Anjadeurili |
 | ヨグジャドゥリリ | Yog'jhadu-lili | ?? |
 | パジャドゥリン | Pajhadu-lin | ?? |
 | ギグル・グンネガム | Gigur Gunne-gam | Gigur Gunnegam |
