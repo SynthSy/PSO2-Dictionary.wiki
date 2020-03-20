@@ -86,7 +86,7 @@
 | Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ヤクトスパルダン | Jagd Spardan | Jadgspardan |
-| ガンカイザー | Gunkaiser | ?? |
+| ガンカイザー | Gunkaiser | Gunkaiser |
 | シノワラピドゥス | Sinow Rapidus | ?? |
 | シノワロッゾ | Sinow Rozzo | ?? |
 | カイザーバルガー | Kaiser Vagr | Kaiser Balger |
