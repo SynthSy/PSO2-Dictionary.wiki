@@ -45,7 +45,7 @@
 | オートメイトハーフライン | Automate Halfline | Auto-Mate Half |
 | JAボーナス1 | JA Bonus 1 | Perfect Attack Bonus 1 |
 | JAボーナス2 | JA Bonus 2 | Perfect Attack Bonus 2 |
-| ブレイブスタンス | Brave Stance | Valiant Stance" ],|
+| ブレイブスタンス | Brave Stance | Valiant Stance|
 | ブレイブクリティカル | Brave Critical | Valiant Critical |
 | ブレイブSアップ1 | Brave S Up | Valiant Stance Up |
 | ワイズスタンス | Wise Stance | Wise Stance |
