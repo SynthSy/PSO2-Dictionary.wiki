@@ -34,7 +34,7 @@
 | フォルギニス | Folginis | Folgnis |
 | ジェラゴダン | Geragodan | Geragodan |
 | ギブルーダン | Gibbloodan | Gibludan |
-| ズグラフ | Zugruff | ?? |
+| ズグラフ | Zugruff | Zgral |
 | ズグラフ・グー | Zugruff Gue | ?? |
 | バルグラフ | Bargruff | ?? |
 | バルグラフ・グー | Bargruff Gue | ?? |
@@ -46,7 +46,7 @@
 | イグニジオグルス | Ignitiogles | ?? |
 | ベーアリブルス | Bayaribbles | Bearabos |
 | ベルガリブルーサ | Bergaribruisa | ?? |
-| ディアボイグリシス | Diabo Igrithys | ?? |
+| ディアボイグリシス | Diabo Igrithys | Diaboogryphis |
 | ヴォモスブロドシス | Vomos Brodothys | ?? |
 
 ## Lillipa Mechs/Automata
