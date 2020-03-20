@@ -1,7 +1,7 @@
 <h1 style="font-weight: bold">THIS PAGE IS A WORK IN PROGRESS!</h1>
 
 ## Natives
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ナヴ・ラッピー | Nab Rappy | Nav Rappy |
 | ウーダン | Oodan | Udan |
@@ -29,7 +29,7 @@
 | バンサ・オラン | Bantha Oran | ?? |
 
 ### Tainted Area
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | フォルギニス | Folginis | ?? |
 | ジェラゴダン | Geragodan | ?? |
@@ -50,7 +50,7 @@
 | ヴォモスブロドシス | Vomos Brodothys | ?? |
 
 ## Lillipa Mechs/Automata
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | スパルダンＡ | Spardan A | Spardun A |
 | スパルガン | Spargun | Spargun |
@@ -83,7 +83,7 @@
 | エンブリオヴァーダー | Embryo Vardha | Embryo Varder |
 
 ### Tainted Area
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ヤクトスパルダン | Jagd Spardan | ?? |
 | ガンカイザー | Gunkaiser | ?? |
@@ -102,7 +102,7 @@
 
 ## Dragons
 ### Dragonkin/Draconians
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ディッグ | Digg | Deeg |
 | ディグナッツ | Diggnutts | Deegnuts |
@@ -137,13 +137,13 @@
 | ノワル・ドラール | Noire Draal | Noire Drahl |
 
 ### Special
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | クローム・ドラゴン | Chrome Dragon | Chrome Dragon |
 | ヘイズ・ドラール | Haze Draal | Haze Drahl |
 
 ## Wopal Oceanids
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | トルボン | Torbon | Turbon |
 | セグレズン | Seglez'n | Segrezun |
@@ -182,7 +182,7 @@
 
 ## Titans
 ### Kuronites/Nightfallers
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | パジギッリ | Paji-ghiry | Pajigeeri |
 | イザオガル | Iza-ogar | Izaogal |
@@ -213,7 +213,7 @@
 | マガ・アヌシザグリ | Maga Anushi-zagri | ?? |
 
 ### Evil Deity
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | マガツ | Magatsu | Magatsu |
 | マガツ・シガン | Magatsu Shigan | ?? |
@@ -222,7 +222,7 @@
 
 ## Darkers/Falspawn
 ### Insect
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ダガン | Dagan | Dagan |
 | エル・ダガン | El Dagan | El Dagan |
@@ -253,7 +253,7 @@
 | ソルザ・ブラーダ | Sorza Brahda | ?? |
 
 ### Aquatic
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ミクダ | Micda | Mikda |
 | オル・ミクダ | Ol Micda | Ahl Mikda |
@@ -272,7 +272,7 @@
 | リグシュレイダ | Rigshrayda | Rigshraider |
 
 ### Winged
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | シュトゥラーダ | Strahda | Shutrahda |
 | ティラルーダ | Tyraluda | Tyraluda |
@@ -295,7 +295,7 @@
 | ノーヴ・リンガダール | Nove Ringadarl | Nove Ringahdahl |
 
 ### Toy
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ピッタ・ワッダ | Pitta Wadda | ?? |
 | パラタ・ピコーダ | Parata Picoda | Prata Picohda |
@@ -309,7 +309,7 @@
 | バレッタ・イーデッタ | Baretta Idetta | Baretta Idihta |
 
 ### Profound Darkness
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ファルス・ヒューナル | Falz Hunar | Falz Hyunal |
 | ダークファルス・エルダー | Dark Falz Elder | Dark Falz Elder |
@@ -333,12 +333,12 @@
 | アンガ・ファンダージ | Anga Fundarge | ?? |
 
 ### Infected Weapons
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | A.I.Sエクソーダ | A.I.S. Exoda | ?? |
 
 ## Special Enemies
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ラッピー | Rappy | Rappy |
 | サマー・ラッピー | Summer Rappy | ?? |
