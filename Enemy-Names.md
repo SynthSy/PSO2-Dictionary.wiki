@@ -292,7 +292,7 @@
 | デコル・マリューダ | Decol Malluda | Dekor Maryuda |
 | ノーヴ・マリダール | Nove Mallidarl | Nove Maryudahl |
 | ブリュー・リンガーダ | Blu Ringahda | Bryu Ringahda |
-| ノーヴ・リンガダール | Nove Ringadarl | Nove Ringahdahl |
+| ノーヴ・リンガダール | Nove Ringadarl | Nove Ringahdarl |
 
 ### Toy
 | Japanese | Fan Translation | NA Official |
