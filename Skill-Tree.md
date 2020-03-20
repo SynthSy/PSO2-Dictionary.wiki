@@ -209,7 +209,7 @@
 | チャージシュート | Charge Shoot | Charged Shot |
 | JリバーサルPPゲイン | J Reversal PP Gain | Perfect Recovery PP Gain |
 | レアマスタリーバウンサー | Rare Mastery Bouncer | Arms Enthusiast: Bouncer |
-| クラフトマスタリー | Craft Mastery | ~~Crafting Mastery~~ |
+| クラフトマスタリー | Craft Mastery | ??? |
 | バウンサーマグ | Bouncer Mag | Bouncer Mag |
 | ジェットブーツギア | Jet Boots Gear | Jet Boots Focus |
 | デュアルブレードギア | Dual Blade Gear | Soaring Blades Focus |
@@ -331,24 +331,24 @@
 | PPアップ | PP Up | PP Up |
 | 全攻撃力アップ | All ATK Up | All ATK Up |
 | 全防御力アップ | All DEF Up | All DEF Up |
-| ハイレベルボーナスHu | High Level Bonus Hu | ~~High Level Bonus Hu~~ |
-| ウォーアトラクト | War Attract | ~~War Attract~~ |
-| ハイレベルボーナスFi | High Level Bonus Fi | ~~High Level Bonus Fi~~ |
-| リミットブレイクインシュランス | Limit Break Insurance | ~~Limit Break Insurance~~ |
-| ハイレベルボーナスRa | High Level Bonus Ra | ~~High Level Bonus Ra~~ |
-| EXトラップ | EX Trap | ~~EX Trap~~ |
-| ハイレベルボーナスGu | High Level Bonus Gu | ~~High Level Bonus Gu~~ |
-| アナザーSロールアーツモード | Another S Roll Arts Mode | ~~Another S Roll Arts Mode~~ |
-| ハイレベルボーナスFo | High Level Bonus Fo | ~~High Level Bonus Fo~~ |
-| フォトンフレアロッドSC | Photon Flare Rod SC | ~~Photon Flare Rod SC~~ |
-| ハイレベルボーナスTe | High Level Bonus Te | ~~High Level Bonus Te~~ |
-| パーティーアシスト | Party Assist | ~~Party Assist~~ |
-| ハイレベルボーナスBr | High Level Bonus Br | ~~High Level Bonus Br~~ |
-| ブレイバーコンビネーション | Braver Combination | ~~Braver Combination~~ |
-| ハイレベルボーナスBo | High Level Bonus Bo | ~~High Level Bonus Bo~~ |
-| ドッジオートフィールド | Dodge Auto Field | ~~Dodge Auto Field~~ |
-| ハイレベルボーナスSu | High Level Bonus Su | ~~High Level Bonus Su~~ |
-| アルターエゴハーモニー | Alter Ego Harmony | ~~Alter Ego Harmony~~ |
+| ハイレベルボーナスHu | High Level Bonus Hu | ??? |
+| ウォーアトラクト | War Attract | ??? |
+| ハイレベルボーナスFi | High Level Bonus Fi | ??? |
+| リミットブレイクインシュランス | Limit Break Insurance | ??? |
+| ハイレベルボーナスRa | High Level Bonus Ra | ??? |
+| EXトラップ | EX Trap | ??? |
+| ハイレベルボーナスGu | High Level Bonus Gu | ??? |
+| アナザーSロールアーツモード | Another S Roll Arts Mode | ??? |
+| ハイレベルボーナスFo | High Level Bonus Fo | ??? |
+| フォトンフレアロッドSC | Photon Flare Rod SC | ??? |
+| ハイレベルボーナスTe | High Level Bonus Te | ??? |
+| パーティーアシスト | Party Assist | ??? |
+| ハイレベルボーナスBr | High Level Bonus Br | ??? |
+| ブレイバーコンビネーション | Braver Combination | ??? |
+| ハイレベルボーナスBo | High Level Bonus Bo | ??? |
+| ドッジオートフィールド | Dodge Auto Field | ??? |
+| ハイレベルボーナスSu | High Level Bonus Su | ??? |
+| アルターエゴハーモニー | Alter Ego Harmony | ??? |
 | ファーストアーツJAアディション | First Arts JA Addition | First Arts Perfect Attack Addition |
 | ステップJAコンボ | Step JA Combo | Sidestep & Perf. ATK Combo |
 | ヒーローリフレッシュ | Hero Refresh | Hero Refresh |
