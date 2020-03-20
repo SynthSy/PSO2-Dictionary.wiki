@@ -332,7 +332,7 @@
 | ファルス・アンゲル | Falz Angel | Falz Angel |
 | アポス・ドリオス | Apos Dorios | ?? |
 | アポストル・トリッツァー | Apostle Dritzer | ?? |
-| DFアプレンティス・ジア | Dark Falz Apprentice Gia | ?? |
+| DFアプレンティス・ジア | Dark Falz Apprentice Gia | Dark Falz Apprentice Zia |
 | ファルス・ダラン | Falz Douran | Falz Dran |
 | ファルス・ダリル | Falz Dourill | Falz Daril |
 | ファルス・ダランブル | Falz Dourumble | Falz Dranble |
@@ -349,7 +349,7 @@
 ### Infected Weapons
 | Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
-| A.I.Sエクソーダ | A.I.S. Exoda | ?? |
+| A.I.Sエクソーダ | A.I.S. Exoda | AIS Exoda |
 
 ## Special Enemies
 | Japanese | Fan Translation | NA Official |
