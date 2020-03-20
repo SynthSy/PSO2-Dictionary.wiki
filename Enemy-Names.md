@@ -329,7 +329,7 @@
 | 【仮面】 | [Persona] | Persona the Masked |
 | マトイ・ヴィエル | Matoi Viel | Matoi Viel |
 | ヴィエル・ヒューナル | Viel Hunar | Viel Hyunal |
-| 【深遠なる闇】 | [Profound Darkness] | ?? |
+| 【深遠なる闇】 | [Profound Darkness] | Profound Darkness |
 | アンガ・ファンダージ | Anga Fundarge | ?? |
 
 ### Infected Weapons
