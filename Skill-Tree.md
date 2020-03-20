@@ -1,5 +1,5 @@
 
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ＨＰアップ | HP Up | HP Up |
 | ＰＰアップ | PP Up | PP Up |
