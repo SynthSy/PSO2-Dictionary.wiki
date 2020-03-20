@@ -85,13 +85,13 @@
 ### Tainted Area
 | Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
-| ヤクトスパルダン | Jagd Spardan | ?? |
+| ヤクトスパルダン | Jagd Spardan | Jadgspardan |
 | ガンカイザー | Gunkaiser | ?? |
 | シノワラピドゥス | Sinow Rapidus | ?? |
 | シノワロッゾ | Sinow Rozzo | ?? |
-| カイザーバルガー | Kaiser Vagr | ?? |
-| ラピドギルナス | Rapid Gilnas | ?? |
-| ブレードディンゲール | Blade Dingell | ?? |
+| カイザーバルガー | Kaiser Vagr | Kaiser Balger |
+| ラピドギルナス | Rapid Gilnas | Rapid Gillnas |
+| ブレードディンゲール | Blade Dingell | Bladingale |
 | ディンガブルーゼ | Dingabruze | ?? |
 | ゼータ・グランゾ | Zeta Guranz | ?? |
 | イプシロン・グランゾ | Epsilon Guranz | ?? |
