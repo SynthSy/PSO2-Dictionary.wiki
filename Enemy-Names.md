@@ -247,7 +247,7 @@
 | ダーク・ビブラス・ユガ | Dark Vibrace Yuga | ?? |
 | ダーク・リンゼス・ユガ | Dark Rinzece Yuga | ?? |
 | ダモス | Damoth | ?? |
-| ヴィドルーダ | Vidoluda | ?? |
+| ヴィドルーダ | Vidoluda | Vidrola |
 | ゴルドラーダ | Goldrahda | Goldrahda |
 | リンゼ・ドラーダ | Rinze Drahda | ?? |
 | ソルザ・ブラーダ | Sorza Brahda | ?? |
@@ -311,7 +311,7 @@
 ### Tainted
 | Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
-| ダガン・ユガ | Dagan Yuga | ?? |
+| ダガン・ユガ | Dagan Yuga | Dagan Yuga |
 | ユガール・ダガン | Yugarl Dagan | ?? |
 | ユーガディカーダ | Yugadicahda | Yugadicahdr |
 | ネルガディカーダ | Nergadicahda | ?? |
