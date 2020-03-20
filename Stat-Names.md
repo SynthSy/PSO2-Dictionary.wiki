@@ -1,5 +1,5 @@
 
-| Japanese | Fan Translations | NA Official |
+| Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | HP | HP | HP |
 | PP | PP | PP |
