@@ -1,6 +1,6 @@
 ==Swords==	
 {|	
-! JP !! Fan Translation !! NA Official	
+! Japanese !! Fan Translation !! NA Official	
 |-	
 | ライジングエッジ || Rising Edge || Rising Edge	
 |-	
@@ -27,7 +27,7 @@
 
 ==Wired Lances==	
 {| 	
-! JP !! Fan Translation !! NA Official	
+! Japanese !! Fan Translation !! NA Official	
 |-	
 | アザースピン || Other Spin || Twist Driver	
 |-	
@@ -54,7 +54,7 @@
 
 ==Partisan==	
 {|	
-! JP !! Fan Translation !! NA Official	
+! Japanese !! Fan Translation !! NA Official	
 |-	
 | バンタースナッチ || Bandersnatch || Bandersnatch	
 |-	
@@ -81,7 +81,7 @@
 
 ==Twin Dagger==	
 {| 	
-! JP !! Fan Translation !! NA Official	
+! Japanese !! Fan Translation !! NA Official	
 |-	
 | レイジングワルツ || Raging Waltz || Raging Waltz	
 |-	
@@ -108,7 +108,7 @@
 
 ==Double Saber==	
 {|	
-! JP !! Fan Translation !! NA Official	
+! Japanese !! Fan Translation !! NA Official	
 |-	
 | トルネードダンス || Tornado Dance || Tornado Dance	
 |-	
@@ -133,7 +133,7 @@
 
 ==Knuckles==	
 {|	
-! JP !! Fan Translation !! NA Official	
+! Japanese !! Fan Translation !! NA Official	
 |-	
 | ダッキングブロウ || Ducking Blow || ??	
 |-	
@@ -161,7 +161,7 @@
 
 ==Gunslash/Gunblade==	
 {|	
-! JP !! Fan Translation !! NA Official	
+! Japanese !! Fan Translation !! NA Official	
 |-	
 | トライインパクト || Tri-Impact || Tri-Impact	
 |-	
@@ -188,7 +188,7 @@
 
 ==Katana==	
 {|	
-! JP !! Fan Translation !! NA Official	
+! Japanese !! Fan Translation !! NA Official	
 |-	
 | ツキミサザンカ || Tsukimi-sazanka || Nocturnal Blossom	
 |-	
@@ -215,7 +215,7 @@
 
 ==Dual Blades/Soaring Blades==	
 {| 	
-! JP !! Fan Translation !! NA Official	
+! Japanese !! Fan Translation !! NA Official	
 |-	
 | ディストラクトウィング || Distraction Wing || Dash Wing	
 |-	
@@ -234,7 +234,7 @@
 
 ==Assault Rifle==	
 {|	
-! JP !! Fan Translation !! NA Official	
+! Japanese !! Fan Translation !! NA Official	
 |-	
 | ピアッシングシェル || Piercing Shot || Piercing Round	
 |-	
@@ -262,7 +262,7 @@
 
 ==Launcher==	
 {|	
-! JP !! Fan Translation !! NA Official	
+! Japanese !! Fan Translation !! NA Official	
 |-	
 | ディバインランチャー || Divine Launcher || Divine Launcher	
 |-	
@@ -289,7 +289,7 @@
 
 ==Twin Machineguns==	
 {| 	
-! JP !! Fan Translation !! NA Official	
+! Japanese !! Fan Translation !! NA Official	
 |-	
 | エリアルシューティング || Aerial Shooting || Aerial Fire	
 |-	
@@ -316,7 +316,7 @@
 
 ==Compound Bow==	
 {| 	
-! JP !! Fan Translation !! NA Official	
+! Japanese !! Fan Translation !! NA Official	
 |-	
 | マスターシュート || Master Shot || Master Shot	
 |-	
@@ -343,7 +343,7 @@
 
 ==Jet Boots==	
 {| 	
-! JP !! Fan Translation !! NA Official	
+! Japanese !! Fan Translation !! NA Official	
 |-	
 | ストライクガスト || Strike Gust || Strike Gust	
 |-	
@@ -356,7 +356,7 @@
 
 ==Wand==	
 {| 	
-! JP !! Fan Translation !! NA Official	
+! Japanese !! Fan Translation !! NA Official	
 |-	
 | ヘヴィーハンマー || Heavy Hammer || ??	
 |}	
@@ -364,7 +364,7 @@
 ==Hero==	
 ===Swords===	
 {| 	
-! JP !! Fan Translation !! NA Official	
+! Japanese !! Fan Translation !! NA Official	
 |-	
 | ライジングスラッシュ || Rising Slash || ??	
 |-	
@@ -377,7 +377,7 @@
 
 ===Twin Machineguns===	
 {| 	
-! JP !! Fan Translation !! NA Official	
+! Japanese !! Fan Translation !! NA Official	
 |-	
 | ブランニュースター || Brand New Star || ??	
 |-	
@@ -390,7 +390,7 @@
 
 ===Talis===	
 {| 	
-! JP !! Fan Translation !! NA Official	
+! Japanese !! Fan Translation !! NA Official	
 |-	
 | ジェットホイール || Jet Wheel || ??	
 |-	
@@ -407,7 +407,7 @@ To be added
 ==Summoner Pets==	
 ===Wanda===	
 {|	
-! JP !! Fan Translation !! NA Official	
+! Japanese !! Fan Translation !! NA Official	
 |-	
 | ワンダスライサー || Wanda Slicer || Wanda Slicer	
 |-	
@@ -423,7 +423,7 @@ To be added
 
 ===Torim/Trim===	
 {|	
-! JP !! Fan Translation !! NA Official	
+! Japanese !! Fan Translation !! NA Official	
 |-	
 | トリムスタッブ || Torim Stab || ??	
 |-	
@@ -439,7 +439,7 @@ To be added
 
 ===Cery/Sally===	
 {|	
-! JP !! Fan Translation !! NA Official	
+! Japanese !! Fan Translation !! NA Official	
 |-	
 | サリィプロード || Cery Plode || ??	
 |-	
@@ -455,7 +455,7 @@ To be added
 
 ===Jinga===	
 {|	
-! JP !! Fan Translation !! NA Official	
+! Japanese !! Fan Translation !! NA Official	
 |-	
 | ジンガスライサー || Jinga Slicer|| ??	
 |-	
@@ -471,7 +471,7 @@ To be added
 
 ===Aero===	
 {|	
-! JP !! Fan Translation !! NA Official	
+! Japanese !! Fan Translation !! NA Official	
 |-	
 | エアロスタッブ || Aero Stab || ??	
 |-	
@@ -487,7 +487,7 @@ To be added
 
 ===Popple===	
 {|	
-! JP !! Fan Translation !! NA Official	
+! Japanese !! Fan Translation !! NA Official	
 |-	
 | ポップルプロード || Popple Plode || ??	
 |-	
@@ -503,7 +503,7 @@ To be added
 
 ===Maron/Marron===	
 {| 	
-! JP !! Fan Translation !! NA Official	
+! Japanese !! Fan Translation !! NA Official	
 |-	
 | マロンストライク || Maron Strike || Marron Strike	
 |-	
@@ -519,7 +519,7 @@ To be added
 
 ===Melon===	
 {| 	
-! JP !! Fan Translation !! NA Official	
+! Japanese !! Fan Translation !! NA Official	
 |-	
 | メロンストライク || Melon Strike || Melon Strike	
 |-	
@@ -535,7 +535,7 @@ To be added
 
 ===Viola===	
 {| 	
-! JP !! Fan Translation !! NA Official	
+! Japanese !! Fan Translation !! NA Official	
 |-	
 | ヴィオラスライサー || Viola Slicer || ??	
 |-	
@@ -551,7 +551,7 @@ To be added
 
 ===Synchro/Shinkuro===	
 {| 	
-! JP !! Fan Translation !! NA Official	
+! Japanese !! Fan Translation !! NA Official	
 |-	
 | シンクロウザン || Synchro Zan || ??	
 |-	
@@ -567,7 +567,7 @@ To be added
 
 ===Redran===	
 {| 	
-! JP !! Fan Translation !! NA Official	
+! Japanese !! Fan Translation !! NA Official	
 |-	
 | レドランレーザー || Redran Laser || Redran Laser 	
 |-	
@@ -583,7 +583,7 @@ To be added
 
 ===Rappy===	
 {| 	
-! JP !! Fan Translation !! NA Official	
+! Japanese !! Fan Translation !! NA Official	
 |-	
 | ラッピーメロディー || Rappy Melody || ??	
 |-	
@@ -600,7 +600,7 @@ To be added
 ==Phantom==	
 ===Katanas===	
 {| 	
-! JP !! Fan Translation !! NA Official	
+! Japanese !! Fan Translation !! NA Official	
 |-	
 | シュメッターリング || Schmetterling || ??	
 |-	
@@ -613,7 +613,7 @@ To be added
 
 ===Rifles===	
 {| 	
-! JP !! Fan Translation !! NA Official	
+! Japanese !! Fan Translation !! NA Official	
 |-	
 | クーゲルシュトゥルム || Kugelsturm || ??	
 |-	
@@ -626,7 +626,7 @@ To be added
 
 ===Rods===	
 {| 	
-! JP !! Fan Translation !! NA Official	
+! Japanese !! Fan Translation !! NA Official	
 |-	
 | ルーフコンツェルト || Ruf Konzert || ??	
 |-	
@@ -640,7 +640,7 @@ To be added
 ==Etoile==	
 ===Dual Blades/Soaring Blades===	
 {| 	
-! JP !! Fan Translation !! NA Official	
+! Japanese !! Fan Translation !! NA Official	
 |-	
 | ディストーションピアス || Distortion Pierce || ??	
 |-	
@@ -653,7 +653,7 @@ To be added
 
 ===Double Sabers===	
 {| 	
-! JP !! Fan Translation !! NA Official	
+! Japanese !! Fan Translation !! NA Official	
 |-	
 | アブソリュートクエーサー || Absolute Quasar || ??	
 |-	
@@ -666,7 +666,7 @@ To be added
 
 ===Wands===	
 {| 	
-! JP !! Fan Translation !! NA Official	
+! Japanese !! Fan Translation !! NA Official	
 |-	
 | プリズムサーキュラー || Prism Circular || ??	
 |-	
