@@ -1,5 +1,3 @@
-# Page is currently a WIP and will be added into the sidebar when it's 50% completed.
-
 ## Stat Enhancements
 #### These will not include the numbers `I~V` as I find them redundant
 |Japanese|Fan Translation|NA Official|
