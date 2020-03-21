@@ -1,5 +1,5 @@
 * [Home](https://github.com/SynthSy/PSO2-Dictionary/wiki)
-* [Affix Names]
+* [Affix Names](https://github.com/SynthSy/PSO2-Dictionary/wiki/Affix-Names)
 * [Enemy Type & Names](https://github.com/SynthSy/PSO2-Dictionary/wiki/Enemy-Names)
 * [Items & Consumables](https://github.com/SynthSy/PSO2-Dictionary/wiki/Items-&-Consumables)
 * [Miscellaneous & Other](https://github.com/SynthSy/PSO2-Dictionary/wiki/Miscellaneous-&-Other)
