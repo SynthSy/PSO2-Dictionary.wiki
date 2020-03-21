@@ -5,6 +5,6 @@
 * [Miscellaneous & Other](https://github.com/SynthSy/PSO2-Dictionary/wiki/Miscellaneous-&-Other)
 * [Stat Names](https://github.com/SynthSy/PSO2-Dictionary/wiki/Stat-Names)
 * [Skill Tree](https://github.com/SynthSy/PSO2-Dictionary/wiki/Skill-Tree)
-* [Weapon Types](https://github.com/SynthSy/PSO2-Dictionary/wiki/Weapon-Types)
+* [Weapon Types]
 * [Photon Arts & Techniques](https://github.com/SynthSy/PSO2-Dictionary/wiki/Photon-Arts-&-Techniques)
 * [Weapons, Units, & Rings]
