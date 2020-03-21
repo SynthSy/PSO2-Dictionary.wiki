@@ -2,4 +2,5 @@
 
 | Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
-| | |
+|  | Sword | Sword |
+| デュアルブレード | Dual Blades | Soaring Blades |
