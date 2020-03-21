@@ -3,13 +3,13 @@
 |----------|------------------|-------------|
 | ライジングエッジ | Rising Edge | Rising Edge |
 | ノヴァストライク | Nova Strike | Nova Strike |
-| スタンコンサイド | Stun Concido | Blade Bash
-| クルーエルスロー | Cruel Throw | Merciless Throw 
-| ツイスターフォール | Twister Fall | Twister Drop
-| ライドスラッシャー | Ride Slasher | Ride Slash
-| オーバーエンド | Over End | Cross Cut
-| ソニックアロウ | Sonic Arrow | Sonic Arrow
-| ギルティブレイク | Guilty Break | Guilty Break
+| スタンコンサイド | Stun Concido | Blade Bash |
+| クルーエルスロー | Cruel Throw | Merciless Throw | 
+| ツイスターフォール | Twister Fall | Twister Drop |
+| ライドスラッシャー | Ride Slasher | Ride Slash |
+| オーバーエンド | Over End | Cross Cut | 
+| ソニックアロウ | Sonic Arrow | Sonic Arrow |
+| ギルティブレイク | Guilty Break | Guilty Break |
 | サクリファイスバイト | Sacrifice Bite | Sacrificial Bite
 | イグナイトパリング | Ignition Parry | ???
 
@@ -202,7 +202,7 @@
 | ヘヴィーハンマー | Heavy Hammer | ??
 
 ## Hero
-## =Swords=
+### Swords
 | Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ライジングスラッシュ | Rising Slash | ??
@@ -210,7 +210,7 @@
 | フラッシュオブトリック | Flash Trick | ??
 | ヴェイパーオブバレット | Vapor Bullet | ??
 
-## =Twin Machineguns=
+### Twin Machineguns
 | Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ブランニュースター | Brand New Star | ??
@@ -218,7 +218,7 @@
 | セカンドオブエッジ | Second Edge | ??
 | モーメントオブトリック | Moment Trick | ??
 
-## =Talis=
+### Talis
 | Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ジェットホイール | Jet Wheel | ??
@@ -230,7 +230,7 @@
 To be added
 
 ## Summoner Pets
-## =Wanda=
+### Wanda
 | Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ワンダスライサー | Wanda Slicer | Wanda Slicer
@@ -239,7 +239,7 @@ To be added
 | ワンダショック | Wanda Shock | ??
 | ワンダパルサー | Wanda Pulsar | ??
 
-## =Torim/Trim=
+### Torim/Trim
 | Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | トリムスタッブ | Torim Stab | ??
@@ -248,7 +248,7 @@ To be added
 | トリムシャウト	| Torim Shout | ??
 | トリムスパイラル | Torim Spiral | ??
 
-## =Cery/Sally=
+### Cery/Sally
 | Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | サリィプロード | Cery Plode | ??
@@ -257,7 +257,7 @@ To be added
 | サリィチェイサー | Cery Chaser | ??
 | サリィカース | Cery Curse | ??
 
-## =Jinga=
+### Jinga
 | Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ジンガスライサー | Jinga Slicer| ??
@@ -266,7 +266,7 @@ To be added
 | ジンガショック | Jinga Shock | ??
 | ジンガパルサー | Jinga Pulsar | ??
 
-## =Aero=
+### Aero
 | Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | エアロスタッブ | Aero Stab | ??
@@ -275,7 +275,7 @@ To be added
 | エアロシャウト	| Aero Shout | ??
 | エアロスパイラル | Aero Spiral | ??
 
-## =Popple=
+### Popple
 | Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ポップルプロード | Popple Plode | ??
@@ -284,7 +284,7 @@ To be added
 | ポップルチェイサー | Popple Chaser | ??
 | ポップルカース | Popple Curse | ??
 
-## =Maron/Marron=
+### Maron/Marron
 | Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | マロンストライク | Maron Strike | Marron Strike
@@ -293,17 +293,16 @@ To be added
 | マロンシールド | Maron Shield | ??
 | マロンカース | Maron Curse | ??
 
-## =Melon=
+### Melon
 | Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | メロンストライク | Melon Strike | Melon Strike
 | メロンブレイク | Melon Break | ??
 | メロンチェイサー | Melon Chaser | ??
-|- 
 | メロンシールド | Melon Shield | ??
 | メロンカース | Melon Curse | ??
 
-## =Viola=
+### Viola
 | Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ヴィオラスライサー | Viola Slicer | ??
@@ -312,7 +311,7 @@ To be added
 | ヴィオラパルサー | Viola Pulsar | ??
 | ヴィオラチェンジ | Viola Change | ??
 
-## =Synchro/Shinkuro=
+### Synchro/Shinkuro
 | Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | シンクロウザン | Synchro Zan | ??
@@ -321,7 +320,7 @@ To be added
 | シンクロウキャク | Synchro Kyaku | ??
 | シンクロウゲキ | Synchro Geki | ??
 
-## =Redran=
+### Redran
 | Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | レドランレーザー | Redran Laser | Redran Laser 
@@ -330,7 +329,7 @@ To be added
 | レドラングラビティ | Redran Gravity | ??
 | レドランマイン | Redran Mine | ??
 
-## =Rappy=
+### Rappy
 | Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ラッピーメロディー | Rappy Melody | ??
@@ -340,7 +339,7 @@ To be added
 | ラッピーエンド | Rappy End | ??
 
 ## Phantom
-## =Katanas=
+### Katanas
 | Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | シュメッターリング | Schmetterling | ??
@@ -348,7 +347,7 @@ To be added
 | ヴォルケンクラッツァー | Wolkenkratzer | ??
 | ローゼシュヴェルト | Rose Schwert | ??
 
-## =Rifles=
+### Rifles
 | Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | クーゲルシュトゥルム | Kugelsturm | ??
@@ -356,7 +355,7 @@ To be added
 | フェアブレッヒェン | Verbrechen | ??
 | シュトラーフェ | Strafe | ??
 
-## =Rods=
+### Rods
 | Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ルーフコンツェルト | Ruf Konzert | ??
@@ -365,7 +364,7 @@ To be added
 | アイゼンフリューゲル | Eisen Fluegel | ??
 
 ## Etoile
-## =Dual Blades/Soaring Blades=
+### Dual Blades/Soaring Blades
 | Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ディストーションピアス | Distortion Pierce | ??
@@ -373,7 +372,7 @@ To be added
 | バーティカルフロウ | Vertical Flow | ??
 | ライトウェーブ | Light Wave | ??
 
-## =Double Sabers=
+### Double Sabers
 | Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | アブソリュートクエーサー | Absolute Quasar | ??
@@ -381,7 +380,7 @@ To be added
 | シューティングスター | Shooting Star | ??
 | セレスティアルコライド | Celestial Collide | ??
 
-## =Wands=
+### Wands
 | Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | プリズムサーキュラー | Prism Circular | ??
