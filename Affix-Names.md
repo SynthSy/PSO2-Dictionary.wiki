@@ -49,6 +49,7 @@
 | テクニック・ブースト | Technique Boost | ?? |
 | スタミナ・ブースト | Stamina Boost | ?? |
 | スピリタ・ブースト | Spirita Boost | ?? |
+| スピリタ・アルファ | Spirita Alpha | ?? |
 
 
 ## Resistance
@@ -113,6 +114,13 @@
 | ベーアリ・ソール | Bayari Soul | ?? |
 | グランゾ・ソール | Guranz Soul | ?? |
 | マガツ・ソール | Magatsu Soul | ?? |
+| アプレンティス・ソール | Apprentice Soul | ?? |
+| グリフォン・ソール | Gryphon Soul | ?? |
+| シノワ・ソール | Sinow Soul | ?? |
+| ダブル・ソール | Double Soul | ?? |
+| ダークネス・ソール | Darkness Soul | ?? |
+| アストラル・ソール | Astral Soul | ?? |
+
 
 ## Status Infliction
 |Japanese|Fan Translation|NA Official|
