@@ -15,13 +15,41 @@
 | スタミナ | Stamina | ?? |
 | スピリタ | Spirita | ?? |
 
+## Fever
+|Japanese|Fan Translation|NA Official|
+|--------|---------------|-----------|
+| ラタン・フィーバー | Latan Fever | ?? |
+| セント・フィーバー | St. Fever | ?? |
+| ラブ・フィーバー | Love Fever | ?? |
+| ラヴィ・フィーバー | Lovey Fever | ?? |
+| エグ・フィーバー | Egg Fever | ?? |
+| フログ・フィーバー | Frog Fever | ?? |
+| サマー・フィーバー | Summer Fever | ?? |
+
 ## Stat Special
 |Japanese|Fan Translation|NA Official|
 |--------|---------------|-----------|
 | マーク・カレジナ | Mark Couragena | Mark Courage |
 | マーク・ジョイオ | Mark Joyo | Mark Joy |
-| マーク・アンガル | Mark Angar | ?? |
-| マーク・グリフ | Mark Grif | ?? |
+| マーク・アンガル | Mark Angar | Mark Anger |
+| マーク・グリフ | Mark Grif | Mark Grief |
+| アルター・アルマ | Alter Arma | ?? |
+| アルター・ティロ | Alter Tiro | Alter Tyro |
+| アルター・マギア | Alter Magia | Alter Magia |
+| フリクト・アルマ | Flict Arma | ?? |
+| フリクト・ティロ | Flict Tiro | Flict Tyro |
+| フリクト・マギア | Flict Magia | Flict Magia |
+| モデュレイター | Modulator | ?? |
+| ウィンクルム | Vinculum | Vinculum |
+| スティグマ | Stigma | ?? |
+| ミューテーション | Mutation  | ?? |
+| リターナー | Returner | ?? |
+| パワー・ブースト | Power Boost | ?? |
+| シュート・ブースト | Shoot Boost | ?? |
+| テクニック・ブースト | Technique Boost | ?? |
+| スタミナ・ブースト | Stamina Boost | ?? |
+| スピリタ・ブースト | Spirita Boost | ?? |
+
 
 ## Resistance
 |Japanese|Fan Translation|NA Official|
@@ -41,6 +69,50 @@
 |Japanese|Fan Translation|NA Official|
 |--------|---------------|-----------|
 | ロックベア・ソール | Rockbear Soul | Rockbear Soul |
+| グワナ・ソール | Gwana Soul | Gwana Soul |
+| ラグネ・ソール | Ragne Soul | Ragne Soul |
+| ウォルガ・ソール | Wolga Soul | ?? |
+| エルダー・ソール | Elder Soul | Elder Soul |
+| シグノ・ソール | Signo Soul | ?? |
+| マイザー・ソール | Mizer Soul | ?? |
+| ヴァーダー・ソール | Vardha Soul | ?? |
+| キャタ・ソール | Cater Soul | ?? |
+| ヴォル・ソール | Vol Soul | Vol Soul |
+| クォーツ・ソール | Quartz Soul | Quartz Soul |
+| マルモ・ソール | Malmo Soul | ?? |
+| ファング・ソール | Fang Soul | ?? |
+| スノウ・ソール | Snow Soul | ?? |
+| ラッピー・ソール | Rappy Soul | ?? |
+| ランサ・ソール | Ran'sa Soul | ?? |
+| シュレイダ・ソール | Shrayda Soul | ?? |
+| クローム・ソール | Chrome Soul | Chrome Soul |
+| ゴロン・ソール | Goron Soul | ?? |
+| エクス・ソール | Ex Soul | ?? |
+| オルグ・ソール | Org Soul | ?? |
+| バル・ソール | Bal Soul | ?? |
+| ペルソナ・ソール | Persona Soul | ?? |
+| リンガ・ソール | Ringa Soul | ?? |
+| ソーマ・ソール | Soma Soul | ?? |
+| タガミカヅチ・ソール | Tagamikazuchi Soul | ?? |
+| メデューナ・ソール | Meduna Soul | ?? |
+| ビブラス・ソール | Vibrace Soul | ?? |
+| ルーサー・ソール | Loser Soul | ?? |
+| リーリー・ソール | Lilli Soul | ?? |
+| グンネ・ソール | Gunne Soul | ?? |
+| イーデッタ・ソール | Idetta Soul | ?? |
+| ジャドゥ・ソール | Jhadu Soul | ?? |
+| ジグモル・ソール | Zigmor Soul | ?? |
+| マドゥ・ソール | Madu Soul | ?? |
+| ネプト・ソール | Nepto Soul | ?? |
+| ニャウ・ソール | Nyau Soul | ?? |
+| アンガ・ソール | Anga Soul | ?? |
+| レオパード・ソール | Leopard Soul | ?? |
+| ディアボ・ソール | Diabo Soul | ?? |
+| レオーネ・ソール | Leone Soul | ?? |
+| ジオーグ・ソール | Siorg Soul | ?? |
+| ベーアリ・ソール | Bayari Soul | ?? |
+| グランゾ・ソール | Guranz Soul | ?? |
+| マガツ・ソール | Magatsu Soul | ?? |
 
 ## Status Infliction
 |Japanese|Fan Translation|NA Official|
@@ -62,3 +134,4 @@
 | テンプテーション | Temptation | ?? |
 | フレッシュ・サイン | Fresh Sign | ?? |
 | エンペ・エンブレイス | Emper Embrace | Empy Embrace |
+| フォトンコレクト | Photon Collect | ?? |
