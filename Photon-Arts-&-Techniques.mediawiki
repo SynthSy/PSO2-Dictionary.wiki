@@ -229,7 +229,7 @@
 |-	
 | ケストレルランページ || Kestrel Rampage || Kestrel Rampage	
 |-	
-| イモータルダーヴ || Immortal Dove || ??	
+| イモータルダーヴ || Immortal Dove || Immortal Dove	
 |}	
 
 ==Assault Rifle==	
@@ -254,7 +254,7 @@
 |-	
 | パラレルスライダー || Parallel Slider || Slideburst	
 |-	
-| サテライトカノン || Satellite Cannon || ??	
+| サテライトカノン || Satellite Cannon || Satellite Cannon	
 |-	
 | エンドアトラクト || End Attract || Positron Blast	
 |-	
@@ -272,7 +272,7 @@
 |-	
 | クラッカーバレット || Cracker Bullet || Nova Blast	
 |-	
-| ゼロディスタンス || Zero Distance || ??	
+| ゼロディスタンス || Zero Distance || Contact Blast	
 |-	
 | ロデオドライブ || Rodeo Drive || Rocket Rodeo	
 |-	
@@ -282,9 +282,9 @@
 |-	
 | フレイムバレット || Flame Bullet || Flame Round	
 |-	
-| コスモスブレイカー || Cosmos Breaker || ??	
+| コスモスブレイカー || Cosmos Breaker || Cosmos Breaker	
 |-	
-| スフィアイレイザー || Sphere Eraser || ??	
+| スフィアイレイザー || Sphere Eraser || Photonic Laser	
 |}	
 
 ==Twin Machineguns==	
@@ -311,7 +311,7 @@
 |-	
 | シフトピリオド || Shift Period || ??	
 |-	
-| グリムバラージュ || Grim Barrage || Contact Blast	
+| グリムバラージュ || Grim Barrage || ??
 |}	
 
 ==Compound Bow==	
@@ -553,15 +553,15 @@ To be added
 {| 	
 ! Japanese !! Fan Translation !! NA Official	
 |-	
-| シンクロウザン || Synchro Zan || ??	
+| シンクロウザン || Synchro Zan || Synchro Slash	
 |-	
-| シンクロウダン || Synchro Dan || ??	
+| シンクロウダン || Synchro Dan || Synchro Blast	
 |-	
-| シンクロウケン || Synchro Ken || ??	
+| シンクロウケン || Synchro Ken || Synchro Punch	
 |-	
-| シンクロウキャク || Synchro Kyaku || ??	
+| シンクロウキャク || Synchro Kyaku || Synchro Kick	
 |-	
-| シンクロウゲキ || Synchro Geki || ??	
+| シンクロウゲキ || Synchro Geki || Synchro Strike
 |-	
 |}	
 
