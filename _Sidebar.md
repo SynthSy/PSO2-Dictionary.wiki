@@ -7,4 +7,4 @@
 * [Skill Tree](https://github.com/SynthSy/PSO2-Dictionary/wiki/Skill-Tree)
 * [Weapon Types](https://github.com/SynthSy/PSO2-Dictionary/wiki/Weapon-Types)
 * [Photon Arts & Techniques](https://github.com/SynthSy/PSO2-Dictionary/wiki/Photon-Arts-&-Techniques)
-* [Weapons, Units, & Rings](https://github.com/SynthSy/PSO2-Dictionary/wiki/Weapons-Units-&-Rings)
+* [Weapons, Units, & Rings]
