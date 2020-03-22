@@ -1,5 +1,3 @@
-<h1 style="font-weight: bold">THIS PAGE IS A WORK IN PROGRESS!</h1>
-
 ### Rings with no NA translation do not exist in the North American server :(
 
 ## Left Rings
