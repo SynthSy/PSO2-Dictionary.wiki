@@ -307,7 +307,7 @@
 |-	
 | エルダーリベリオン || Elder Rebellion || True Equilibrium	
 |-	
-| リバースタップ || Reverse Tap || ??	
+| リバースタップ || Reverse Tap || Gunslinger Spin	
 |-	
 | ヒールスタッブ || Heel Stab || Heel Stab	
 |-	
