@@ -121,6 +121,8 @@
 | フェイクキャプチャ || Fake Capture || Lure Strike	
 |-	
 | デッドリーアーチャー || Deadly Archer || Turbine Toss	
+|-
+| サプライズダンク || Surprise Dunk || Waylay Drop
 |-	
 | アクロエフェクト || Acro Effect || Acroblitz	
 |-	
