@@ -301,7 +301,7 @@
 |-	
 | インフィニティファイア || Infinity Fire || Infinite Storm	
 |-	
-| サテライトエイム || Satellite Aim || ??	
+| サテライトエイム || Satellite Aim || Satellite Aim	
 |-	
 | エルダーリベリオン || Elder Rebellion || True Equilibrium	
 |-	
@@ -309,7 +309,7 @@
 |-	
 | ヒールスタッブ || Heel Stab || Heel Stab	
 |-	
-| シフトピリオド || Shift Period || ??	
+| シフトピリオド || Shift Period || Desperado Dance	
 |-	
 | グリムバラージュ || Grim Barrage || ??
 |}	
