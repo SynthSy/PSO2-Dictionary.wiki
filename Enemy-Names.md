@@ -194,7 +194,7 @@
 | アヌシザグリ | Anushi-zagri | Anshizagri |
 | ヨムナザグリ | Yomna-zagri | ?? |
 | アンジャドゥリリ | Anjhadu-lili | Anjadeurili |
-| ヨグジャドゥリリ | Yog'jhadu-lili | ?? |
+| ヨグジャドゥリリ | Yog'jhadu-lili | Yogjadeurili |
 | パジャドゥリン | Pajhadu-lin | ?? |
 | ギグル・グンネガム | Gigur Gunne-gam | Gigur Gunnegam |
 | グンネ・ギンナガム | Gunne Ginna-gam | ?? |
