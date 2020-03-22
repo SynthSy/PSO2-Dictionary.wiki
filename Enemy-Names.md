@@ -250,7 +250,7 @@
 | ヴィドルーダ | Vidoluda | Vidrola |
 | ゴルドラーダ | Goldrahda | Goldrahda |
 | リンゼ・ドラーダ | Rinze Drahda | ?? |
-| ソルザ・ブラーダ | Sorza Brahda | ?? |
+| ソルザ・ブラーダ | Sorza Brahda | Solza Brahda |
 
 ### Aquatic
 | Japanese | Fan Translation | NA Official |
@@ -287,7 +287,6 @@
 | ソルダ・カピタ | Solda Kapita | Solda Capita |
 | グル・ソルダ | Gul Solda | Guru Solda |
 | ドゥエ・ソルダ | Deue Solda | Dwe Solda |
-| ソルザ・ブラーダ | Sorza Brahda | Solza Brahda |
 | ランズ・ヴァレーダ | Lanz Vareda | Lanz Valehda |
 | ヴァダ・ランズーネ | Vada Lanzune | ?? |
 | デコル・マリューダ | Decol Malluda | Dekor Maryuda |
