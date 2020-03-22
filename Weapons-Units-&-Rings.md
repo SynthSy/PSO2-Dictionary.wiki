@@ -52,3 +52,11 @@
 ## Right Rings
 | Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
+| Ｒ／ブーストスレイヤー | R/Boost Slayer | Boosted Enemy Slayer (R)
+| Ｒ／マッシブハンター | R/Massive Hunter | Hunter Physique (R)
+| Ｒ／ヒーリングガード | R/Healing Guard | Healing Guard (R)
+| Ｒ／テックアーツＪＡＰＰＳ | R/Tech Arts JAPPS | Combo Var. PATK PP Save (R)
+| Ｒ／アドレナリン | R/Adrenaline | Adrenaline (R)
+| Ｒ／フォトンフレア | R/Photon Flare | Photon Flare (R)
+| Ｒ／フレイムＴＳチャージ | R/Flame T.S. Charge | Flame Tech Short Charge (R)
+| Ｒ／ＰＰコンバート | R/PP Convert | PP Conversion (R)
