@@ -157,7 +157,7 @@
 |-	
 | メテオフィスト || Meteor Fist || ??	
 |-	
-| ハートレスインパクト || Heartless Impact || Advancing Charge	
+| ハートレスインパクト || Heartless Impact || ??
 |-	
 |}	
 
