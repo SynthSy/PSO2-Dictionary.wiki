@@ -48,6 +48,19 @@
 | Ｌ／ワイドエリアヒール | L/Wide Area Heal | ??
 | Ｌ／ＲＲフィールド | L/RR Field | ??
 | Ｌ／アーリィライズ | L/Early Rise | ??
+| Ｌ／Ｐｈステップシフト | L/Ph Step Shift | ??
+| Ｌ／Ｐｈマーカーボム | L/Ph Marker Bomb | ??
+| Ｌ／ステルスアタック | L/Stealth Attack | ??
+
+### Combo Left Rings
+| Japanese | Fan Translation | NA Official |
+|----------|------------------|-------------|
+| Ｌ／ＪＧカウンター | L/JG Counter | ??
+| Ｌ／チェイスＷサポート | L/Chase W. Support | ??
+| Ｌ／タイムエンロール | L/Time & Roll | Time and Roll (L)
+| Ｌ／ディフェンステック | L/Defense Tech | Defense Techniques (L)
+| Ｌ／ブレイブパワー | L/Brave Power | Brave Power (L)
+| Ｌ／キックエンスナッチ | L/Kick & Snatch | Kick and Tackle (L)
 
 ## Right Rings
 | Japanese | Fan Translation | NA Official |
@@ -60,3 +73,45 @@
 | Ｒ／フォトンフレア | R/Photon Flare | Photon Flare (R)
 | Ｒ／フレイムＴＳチャージ | R/Flame T.S. Charge | Flame Tech Short Charge (R)
 | Ｒ／ＰＰコンバート | R/PP Convert | PP Conversion (R)
+| Ｒ／ワイドサポート | R/Wide Support | Support Range Extender (R)
+| Ｒ／アタックアドバンス | R/Attack Advance | Enhanced Attack (R)
+| Ｒ／クイックメイト | R/Quick Mate | Quick Mate (R)
+| Ｒ／クリティカルフィールド | R/Critical Field | Critical Field (R)
+| Ｒ／ＪリバーサルＰＰゲイン | R/J. Reversal PP Gain | Perfect Recovery PP Surge (R)
+| Ｒ／ＨＰリストレイト | R/HP Restorate | HP Restorate (R)
+| Ｒ／ウィークヒットＰＰゲイン | R/Weak Hit PP Gain | Precision Hit PP Gain (R)
+| Ｒ／Ｃストライク打撃 | R/C. Strike Striking | ??
+| Ｒ／Ｃストライク射撃 | R/C. Strike Ranged | ??
+| Ｒ／Ｃストライク法撃 | R/C. Strike Tech | ??
+| Ｒ／キリングボーナス | R/Killing Bonus | ??
+| Ｒ／Ｐキーパー打撃 | R/P. Keeper Striking | ??
+| Ｒ／Ｐキーパー射撃 | R/P. Keeper Ranged | ??
+| Ｒ／Ｐキーパー法撃 | R/P. Keeper Tech | ??
+| Ｒ／ＥＰＰＲフィールド | R/EPPR Field | ?? 
+| Ｒ／バーンガード | R/Burn Guard | ??
+| Ｒ／フリーズガード | R/Freeze Guard | ??
+| Ｒ／ショックガード | R/Shock Guard | ??
+| Ｒ／ミラージュガード | R/Mirage Guard | ??
+| Ｒ／ポイズンガード | R/Poison Guard | ??
+| Ｒ／パニックガード | R/Panic Guard | ??
+| Ｒ／Ｊリバーサルカバー | R/J Reversal Cover | ??
+| Ｒ／ヒールシェア | R/Heal Share | ??
+| Ｒ／フレンズプロテクション | R/Friends Protection | ??
+| Ｒ／エフォートシンボルＨｕ| R/Effort Symbol Hu | ??
+| Ｒ／エフォートシンボルＦｉ | R/Effort Symbol Fi | ??
+| Ｒ／エフォートシンボルＲａ | R/Effort Symbol Ra | ??
+| Ｒ／エフォートシンボルＧｕ | R/Effort Symbol Gu | ??
+| Ｒ／エフォートシンボルＦｏ | R/Effort Symbol Fo | ??
+| Ｒ／エフォートシンボルＴｅ | R/Effort Symbol Te | ?? 
+| Ｒ／エフォートシンボルＢｒ | R/Effort Symbol Br | ??
+| Ｒ／エフォートシンボルＢｏ | R/Effort Symbol Bo | ??
+| Ｒ／エフォートシンボルＳｕ | R/Effort Symbol Su | ??
+| Ｒ／エフォートシンボルＨｒ | R/Effort Symbol Hr | ??
+| Ｒ／エフォートシンボルＰｈ | R/Effort Symbol Ph | ??
+| Ｒ／エフォートシンボルＥｔ | R/Effort Symbol Et | ??
+
+### Combo Right Rings
+| Japanese | Fan Translation | NA Official |
+|----------|------------------|-------------|
+| Ｒ／Ｃストライク | R/C. Strike | ??
+| Ｒ／Ｐキーパー| R/P. Keeper | ??
