@@ -197,7 +197,7 @@
 | ヨグジャドゥリリ | Yog'jhadu-lili | Yogjadeurili |
 | パジャドゥリン | Pajhadu-lin | ?? |
 | ギグル・グンネガム | Gigur Gunne-gam | Gigur Gunnegam |
-| グンネ・ギンナガム | Gunne Ginna-gam | ?? |
+| グンネ・ギンナガム | Gunne Ginna-gam | Gunne Ginnagam |
 | パジゴワン | Paji-gowan | Pajigwan |
 | コドニアガリ | Godoni-agari | Kodoniagari |
 | イタギザクリ | Itagi-zakri | Itagizakri |
