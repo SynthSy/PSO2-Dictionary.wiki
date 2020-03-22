@@ -36,7 +36,7 @@
 | Ｌ／ピースゾンディール | L/Peace Zondeel | Pacifist Zondeel (L)
 | Ｌ／タリスキープロング | L/Talis Keep Long | Talis Prolong (L)
 | Ｌ／メイトラバーズ | L/Mate Lovers | Mate Maniac (L)
-| Ｌ／ステップジャンプ | L/Step Jump | Leaping Dodge (L)
+| Ｌ／ジャンピングドッジ | L/Jumping Dodge | Leaping Dodge (L)
 | Ｌ／ジャストリバーサルＢ | L/Just Reversal B. | Perfect Recovery Blast (L)
 | Ｌ／マグエキサイト | L/Mag Excite | Mag Excitement (L)
 | Ｌ／アトマイザーラバーズ | L/Atomizer Lovers | Atomizer Fanatic (L)
