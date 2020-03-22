@@ -85,7 +85,7 @@
 |-	
 | レイジングワルツ || Raging Waltz || Raging Waltz	
 |-	
-| シュートポルカ || Shoot Polka || ???	
+| シュートポルカ || Shoot Polka || Air Polka	
 |-	
 | ブラッディサラバンド || Bloody Sarabande || Sarabande Shredder	
 |-	
@@ -415,11 +415,11 @@ To be added
 |-	
 | ワンダブレイク || Wanda Break || Wanda Break	
 |-	
-| ワンダアサルト || Wanda Assault || ??	
+| ワンダアサルト || Wanda Assault || Wanda Assault
 |-	
-| ワンダショック || Wanda Shock || ??	
+| ワンダショック || Wanda Shock || Wanda Shock
 |-	
-| ワンダパルサー || Wanda Pulsar || ??	
+| ワンダパルサー || Wanda Pulsar || Wanda Pulser
 |-	
 |}	
 
@@ -427,11 +427,11 @@ To be added
 {|	
 ! Japanese !! Fan Translation !! NA Official	
 |-	
-| トリムスタッブ || Torim Stab || ??	
+| トリムスタッブ || Torim Stab || Trim Slam
 |-	
-| トリムスラッシュ || Torim Slash || ??	
+| トリムスラッシュ || Torim Slash || Trim Slash	
 |-	
-| トリムバレット || Torim Bullet || ??	
+| トリムバレット || Torim Bullet || Trim Barrage
 |-	
 | トリムシャウト	|| Torim Shout || ??	
 |-	
@@ -443,15 +443,15 @@ To be added
 {|	
 ! Japanese !! Fan Translation !! NA Official	
 |-	
-| サリィプロード || Cery Plode || ??	
+| サリィプロード || Cery Plode || Sally-Plode	
 |-	
-| サリィフォール || Cery Fall || ??	
+| サリィフォール || Cery Fall || Sally Vortex	
 |-	
 | サリィテリトリー || Cery Territory || ??	
 |-	
 | サリィチェイサー || Cery Chaser || ??	
 |-	
-| サリィカース || Cery Curse || ??	
+| サリィカース || Cery Curse || Sally Curse	
 |-	
 |}	
 
@@ -459,15 +459,15 @@ To be added
 {|	
 ! Japanese !! Fan Translation !! NA Official	
 |-	
-| ジンガスライサー || Jinga Slicer|| ??	
+| ジンガスライサー || Jinga Slicer || Jinga Slicer	
 |-	
-| ジンガブレイク || Jinga Break || ??	
+| ジンガブレイク || Jinga Break || Jinga Break	
 |-	
-| ジンガアサルト || Jinga Assault || ??	
+| ジンガアサルト || Jinga Assault || Assault	
 |-	
-| ジンガショック || Jinga Shock || ??	
+| ジンガショック || Jinga Shock || Jinga Shock	
 |-	
-| ジンガパルサー || Jinga Pulsar || ??	
+| ジンガパルサー || Jinga Pulsar || Jinga Pulser
 |-	
 |}	
 
@@ -491,15 +491,15 @@ To be added
 {|	
 ! Japanese !! Fan Translation !! NA Official	
 |-	
-| ポップルプロード || Popple Plode || ??	
+| ポップルプロード || Popple Plode || Popple-Plode	
 |-	
-| ポップルフォール || Popple Fall || ??	
+| ポップルフォール || Popple Fall || Popple Vortex	
 |-	
 | ポップルテリトリー || Popple Territory || ??	
 |-	
 | ポップルチェイサー || Popple Chaser || ??	
 |-	
-| ポップルカース || Popple Curse || ??	
+| ポップルカース || Popple Curse || Popple Curse	
 |-	
 |}	
 
@@ -509,11 +509,11 @@ To be added
 |-	
 | マロンストライク || Maron Strike || Marron Strike	
 |-	
-| マロンブレイク || Maron Break || ??	
+| マロンブレイク || Maron Break || Marron Break	
 |-	
 | マロンチェイサー || Maron Chaser || ??	
 |-	
-| マロンシールド || Maron Shield || ??	
+| マロンシールド || Maron Shield || Marron Shield	
 |-	
 | マロンカース || Maron Curse || ??	
 |-	
@@ -525,11 +525,11 @@ To be added
 |-	
 | メロンストライク || Melon Strike || Melon Strike	
 |-	
-| メロンブレイク || Melon Break || ??	
+| メロンブレイク || Melon Break || Melon Break	
 |-	
 | メロンチェイサー || Melon Chaser || ??	
 |- 	
-| メロンシールド || Melon Shield || ??	
+| メロンシールド || Melon Shield || Melon Shield	
 |-	
 | メロンカース || Melon Curse || ??	
 |-	
@@ -539,11 +539,11 @@ To be added
 {| 	
 ! Japanese !! Fan Translation !! NA Official	
 |-	
-| ヴィオラスライサー || Viola Slicer || ??	
+| ヴィオラスライサー || Viola Slicer || Viola Slicer	
 |-	
-| ヴィオラスタンプ || Viola Stamp || ??	
+| ヴィオラスタンプ || Viola Stamp || Viola Stomp
 |-	
-| ヴィオラアサルト || Viola Assault || ??	
+| ヴィオラアサルト || Viola Assault || Viola Assault	
 |-	
 | ヴィオラパルサー || Viola Pulsar || ??	
 |-	
@@ -551,7 +551,7 @@ To be added
 |-	
 |}	
 
-===Synchro/Shinkuro===	
+===Synchro===	
 {| 	
 ! Japanese !! Fan Translation !! NA Official	
 |-	
@@ -559,7 +559,7 @@ To be added
 |-	
 | シンクロウダン || Synchro Dan || Synchro Blast	
 |-	
-| シンクロウケン || Synchro Ken || Synchro Punch	
+| シンクロウケン || Synchro Ken || Synchro Fist
 |-	
 | シンクロウキャク || Synchro Kyaku || Synchro Kick	
 |-	
@@ -577,9 +577,9 @@ To be added
 |-	
 | レドランバースト || Redran Burst || Redran Burst	
 |-	
-| レドラングラビティ || Redran Gravity || ??	
+| レドラングラビティ || Redran Gravity || Redran Gravity	
 |-	
-| レドランマイン || Redran Mine || ??	
+| レドランマイン || Redran Mine || Redran Mine	
 |-	
 |}	
 
