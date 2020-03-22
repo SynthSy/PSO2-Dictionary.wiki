@@ -463,7 +463,7 @@ To be added
 |-	
 | ジンガブレイク || Jinga Break || Jinga Break	
 |-	
-| ジンガアサルト || Jinga Assault || Assault	
+| ジンガアサルト || Jinga Assault || Jinga Assault	
 |-	
 | ジンガショック || Jinga Shock || Jinga Shock	
 |-	
