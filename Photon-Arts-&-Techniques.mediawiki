@@ -103,7 +103,7 @@
 |-	
 | ファセットフォリア || Facet Folia || Facet Folia	
 |-	
-| フォールノクターン || Fall Nocturne || ???	
+| フォールノクターン || Fall Nocturne || Nocturne Descent	
 |}	
 
 ==Double Saber==	
@@ -135,17 +135,17 @@
 {|	
 ! Japanese !! Fan Translation !! NA Official	
 |-	
-| ダッキングブロウ || Ducking Blow || ??	
+| ダッキングブロウ || Ducking Blow || Overhand Straight	
 |-	
-| フリッカージャブ || Flicker Jab || ??	
+| フリッカージャブ || Flicker Jab || Flicker Jab
 |-	
 | ペンデュラムロール || Pendulum Roll || Pendulum Combo	
 |-	
 | スライドアッパー || Slide Upper || Sliding Uppercut	
 |-	
-| ストレイトチャージ || Straight Charge || Overhand Straight	
+| ストレイトチャージ || Straight Charge || Advancing Charge	
 |-	
-| クエイクハウリング || Quake Howling || ??	
+| クエイクハウリング || Quake Howling || Quake Stomp	
 |-	
 | サプライズナックル || Surprise Knuckle || Nonplussing Knuckle	
 |-	
