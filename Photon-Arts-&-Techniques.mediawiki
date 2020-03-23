@@ -363,46 +363,6 @@
 | ヘヴィーハンマー || Heavy Hammer || ??	
 |}	
 
-==Hero==	
-===Swords===	
-{| 	
-! Japanese !! Fan Translation !! NA Official	
-|-	
-| ライジングスラッシュ || Rising Slash || ??	
-|-	
-| ブライトネスエンド || Brightness End || ??	
-|-	
-| フラッシュオブトリック || Flash Trick || ??	
-|-	
-| ヴェイパーオブバレット || Vapor Bullet || ??	
-|}	
-
-===Twin Machineguns===	
-{| 	
-! Japanese !! Fan Translation !! NA Official	
-|-	
-| ブランニュースター || Brand New Star || ??	
-|-	
-| ファイナルストーム || Final Storm || ??	
-|-	
-| セカンドオブエッジ || Second Edge || ??	
-|-	
-| モーメントオブトリック || Moment Trick || ??	
-|}	
-
-===Talis===	
-{| 	
-! Japanese !! Fan Translation !! NA Official	
-|-	
-| ジェットホイール || Jet Wheel || ??	
-|-	
-| ワイズハウンド || Wise Hound || ??	
-|-	
-| ダイブオブバレット || Dive Bullet || ??	
-|-	
-| レーサーオブエッジ || Racer Edge || ??	
-|}	
-
 ==Techniques==	
 To be added	
 
@@ -597,6 +557,46 @@ To be added
 |-	
 | ラッピーエンド || Rappy End || ??	
 |-	
+|}	
+
+==Hero==	
+===Swords===	
+{| 	
+! Japanese !! Fan Translation !! NA Official	
+|-	
+| ライジングスラッシュ || Rising Slash || ??	
+|-	
+| ブライトネスエンド || Brightness End || ??	
+|-	
+| フラッシュオブトリック || Flash Trick || ??	
+|-	
+| ヴェイパーオブバレット || Vapor Bullet || ??	
+|}	
+
+===Twin Machineguns===	
+{| 	
+! Japanese !! Fan Translation !! NA Official	
+|-	
+| ブランニュースター || Brand New Star || ??	
+|-	
+| ファイナルストーム || Final Storm || ??	
+|-	
+| セカンドオブエッジ || Second Edge || ??	
+|-	
+| モーメントオブトリック || Moment Trick || ??	
+|}	
+
+===Talis===	
+{| 	
+! Japanese !! Fan Translation !! NA Official	
+|-	
+| ジェットホイール || Jet Wheel || ??	
+|-	
+| ワイズハウンド || Wise Hound || ??	
+|-	
+| ダイブオブバレット || Dive Bullet || ??	
+|-	
+| レーサーオブエッジ || Racer Edge || ??	
 |}	
 
 ==Phantom==	
