@@ -179,7 +179,7 @@
 |-	
 | スラッシュレイヴ || Slash Rave || Sideswiper Slash
 |-	
-| アディションバレット || Additional Bullet || ??	
+| アディションバレット || Additional Bullet || Hailfire Kick
 |-	
 | クライゼンシュラーク || Kreisenschlag || Blitzfire Barrage	
 |-	
