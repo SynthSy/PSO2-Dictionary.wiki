@@ -467,15 +467,15 @@ To be added
 {| 	
 ! Japanese !! Fan Translation !! NA Official	
 |-	
-| マロンストライク || Maron Strike || Maron Strike	
+| マロンストライク || Maron Strike || Marron Strike	
 |-	
-| マロンブレイク || Maron Break || Maron Break	
+| マロンブレイク || Maron Break || Marron Break	
 |-	
-| マロンチェイサー || Maron Chaser || Maron Chaser
+| マロンチェイサー || Maron Chaser || Marron Chaser
 |-	
-| マロンシールド || Maron Shield || Maron Shield	
+| マロンシールド || Maron Shield || Marron Shield	
 |-	
-| マロンカース || Maron Curse || Maron Curse
+| マロンカース || Maron Curse || Marron Curse
 |-	
 |}	
 
