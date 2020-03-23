@@ -48,7 +48,10 @@
 | スタミナ・ブースト | Stamina Boost | ?? |
 | スピリタ・ブースト | Spirita Boost | ?? |
 | スピリタ・アルファ | Spirita Alpha | ?? |
-
+| ノーブル・パワー | Noble Power | ??
+| ノーブル・シュート | Noble Shot | Noble Precision
+| ノーブル・テクニック | Noble Tech | ??
+| ノーブル・スタミナ | Noble Stamina | ??
 
 ## Resistance
 |Japanese|Fan Translation|NA Official|
