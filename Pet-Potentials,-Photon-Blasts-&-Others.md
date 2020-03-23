@@ -25,3 +25,22 @@
 | あばれんぼう |  Rowdy | Rambunctious |
 | とうそうしん |  Hawkish | Belligerent |
 | ロック | Rock | ?? |
+
+# Photon Blasts
+| Japanese | Fan Translation | NA Official |
+|----------|------------------|-------------|
+| ヘリクス・プロイ | Helix Proi | Helix Proi
+| ヘリクス・イメラ | Helix Imera | Helix Imera
+| ヘリクス・ニフタ | Helix Nykta | Helix Nifta
+| アイアス・プロイ | Ajax Proi | Ajax Proi
+| アイアス・イメラ | Ajax Imera | Ajax Imera
+| アイアス・ニフタ | Ajax Nykta | Ajax Nykta
+| ケートス・プロイ | Ketos Proi | Cetus Proi
+| ケートス・イメラ | Ketos Imera | Cetus Imera
+| ケートス・ニフタ | Ketos Nykta | Cetus Nifta
+| ユリウス・プロイ | Julius Proi | Julius Proi
+| ユリウス・イメラ | Julius Imera | Julius Imera
+| ユリウス・ニフタ | Julius Nykta | Julius Nifta
+| イリオス・プロイ | Ilios Proi | Troy Proi
+| イリオス・イメラ | Ilios Imera | Troy Imera
+| イリオス・ニフタ | Ilios Nykta | Troy Nifta
