@@ -76,7 +76,7 @@
 |-	
 | ヴォルグラプター || Vol Graptor || Volkraptor	
 |-	
-| ティアーズグリッド || Tear Grid || ??	
+| ティアーズグリッド || Tear Grid || Tear Grid	
 |}	
 
 ==Twin Dagger==	
@@ -338,7 +338,7 @@
 |-	
 | バニッシュアロウ || Banish Arrow || Banishing Arrow	
 |-	
-| ミリオンストーム || Million Storm || ??	
+| ミリオンストーム || Million Storm || Million Storm	
 |-	
 | チェイスアロウ || Chase Arrow || ??	
 |}	
