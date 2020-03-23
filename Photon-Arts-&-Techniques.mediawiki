@@ -393,9 +393,9 @@ To be added
 |-	
 | トリムバレット || Torim Bullet || Trim Barrage
 |-	
-| トリムシャウト	|| Torim Shout || ??	
+| トリムシャウト	|| Torim Shout || Trim Shout	
 |-	
-| トリムスパイラル || Torim Spiral || ??	
+| トリムスパイラル || Torim Spiral || Trim Spiral
 |-	
 |}	
 
@@ -407,9 +407,9 @@ To be added
 |-	
 | サリィフォール || Cery Fall || Sally Vortex	
 |-	
-| サリィテリトリー || Cery Territory || ??	
+| サリィテリトリー || Cery Territory || Sally Territory	
 |-	
-| サリィチェイサー || Cery Chaser || ??	
+| サリィチェイサー || Cery Chaser || Sally Chaser
 |-	
 | サリィカース || Cery Curse || Sally Curse	
 |-	
@@ -435,15 +435,15 @@ To be added
 {|	
 ! Japanese !! Fan Translation !! NA Official	
 |-	
-| エアロスタッブ || Aero Stab || ??	
+| エアロスタッブ || Aero Stab || Aero Slam
 |-	
-| エアロスラッシュ || Aero Slash || ??	
+| エアロスラッシュ || Aero Slash || Aero Slash
 |-	
-| エアロバレット || Aero Bullet || ??	
+| エアロバレット || Aero Bullet || Aero Barrage
 |-	
-| エアロシャウト	|| Aero Shout || ??	
+| エアロシャウト	|| Aero Shout || Aero Shout
 |-	
-| エアロスパイラル || Aero Spiral || ??	
+| エアロスパイラル || Aero Spiral || Aero Spiral	
 |-	
 |}	
 
@@ -455,9 +455,9 @@ To be added
 |-	
 | ポップルフォール || Popple Fall || Popple Vortex	
 |-	
-| ポップルテリトリー || Popple Territory || ??	
+| ポップルテリトリー || Popple Territory || Popple Territory	
 |-	
-| ポップルチェイサー || Popple Chaser || ??	
+| ポップルチェイサー || Popple Chaser || Popple Chaser
 |-	
 | ポップルカース || Popple Curse || Popple Curse	
 |-	
@@ -467,15 +467,15 @@ To be added
 {| 	
 ! Japanese !! Fan Translation !! NA Official	
 |-	
-| マロンストライク || Maron Strike || Marron Strike	
+| マロンストライク || Maron Strike || Maron Strike	
 |-	
-| マロンブレイク || Maron Break || Marron Break	
+| マロンブレイク || Maron Break || Maron Break	
 |-	
-| マロンチェイサー || Maron Chaser || ??	
+| マロンチェイサー || Maron Chaser || Maron Chaser
 |-	
-| マロンシールド || Maron Shield || Marron Shield	
+| マロンシールド || Maron Shield || Maron Shield	
 |-	
-| マロンカース || Maron Curse || ??	
+| マロンカース || Maron Curse || Maron Curse
 |-	
 |}	
 
@@ -487,11 +487,11 @@ To be added
 |-	
 | メロンブレイク || Melon Break || Melon Break	
 |-	
-| メロンチェイサー || Melon Chaser || ??	
+| メロンチェイサー || Melon Chaser || Melon Chaser	
 |- 	
 | メロンシールド || Melon Shield || Melon Shield	
 |-	
-| メロンカース || Melon Curse || ??	
+| メロンカース || Melon Curse || Melon Curse
 |-	
 |}	
 
@@ -505,9 +505,9 @@ To be added
 |-	
 | ヴィオラアサルト || Viola Assault || Viola Assault	
 |-	
-| ヴィオラパルサー || Viola Pulsar || ??	
+| ヴィオラパルサー || Viola Pulsar || Viola Pulser	
 |-	
-| ヴィオラチェンジ || Viola Change || ??	
+| ヴィオラチェンジ || Viola Change || Viola Change
 |-	
 |}	
 
