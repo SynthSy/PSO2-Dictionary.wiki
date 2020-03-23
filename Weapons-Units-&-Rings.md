@@ -1,4 +1,5 @@
 ### Rings with no NA translation do not exist in the North American server :(
+### Weapons and Units will be added sometime during release due to logistical reasons.
 
 ## Left Rings
 | Japanese | Fan Translation | NA Official |
