@@ -3,7 +3,7 @@
 |Japanese|Fan Translation|NA Official|
 |--------|---------------|-----------|
 | パワー | Power | Might |
-| シュート | Shoot | ?? |
+| シュート | Shoot | Precision |
 | テクニック | Tech | Casting |
 | アーム | Arm | Deftness |
 | ボディ | Body | Toughness |
