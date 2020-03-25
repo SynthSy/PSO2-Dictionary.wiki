@@ -351,84 +351,84 @@
 | アルターエゴハーモニー | Alter Ego Harmony | ??? |
 | ファーストアーツJAアディション | First Arts JA Addition | First Arts Perfect Attack Addition |
 | ステップJAコンボ | Step JA Combo | Sidestep & Perf. ATK Combo |
-| ヒーローリフレッシュ | Hero Refresh | Hero Refresh |
-| ハイレベルボーナスHr | High Level Bonus Hr | High Level Bonus Hr |
-| ファントムマーカー | Phantom Marker | Phantom Marker |
+| ヒーローリフレッシュ | Hero Refresh | ?? |
+| ハイレベルボーナスHr | High Level Bonus Hr | ?? |
+| ファントムマーカー | Phantom Marker | ?? |
 | ステップジャンプ | Step Jump | Sidestep Jump |
-| ゲシュペンスト | Gespenst | Gespenst |
-| ハイレベルボーナスPh | High Level Bonus Ph | High Level Bonus Ph |
-| スプリントテックチャージ | Sprint Tech Charge | Sprint Tech Charge |
-| ステルステックチャージ | Stealth Tech Charge | Stealth Tech Charge |
-| ファントムタリスSチャージ | Phantom Talis S Charge | Phantom Talis S Charge |
-| ファントムマグ | Phantom Mag | Phantom Mag |
-| ファントムステップ | Phantom Step | Phantom Step |
-| ドッジカウンターショット | Dodge Counter Shot | Dodge Counter Shot |
-| ファントムタイム | Phantom Time | Phantom Time |
-| アタックジェルン | Attack Jellen | Attack Jellen |
-| Phウェポンボーナス1 | Ph Weapon Bonus 1 | Ph Weapon Bonus 1 |
-| ドッジPPゲイン | Dodge PP Gain | Dodge PP Gain |
-| ファントムタイムフィニッシュ | Phantom Time Finisher | Phantom Time Finisher |
-| ジェルンリドレス | Jellen Redress | Jellen Redress |
-| Phウェポンボーナス2 | Ph Weapon Bonus 2 | Ph Weapon Bonus 2 |
-| ファントムタイムマークブースト | Phantom Time Mark Plus | Phantom Time Mark Plus |
-| ファントムタイムジェルンプラス | Phantom Time Jellen Plus | Phantom Time Jellen Plus |
-| ゼロレンジマークブースト | Zero Range Mark Boost | Zero Range Mark Boost |
-| ロングレンジマークブースト | Long Range Mark Boost | Long Range Mark Boost |
-| チェイスマークブースト | Chase Mark Boost | Chase Mark Boost |
-| ロードオブソーン | Lord of Thorn | Lord of Thorn |
-| テックチャージJAアディション | Tech Charge JA Addition | Tech Charge JA Addition |
-| マークPPドレイン | Mark PP Drain | Mark PP Drain |
-| マークヒール | Mark Heal | Mark Heal |
-| クイックカット | Quick Cut | Quick Cut |
-| ブルズアイ | Bullseye | Bullseye |
-| アンビバレンス | Ambivalence | Ambivalence |
-| オールアタックボーナスPh | All Attack Bonus Ph | All Attack Bonus Ph |
-| フォトンストリーム | Photon Stream | Photon Stream |
-| ファントムPPリストレイト | Phantom PP Restorate | Phantom PP Restorate |
-| テックショートチャージ | Tech Short Charge | Tech Short Charge |
-| フルドライブ | Full Drive | Full Drive |
-| クリティカルストリーム | Critical Stream | Critical Stream |
-| PPハイアップ | PP High Up | PP High Up |
-| リキャストセイブ | Recast Save | Recast Save |
-| ステップジャンプ | Dash Jump | Dash Jump |
-| ファーストブラッド | First Blood | First Blood |
-| エアリバーサル | Air Reversal | Air Reversal |
+| ゲシュペンスト | Gespenst | ?? |
+| ハイレベルボーナスPh | High Level Bonus Ph | ?? |
+| スプリントテックチャージ | Sprint Tech Charge | ?? |
+| ステルステックチャージ | Stealth Tech Charge | ?? |
+| ファントムタリスSチャージ | Phantom Talis S Charge | ?? |
+| ファントムマグ | Phantom Mag | ?? |
+| ファントムステップ | Phantom Step | ?? |
+| ドッジカウンターショット | Dodge Counter Shot | ?? |
+| ファントムタイム | Phantom Time | ?? |
+| アタックジェルン | Attack Jellen | ?? |
+| Phウェポンボーナス1 | Ph Weapon Bonus 1 | ?? |
+| ドッジPPゲイン | Dodge PP Gain | ?? |
+| ファントムタイムフィニッシュ | Phantom Time Finisher | ?? |
+| ジェルンリドレス | Jellen Redress | ?? |
+| Phウェポンボーナス2 | Ph Weapon Bonus 2 | ?? |
+| ファントムタイムマークブースト | Phantom Time Mark Plus | ?? |
+| ファントムタイムジェルンプラス | Phantom Time Jellen Plus | ?? |
+| ゼロレンジマークブースト | Zero Range Mark Boost | ?? |
+| ロングレンジマークブースト | Long Range Mark Boost | ?? |
+| チェイスマークブースト | Chase Mark Boost | ?? |
+| ロードオブソーン | Lord of Thorn | ?? |
+| テックチャージJAアディション | Tech Charge JA Addition | ?? |
+| マークPPドレイン | Mark PP Drain | ?? |
+| マークヒール | Mark Heal | ?? |
+| クイックカット | Quick Cut | ?? |
+| ブルズアイ | Bullseye | ?? |
+| アンビバレンス | Ambivalence | ?? |
+| オールアタックボーナスPh | All Attack Bonus Ph | ?? |
+| フォトンストリーム | Photon Stream | ?? |
+| ファントムPPリストレイト | Phantom PP Restorate | ?? |
+| テックショートチャージ | Tech Short Charge | ?? |
+| フルドライブ | Full Drive | ?? |
+| クリティカルストリーム | Critical Stream | ?? |
+| PPハイアップ | PP High Up | ?? |
+| リキャストセイブ | Recast Save | ?? |
+| ステップジャンプ | Dash Jump | ?? |
+| ファーストブラッド | First Blood | ?? |
+| エアリバーサル | Air Reversal | ?? |
 | JリバーサルJAコンボ | J Reversal JA Combo | Perf. Recovery & ATK Combo |
 | ネクストジャンプ | Next Jump | Double Jump |
-| エトワールウィル | Etoile Will | Etoile Will |
-| ハイレベルボーナスEt | High Level Bonus ET | High Level Bonus ET |
-| ステップJAコンボ | Step JA Combo | Step JA Combo |
-| ウォンド特殊能力プラス | Wand Special Ability Plus | Wand Special Ability Plus |
-| エトワールマグ | Etoile Mag | Etoile Mag |
+| エトワールウィル | Etoile Will | ?? |
+| ハイレベルボーナスEt | High Level Bonus ET | ?? |
+| ステップJAコンボ | Step JA Combo | ?? |
+| ウォンド特殊能力プラス | Wand Special Ability Plus | ?? |
+| エトワールマグ | Etoile Mag | ?? |
 | ステップ | Step | Step |
-| エトワールＨＰリストレイト | Etoile HP Restorate | Etoile HP Restorate |
-| オーバードライブ | Over Drive | Over Drive |
-| ジャストガードＰＰエール | Just Guard PP Aile | Just Guard PP Aile |
-| アラウンドメイトアップ | Around Mate Up | Around Mate Up |
-| ステップロールアドバンス | Step Roll Advance | Step Roll Advance |
-| オールアタックボーナスＥｔ | All Attack Bonus ET | All Attack Bonus ET |
-| フラットアタックボーナス | Flat Attack Bonus | Flat Attack Bonus |
-| スタンディングマッシブ | Standing Massive | Standing Massive |
-| ステップアタック | Step Attack | Step Attack |
-| エトワールＪＡボーナス | Etoile JA Bonus | Etoile JA Bonus |
-| セイムアーツＰＰセイブ | Same Arts PP Save | Same Arts PP Save |
-| ダメージバランサー | Damage Balancer | Damage Balancer |
-| ジャストリバーサル | Just Reversal | Just Reversal |
-| ＪＡクリティカル | JA Critical | JA Critical |
-| テックアーツカウントボーナス | Tech Arts Count Bonus | Tech Arts Count Bonus |
-| Ｅｔウェポンボーナス１ | ET Weapon Bonus 1 | ET Weapon Bonus 1 |
-| エトワールブースト | Etoile Boost | Etoile Boost |
-| Ｅｔウェポンボーナス２ | ET Weapon Bonus 2 | ET Weapon Bonus 2 |
-| エトワールＤＳギア | Etoile DS Gear | Etoile DS Gear |
-| ダブルセイバースキップアーツ | Double Saber Skip Arts | Double Saber Skip Arts |
-| ダブルセイバーステップスライド | Double Saber Step Slide | Double Saber Step Slide |
-| ダブルセイバークイックテイク | Double Saber Quick Take | Double Saber Quick Take |
-| ダブルセイバーステップガード | Double Saber Step Guard | Double Saber Step Guard |
-| エトワールＤＢギア | Etoile DB Gear | Etoile DB Gear |
-| エトワールウォンドギア | Etoile Wand Gear | Etoile Wand Gear |
-| ＤＢロックオンチェイス | DB Lock-on Chase | DB Lock-on Chase |
-| Ｄブレードギアヒートアップ | DB Gear Heat Up | DB Gear Heat Up |
-| ウォンドＦダッシュ | Wand F. Dash | Wand F. Dash |
-| ウォンドテレポート | Wand Teleport | Wand Teleport |
-| 全攻撃力アップ | All Attack Up | All Attack Up |
-| 全防御力アップ | All Defense Up | All Defense Up |
+| エトワールＨＰリストレイト | Etoile HP Restorate | ?? |
+| オーバードライブ | Over Drive | ?? |
+| ジャストガードＰＰエール | Just Guard PP Aile | ?? |
+| アラウンドメイトアップ | Around Mate Up | ?? |
+| ステップロールアドバンス | Step Roll Advance | ?? |
+| オールアタックボーナスＥｔ | All Attack Bonus ET | ?? |
+| フラットアタックボーナス | Flat Attack Bonus | ?? |
+| スタンディングマッシブ | Standing Massive | ?? |
+| ステップアタック | Step Attack | ?? |
+| エトワールＪＡボーナス | Etoile JA Bonus | ?? |
+| セイムアーツＰＰセイブ | Same Arts PP Save | ?? |
+| ダメージバランサー | Damage Balancer | ?? |
+| ジャストリバーサル | Just Reversal | ?? |
+| ＪＡクリティカル | JA Critical | ?? |
+| テックアーツカウントボーナス | Tech Arts Count Bonus | ?? |
+| Ｅｔウェポンボーナス１ | ET Weapon Bonus 1 | ?? |
+| エトワールブースト | Etoile Boost | ?? |
+| Ｅｔウェポンボーナス２ | ET Weapon Bonus 2 | ?? |
+| エトワールＤＳギア | Etoile DS Gear | ?? |
+| ダブルセイバースキップアーツ | Double Saber Skip Arts | ?? |
+| ダブルセイバーステップスライド | Double Saber Step Slide | ?? |
+| ダブルセイバークイックテイク | Double Saber Quick Take | ?? |
+| ダブルセイバーステップガード | Double Saber Step Guard | ?? |
+| エトワールＤＢギア | Etoile DB Gear | ?? |
+| エトワールウォンドギア | Etoile Wand Gear | ?? |
+| ＤＢロックオンチェイス | DB Lock-on Chase | ?? |
+| Ｄブレードギアヒートアップ | DB Gear Heat Up | ?? |
+| ウォンドＦダッシュ | Wand F. Dash | ?? |
+| ウォンドテレポート | Wand Teleport | ?? |
+| 全攻撃力アップ | All Attack Up | ?? |
+| 全防御力アップ | All Defense Up | ?? |
