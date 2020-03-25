@@ -7,11 +7,11 @@
 | テクニック | Tech | Casting |
 | アーム | Arm | Deftness |
 | ボディ | Body | Toughness |
-| リアクト | React | ?? |
+| リアクト | React | Reflex |
 | マインド | Mind | Genius |
 | アビリティ | Ability | Mastery |
-| スタミナ | Stamina | ?? |
-| スピリタ | Spirita | ?? |
+| スタミナ | Stamina | Stamina |
+| スピリタ | Spirita | Spirit |
 
 ## Fever
 |Japanese|Fan Translation|NA Official|
@@ -39,8 +39,8 @@
 | フリクト・マギア | Flict Magia | Flict Magia |
 | モデュレイター | Modulator | ?? |
 | ウィンクルム | Vinculum | Vinculum |
-| スティグマ | Stigma | ?? |
-| ミューテーション | Mutation  | ?? |
+| スティグマ | Stigma | Stigma |
+| ミューテーション | Mutation  | Mutation |
 | リターナー | Returner | ?? |
 | パワー・ブースト | Power Boost | ?? |
 | シュート・ブースト | Shoot Boost | ?? |
@@ -62,7 +62,7 @@
 | マインドレジスト | Mind Resist | Technique Ward |
 | フレイムレジスト | Flame Resist | Wildfire Ward |
 | アイスレジスト | Ice Resist | Frost Ward |
-| ショックレジスト | Shock Resist | ?? |
+| ショックレジスト | Shock Resist | Lightning Ward |
 | ウィンドレジスト | Wind Resist | Gale Ward |
 | グルームレジスト | Gloom Resist | Umbral Ward |
 | ライトレジスト | Light Resist | Radiant Ward |
@@ -77,7 +77,7 @@
 | エルダー・ソール | Elder Soul | Elder Soul |
 | シグノ・ソール | Signo Soul | ?? |
 | マイザー・ソール | Mizer Soul | ?? |
-| ヴァーダー・ソール | Vardha Soul | ?? |
+| ヴァーダー・ソール | Vardha Soul | Varder Soul |
 | キャタ・ソール | Cater Soul | ?? |
 | ヴォル・ソール | Vol Soul | Vol Soul |
 | クォーツ・ソール | Quartz Soul | Quartz Soul |
@@ -103,7 +103,7 @@
 | グンネ・ソール | Gunne Soul | ?? |
 | イーデッタ・ソール | Idetta Soul | ?? |
 | ジャドゥ・ソール | Jhadu Soul | ?? |
-| ジグモル・ソール | Zigmor Soul | ?? |
+| ジグモル・ソール | Zigmor Soul | Jigmol Soul |
 | マドゥ・ソール | Madu Soul | ?? |
 | ネプト・ソール | Nepto Soul | ?? |
 | ニャウ・ソール | Nyau Soul | ?? |
@@ -126,21 +126,21 @@
 ## Status Infliction
 |Japanese|Fan Translation|NA Official|
 |--------|---------------|-----------|
-| バーン | Burn | ?? |
-| フリーズ | Freeze | ?? |
-| ショック | Shock | ?? |
-| ミラージュ | Mirage | ?? |
-| ポイズン | Poison | ?? |
-| パニック | Panic | ?? |
+| バーン | Burn | Burn |
+| フリーズ | Freeze | Freeze |
+| ショック | Shock | Shock |
+| ミラージュ | Mirage | Blind |
+| ポイズン | Poison | Poison |
+| パニック | Panic | Panic |
 
 ## Special
 |Japanese|Fan Translation|NA Official|
 |--------|---------------|-----------|
-| メセタフィーバー | Meseta Fever | ?? |
-| ＥＸＰブースト | EXP Fever | ?? |
+| メセタフィーバー | Meseta Fever | Meseta Fever |
+| ＥＸＰブースト | EXP Fever | Increased EXP  |
 | アナザーヒストリー | Another History | ?? |
 | ラッキーライズ | Lucky Rise | Lucky Charm |
 | テンプテーション | Temptation | ?? |
-| フレッシュ・サイン | Fresh Sign | ?? |
+| フレッシュ・サイン | Fresh Sign | Frsh Sign |
 | エンペ・エンブレイス | Emper Embrace | Empy Embrace |
 | フォトンコレクト | Photon Collect | ?? |
