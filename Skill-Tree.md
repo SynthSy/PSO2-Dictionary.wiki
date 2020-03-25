@@ -302,35 +302,35 @@
 | PBアドバンス | PB Advance | Advanced Photon Blast |
 | アシストシェア | Assist Share | Assist Share |
 | ロングディスタンスラブ | Long Distance Love | Long Distance Love |
-| ヒーローマグ | Hero Mag | Hero Mag |
-| ヒーローカウンター | Hero Counter | Hero Counter |
-| ヒーローブースト | Hero Boost | Hero Boost |
-| Hアタックボーナス | H Attack Bonus | H Attack Bonus |
-| ヒーローギア／ヒーロータイム | Hero Gear/Hero Time | Hero Gear/Hero Time |
-| HTカウンターPPゲイン | HT Counter PP Gain | HT Counter PP Gain |
-| HTカウンターボーナス | HT Counter Bonus | HT Counter Bonus |
-| ヒーロータイムフィニッシュ | Hero Time Finish | Hero Time Finish |
-| ヒーローギアタイムゲイン | Hero Gear Time Gain | Hero Gear Time Gain |
-| コンボギアアップ | Combo Gear Up | Combo Gear Up |
-| ロングレンジギアアップ | Long Range Gear Up | Long Range Gear Up |
-| ゼロレンジギアアップ | Zero Range Gear Up | Zero Range Gear Up |
-| ヒーローウェポンボーナス1 | Hero Weapon Bonus 1 | Hero Weapon Bonus 1 |
-| ヒーローウェポンボーナス2 | Hero Weapon Bonus 2 | Hero Weapon Bonus 2 |
-| ヒーローワンモアジャンプ | Hero One More Jump | Hero One More Jump |
-| オーラハイチャージ | Aura High Charge | Aura High Charge |
-| コンボオーラショートチャージ | Combo Aura Short Charge | Combo Aura Short Charge |
-| TMGアタックPPセイブ | TMG Attack PP Save | TMG Attack PP Save |
-| Hタリスチャージキープ | H Talis Charge Keep | H Talis Charge Keep |
-| カムアゲイン | Come Again | Come Again |
-| Hフラッシガード | H Flash Guard | H Flash Guard |
-| ヒーローウィル | Hero Will | Hero Will |
-| オールテックPPセイブ | All Tech PP Save | All Tech PP Save |
-| ビクトリーシャウト | Victory Shout | Victory Shout |
-| ウィークアタッククリティカル | Weak Attack Critical | Weak Attack Critical |
-| HPアップ | HP Up | HP Up |
-| PPアップ | PP Up | PP Up |
-| 全攻撃力アップ | All ATK Up | All ATK Up |
-| 全防御力アップ | All DEF Up | All DEF Up |
+| ヒーローマグ | Hero Mag | ?? |
+| ヒーローカウンター | Hero Counter | ?? |
+| ヒーローブースト | Hero Boost | ?? |
+| Hアタックボーナス | H Attack Bonus | ?? |
+| ヒーローギア／ヒーロータイム | Hero Gear/Hero Time | ?? |
+| HTカウンターPPゲイン | HT Counter PP Gain | ?? |
+| HTカウンターボーナス | HT Counter Bonus | ?? |
+| ヒーロータイムフィニッシュ | Hero Time Finish | ?? |
+| ヒーローギアタイムゲイン | Hero Gear Time Gain | ?? |
+| コンボギアアップ | Combo Gear Up | ?? |
+| ロングレンジギアアップ | Long Range Gear Up | ?? |
+| ゼロレンジギアアップ | Zero Range Gear Up | ?? |
+| ヒーローウェポンボーナス1 | Hero Weapon Bonus 1 | ?? |
+| ヒーローウェポンボーナス2 | Hero Weapon Bonus 2 | ?? |
+| ヒーローワンモアジャンプ | Hero One More Jump | ?? |
+| オーラハイチャージ | Aura High Charge | ?? |
+| コンボオーラショートチャージ | Combo Aura Short Charge | ?? |
+| TMGアタックPPセイブ | TMG Attack PP Save | ?? |
+| Hタリスチャージキープ | H Talis Charge Keep | ?? |
+| カムアゲイン | Come Again | ?? |
+| Hフラッシガード | H Flash Guard | ?? |
+| ヒーローウィル | Hero Will | ?? |
+| オールテックPPセイブ | All Tech PP Save | ?? |
+| ビクトリーシャウト | Victory Shout | ?? |
+| ウィークアタッククリティカル | Weak Attack Critical | ?? |
+| HPアップ | HP Up | ?? |
+| PPアップ | PP Up | ?? |
+| 全攻撃力アップ | All ATK Up | ?? |
+| 全防御力アップ | All DEF Up | ?? |
 | ハイレベルボーナスHu | High Level Bonus Hu | ??? |
 | ウォーアトラクト | War Attract | ??? |
 | ハイレベルボーナスFi | High Level Bonus Fi | ??? |
