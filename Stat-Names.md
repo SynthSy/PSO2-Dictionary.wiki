@@ -10,9 +10,9 @@
 | 打撃防御 | Striking Defense (S-DEF) | Melee Defense (MEL Def) |
 | 射撃防御 | Ranged Defense (R-DEF) | Ranged Defense (RNG Def) |
 | 法撃防御 | Technique Defense (T-DEF) | Tech Defense (TEC Def) |
-| 炎耐性 | Fire res. | ??? |
-| 氷耐性 | Ice res. | ??? |
-| 雷耐性 | Ltn. res. | ??? |
-| 風耐性 | Wind res. | ??? |
-| 光耐性 | Light res. | ??? |
-| 闇耐性 | Dark res. | ??? |
+| 炎耐性 | Fire res. | Fire Res |
+| 氷耐性 | Ice res. | Ice Res |
+| 雷耐性 | Ltn. res. | Lightning Res |
+| 風耐性 | Wind res. | Wind Res |
+| 光耐性 | Light res. | Light Res |
+| 闇耐性 | Dark res. | Dark Res |
