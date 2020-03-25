@@ -155,7 +155,7 @@
 |-	
 | バックハンドスマッシュ || Backhand Smash || Decimator	
 |-	
-| メテオフィスト || Meteor Fist || ??	
+| メテオフィスト || Meteor Fist || Meteor Fist	
 |-	
 | ハートレスインパクト || Heartless Impact || ??
 |-	
