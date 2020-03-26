@@ -370,8 +370,8 @@
 | ニャウ | Nyau | Nyau |
 | Mr.アンブラ | Mr. Umblla | Mr. Umbra |
 | セント・アンブラ | Saint Umblla | ?? |
-| メセタン | Mesetan | ?? |
-| タガミカヅチ | Tagami Kazuchi | ?? |
+| メセタン | Mesetan | Mesetan |
+| タガミカヅチ | Tagami Kazuchi | Tagamikazuchi |
 | イザネカヅチ | Izane Kazuchi | ?? |
 | ガル・グリフォン | Gal Gryphon | Gal Gryphon |
 | グリフォン・ゲルス | Gryphon Gels | ?? |
