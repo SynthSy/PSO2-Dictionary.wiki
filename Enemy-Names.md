@@ -126,7 +126,7 @@
 | ソル・ディランダール | Sol Dirandal | Sol Dirandahl |
 | キャタドラン | Caterdra'n | Catredran |
 | キャタドランサ | Caterdra'nsa | Catredransa |
-| カタドラール | Catadraal | ?? |
+| カタドラール | Catadraal | Catre Drahl |
 | ヴォル・ドラゴン | Vol Dragon | Vol Dragon |
 | バーン・ドラール | Burn Draal | Burn Drahl |
 | クォーツ・ドラゴン | Quartz Dragon | Quartz Dragon |
