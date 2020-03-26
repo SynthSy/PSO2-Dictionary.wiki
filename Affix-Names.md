@@ -141,6 +141,6 @@
 | アナザーヒストリー | Another History | ?? |
 | ラッキーライズ | Lucky Rise | Lucky Charm |
 | テンプテーション | Temptation | ?? |
-| フレッシュ・サイン | Fresh Sign | Frsh Sign |
+| フレッシュ・サイン | Fresh Sign | Fresh Sign |
 | エンペ・エンブレイス | Emper Embrace | Empy Embrace |
 | フォトンコレクト | Photon Collect | ?? |
