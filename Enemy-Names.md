@@ -365,7 +365,7 @@
 | エンペ・ラッピー | Emperappy | Emperappy |
 | ラタン・エンペラッピー | Latan Emperappy | ?? |
 | ラタン・エンペラッピー | Love Emperappy | ?? |
-| バルバリリーパ | Barbarillipan | ?? |
+| バルバリリーパ | Barbarillipan | Barbalillipan |
 | Mr.ボワン | Mr. Boing | Mr. Bwomf |
 | ニャウ | Nyau | Nyau |
 | Mr.アンブラ | Mr. Umblla | Mr. Umbra |
