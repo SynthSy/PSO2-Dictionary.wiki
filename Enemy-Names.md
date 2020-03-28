@@ -26,7 +26,7 @@
 | スノウバンシー | Snow Banshee | Snow Banshee |
 | バンサ・エレナ | Bantha Elena | Banser Elna |
 | スノウバンサー | Snow Banther | Snow Banser |
-| バンサ・オラン | Bantha Oran | ?? |
+| バンサ・オラン | Bantha Oran | Banser Oran |
 
 ### Tainted Area
 | Japanese | Fan Translation | NA Official |
@@ -79,6 +79,7 @@
 | ディンゲール | Dingell | Dingale |
 | ディンガポルス | Jagd Dingell | Jagd Dingale |
 | ディンガノーチェ | Dinga Noche | ?? |
+| ディンガノーチェ | Dinga Polce | Dingapolce |
 | ヴァーダーソーマ | Vardha Soma | Vardersoma |
 | エンブリオヴァーダー | Embryo Vardha | Embryo Varder |
 
@@ -130,7 +131,7 @@
 | ヴォル・ドラゴン | Vol Dragon | Vol Dragon |
 | バーン・ドラール | Burn Draal | Burn Drahl |
 | クォーツ・ドラゴン | Quartz Dragon | Quartz Dragon |
-| クリス・ドラール | Crys Draal | ?? |
+| クリス・ドラール | Crys Draal | Crys Drahl |
 | ゴロンゾラン | Goronzoron | Goron Zran |
 | ゾロン・ゴラール | Zoron Goraal | Zran Grahl |
 | ドラゴン・エクス | Dragon Ex | Dragon X |
@@ -176,7 +177,7 @@
 | シルト・グリミアン | Schilt Grimian | Silt Grimian |
 | バノリディアン | Banoridian | Banoridian  |
 | レオマドゥラード | Rheo Madullard | Leomaduraad |
-| マルドゥザリード | Malduzareed | ?? |
+| マルドゥザリード | Malduzareed | Malduzareed |
 | ネプト・キャサドーラ | Nepto Cassadora | Nept Casadohra |
 | キャサド・バドゥール | Cassado Badool | Casado Badoohl |
 
@@ -188,11 +189,11 @@
 | イザオガル | Iza-ogar | Izaogal |
 | アドオガル | Ado-ogar | Adaogal |
 | ガンナガム | Ganna-gam | Gannagam |
-| ギムナガムリ | Gimna-gamri | ?? |
+| ギムナガムリ | Gimna-gamri | Gimungamuy |
 | レランガム | Leran-gam | Rerangam |
-| オルナガムリ | Orna-gamri | ?? |
+| オルナガムリ | Orna-gamri | Olnagamuy |
 | アヌシザグリ | Anushi-zagri | Anshizagri |
-| ヨムナザグリ | Yomna-zagri | ?? |
+| ヨムナザグリ | Yomna-zagri | Yomnazagri |
 | アンジャドゥリリ | Anjhadu-lili | Anjadeurili |
 | ヨグジャドゥリリ | Yog'jhadu-lili | Yogjadeurili |
 | パジャドゥリン | Pajhadu-lin | ?? |
@@ -205,9 +206,9 @@
 | バン・オガキバル | Ban Ogaki-baru | Ban Ogakibar |
 | ボル・オガキバル | Bol Ogaki-baru | Bor Ogakibar |
 | ガウ・オガキバル | Gau Ogaki-baru | ?? |
-| ゴル・オガバーレ | Gol Ogabaure | ?? |
+| ゴル・オガバーレ | Gol Ogabaure | Gol Ogabar |
 | グアル・ジグモルデ | Guar Zigmorde | Gwahl Jigmolde |
-| アガタ・ジグモリンデ | Agata Zigmorinda | ?? |
+| アガタ・ジグモリンデ | Agata Zigmorinda | Agata Jigmolinde |
 | マガ・パジギッリ | Maga Paji-ghiry | ?? |
 | マガ・イザオガル | Maga Iza-ogar | ?? |
 | マガ・アヌシザグリ | Maga Anushi-zagri | ?? |
@@ -288,7 +289,7 @@
 | グル・ソルダ | Gul Solda | Guru Solda |
 | ドゥエ・ソルダ | Deue Solda | Dwe Solda |
 | ランズ・ヴァレーダ | Lanz Vareda | Lanz Valehda |
-| ヴァダ・ランズーネ | Vada Lanzune | ?? |
+| ヴァダ・ランズーネ | Vada Lanzune | Vada Ransune |
 | デコル・マリューダ | Decol Malluda | Dekor Maryuda |
 | ノーヴ・マリダール | Nove Mallidarl | Nove Maryudahl |
 | ブリュー・リンガーダ | Blu Ringahda | Bryu Ringahda |
@@ -303,7 +304,7 @@
 | ボンタ・ベアッダ | Bonta Bearadda | Bonta Beadda |
 | ビクダ・ラビッタ | Bikuda Rabitta | Bichda Rabitta |
 | オロタ・ビケッタ | Orota Biketta | Orota Bikehta |
-| ロタ・ビロケッタ | Rota Biroketta | ?? |
+| ロタ・ビロケッタ | Rota Biroketta | Rota Birokehta |
 | マーダ・トカッタ | Marda Tocatta | Mudr Toykatta |
 | コドッタ・イーデッタ | Codotta Idetta | Kodotta Idihta |
 | バレッタ・イーデッタ | Baretta Idetta | Baretta Idihta |
