@@ -250,7 +250,7 @@
 | ダモス | Damoth | ?? |
 | ヴィドルーダ | Vidoluda | Vidrola |
 | ゴルドラーダ | Goldrahda | Goldrahda |
-| リンゼ・ドラーダ | Rinze Drahda | ?? |
+| リンゼ・ドラーダ | Rinze Drahda | Rinze Drahda |
 | ソルザ・ブラーダ | Sorza Brahda | Solza Brahda |
 
 ### Aquatic
