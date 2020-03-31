@@ -1,4 +1,4 @@
-Welcome to the PSO2-Dictionary wiki!
+Welcome to the PSO2-Dictionary!
 
 ### Preface
 **PHANTASY STAR ONLINE 2 has finally reached the shores of North America!**
