@@ -209,9 +209,9 @@
 | ゴル・オガバーレ | Gol Ogabaure | Gol Ogabar |
 | グアル・ジグモルデ | Guar Zigmorde | Gwahl Jigmolde |
 | アガタ・ジグモリンデ | Agata Zigmorinda | Agata Jigmolinde |
-| マガ・パジギッリ | Maga Paji-ghiry | ?? |
-| マガ・イザオガル | Maga Iza-ogar | ?? |
-| マガ・アヌシザグリ | Maga Anushi-zagri | ?? |
+| マガ・パジギッリ | Maga Paji-ghiry | Maga Pajigeeri |
+| マガ・イザオガル | Maga Iza-ogar | Maga Izaogal |
+| マガ・アヌシザグリ | Maga Anushi-zagri | Maga Anshizagri |
 
 ### Evil Deity
 | Japanese | Fan Translation | NA Official |
