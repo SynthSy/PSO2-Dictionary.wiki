@@ -41,16 +41,16 @@
 | ウィンクルム | Vinculum | Vinculum |
 | スティグマ | Stigma | Stigma |
 | ミューテーション | Mutation  | Mutation |
-| リターナー | Returner | ?? |
+| リターナー | Returner | Veteran's Resolve |
 | パワー・ブースト | Power Boost | ?? |
 | シュート・ブースト | Shoot Boost | ?? |
 | テクニック・ブースト | Technique Boost | ?? |
 | スタミナ・ブースト | Stamina Boost | ?? |
 | スピリタ・ブースト | Spirita Boost | ?? |
 | スピリタ・アルファ | Spirita Alpha | ?? |
-| ノーブル・パワー | Noble Power | ??
+| ノーブル・パワー | Noble Power | Noble Might
 | ノーブル・シュート | Noble Shot | Noble Precision
-| ノーブル・テクニック | Noble Tech | ??
+| ノーブル・テクニック | Noble Tech | Noble Casting
 | ノーブル・スタミナ | Noble Stamina | ??
 | アクト・ジ・ソール | Act the Soul | Act Di Soul
 | ティル・ジ・ソール | Till the Soul | Till Di Soul
