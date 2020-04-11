@@ -52,6 +52,9 @@
 | ノーブル・シュート | Noble Shot | Noble Precision
 | ノーブル・テクニック | Noble Tech | ??
 | ノーブル・スタミナ | Noble Stamina | ??
+| アクト・ジ・ソール | Act the Soul | Act Di Soul
+| ティル・ジ・ソール | Till the Soul | Till Di Soul
+| マギー・ジ・ソール | Magi the Soul | Magi Di Soul
 
 ## Resistance
 |Japanese|Fan Translation|NA Official|
