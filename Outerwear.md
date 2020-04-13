@@ -27,9 +27,9 @@
 |レイディタッカー[Ou]|Lady Tacker [Ou]| ?? |
 |レイディタッカー紅[Ou]|Lady Tacker Crimson [Ou]| ?? |
 |レイディタッカー夜[Ou]|Lady Tacker Night [Ou]| ?? |
-|リーヴァスワロー[Ou]|Riva Swallow [Ou]| ?? |
+|リーヴァスワロー[Ou]|Riva Swallow [Ou]| Reaver Swallow |
 |リーヴァスワロー影[Ou]|Riva Swallow Shadow [Ou]| ?? |
-|カシミヤカーディガン[Ou]|Cashmere Cardigan [Ou]| ?? |
+|カシミヤカーディガン[Ou]|Cashmere Cardigan [Ou]| Cashmere Cardigan |
 |カシミヤカーディガン雪[Ou]|Cashmere Cardigan Snow [Ou]| ?? |
 |ウィスタフロウ[Ou]|Vista Flow [Ou]| ?? |
 |ウィスタフロウ影[Ou]|Vista Flow Shadow [Ou]| ?? |
@@ -39,7 +39,7 @@
 |カブキカミトキ[Ou]|Kabuki Kamitoki [Ou]| ?? |
 |カブキカミトキ夜[Ou]|Kabuki Kamitoki Night [Ou]| ?? |
 |カブキカミトキ栗[Ou]|Kabuki Kamitoki Chestnut [Ou]| ?? |
-|ノーヴィカッツェ[Ou]|Novi Katze [Ou]| ?? |
+|ノーヴィカッツェ[Ou]|Novi Katze [Ou]| Novi Katz |
 |ノーヴィカッツェ雅[Ou]|Novi Katze Elegance [Ou]| ?? |
 |ノーヴィカッツェ紅[Ou]|Novi Katze Crimson [Ou]| ?? |
 |フリルパーカー[Ou]|Frill Parka [Ou]| ?? |
@@ -319,7 +319,7 @@
 |コープスパーカーＦ雅[Ou]|Corpse Parka F Elegant [Ou]| ?? |
 |ステラメモリーズ影[Ou]|Stella Memories Shadow [Ou]| ?? |
 |フリークスフリーク[Ou]|Freaks Freak [Ou]| ?? |
-|レゾンヴァニタス[Ou]|Raison Vanitas [Ou]| ?? |
+|レゾンヴァニタス[Ou]|Raison Vanitas [Ou]| Raison Vanitas |
 |レゾンヴァニタス雪[Ou]|Raison Vanitas Snow [Ou]| ?? |
 |オニツキミコン[Ou]|Onitsukimikon [Ou]| ?? |
 |シーリスルインＦ[Ou]|Xirys Ruin F [Ou]| ?? |
@@ -410,7 +410,7 @@
 |ストレイトライナー[Ou]|Straight Liner [Ou]| ?? |
 |ストレイトライナー影[Ou]|Straight Liner Shadow [Ou]| ?? |
 |ストレイトライナー紅[Ou]|Straight Liner Crimson [Ou]| ?? |
-|リアドファルコ[Ou]|Riad Falco [Ou]| ?? |
+|リアドファルコ[Ou]|Riad Falco [Ou]| Riad Falco |
 |リアドファルコ影[Ou]|Riad Falco Shadow [Ou]| ?? |
 |スーツジャケット[Ou]|Straight Jacket [Ou]| ?? |
 |レーグルストレイト[Ou]|Regle Straight [Ou]| ?? |
@@ -419,7 +419,7 @@
 |カブキグフウ夜[Ou］|Kabuki Gufuu Night [Ou]| ?? |
 |カブキグフウ栗[Ou]|Kabuki Gufuu Chestnut [Ou]| ?? |
 |ストライプジャケット[Ou]|Stripe Jacket [Ou]| ?? |
-|ノーグライアー[Ou]|Nogue Lyra [Ou]| ?? |
+|ノーグライアー[Ou]|Nogue Lyra [Ou]| Nogue Lyra |
 |ノーグライアー雅[Ou]|Nogue Lyra Elegance [Ou]| ?? |
 |ノーグライアー紅[Ou]|Nogue Lyra Crimson [Ou]| ?? |
 |旅館「仁羽屋」羽織Ｍ[Ou]|Ryokan Niwaya Haori M [Ou]| ?? |
@@ -604,7 +604,7 @@
 |タクティカルベスト葉[Ou]|Tactical Vest Leaf [Ou]| ?? |
 |コープスパーカーＭ雅[Ou]|Corpse Parka M Elegant [Ou]| ?? |
 |カズマ・レプカ[Ou]|Kazuma Repca [Ou]| ?? |
-|レゾンヒュブリス[Ou]|Raison Hubris [Ou]| ?? |
+|レゾンヒュブリス[Ou]|Raison Hubris [Ou]| Raison Hubris |
 |シーリスルインＭ[Ou]|Xirys Ruin M [Ou]| ?? |
 |エルミル戦闘衣[Ou]|Elmir Battle Suit [Ou]| ?? |
 |藍微塵[Ou]|Aimijin [Ou]| ?? |
