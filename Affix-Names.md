@@ -31,13 +31,13 @@
 | マーク・ジョイオ | Mark Joyo | Mark Joy |
 | マーク・アンガル | Mark Angar | Mark Anger |
 | マーク・グリフ | Mark Grif | Mark Grief |
-| アルター・アルマ | Alter Arma | ?? |
+| アルター・アルマ | Alter Arma | Alter Arma |
 | アルター・ティロ | Alter Tiro | Alter Tyro |
 | アルター・マギア | Alter Magia | Alter Magia |
-| フリクト・アルマ | Flict Arma | ?? |
+| フリクト・アルマ | Flict Arma | Flict Arma |
 | フリクト・ティロ | Flict Tiro | Flict Tyro |
 | フリクト・マギア | Flict Magia | Flict Magia |
-| モデュレイター | Modulator | ?? |
+| モデュレイター | Modulator | Modulator |
 | ウィンクルム | Vinculum | Vinculum |
 | スティグマ | Stigma | Stigma |
 | ミューテーション | Mutation  | Mutation |
@@ -78,7 +78,7 @@
 | ラグネ・ソール | Ragne Soul | Ragne Soul |
 | ウォルガ・ソール | Wolga Soul | ?? |
 | エルダー・ソール | Elder Soul | Elder Soul |
-| シグノ・ソール | Signo Soul | ?? |
+| シグノ・ソール | Signo Soul | Signo Soul |
 | マイザー・ソール | Mizer Soul | ?? |
 | ヴァーダー・ソール | Vardha Soul | Varder Soul |
 | キャタ・ソール | Cater Soul | ?? |
@@ -86,7 +86,7 @@
 | クォーツ・ソール | Quartz Soul | Quartz Soul |
 | マルモ・ソール | Malmo Soul | ?? |
 | ファング・ソール | Fang Soul | ?? |
-| スノウ・ソール | Snow Soul | ?? |
+| スノウ・ソール | Snow Soul | Snow Soul |
 | ラッピー・ソール | Rappy Soul | ?? |
 | ランサ・ソール | Ran'sa Soul | ?? |
 | シュレイダ・ソール | Shrayda Soul | ?? |
@@ -95,7 +95,7 @@
 | エクス・ソール | Ex Soul | ?? |
 | オルグ・ソール | Org Soul | ?? |
 | バル・ソール | Bal Soul | ?? |
-| ペルソナ・ソール | Persona Soul | ?? |
+| ペルソナ・ソール | Persona Soul | Persona Soul |
 | リンガ・ソール | Ringa Soul | ?? |
 | ソーマ・ソール | Soma Soul | ?? |
 | タガミカヅチ・ソール | Tagamikazuchi Soul | ?? |
@@ -141,7 +141,7 @@
 |--------|---------------|-----------|
 | メセタフィーバー | Meseta Fever | Meseta Fever |
 | ＥＸＰブースト | EXP Fever | Increased EXP  |
-| アナザーヒストリー | Another History | ?? |
+| アナザーヒストリー | Another History | Alternate History |
 | ラッキーライズ | Lucky Rise | Lucky Charm |
 | テンプテーション | Temptation | ?? |
 | フレッシュ・サイン | Fresh Sign | Fresh Sign |
