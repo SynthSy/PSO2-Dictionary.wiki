@@ -332,7 +332,7 @@
 | ダークファルス・ルーサー | Dark Falz Loser | Dark Falz Luther |
 | ファルス・アンゲル | Falz Angel | Falz Angel |
 | アポス・ドリオス | Apos Dorios | Apos Dorios |
-| アポストル・トリッツァー | Apostle Dritzer | ?? |
+| アポストル・トリッツァー | Apostle Dritzer | Apostol Torissha |
 | DFアプレンティス・ジア | Dark Falz Apprentice Gia | Dark Falz Apprentice Zia |
 | ファルス・ダラン | Falz Douran | Falz Dran |
 | ファルス・ダリル | Falz Dourill | Falz Daril |
