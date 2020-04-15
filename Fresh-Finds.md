@@ -2,10 +2,10 @@
 ## 4/15/2020
 | Official Translation  | Fan Translation | Japanese Name | SG | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ??  | Mounted Arm | マウントアーム | 80 | [Click here](https://www.google.com/search?q="マウントアーム"+pso2&tbm=isch) |
-| ??  | Mounted Blade | マウントブレード | 160 | [Click here](https://www.google.com/search?q="マウントブレード"+pso2&tbm=isch) |
-| ??  | Pink Side Ribbon | ピンクサイドリボン | 80 | [Click here](https://www.google.com/search?q="ピンクサイドリボン"+pso2&tbm=isch) |
-| ??  | Pastry Cap B | パティシエキャップＢ | 80 | [Click here](https://www.google.com/search?q="パティシエキャップＢ"+pso2&tbm=isch) |
+| Mount Arm  | Mounted Arm | マウントアーム | 80 | [Click here](https://www.google.com/search?q="マウントアーム"+pso2&tbm=isch) |
+| Mounted Blade  | Mounted Blade | マウントブレード | 160 | [Click here](https://www.google.com/search?q="マウントブレード"+pso2&tbm=isch) |
+| Pink Side Ribbon  | Pink Side Ribbon | ピンクサイドリボン | 80 | [Click here](https://www.google.com/search?q="ピンクサイドリボン"+pso2&tbm=isch) |
+| Pastry Chef Cap B  | Pastry Cap B | パティシエキャップＢ | 80 | [Click here](https://www.google.com/search?q="パティシエキャップＢ"+pso2&tbm=isch) |
 
 ## Weekly Set for 4/15/2020
 
