@@ -12,7 +12,7 @@
 ### Yoshino Tefura Set (Packages) [520SG]
 JP Name: ヨシノテフラセット
 
-Fan Translation: Yoshino Tefura Set
+Fan Name: Yoshino Tefura Set
 
 This package includes the following items:
 | Official Translation  | Fan Translation | Japanese Name | Link to more pictures |
@@ -21,5 +21,15 @@ This package includes the following items:
 | Yoshino Tefura Hair  | Yoshino Tefura Hair | ヨシノテフラヘアー | [Click here](https://www.google.com/search?q="ヨシノテフラヘアー"+pso2&tbm=isch) |
 
 ### Aureole Haori (Men's Outfits)
+JP Name: ゴコウバオリセット
 
+Fan Name: Gokou Baori Set
+
+This package includes the following items:
+| Official Translation  | Fan Translation | Japanese Name | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- |
+| Aureole Haori  | Gokou Baori | ゴコウバオリ | [Click here](https://www.google.com/search?q="ゴコウバオリ"+pso2&tbm=isch) |
+| ???  | Black Gemstone Necklace | 玉石ネックレス　黒 | [Click here](https://www.google.com/search?q="玉石ネックレス　黒"+pso2&tbm=isch) |
+
+Fan Translation: 
 ### Dazzling Hakama (Women's Outfits)
