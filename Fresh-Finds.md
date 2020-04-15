@@ -6,7 +6,6 @@
 | Ornamental Hairpin: Purple | Purple Hairpin | 紫かんざし | 80 | [Click here](https://www.google.com/search?q="紫かんざし"+pso2&tbm=isch) |
 | Handheld Fan | Fan B | うちわＢ | 80 | [Click here](https://www.google.com/search?q="うちわＢ"+pso2&tbm=isch) |
 | Floral Ribbon: Red  | Red Oriental Ribbon | レッドオリエンタルリボン | 80 | [Click here](https://www.google.com/search?q="レッドオリエンタルリボン"+pso2&tbm=isch) |
-|
 
 ## 4/13/2020
 | Official Translation  | Fan Translation | Japanese Name | SG | Link to more pictures |
