@@ -33,6 +33,7 @@ This package includes the following items:
 
 ### Dazzling Hakama (Women's Outfits)
 JP Name: ケンランバカマ
+
 Fan Name: Kenran Bakama
 
 * According to the JP in the game, this is the original Dazzling Hakama set, which includes the Outward Curls Long hair. There is a second set that includes a different hairstyle, but this is specifically called the Dazzling Hakama B set. So again, according to what the game says, this package should include the following items:
