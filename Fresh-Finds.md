@@ -11,11 +11,12 @@
 
 ### Yoshino Tefura Set (Packages) [520SG]
 JP Name: ヨシノテフラセット
+
 Fan Translation: Yoshino Tefura Set
 
 This package includes the following items:
 | Official Translation  | Fan Translation | Japanese Name | Link to more pictures |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- |
 | Yoshino Tefura  | Yoshino Tefura | ヨシノテフラ | [Click here](https://www.google.com/search?q="ヨシノテフラ"+pso2&tbm=isch) |
 | Yoshino Tefura Hair  | Yoshino Tefura Hair | ヨシノテフラヘアー | [Click here](https://www.google.com/search?q="ヨシノテフラヘアー"+pso2&tbm=isch) |
 
