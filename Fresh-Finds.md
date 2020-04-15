@@ -31,12 +31,12 @@ This package includes the following items:
 | Aureole Haori  | Gokou Baori | ゴコウバオリ | [Click here](https://www.google.com/search?q="ゴコウバオリ"+pso2&tbm=isch) |
 | ???  | Black Gemstone Necklace | 玉石ネックレス　黒 | [Click here](https://www.google.com/search?q="玉石ネックレス　黒"+pso2&tbm=isch) |
 
-Fan Translation: 
 ### Dazzling Hakama (Women's Outfits)
 JP Name: ケンランバカマ
 Fan Name: Kenran Bakama
 
 * According to the JP in the game, this is the original Dazzling Hakama set, which includes the Outward Curls Long hair. There is a second set that includes a different hairstyle, but this is specifically called the Dazzling Hakama B set. So again, according to what the game says, this package should include the following items:
+
 | Official Translation  | Fan Translation | Japanese Name | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- |
 | Dazzling Hakama  | Kenran Bakama | ケンランバカマ | [Click here](https://www.google.com/search?q="ケンランバカマ"+pso2&tbm=isch) |
