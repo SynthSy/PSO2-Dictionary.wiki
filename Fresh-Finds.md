@@ -7,17 +7,17 @@
 | Handheld Fan | Fan B | うちわＢ | 80 | [Click here](https://www.google.com/search?q="うちわＢ"+pso2&tbm=isch) |
 | Floral Ribbon: Red  | Red Oriental Ribbon | レッドオリエンタルリボン | 80 | [Click here](https://www.google.com/search?q="レッドオリエンタルリボン"+pso2&tbm=isch) |
 
-## 4/13/2020
-| Official Translation  | Fan Translation | Japanese Name | SG | Link to more pictures |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| Carried Handgun  | Handheld Pistol | 手持ちハンドガン | 80 | [Click here](https://www.google.com/search?q="手持ちハンドガン"+pso2&tbm=isch) |
-| Iguana Shoulder-mount | Shoulder Iguana | 肩乗りイグアナ | 160 | [Click here](https://www.google.com/search?q="肩乗りイグアナ"+pso2&tbm=isch) |
-| Electric Guitar | Electric Guitar Accessory | エレキギターアクセ | 160 | [Click here](https://www.google.com/search?q="エレキギターアクセ"+pso2&tbm=isch)  |
-| Pink Ribbon | Pink Ribbon | ピンクリボン | 80 | [Click here](https://www.google.com/search?q="ピンクリボン"+pso2&tbm=isch) |
-
 ## Weekly Set for 4/15/2020
 
-### Yoshino Tefura Set (Packages)
+### Yoshino Tefura Set (Packages) [520SG]
+JP Name: ヨシノテフラセット
+Fan Translation: Yoshino Tefura Set
+
+This package includes the following items:
+| Official Translation  | Fan Translation | Japanese Name | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Yoshino Tefura  | Yoshino Tefura | ヨシノテフラ | [Click here](https://www.google.com/search?q="ヨシノテフラ"+pso2&tbm=isch) |
+| Yoshino Tefura Hair  | Yoshino Tefura Hair | ヨシノテフラヘアー | [Click here](https://www.google.com/search?q="ヨシノテフラヘアー"+pso2&tbm=isch) |
 
 ### Aureole Haori (Men's Outfits)
 
