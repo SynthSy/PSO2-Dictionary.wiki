@@ -1,11 +1,11 @@
 # Fresh Finds
-## 4/14/2020
+## 4/15/2020
 | Official Translation  | Fan Translation | Japanese Name | SG | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Heavenly Raiment  | Celestial Robe | 天女の羽衣 | 160 | [Click here](https://www.google.com/search?q="天女の羽衣"+pso2&tbm=isch) |
-| Ornamental Hairpin: Purple | Purple Hairpin | 紫かんざし | 80 | [Click here](https://www.google.com/search?q="紫かんざし"+pso2&tbm=isch) |
-| Handheld Fan | Fan B | うちわＢ | 80 | [Click here](https://www.google.com/search?q="うちわＢ"+pso2&tbm=isch) |
-| Floral Ribbon: Red  | Red Oriental Ribbon | レッドオリエンタルリボン | 80 | [Click here](https://www.google.com/search?q="レッドオリエンタルリボン"+pso2&tbm=isch) |
+| ??  | Mounted Arm | マウントアーム | 80 | [Click here](https://www.google.com/search?q="マウントアーム"+pso2&tbm=isch) |
+| ??  | Mounted Blade | マウントブレード | 160 | [Click here](https://www.google.com/search?q="マウントブレード"+pso2&tbm=isch) |
+| ??  | Pink Side Ribbon | ピンクサイドリボン | 80 | [Click here](https://www.google.com/search?q="ピンクサイドリボン"+pso2&tbm=isch) |
+| ??  | Pastry Cap B | パティシエキャップＢ | 80 | [Click here](https://www.google.com/search?q="パティシエキャップＢ"+pso2&tbm=isch) |
 
 ## Weekly Set for 4/15/2020
 
