@@ -9,7 +9,7 @@
 
 ## Weekly Set for 4/15/2020
 
-### Yoshino Tefura Set (Packages) [520SG]
+### Yoshino Tefura Set (Packages) [520 SG]
 JP Name: ヨシノテフラセット
 
 Fan Name: Yoshino Tefura Set
@@ -20,7 +20,7 @@ This package includes the following items:
 | Yoshino Tefura  | Yoshino Tefura | ヨシノテフラ | [Click here](https://www.google.com/search?q="ヨシノテフラ"+pso2&tbm=isch) |
 | Yoshino Tefura Hair  | Yoshino Tefura Hair | ヨシノテフラヘアー | [Click here](https://www.google.com/search?q="ヨシノテフラヘアー"+pso2&tbm=isch) |
 
-### Aureole Haori (Men's Outfits)
+### Aureole Haori (Men's Outfits) [400 SG]
 JP Name: ゴコウバオリセット
 
 Fan Name: Gokou Baori Set
@@ -31,7 +31,7 @@ This package includes the following items:
 | Aureole Haori  | Gokou Baori | ゴコウバオリ | [Click here](https://www.google.com/search?q="ゴコウバオリ"+pso2&tbm=isch) |
 | ???  | Black Gemstone Necklace | 玉石ネックレス　黒 | [Click here](https://www.google.com/search?q="玉石ネックレス　黒"+pso2&tbm=isch) |
 
-### Dazzling Hakama (Women's Outfits)
+### Dazzling Hakama (Women's Outfits) [400 SG]
 JP Name: ケンランバカマ
 
 Fan Name: Kenran Bakama
