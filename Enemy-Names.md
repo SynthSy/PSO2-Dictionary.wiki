@@ -1,6 +1,6 @@
 <h1 style="font-weight: bold">THIS PAGE IS A WORK IN PROGRESS!</h1>
 
-## Natives
+## Natives/Sylvants
 | Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ナヴ・ラッピー | Nab Rappy | Nav Rappy |
