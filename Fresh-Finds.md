@@ -1,5 +1,5 @@
-# Fresh Finds
-## 4/15/2020
+# Current Fresh Finds
+## 4/16/2020
 | Official Translation  | Fan Translation | Japanese Name | SG | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Dreamy Hakama: Snow | Roman Bakama Snow | ロマンバカマ雪 | 400 | [Click here](https://www.google.com/search?q="ロマンバカマ雪"+pso2&tbm=isch) |
@@ -7,7 +7,7 @@
 | Short Spats M: Black | Black Short Spats M | ショートスパッツＭ　黒 | 60 | [Click here](https://www.google.com/search?q="ショートスパッツＭ　黒"+pso2&tbm=isch) |
 | Short Spats F: Black | Black Short Spats F | ショートスパッツＦ 黒 | 60 | [Click here](https://www.google.com/search?q="ショートスパッツＦ　黒"+pso2&tbm=isch) |
 
-## Weekly Set for 4/15/2020
+## Weekly Set for 4/14/2020
 
 ### Yoshino Tefura Set (Packages) [520 SG]
 JP Name: ヨシノテフラセット
@@ -41,3 +41,28 @@ PLEASE NOTE: According to the JP in the game, this is the original Dazzling Haka
 | ------------- | ------------- | ------------- | ------------- |
 | Dazzling Hakama  | Kenran Bakama | ケンランバカマ | [Click here](https://www.google.com/search?q="ケンランバカマ"+pso2&tbm=isch) |
 | ???  | Outward Curls Long | 外ハネロング | [Click here](https://www.google.com/search?q="外ハネロング"+pso2&tbm=isch) |
+
+# Previous Fresh Finds
+## 4/15/2020
+| Official Translation  | Fan Translation | Japanese Name | SG | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Mount Arm | Mounted Arm | マウントアーム | 80 | [Click here](https://www.google.com/search?q="マウントアーム"+pso2&tbm=isch) |
+| Mounted Blade | Mounted Blade | マウントブレード | 160 | [Click here](https://www.google.com/search?q="マウントブレード"+pso2&tbm=isch) |
+| Pink Side Ribbon | Pink Side Ribbon | ピンクサイドリボン | 80 | [Click here](https://www.google.com/search?q="ピンクサイドリボン"+pso2&tbm=isch) |
+| Pastry Chef Cap B | Pastry Cap B | パティシエキャップＢ | 80 | [Click here](https://www.google.com/search?q="パティシエキャップＢ"+pso2&tbm=isch) |
+
+## 4/14/2020
+| Official Translation  | Fan Translation | Japanese Name | SG | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Heavenly Raiment | Celestial Robe | 天女の羽衣 | 160 | [Click here](https://www.google.com/search?q="天女の羽衣"+pso2&tbm=isch) |
+| Ornamental Hairpin: Purple | Purple Hairpin | 紫かんざし | 80 | [Click here](https://www.google.com/search?q="紫かんざし"+pso2&tbm=isch) |
+| Handheld Fan | Fan B | うちわＢ | 80 | [Click here](https://www.google.com/search?q="うちわＢ"+pso2&tbm=isch) |
+| Floral Ribbon: Red | Red Oriental Ribbon | レッドオリエンタルリボン | 80 | [Click here](https://www.google.com/search?q="レッドオリエンタルリボン"+pso2&tbm=isch) |
+
+## 4/13/2020
+| Official Translation  | Fan Translation | Japanese Name | SG | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Carried Handgun | Handheld Pistol | 手持ちハンドガン | 80 | [Click here](https://www.google.com/search?q="手持ちハンドガン"+pso2&tbm=isch) |
+| Iguana Shoulder-mount | Shoulder Iguana | 肩乗りイグアナ | 160 | [Click here](https://www.google.com/search?q="肩乗りイグアナ"+pso2&tbm=isch) |
+| Electric Guitar | Electric Guitar Accessory | エレキギターアクセ | 160 | [Click here](https://www.google.com/search?q="エレキギターアクセ"+pso2&tbm=isch) |
+| Pink Ribbon | Pink Ribbon | ピンクリボン | 80 | [Click here](https://www.google.com/search?q="ピンクリボン"+pso2&tbm=isch) |
