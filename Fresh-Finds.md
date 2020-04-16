@@ -5,7 +5,7 @@
 | ??  | Roman Bakama Snow | ロマンバカマ雪 | 400 | [Click here](https://www.google.com/search?q="ロマンバカマ雪"+pso2&tbm=isch) |
 | ??  | Black Tail | ブラックテイル | 80 | [Click here](https://www.google.com/search?q="ブラックテイル"+pso2&tbm=isch) |
 | ??  | Black Short Spats M | ショートスパッツＭ　黒 | 60 | [Click here](https://www.google.com/search?q="ショートスパッツＭ　黒"+pso2&tbm=isch) |
-| ??  | Black Short Spats F | ショートスパッツＦ 黒 | 60 | [Click here](https://www.google.com/search?q="ショートスパッツＦ 黒"+pso2&tbm=isch) |
+| ??  | Black Short Spats F | ショートスパッツＦ 黒 | 60 | [Click here](https://www.google.com/search?q="ショートスパッツＦ　黒"+pso2&tbm=isch) |
 
 ## Weekly Set for 4/15/2020
 
