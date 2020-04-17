@@ -52,7 +52,7 @@
 | ノーブル・シュート | Noble Shot | Noble Precision
 | ノーブル・テクニック | Noble Tech | Noble Casting
 | ノーブル・スタミナ | Noble Stamina | ??
-| アクト・ジ・ソール | Act the Soul | Act Di Soul
+| アクト・ジ・ソール | Act the Soul | Acto Di Soul
 | ティル・ジ・ソール | Till the Soul | Till Di Soul
 | マギー・ジ・ソール | Magi the Soul | Magi Di Soul
 
