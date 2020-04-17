@@ -2,10 +2,10 @@
 ## 4/17/2020
 | Official Translation  | Fan Translation | Japanese Name | SG | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | 26 "Dance 3" | 26「ダンス３」 | 160 | [Click here (Video)](https://www.youtube.com/watch?v=O6Zv9Ymx91M) |
-| ?? | Souhatsu | 総髪 | 80 | [Click here](https://www.google.com/search?q="総髪"+pso2&tbm=isch) |
-| ?? | Scope Gadget | スコープガジェット | 80 | [Click here](https://www.google.com/search?q="スコープガジェット"+pso2&tbm=isch) |
-| ?? | Tail Key Chain | しっぽキーホルダー | 80 | [Click here](https://www.google.com/search?q="しっぽキーホルダー"+pso2&tbm=isch) |
+| 26: Dance 3 | 26 "Dance 3" | 26「ダンス３」 | 160 | [Click here (Video)](https://www.youtube.com/watch?v=O6Zv9Ymx91M) |
+| Ponytail | Souhatsu | 総髪 | 80 | [Click here](https://www.google.com/search?q="総髪"+pso2&tbm=isch) |
+| Scope Goggles | Scope Gadget | スコープガジェット | 80 | [Click here](https://www.google.com/search?q="スコープガジェット"+pso2&tbm=isch) |
+| Tail Keychain | Tail Key Chain | しっぽキーホルダー | 80 | [Click here](https://www.google.com/search?q="しっぽキーホルダー"+pso2&tbm=isch) |
 
 ## Weekly Set for 4/14/2020
 
