@@ -157,7 +157,7 @@
 |-	
 | メテオフィスト || Meteor Fist || Meteor Fist	
 |-	
-| ハートレスインパクト || Heartless Impact || ??
+| ハートレスインパクト || Heartless Impact || Heartless Impact
 |-	
 |}	
 
