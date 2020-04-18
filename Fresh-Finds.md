@@ -2,10 +2,10 @@
 ## 4/17/2020
 | Official Translation  | Fan Translation | Japanese Name | SG | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Yoshino Tefura Shadow | ヨシノテフラ影 | 400 | [Click here](https://www.google.com/search?q="ヨシノテフラ影"+pso2&tbm=isch) |
-| ?? | Brown Sandogasa | 茶三度笠 | 60 | [Click here](https://www.google.com/search?q="茶三度笠"+pso2&tbm=isch) |
-| ?? | Black Cross Eyes Large | ブラッククロスアイ　大 | 80 | [Click here](https://www.google.com/search?q="ブラッククロスアイ　大"+pso2&tbm=isch) |
-| ?? | White Cherry Barrette | ホワイトチェリーバレッタ | 80 | [Click here](https://www.google.com/search?q="ホワイトチェリーバレッタ"+pso2&tbm=isch) |
+| Yoshino Tefura: Shadow | Yoshino Tefura Shadow | ヨシノテフラ影 | 400 | [Click here](https://www.google.com/search?q="ヨシノテフラ影"+pso2&tbm=isch) |
+| Rounded Conical Hat: Brown | Brown Sandogasa | 茶三度笠 | 60 | [Click here](https://www.google.com/search?q="茶三度笠"+pso2&tbm=isch) |
+| Cross Eyes: Black (L) | Black Cross Eyes Large | ブラッククロスアイ　大 | 80 | [Click here](https://www.google.com/search?q="ブラッククロスアイ　大"+pso2&tbm=isch) |
+| White Cherry Barrette | White Cherry Barrette | ホワイトチェリーバレッタ | 80 | [Click here](https://www.google.com/search?q="ホワイトチェリーバレッタ"+pso2&tbm=isch) |
 
 ## Weekly Set for 4/14/2020
 
