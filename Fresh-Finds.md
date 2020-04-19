@@ -2,10 +2,10 @@
 ## 4/17/2020
 | Official Translation  | Fan Translation | Japanese Name | SG | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Soft and Fluffy Sidelock L | ゆるふわもみあげ　Ｌ | 80 | [Click here](https://www.google.com/search?q="ゆるふわもみあげ　Ｌ"+pso2&tbm=isch) |
-| ?? | Oriental Corsage | オリエンタルコサージュ | 80 | [Click here](https://www.google.com/search?q="オリエンタルコサージュ"+pso2&tbm=isch) |
-| ?? | Yoshino Tefura Hair | ヨシノテフラヘアー | 160 | [Click here](https://www.google.com/search?q="ヨシノテフラヘアー"+pso2&tbm=isch) |
-| ?? | Sequin Bag A | スパンコールバッグＡ | 80 | [Click here](https://www.google.com/search?q="スパンコールバッグＡ"+pso2&tbm=isch) |
+| Loose Fluffy Sidelock L | Soft and Fluffy Sidelock L | ゆるふわもみあげ　Ｌ | 80 | [Click here](https://www.google.com/search?q="ゆるふわもみあげ　Ｌ"+pso2&tbm=isch) |
+| Floral Corsage | Oriental Corsage | オリエンタルコサージュ | 80 | [Click here](https://www.google.com/search?q="オリエンタルコサージュ"+pso2&tbm=isch) |
+| Yoshino Tefura hair | Yoshino Tefura Hair | ヨシノテフラヘアー | 160 | [Click here](https://www.google.com/search?q="ヨシノテフラヘアー"+pso2&tbm=isch) |
+| Spangly Bag A | Sequin Bag A | スパンコールバッグＡ | 80 | [Click here](https://www.google.com/search?q="スパンコールバッグＡ"+pso2&tbm=isch) |
 
 
 ## Weekly Set for 4/14/2020
