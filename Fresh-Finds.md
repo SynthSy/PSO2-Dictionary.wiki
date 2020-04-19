@@ -2,10 +2,11 @@
 ## 4/17/2020
 | Official Translation  | Fan Translation | Japanese Name | SG | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Yoshino Tefura: Shadow | Yoshino Tefura Shadow | ヨシノテフラ影 | 400 | [Click here](https://www.google.com/search?q="ヨシノテフラ影"+pso2&tbm=isch) |
-| Rounded Conical Hat: Brown | Brown Sandogasa | 茶三度笠 | 60 | [Click here](https://www.google.com/search?q="茶三度笠"+pso2&tbm=isch) |
-| Cross Eyes: Black (L) | Black Cross Eyes Large | ブラッククロスアイ　大 | 80 | [Click here](https://www.google.com/search?q="ブラッククロスアイ　大"+pso2&tbm=isch) |
-| White Cherry Barrette | White Cherry Barrette | ホワイトチェリーバレッタ | 80 | [Click here](https://www.google.com/search?q="ホワイトチェリーバレッタ"+pso2&tbm=isch) |
+| ?? | Soft and Fluffy Sidelock L | ゆるふわもみあげ　Ｌ | 80 | [Click here](https://www.google.com/search?q="ゆるふわもみあげ　Ｌ"+pso2&tbm=isch) |
+| ?? | Oriental Corsage | オリエンタルコサージュ | 80 | [Click here](https://www.google.com/search?q="オリエンタルコサージュ"+pso2&tbm=isch) |
+| ?? | Yoshino Tefura Hair | ヨシノテフラヘアー | 160 | [Click here](https://www.google.com/search?q="ヨシノテフラヘアー"+pso2&tbm=isch) |
+| ?? | Sequin Bag A | スパンコールバッグＡ | 80 | [Click here](https://www.google.com/search?q="スパンコールバッグＡ"+pso2&tbm=isch) |
+
 
 ## Weekly Set for 4/14/2020
 
@@ -50,6 +51,14 @@ PLEASE NOTE: According to the JP in the game, this is the original Dazzling Haka
 | Ponytail | Souhatsu | 総髪 | 80 | [Click here](https://www.google.com/search?q="総髪"+pso2&tbm=isch) |
 | Scope Goggles | Scope Gadget | スコープガジェット | 80 | [Click here](https://www.google.com/search?q="スコープガジェット"+pso2&tbm=isch) |
 | Tail Keychain | Tail Key Chain | しっぽキーホルダー | 80 | [Click here](https://www.google.com/search?q="しっぽキーホルダー"+pso2&tbm=isch) |
+
+## 4/17/2020
+| Official Translation  | Fan Translation | Japanese Name | SG | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Yoshino Tefura: Shadow | Yoshino Tefura Shadow | ヨシノテフラ影 | 400 | [Click here](https://www.google.com/search?q="ヨシノテフラ影"+pso2&tbm=isch) |
+| Rounded Conical Hat: Brown | Brown Sandogasa | 茶三度笠 | 60 | [Click here](https://www.google.com/search?q="茶三度笠"+pso2&tbm=isch) |
+| Cross Eyes: Black (L) | Black Cross Eyes Large | ブラッククロスアイ　大 | 80 | [Click here](https://www.google.com/search?q="ブラッククロスアイ　大"+pso2&tbm=isch) |
+| White Cherry Barrette | White Cherry Barrette | ホワイトチェリーバレッタ | 80 | [Click here](https://www.google.com/search?q="ホワイトチェリーバレッタ"+pso2&tbm=isch) |
 
 ## 4/16/2020
 | Official Translation  | Fan Translation | Japanese Name | SG | Link to more pictures |
