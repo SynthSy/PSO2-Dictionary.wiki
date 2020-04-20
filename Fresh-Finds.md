@@ -7,7 +7,7 @@ Notes: The 3rd item, Rose Ribbon Corsage (ローズリボンコサージュ) loo
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ?? | Yoshino Tefura 2 | ヨシノテフラヘアー２ | 160 | [Click here](https://www.google.com/search?q="ヨシノテフラヘアー２"+pso2&tbm=isch) |
 | ?? | Flapping Brown Falcon | 羽ばたく茶鷹 | 160 | [Click here](https://www.google.com/search?q="羽ばたく茶鷹"+pso2&tbm=isch) |
-| ?? | ローズリボンコサージュ | ローズリボンコサージュ | 80 | [Click here](https://www.google.com/search?q="ローズリボンコサージュ"+pso2&tbm=isch) |
+| ?? | Rose Ribbon Corsage | ローズリボンコサージュ | 80 | [Click here](https://www.google.com/search?q="ローズリボンコサージュ"+pso2&tbm=isch) |
 | ?? | Roman Bakama | ロマンバカマ | 400 | [Click here](https://www.google.com/search?q="ロマンバカマ"+pso2&tbm=isch) |
 
 ## Weekly Set for 4/14/2020
