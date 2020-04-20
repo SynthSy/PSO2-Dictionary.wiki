@@ -1,5 +1,5 @@
 # Current Fresh Finds
-## 4/17/2020
+## 4/19/2020
 | Official Translation  | Fan Translation | Japanese Name | SG | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Loose Fluffy Sidelock L | Soft and Fluffy Sidelock L | ゆるふわもみあげ　Ｌ | 80 | [Click here](https://www.google.com/search?q="ゆるふわもみあげ　Ｌ"+pso2&tbm=isch) |
@@ -44,7 +44,7 @@ PLEASE NOTE: According to the JP in the game, this is the original Dazzling Haka
 | ???  | Outward Curls Long | 外ハネロング | [Click here](https://www.google.com/search?q="外ハネロング"+pso2&tbm=isch) |
 
 # Previous Fresh Finds
-## 4/17/2020
+## 4/18/2020
 | Official Translation  | Fan Translation | Japanese Name | SG | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 26: Dance 3 | 26 "Dance 3" | 26「ダンス３」 | 160 | [Click here (Video)](https://www.youtube.com/watch?v=O6Zv9Ymx91M) |
