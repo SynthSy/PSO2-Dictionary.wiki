@@ -1,12 +1,14 @@
 # Current Fresh Finds
-## 4/19/2020
+## 4/20/2020
+
+Notes: The 3rd item, Rose Ribbon Corsage (ローズリボンコサージュ) looks white but has a red rose color in it. [You can see a closer preview here.](https://i.imgur.com/kWchpBl.png)
+
 | Official Translation  | Fan Translation | Japanese Name | SG | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Loose Fluffy Sidelock L | Soft and Fluffy Sidelock L | ゆるふわもみあげ　Ｌ | 80 | [Click here](https://www.google.com/search?q="ゆるふわもみあげ　Ｌ"+pso2&tbm=isch) |
-| Floral Corsage | Oriental Corsage | オリエンタルコサージュ | 80 | [Click here](https://www.google.com/search?q="オリエンタルコサージュ"+pso2&tbm=isch) |
-| Yoshino Tefura hair | Yoshino Tefura Hair | ヨシノテフラヘアー | 160 | [Click here](https://www.google.com/search?q="ヨシノテフラヘアー"+pso2&tbm=isch) |
-| Spangly Bag A | Sequin Bag A | スパンコールバッグＡ | 80 | [Click here](https://www.google.com/search?q="スパンコールバッグＡ"+pso2&tbm=isch) |
-
+| ?? | Yoshino Tefura 2 | ヨシノテフラヘアー２ | 160 | [Click here](https://www.google.com/search?q="ヨシノテフラヘアー２"+pso2&tbm=isch) |
+| ?? | Flapping Brown Falcon | 羽ばたく茶鷹 | 160 | [Click here](https://www.google.com/search?q="羽ばたく茶鷹"+pso2&tbm=isch) |
+| ?? | ローズリボンコサージュ | ローズリボンコサージュ | 80 | [Click here](https://www.google.com/search?q="ローズリボンコサージュ"+pso2&tbm=isch) |
+| ?? | Roman Bakama | ロマンバカマ | 400 | [Click here](https://www.google.com/search?q="ロマンバカマ"+pso2&tbm=isch) |
 
 ## Weekly Set for 4/14/2020
 
@@ -44,6 +46,14 @@ PLEASE NOTE: According to the JP in the game, this is the original Dazzling Haka
 | ???  | Outward Curls Long | 外ハネロング | [Click here](https://www.google.com/search?q="外ハネロング"+pso2&tbm=isch) |
 
 # Previous Fresh Finds
+## 4/19/2020
+| Official Translation  | Fan Translation | Japanese Name | SG | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Loose Fluffy Sidelock L | Soft and Fluffy Sidelock L | ゆるふわもみあげ　Ｌ | 80 | [Click here](https://www.google.com/search?q="ゆるふわもみあげ　Ｌ"+pso2&tbm=isch) |
+| Floral Corsage | Oriental Corsage | オリエンタルコサージュ | 80 | [Click here](https://www.google.com/search?q="オリエンタルコサージュ"+pso2&tbm=isch) |
+| Yoshino Tefura hair | Yoshino Tefura Hair | ヨシノテフラヘアー | 160 | [Click here](https://www.google.com/search?q="ヨシノテフラヘアー"+pso2&tbm=isch) |
+| Spangly Bag A | Sequin Bag A | スパンコールバッグＡ | 80 | [Click here](https://www.google.com/search?q="スパンコールバッグＡ"+pso2&tbm=isch) |
+
 ## 4/18/2020
 | Official Translation  | Fan Translation | Japanese Name | SG | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
