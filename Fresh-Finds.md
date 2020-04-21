@@ -1,5 +1,5 @@
 # Current Fresh Finds
-## 4/20/2020
+## 4/21/2020
 
 | Official Name | Fan Name | JP Name | SG | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
