@@ -1,12 +1,12 @@
 # Current Fresh Finds
 ## 4/20/2020
 
-| Official Translation  | Fan Translation | Japanese Name | SG | Link to more pictures |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Crafter's Cloak A | クラフターズマントＡ | 160 | [Click here and scroll down a bit](http://renge7777.blog.fc2.com/blog-entry-1388.html) |
-| ?? | Queue Extensions | 弁髪エクステ | 80 | [Click here](https://www.google.com/search?q="弁髪エクステ"+pso2&tbm=isch) |
-| ?? | Chiffon Ribbons | シフォンリボン | 80 | [Click here](https://www.google.com/search?q="シフォンリボン"+pso2&tbm=isch) |
-| ?? | Heavy Scudo | ヘヴィスクード | 400 | [Click here](https://www.google.com/search?q="ヘヴィスクード"+pso2&tbm=isch) |
+| Official Translation  | Fan Translation | Japanese Name | SG | Extra Details | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ?? | Crafter's Cloak A | クラフターズマントＡ | 160 | | [Click here and scroll down a bit](http://renge7777.blog.fc2.com/blog-entry-1388.html) |
+| ?? | Queue Extensions | 弁髪エクステ | 80 | |[Click here](https://www.google.com/search?q="弁髪エクステ"+pso2&tbm=isch) |
+| ?? | Chiffon Ribbons | シフォンリボン | 80 | |[Click here](https://www.google.com/search?q="シフォンリボン"+pso2&tbm=isch) |
+| ?? | Heavy Scudo | ヘヴィスクード | 400 | Male only |[Click here](https://www.google.com/search?q="ヘヴィスクード"+pso2&tbm=isch) |
 
 ## Weekly Set for 4/14/2020
 
