@@ -1,14 +1,12 @@
 # Current Fresh Finds
 ## 4/20/2020
 
-Notes: The 3rd item, Rose Ribbon Corsage (ローズリボンコサージュ) looks white but has a red rose color in it. [You can see a closer preview here.](https://i.imgur.com/kWchpBl.png)
-
 | Official Translation  | Fan Translation | Japanese Name | SG | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Yoshino Tefura Hair 2 | Yoshino Tefura 2 | ヨシノテフラヘアー２ | 160 | [Click here](https://www.google.com/search?q="ヨシノテフラヘアー２"+pso2&tbm=isch) |
-| Flapping Hawk: Brown | Flapping Brown Falcon | 羽ばたく茶鷹 | 160 | [Click here](https://www.google.com/search?q="羽ばたく茶鷹"+pso2&tbm=isch) |
-| Rose Ribbon Corsage | Rose Ribbon Corsage | ローズリボンコサージュ | 80 | [Click here](https://www.google.com/search?q="ローズリボンコサージュ"+pso2&tbm=isch) |
-| Dreamy Hakama | Roman Bakama | ロマンバカマ | 400 | [Click here](https://www.google.com/search?q="ロマンバカマ"+pso2&tbm=isch) |
+| ?? | Crafter's Cloak A | クラフターズマントＡ | 160 | [Click here](https://www.google.com/search?q="クラフターズマントＡ"+pso2&tbm=isch) |
+| ?? | ?? | 弁髪エクステ | 80 | [Click here](https://www.google.com/search?q="弁髪エクステ"+pso2&tbm=isch) |
+| ?? | ?? | シフォンリボン | 80 | [Click here](https://www.google.com/search?q="シフォンリボン"+pso2&tbm=isch) |
+| ?? | ?? | ヘヴィスクード | 400 | [Click here](https://www.google.com/search?q="ヘヴィスクード"+pso2&tbm=isch) |
 
 ## Weekly Set for 4/14/2020
 
@@ -46,6 +44,17 @@ PLEASE NOTE: According to the JP in the game, this is the original Dazzling Haka
 | ???  | Outward Curls Long | 外ハネロング | [Click here](https://www.google.com/search?q="外ハネロング"+pso2&tbm=isch) |
 
 # Previous Fresh Finds
+## 4/20/2020
+
+Notes: The 3rd item, Rose Ribbon Corsage (ローズリボンコサージュ) looks white but has a red rose color in it. [You can see a closer preview here.](https://i.imgur.com/kWchpBl.png)
+
+| Official Translation  | Fan Translation | Japanese Name | SG | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Yoshino Tefura Hair 2 | Yoshino Tefura 2 | ヨシノテフラヘアー２ | 160 | [Click here](https://www.google.com/search?q="ヨシノテフラヘアー２"+pso2&tbm=isch) |
+| Flapping Hawk: Brown | Flapping Brown Falcon | 羽ばたく茶鷹 | 160 | [Click here](https://www.google.com/search?q="羽ばたく茶鷹"+pso2&tbm=isch) |
+| Rose Ribbon Corsage | Rose Ribbon Corsage | ローズリボンコサージュ | 80 | [Click here](https://www.google.com/search?q="ローズリボンコサージュ"+pso2&tbm=isch) |
+| Dreamy Hakama | Roman Bakama | ロマンバカマ | 400 | [Click here](https://www.google.com/search?q="ロマンバカマ"+pso2&tbm=isch) |
+
 ## 4/19/2020
 | Official Translation  | Fan Translation | Japanese Name | SG | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
