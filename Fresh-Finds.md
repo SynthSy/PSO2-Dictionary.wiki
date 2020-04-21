@@ -3,7 +3,7 @@
 
 | Official Translation  | Fan Translation | Japanese Name | SG | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Crafter's Cloak A | クラフターズマントＡ | 160 | [Click here](https://www.google.com/search?q="クラフターズマントＡ"+pso2&tbm=isch) |
+| ?? | Crafter's Cloak A | クラフターズマントＡ | 160 | [Click here and scroll down a bit](http://renge7777.blog.fc2.com/blog-entry-1388.html) |
 | ?? | ?? | 弁髪エクステ | 80 | [Click here](https://www.google.com/search?q="弁髪エクステ"+pso2&tbm=isch) |
 | ?? | ?? | シフォンリボン | 80 | [Click here](https://www.google.com/search?q="シフォンリボン"+pso2&tbm=isch) |
 | ?? | ?? | ヘヴィスクード | 400 | [Click here](https://www.google.com/search?q="ヘヴィスクード"+pso2&tbm=isch) |
