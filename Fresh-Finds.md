@@ -1,7 +1,7 @@
 # Current Fresh Finds
 ## 4/22/2020
 
-| Official Name | Fan Name | JP Name | SG | Link to more pictures |
+| Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 18: Sexy | 18 "Sexy" | 18「セクシー」 | 100 | [Click here for a video](https://www.youtube.com/watch?v=C0AtS5cOvQ4) |
 | Bite-o'-Burger | Bitten Hamburger | くわえハンバーガー | 80 | [Click here](https://www.google.com/search?q="くわえハンバーガー"+pso2&tbm=isch) |
