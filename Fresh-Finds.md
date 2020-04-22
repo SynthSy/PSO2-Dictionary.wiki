@@ -1,12 +1,12 @@
 # Current Fresh Finds
-## 4/21/2020
+## 4/22/2020
 
 | Official Name | Fan Name | JP Name | SG | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Crafter's Cape | Crafter's Cloak A | クラフターズマントＡ | 160 | [Click here and scroll down a bit](http://renge7777.blog.fc2.com/blog-entry-1388.html) |
-| Queue Extension | Queue Extensions | 弁髪エクステ | 80 | [Click here](https://www.google.com/search?q="弁髪エクステ"+pso2&tbm=isch) |
-| Chiffon Ribbon | Chiffon Ribbons | シフォンリボン | 80 | [Click here](https://www.google.com/search?q="シフォンリボン"+pso2&tbm=isch) |
-| Heavy Scudo | Heavy Scudo | ヘヴィスクード | 400 | [Click here](https://www.google.com/search?q="ヘヴィスクード"+pso2&tbm=isch) |
+| ?? | 18 "Sexy" | 18「セクシー」 | 100 | [Click here for a video](https://www.youtube.com/watch?v=C0AtS5cOvQ4) |
+| ?? | Bitten Hamburger | くわえハンバーガー | 80 | [Click here](https://www.google.com/search?q="くわえハンバーガー"+pso2&tbm=isch) |
+| ?? | Kenran Bakama Sakura | ケンランバカマ桜 | 400 | [Click here](https://www.google.com/search?q="ケンランバカマ桜"+pso2&tbm=isch) |
+| ?? | Fourth Eye | フォース・アイ | 60 | [Click here](https://www.google.com/search?q="フォース・アイ"+pso2&tbm=isch) |
 
 ## Weekly Set for 4/14/2020
 
@@ -44,6 +44,15 @@ PLEASE NOTE: According to the JP in the game, this is the original Dazzling Haka
 | ???  | Outward Curls Long | 外ハネロング | [Click here](https://www.google.com/search?q="外ハネロング"+pso2&tbm=isch) |
 
 # Previous Fresh Finds
+## 4/21/2020
+
+| Official Name | Fan Name | JP Name | SG | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Crafter's Cape | Crafter's Cloak A | クラフターズマントＡ | 160 | [Click here and scroll down a bit](http://renge7777.blog.fc2.com/blog-entry-1388.html) |
+| Queue Extension | Queue Extensions | 弁髪エクステ | 80 | [Click here](https://www.google.com/search?q="弁髪エクステ"+pso2&tbm=isch) |
+| Chiffon Ribbon | Chiffon Ribbons | シフォンリボン | 80 | [Click here](https://www.google.com/search?q="シフォンリボン"+pso2&tbm=isch) |
+| Heavy Scudo | Heavy Scudo | ヘヴィスクード | 400 | [Click here](https://www.google.com/search?q="ヘヴィスクード"+pso2&tbm=isch) |
+
 ## 4/20/2020
 
 Notes: The 3rd item, Rose Ribbon Corsage (ローズリボンコサージュ) looks white but has a red rose color in it. [You can see a closer preview here.](https://i.imgur.com/kWchpBl.png)
