@@ -3,10 +3,10 @@
 
 | Official Name | Fan Name | JP Name | SG | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | 18 "Sexy" | 18「セクシー」 | 100 | [Click here for a video](https://www.youtube.com/watch?v=C0AtS5cOvQ4) |
-| ?? | Bitten Hamburger | くわえハンバーガー | 80 | [Click here](https://www.google.com/search?q="くわえハンバーガー"+pso2&tbm=isch) |
-| ?? | Kenran Bakama Sakura | ケンランバカマ桜 | 400 | [Click here](https://www.google.com/search?q="ケンランバカマ桜"+pso2&tbm=isch) |
-| ?? | Fourth Eye | フォース・アイ | 60 | [Click here](https://www.google.com/search?q="フォース・アイ"+pso2&tbm=isch) |
+| 18: Sexy | 18 "Sexy" | 18「セクシー」 | 100 | [Click here for a video](https://www.youtube.com/watch?v=C0AtS5cOvQ4) |
+| Bite-o'-Burger | Bitten Hamburger | くわえハンバーガー | 80 | [Click here](https://www.google.com/search?q="くわえハンバーガー"+pso2&tbm=isch) |
+| Dazzling Hakama: Sakura | Kenran Bakama Sakura | ケンランバカマ桜 | 400 | [Click here](https://www.google.com/search?q="ケンランバカマ桜"+pso2&tbm=isch) |
+| Fourth Eye | Fourth Eye | フォース・アイ | 60 | [Click here](https://www.google.com/search?q="フォース・アイ"+pso2&tbm=isch) |
 
 ## Weekly Set for 4/14/2020
 
