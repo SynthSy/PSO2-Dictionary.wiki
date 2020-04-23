@@ -1,3 +1,9 @@
+Please keep in mind the following when purchasing items from Fresh Finds:
+* Fresh Finds costumes cannot be dyed
+* Fresh Finds items are not tradeable
+* Fresh Finds items can _typically_ only be bought once, so that means consumables will only apply to the character you use it on, _not_ all characters.
+* When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. You will only receive 2 (sometimes 3?) items pictured. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
+
 # Current Fresh Finds
 ## 4/22/2020
 
