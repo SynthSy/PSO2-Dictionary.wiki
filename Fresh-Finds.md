@@ -9,10 +9,10 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Middle-Parted Short Bob | 中分けショートボブ | 160 | [Click here](https://www.google.com/search?q="中分けショートボブ"+pso2&tbm=isch) |
-| ?? | Thousand Rim Steel | サウザンドリム鋼 | 400 | [Click here](https://www.google.com/search?q="サウザンドリム鋼"+pso2&tbm=isch) |
-| ?? | Feather Crown | フェザークラウン | 80 | [Click here](https://www.google.com/search?q="フェザークラウン"+pso2&tbm=isch) |
-| ?? | White Cherry Earrings | ホワイトチェリーピアス | 80 | [Click here](https://www.google.com/search?q="ホワイトチェリーピアス"+pso2&tbm=isch) |
+| Center-Parted Bob | Middle-Parted Short Bob | 中分けショートボブ | 160 | [Click here](https://www.google.com/search?q="中分けショートボブ"+pso2&tbm=isch) |
+| Thousand Rim: Steel | Thousand Rim Steel | サウザンドリム鋼 | 400 | [Click here](https://www.google.com/search?q="サウザンドリム鋼"+pso2&tbm=isch) |
+| War Bonnet | Feather Crown | フェザークラウン | 80 | [Click here](https://www.google.com/search?q="フェザークラウン"+pso2&tbm=isch) |
+| White Cherry Earring | White Cherry Earrings | ホワイトチェリーピアス | 80 | [Click here](https://www.google.com/search?q="ホワイトチェリーピアス"+pso2&tbm=isch) |
 
 ## Weekly Set for 4/14/2020
 
