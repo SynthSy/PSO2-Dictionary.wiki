@@ -5,14 +5,14 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. You will only receive 2 (sometimes 3?) items pictured. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
 # Current Fresh Finds
-## 4/22/2020
+## 4/23/2020
 
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 18: Sexy | 18 "Sexy" | 18「セクシー」 | 100 | [Click here for a video](https://www.youtube.com/watch?v=C0AtS5cOvQ4) |
-| Bite-o'-Burger | Bitten Hamburger | くわえハンバーガー | 80 | [Click here](https://www.google.com/search?q="くわえハンバーガー"+pso2&tbm=isch) |
-| Dazzling Hakama: Sakura | Kenran Bakama Sakura | ケンランバカマ桜 | 400 | [Click here](https://www.google.com/search?q="ケンランバカマ桜"+pso2&tbm=isch) |
-| Fourth Eye | Fourth Eye | フォース・アイ | 60 | [Click here](https://www.google.com/search?q="フォース・アイ"+pso2&tbm=isch) |
+| ?? | Middle-Parted Short Bob | 中分けショートボブ | 160 | [Click here](https://www.google.com/search?q="中分けショートボブ"+pso2&tbm=isch) |
+| ?? | Thousand Rim Steel | サウザンドリム鋼 | 400 | [Click here](https://www.google.com/search?q="サウザンドリム鋼"+pso2&tbm=isch) |
+| ?? | Feather Crown | フェザークラウン | 80 | [Click here](https://www.google.com/search?q="フェザークラウン"+pso2&tbm=isch) |
+| ?? | White Cherry Earrings | ホワイトチェリーピアス | 80 | [Click here](https://www.google.com/search?q="ホワイトチェリーピアス"+pso2&tbm=isch) |
 
 ## Weekly Set for 4/14/2020
 
@@ -50,6 +50,15 @@ PLEASE NOTE: According to the JP in the game, this is the original Dazzling Haka
 | ???  | Outward Curls Long | 外ハネロング | [Click here](https://www.google.com/search?q="外ハネロング"+pso2&tbm=isch) |
 
 # Previous Fresh Finds
+## 4/22/2020
+
+| Official Name | Fan Name | JP Name | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| 18: Sexy | 18 "Sexy" | 18「セクシー」 | 100 | [Click here for a video](https://www.youtube.com/watch?v=C0AtS5cOvQ4) |
+| Bite-o'-Burger | Bitten Hamburger | くわえハンバーガー | 80 | [Click here](https://www.google.com/search?q="くわえハンバーガー"+pso2&tbm=isch) |
+| Dazzling Hakama: Sakura | Kenran Bakama Sakura | ケンランバカマ桜 | 400 | [Click here](https://www.google.com/search?q="ケンランバカマ桜"+pso2&tbm=isch) |
+| Fourth Eye | Fourth Eye | フォース・アイ | 60 | [Click here](https://www.google.com/search?q="フォース・アイ"+pso2&tbm=isch) |
+
 ## 4/21/2020
 
 | Official Name | Fan Name | JP Name | SG | Link to more pictures |
