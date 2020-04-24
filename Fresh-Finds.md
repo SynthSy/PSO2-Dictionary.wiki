@@ -5,7 +5,7 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. You will only receive 2 (sometimes 3?) items pictured. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
 # Current Fresh Finds
-## 4/23/2020
+## 4/24/2020
 
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
