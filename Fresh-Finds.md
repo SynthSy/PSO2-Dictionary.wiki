@@ -9,10 +9,10 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Center-Parted Bob | Middle-Parted Short Bob | 中分けショートボブ | 160 | [Click here](https://www.google.com/search?q="中分けショートボブ"+pso2&tbm=isch) |
-| Thousand Rim: Steel | Thousand Rim Steel | サウザンドリム鋼 | 400 | [Click here](https://www.google.com/search?q="サウザンドリム鋼"+pso2&tbm=isch) |
-| War Bonnet | Feather Crown | フェザークラウン | 80 | [Click here](https://www.google.com/search?q="フェザークラウン"+pso2&tbm=isch) |
-| White Cherry Earring | White Cherry Earrings | ホワイトチェリーピアス | 80 | [Click here](https://www.google.com/search?q="ホワイトチェリーピアス"+pso2&tbm=isch) |
+| ?? | Blade Tail | ブレードテイル | 160 | [Click here](https://www.google.com/search?q="ブレードテイル"+pso2&tbm=isch) |
+| ?? | Brown Army Leg Belt | レッグアーミーベルト茶 | 80 | [Click here](https://www.google.com/search?q="レッグアーミーベルト茶"+pso2&tbm=isch) |
+| ?? | Border Casquette | ボーダーキャスケット | 80 | [Click here](https://www.google.com/search?q="ボーダーキャスケット"+pso2&tbm=isch) |
+| ?? | Flower Headband A | フラワーカチューシャＡ | 80 | [Click here](https://www.google.com/search?q="フラワーカチューシャＡ"+pso2&tbm=isch) |
 
 ## Weekly Set for 4/14/2020
 
@@ -50,6 +50,16 @@ PLEASE NOTE: According to the JP in the game, this is the original Dazzling Haka
 | ???  | Outward Curls Long | 外ハネロング | [Click here](https://www.google.com/search?q="外ハネロング"+pso2&tbm=isch) |
 
 # Previous Fresh Finds
+## 4/23/2020
+
+| Official Name | Fan Name | JP Name | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Center-Parted Bob | Middle-Parted Short Bob | 中分けショートボブ | 160 | [Click here](https://www.google.com/search?q="中分けショートボブ"+pso2&tbm=isch) |
+| Thousand Rim: Steel | Thousand Rim Steel | サウザンドリム鋼 | 400 | [Click here](https://www.google.com/search?q="サウザンドリム鋼"+pso2&tbm=isch) |
+| War Bonnet | Feather Crown | フェザークラウン | 80 | [Click here](https://www.google.com/search?q="フェザークラウン"+pso2&tbm=isch) |
+| White Cherry Earring | White Cherry Earrings | ホワイトチェリーピアス | 80 | [Click here](https://www.google.com/search?q="ホワイトチェリーピアス"+pso2&tbm=isch) |
+
+
 ## 4/22/2020
 
 | Official Name | Fan Name | JP Name | SG | Preview |
