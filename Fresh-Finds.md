@@ -10,7 +10,7 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ?? | Blade Tail | ブレードテイル | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-322.html) |
-| ?? | Brown Army Leg Belt | レッグアーミーベルト茶 | 80 | [Click here](https://www.google.com/search?q="レッグアーミーベルト茶"+pso2&tbm=isch) |
+| ?? | Brown Army Leg Belt | レッグアーミーベルト茶 | 80 | [Click here](http://www.bumped.org/psublog/wp-content/uploads/2018/05/Brown-Leg-Army-Belt.jpg) |
 | ?? | Border Casquette | ボーダーキャスケット | 80 | [Click here](https://www.google.com/search?q="ボーダーキャスケット"+pso2&tbm=isch) |
 | ?? | Flower Headband A | フラワーカチューシャＡ | 80 | [Click here](https://www.google.com/search?q="フラワーカチューシャＡ"+pso2&tbm=isch) |
 
