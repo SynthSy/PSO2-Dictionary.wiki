@@ -1,5 +1,6 @@
 Please keep in mind the following when purchasing items from Fresh Finds:
 * Fresh Finds costumes cannot be dyed
+* Some accessories will change color depending on your outfit/cast settings
 * Fresh Finds items are not tradeable
 * Fresh Finds items can _typically_ only be bought once, so that means consumables will only apply to the character you use it on, _not_ all characters.
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. You will only receive 2 (sometimes 3?) items pictured. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
@@ -9,7 +10,7 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Fancy Long Ribbon | Gorgeous Long Ribbon | ケンランロングリボン | 80 | [Click here](https://www.google.com/search?q="ケンランロングリボン"+pso2&tbm=isch) |
+| Fancy Long Ribbon | Gorgeous Long Ribbon | ケンランロングリボン | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1288.html) |
 | Big Butterfly Wings | Big Butterfly | ビッグバタフライ | 160 | [Click here](https://www.google.com/search?q="ビッグバタフライ"+pso2&tbm=isch) |
 | Cross Eyes: Black (S) Eyes | Black Cross Eyes Small | ブラッククロスアイ　小 | 60 | [Click here](https://www.google.com/search?q="ブラッククロスアイ　小"+pso2&tbm=isch) |
 | Close Quarters: Shadow | Close Quarter Shadow | クローズクォーター影 | 400 | [Click here](https://www.google.com/search?q="クローズクォーター影"+pso2&tbm=isch) |
