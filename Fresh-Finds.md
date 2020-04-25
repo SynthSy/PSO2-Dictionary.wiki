@@ -11,8 +11,8 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Fancy Long Ribbon | Gorgeous Long Ribbon | ケンランロングリボン | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1288.html) |
-| Big Butterfly Wings | Big Butterfly | ビッグバタフライ | 160 | [Click here](https://www.google.com/search?q="ビッグバタフライ"+pso2&tbm=isch) |
-| Cross Eyes: Black (S) Eyes | Black Cross Eyes Small | ブラッククロスアイ　小 | 60 | [Click here](https://www.google.com/search?q="ブラッククロスアイ　小"+pso2&tbm=isch) |
+| Big Butterfly Wings | Big Butterfly | ビッグバタフライ | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1015.html) |
+| Cross Eyes: Black (S) Eyes | Black Cross Eyes Small | ブラッククロスアイ　小 | 60 | [Click here](http://renge7777.blog.fc2.com/blog-entry-592.html) |
 | Close Quarters: Shadow | Close Quarter Shadow | クローズクォーター影 | 400 | [Click here](https://www.google.com/search?q="クローズクォーター影"+pso2&tbm=isch) |
 
 ## Weekly Set for 4/14/2020
