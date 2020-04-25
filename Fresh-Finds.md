@@ -5,14 +5,14 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. You will only receive 2 (sometimes 3?) items pictured. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
 # Current Fresh Finds
-## 4/24/2020
+## 4/25/2020
 
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Blade Tail | Blade Tail | ブレードテイル | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-322.html) |
-| Military Leg Pouch: Brown | Brown Army Leg Belt | レッグアーミーベルト茶 | 80 | [Click here](http://www.bumped.org/psublog/wp-content/uploads/2018/05/Brown-Leg-Army-Belt.jpg) |
-| Striped Casquette Hat | Border Casquette | ボーダーキャスケット | 80 | [Click here](https://www.google.com/search?q="ボーダーキャスケット"+pso2&tbm=isch) |
-| Flower Headband A | Flower Headband A | フラワーカチューシャＡ | 80 | [Click here](https://www.google.com/search?q="フラワーカチューシャＡ"+pso2&tbm=isch) |
+| ?? | Gorgeous Long Ribbon | ケンランロングリボン | 80 | [Click here](https://www.google.com/search?q="ケンランロングリボン"+pso2&tbm=isch) |
+| ?? | Big Butterfly | ビッグバタフライ | 160 | [Click here](https://www.google.com/search?q="ビッグバタフライ"+pso2&tbm=isch) |
+| ?? | Black Cross Eyes Small | ブラッククロスアイ　小 | 60 | [Click here](https://www.google.com/search?q="ブラッククロスアイ　小"+pso2&tbm=isch) |
+| ?? | Close Quarter Shadow | クローズクォーター影 | 400 | [Click here](https://www.google.com/search?q="クローズクォーター影"+pso2&tbm=isch) |
 
 ## Weekly Set for 4/14/2020
 
@@ -50,6 +50,15 @@ PLEASE NOTE: According to the JP in the game, this is the original Dazzling Haka
 | ???  | Outward Curls Long | 外ハネロング | [Click here](https://www.google.com/search?q="外ハネロング"+pso2&tbm=isch) |
 
 # Previous Fresh Finds
+## 4/24/2020
+
+| Official Name | Fan Name | JP Name | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Blade Tail | Blade Tail | ブレードテイル | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-322.html) |
+| Military Leg Pouch: Brown | Brown Army Leg Belt | レッグアーミーベルト茶 | 80 | [Click here](http://www.bumped.org/psublog/wp-content/uploads/2018/05/Brown-Leg-Army-Belt.jpg) |
+| Striped Casquette Hat | Border Casquette | ボーダーキャスケット | 80 | [Click here](https://www.google.com/search?q="ボーダーキャスケット"+pso2&tbm=isch) |
+| Flower Headband A | Flower Headband A | フラワーカチューシャＡ | 80 | [Click here](https://www.google.com/search?q="フラワーカチューシャＡ"+pso2&tbm=isch) |
+
 ## 4/23/2020
 
 | Official Name | Fan Name | JP Name | SG | Preview |
