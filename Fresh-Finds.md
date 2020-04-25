@@ -9,10 +9,10 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Gorgeous Long Ribbon | ケンランロングリボン | 80 | [Click here](https://www.google.com/search?q="ケンランロングリボン"+pso2&tbm=isch) |
-| ?? | Big Butterfly | ビッグバタフライ | 160 | [Click here](https://www.google.com/search?q="ビッグバタフライ"+pso2&tbm=isch) |
-| ?? | Black Cross Eyes Small | ブラッククロスアイ　小 | 60 | [Click here](https://www.google.com/search?q="ブラッククロスアイ　小"+pso2&tbm=isch) |
-| ?? | Close Quarter Shadow | クローズクォーター影 | 400 | [Click here](https://www.google.com/search?q="クローズクォーター影"+pso2&tbm=isch) |
+| Fancy Long Ribbon | Gorgeous Long Ribbon | ケンランロングリボン | 80 | [Click here](https://www.google.com/search?q="ケンランロングリボン"+pso2&tbm=isch) |
+| Big Butterfly Wings | Big Butterfly | ビッグバタフライ | 160 | [Click here](https://www.google.com/search?q="ビッグバタフライ"+pso2&tbm=isch) |
+| Cross Eyes: Black (S) Eyes | Black Cross Eyes Small | ブラッククロスアイ　小 | 60 | [Click here](https://www.google.com/search?q="ブラッククロスアイ　小"+pso2&tbm=isch) |
+| Close Quarters: Shadow | Close Quarter Shadow | クローズクォーター影 | 400 | [Click here](https://www.google.com/search?q="クローズクォーター影"+pso2&tbm=isch) |
 
 ## Weekly Set for 4/14/2020
 
