@@ -8,14 +8,14 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 # Current Fresh Finds
 ## 4/26/2020
 
-PLEASE NOTE: The Edel Zellen: Sun preview picture appears to be wrong - The Sun variant is black toned, not white. I'll write up a bug report when I'm done with this. 
+**PLEASE NOTE: The Edel Zellen: Sun preview picture appears to be wrong - The Sun variant is black toned, not white.**
 
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Eternal Form Layer | エターナルＦレイヤー | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-246.html) |
+| Eternal Form Layered | Eternal Form Layer | エターナルＦレイヤー | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-246.html) |
 | Edel Zellen: Sun | Edel Serin Sun | エーデルゼリン陽 | 400 | [Click here](http://www.bumped.org/psublog/wp-content/uploads/2019/09/Edel-Serin-Sun.jpg) |
-| ?? | Hard Waist Pouch A | ハードウェストポーチＡ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1350.html) |
-| ?? | Hard Leg Pouch A | ハードレッグポーチＡ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1352.html) |
+| Waist Pack A | Hard Waist Pouch A | ハードウェストポーチＡ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1350.html) |
+| Leg Pack A | Hard Leg Pouch A | ハードレッグポーチＡ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1352.html) |
 
 
 ## Weekly Set for 4/14/2020
