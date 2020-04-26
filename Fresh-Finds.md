@@ -6,14 +6,17 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. You will only receive 2 (sometimes 3?) items pictured. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
 # Current Fresh Finds
-## 4/25/2020
+## 4/26/2020
+
+PLEASE NOTE: The Edel Zellen: Sun preview picture appears to be wrong - The Sun variant is black toned, not white. I'll write up a bug report when I'm done with this. 
 
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Fancy Long Ribbon | Gorgeous Long Ribbon | ケンランロングリボン | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1288.html) |
-| Big Butterfly Wings | Big Butterfly | ビッグバタフライ | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1015.html) |
-| Cross Eyes: Black (S) Eyes | Black Cross Eyes Small | ブラッククロスアイ　小 | 60 | [Click here](http://renge7777.blog.fc2.com/blog-entry-592.html) |
-| Close Quarters: Shadow | Close Quarter Shadow | クローズクォーター影 | 400 | [Click here](https://www.google.com/search?q="クローズクォーター影"+pso2&tbm=isch) |
+| ?? | Eternal Form Layer | エターナルＦレイヤー | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-246.html) |
+| Edel Zellen: Sun | Edel Serin Sun | エーデルゼリン陽 | 400 | [Click here](http://www.bumped.org/psublog/wp-content/uploads/2019/09/Edel-Serin-Sun.jpg) |
+| ?? | Hard Waist Pouch A | ハードウェストポーチＡ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1350.html) |
+| ?? | Hard Leg Pouch A | ハードレッグポーチＡ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1352.html) |
+
 
 ## Weekly Set for 4/14/2020
 
@@ -51,6 +54,15 @@ PLEASE NOTE: According to the JP in the game, this is the original Dazzling Haka
 | ???  | Outward Curls Long | 外ハネロング | [Click here](https://www.google.com/search?q="外ハネロング"+pso2&tbm=isch) |
 
 # Previous Fresh Finds
+## 4/25/2020
+
+| Official Name | Fan Name | JP Name | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Fancy Long Ribbon | Gorgeous Long Ribbon | ケンランロングリボン | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1288.html) |
+| Big Butterfly Wings | Big Butterfly | ビッグバタフライ | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1015.html) |
+| Cross Eyes: Black (S) Eyes | Black Cross Eyes Small | ブラッククロスアイ　小 | 60 | [Click here](http://renge7777.blog.fc2.com/blog-entry-592.html) |
+| Close Quarters: Shadow | Close Quarter Shadow | クローズクォーター影 | 400 | [Click here](https://www.google.com/search?q="クローズクォーター影"+pso2&tbm=isch) |
+
 ## 4/24/2020
 
 | Official Name | Fan Name | JP Name | SG | Preview |
