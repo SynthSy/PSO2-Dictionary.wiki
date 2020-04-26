@@ -1,5 +1,5 @@
 Please keep in mind the following when purchasing items from Fresh Finds:
-* Fresh Finds costumes cannot be dyed _except the default starting outfit variants_. You should check the Couturier shop in the Shopping Plaza to see the other variants of them first before blowing SG on these specific ones.
+* Fresh Finds costumes cannot be dyed _except the default starting outfit variants_. You should check the Couturier shop (Next to the Unit Broker) in the Shopping Plaza to see the other variants of them first before blowing SG on these specific ones.
 * Some accessories will change color depending on your outfit/cast settings
 * Fresh Finds items are not tradeable
 * Fresh Finds items can _typically_ only be bought once, so that means consumables will only apply to the character you use it on, _not_ all characters.
