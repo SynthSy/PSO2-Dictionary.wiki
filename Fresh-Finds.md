@@ -8,7 +8,7 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 # Current Fresh Finds
 ## 4/26/2020
 
-**PLEASE NOTE: The Edel Zellen: Sun preview picture appears to be wrong - The Sun variant is black toned, not white.**
+**PLEASE NOTE: The Edel Zellen: Sun preview picture appears to be wrong - The Sun variant is black dyed by default, not white.**
 
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
