@@ -6,17 +6,14 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. You will only receive 2 (sometimes 3?) items pictured. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
 # Current Fresh Finds
-## 4/26/2020
-
-**PLEASE NOTE: The Edel Zellen: Sun preview picture appears to be wrong - The Sun variant is black dyed by default, not white.**
+## 4/27/2020
 
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Eternal Form Layered | Eternal Form Layer | エターナルＦレイヤー | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-246.html) |
-| Edel Zellen: Sun | Edel Serin Sun | エーデルゼリン陽 | 400 | [Click here](http://www.bumped.org/psublog/wp-content/uploads/2019/09/Edel-Serin-Sun.jpg) |
-| Waist Pack A | Hard Waist Pouch A | ハードウェストポーチＡ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1350.html) |
-| Leg Pack A | Hard Leg Pouch A | ハードレッグポーチＡ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1352.html) |
-
+| ?? | Lantern Ghost | 提灯お化け | 100 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1633.html) |
+| ?? | Gokou Baori Shadow | ゴコウバオリ影 | 400 | [Click here](https://image.swiki.jp/img1/?host=pso2&page=%E3%82%B4%E3%82%B3%E3%82%A6%E3%83%90%E3%82%AA%E3%83%AA&src=%E3%82%B4%E3%82%B3%E3%82%A6%E3%83%90%E3%82%AA%E3%83%AA%E5%BD%B1.jpg) |
+| ?? | White Half Helmet | ハーフヘルメット　白 | 80 | [Click here](https://www.google.com/search?q="ハーフヘルメット"+pso2&tbm=isch) |
+| ?? | White Fur Earrings | ホワイトファーイヤリング | 80 | [Click here](https://www.google.com/search?q="ホワイトファーイヤリング"+pso2&tbm=isch) |
 
 ## Weekly Set for 4/14/2020
 
@@ -54,6 +51,17 @@ PLEASE NOTE: According to the JP in the game, this is the original Dazzling Haka
 | ???  | Outward Curls Long | 外ハネロング | [Click here](https://www.google.com/search?q="外ハネロング"+pso2&tbm=isch) |
 
 # Previous Fresh Finds
+## 4/26/2020
+
+**PLEASE NOTE: The Edel Zellen: Sun preview picture appears to be wrong - The Sun variant is black dyed by default, not white.**
+
+| Official Name | Fan Name | JP Name | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Eternal Form Layered | Eternal Form Layer | エターナルＦレイヤー | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-246.html) |
+| Edel Zellen: Sun | Edel Serin Sun | エーデルゼリン陽 | 400 | [Click here](http://www.bumped.org/psublog/wp-content/uploads/2019/09/Edel-Serin-Sun.jpg) |
+| Waist Pack A | Hard Waist Pouch A | ハードウェストポーチＡ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1350.html) |
+| Leg Pack A | Hard Leg Pouch A | ハードレッグポーチＡ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1352.html) |
+
 ## 4/25/2020
 
 | Official Name | Fan Name | JP Name | SG | Preview |
