@@ -25,10 +25,10 @@ Default table:
 
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Silk Hat | シルクハット | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-557.html) |
-| ?? | Pure Maid Brim | ピュアメイドブリム | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-634.html) |
-| ?? | Red Reading Eye | リーディングアイ　赤 | 160 | [Click here](https://www.google.com/search?q="リーディングアイ　赤"+pso2&tbm=isch) |
-| ?? | Hard Leg Pouch B | ハードレッグポーチＢ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1353.html) |
+| Silk Hat | Silk Hat | シルクハット | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-557.html) |
+| Pure Maid Brim | Pure Maid Brim | ピュアメイドブリム | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-634.html) |
+| Reading Eye: Red | Red Reading Eye | リーディングアイ　赤 | 160 | [Click here](https://www.google.com/search?q="リーディングアイ　赤"+pso2&tbm=isch) |
+| Leg Pack B | Hard Leg Pouch B | ハードレッグポーチＢ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1353.html) |
 
 ## Weekly Set for 4/28/2020 - 5/12/2020
 <!---
@@ -45,7 +45,7 @@ This purchase includes the following item(s):
 
 -->
 
-### ?? (??) [400 SG]
+### Butler's Tailcoat (Men's Outfits) [400 SG]
 JP Name: バトラーテイルコート
 
 Fan Name: Butler Tailcoat
@@ -55,7 +55,7 @@ This purchase includes the following item(s):
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ?? | Butler Tailcoat | バトラーテイルコート | Costume | [Click here](https://www.google.com/search?q="バトラーテイルコート"+pso2&tbm=isch) |
 
-### ?? (??) [400 SG]
+### Pure Maid Dress (Women's Outfits) [400 SG]
 JP Name: ピュアメイドドレス
 
 Fan Name: Pure Maid Dress
@@ -65,7 +65,7 @@ This purchase includes the following item(s):
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ?? | Pure Maid Dress | ピュアメイドドレス | Costume | [Click here](https://www.google.com/search?q="ピュアメイドドレス"+pso2&tbm=isch) |
 
-### ?? (??) [520 SG]
+### Chinese Dress Set (Packages) [520 SG]
 JP Name: チャイナドレスセット
 
 Fan Name: China Dress Set
