@@ -74,7 +74,7 @@ This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ?? | China Dress | チャイナドレス | Costume | [Click here](https://www.google.com/search?q="チャイナドレス"+pso2&tbm=isch) |
-| ?? | China Chignon | チャイナシニヨン | Hair | [Click here](https://www.google.com/search?q="チャイナシニヨン"+pso2&tbm=isch) |
+| ?? | China Chignon | チャイナシニヨン | Hair | [Click here](http://renge7777.blog.fc2.com/blog-entry-163.html) |
 
 # Previous Fresh Finds
 ## Weekly Set for 4/14/2020 - 4/27/2020
