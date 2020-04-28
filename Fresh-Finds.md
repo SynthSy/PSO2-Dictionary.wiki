@@ -39,9 +39,9 @@ JP Name: ??
 Fan Name: ??
 
 This purchase includes the following item(s):
-| Official Translation  | Fan Translation | Japanese Name | Link to more pictures |
-| ------------- | ------------- | ------------- | ------------- |
-| ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
 
 -->
 
@@ -51,9 +51,9 @@ JP Name: バトラーテイルコート
 Fan Name: Butler Tailcoat
 
 This purchase includes the following item(s):
-| Official Translation  | Fan Translation | Japanese Name | Link to more pictures |
-| ------------- | ------------- | ------------- | ------------- |
-| ?? | Butler Tailcoat | バトラーテイルコート | [Click here](https://www.google.com/search?q="バトラーテイルコート"+pso2&tbm=isch) |
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ?? | Butler Tailcoat | バトラーテイルコート | Costume | [Click here](https://www.google.com/search?q="バトラーテイルコート"+pso2&tbm=isch) |
 
 ### ?? (??) [400 SG]
 JP Name: ピュアメイドドレス
@@ -61,9 +61,9 @@ JP Name: ピュアメイドドレス
 Fan Name: Pure Maid Dress
 
 This purchase includes the following item(s):
-| Official Translation  | Fan Translation | Japanese Name | Link to more pictures |
-| ------------- | ------------- | ------------- | ------------- |
-| ?? | Pure Maid Dress | ピュアメイドドレス | [Click here](https://www.google.com/search?q="ピュアメイドドレス"+pso2&tbm=isch) |
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ?? | Pure Maid Dress | ピュアメイドドレス | Costume | [Click here](https://www.google.com/search?q="ピュアメイドドレス"+pso2&tbm=isch) |
 
 ### ?? (??) [520 SG]
 JP Name: チャイナドレスセット
@@ -71,10 +71,10 @@ JP Name: チャイナドレスセット
 Fan Name: China Dress Set
 
 This purchase includes the following item(s):
-| Official Translation  | Fan Translation | Japanese Name | Link to more pictures |
-| ------------- | ------------- | ------------- | ------------- |
-| ?? | China Dress | チャイナドレス | [Click here](https://www.google.com/search?q="チャイナドレス"+pso2&tbm=isch) |
-| ?? | China Chignon | チャイナシニヨン | [Click here](https://www.google.com/search?q="チャイナシニヨン"+pso2&tbm=isch) |
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ?? | China Dress | チャイナドレス | Costume | [Click here](https://www.google.com/search?q="チャイナドレス"+pso2&tbm=isch) |
+| ?? | China Chignon | チャイナシニヨン | Hair | [Click here](https://www.google.com/search?q="チャイナシニヨン"+pso2&tbm=isch) |
 
 # Previous Fresh Finds
 ## Weekly Set for 4/14/2020 - 4/27/2020
