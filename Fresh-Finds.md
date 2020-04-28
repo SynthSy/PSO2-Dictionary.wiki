@@ -19,6 +19,7 @@ Default table:
 | ?? | ?? | ?? | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
 
 -->
+
 # Current Fresh Finds
 ## 4/27/2020
 
@@ -30,39 +31,47 @@ Default table:
 | ?? | Hard Leg Pouch B | ハードレッグポーチＢ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1353.html) |
 
 ## Weekly Set for 4/28/2020 - 5/12/2020
+<!---
+Default weekly:
+### ?? (??) [?? SG]
+JP Name: ??
 
-### Yoshino Tefura Set (Packages) [520 SG]
-JP Name: ヨシノテフラセット
+Fan Name: ??
 
-Fan Name: Yoshino Tefura Set
-
-This package includes the following items:
+This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- |
-| Yoshino Tefura  | Yoshino Tefura | ヨシノテフラ | [Click here](https://www.google.com/search?q="ヨシノテフラ"+pso2&tbm=isch) |
-| Yoshino Tefura Hair  | Yoshino Tefura Hair | ヨシノテフラヘアー | [Click here](https://www.google.com/search?q="ヨシノテフラヘアー"+pso2&tbm=isch) |
+| ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
 
-### Aureole Haori (Men's Outfits) [400 SG]
-JP Name: ゴコウバオリセット
+-->
 
-Fan Name: Gokou Baori Set
+### ?? (??) [?? SG]
+JP Name: ??
 
-This package includes the following items:
+Fan Name: ??
+
+This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- |
-| Aureole Haori  | Gokou Baori | ゴコウバオリ | [Click here](https://www.google.com/search?q="ゴコウバオリ"+pso2&tbm=isch) |
-| ???  | Black Gemstone Necklace | 玉石ネックレス　黒 | [Click here](https://www.google.com/search?q="玉石ネックレス　黒"+pso2&tbm=isch) |
+| ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+### ?? (??) [?? SG]
+JP Name: ??
 
-### Dazzling Hakama (Women's Outfits) [400 SG]
-JP Name: ケンランバカマ
+Fan Name: ??
 
-Fan Name: Kenran Bakama
-
-PLEASE NOTE: According to the JP in the game, this is the original Dazzling Hakama set, which includes the Outward Curls Long hair. There is a second set that includes a different hairstyle, but this is specifically called the Dazzling Hakama B set. So again, according to what the game says, this package should include the following items:
+This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- |
-| Dazzling Hakama  | Kenran Bakama | ケンランバカマ | [Click here](https://www.google.com/search?q="ケンランバカマ"+pso2&tbm=isch) |
-| ???  | Outward Curls Long | 外ハネロング | [Click here](https://www.google.com/search?q="外ハネロング"+pso2&tbm=isch) |
+| ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+### ?? (??) [?? SG]
+JP Name: ??
+
+Fan Name: ??
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- |
+| ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
 
 # Previous Fresh Finds
 ## Weekly Set for 4/14/2020 - 4/27/2020
