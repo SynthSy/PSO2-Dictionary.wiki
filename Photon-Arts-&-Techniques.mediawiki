@@ -547,15 +547,15 @@ To be added
 {| 	
 ! Japanese !! Fan Translation !! NA Official	
 |-	
-| ラッピーメロディー || Rappy Melody || ??	
+| ラッピーメロディー || Rappy Melody || Rappy Melody	
 |-	
-| ラッピードロップ || Rappy Drop || ??	
+| ラッピードロップ || Rappy Drop || Rappy Drop	
 |-	
-| ラッピーキャノン || Rappy Cannon || ??	
+| ラッピーキャノン || Rappy Cannon || Rappy Cannon	
 |-	
-| ラッピーソニック || Rappy Sonic || ??	
+| ラッピーソニック || Rappy Sonic || Rappy Sonic	
 |-	
-| ラッピーエンド || Rappy End || ??	
+| ラッピーエンド || Rappy End || Rappy Finisher	
 |-	
 |}	
 
