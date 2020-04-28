@@ -53,7 +53,7 @@ Fan Name: Butler Tailcoat
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Butler Tailcoat | バトラーテイルコート | Costume | [Click here](https://www.google.com/search?q="バトラーテイルコート"+pso2&tbm=isch) |
+| Butler's Tailcoat | Butler Tailcoat | バトラーテイルコート | Costume | [Click here](https://www.google.com/search?q="バトラーテイルコート"+pso2&tbm=isch) |
 
 ### Pure Maid Dress (Women's Outfits) [400 SG]
 JP Name: ピュアメイドドレス
@@ -63,7 +63,7 @@ Fan Name: Pure Maid Dress
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Pure Maid Dress | ピュアメイドドレス | Costume | [Click here](https://www.google.com/search?q="ピュアメイドドレス"+pso2&tbm=isch) |
+| Pure Maid Dress | Pure Maid Dress | ピュアメイドドレス | Costume | [Click here](https://www.google.com/search?q="ピュアメイドドレス"+pso2&tbm=isch) |
 
 ### Chinese Dress Set (Packages) [520 SG]
 JP Name: チャイナドレスセット
@@ -73,7 +73,7 @@ Fan Name: China Dress Set
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | China Dress | チャイナドレス | Costume | [Click here](https://www.google.com/search?q="チャイナドレス"+pso2&tbm=isch) |
+| Chinese Dress | China Dress | チャイナドレス | Costume | [Click here](https://www.google.com/search?q="チャイナドレス"+pso2&tbm=isch) |
 | ?? | China Chignon | チャイナシニヨン | Hair | [Click here](http://renge7777.blog.fc2.com/blog-entry-163.html) |
 
 # Previous Fresh Finds
