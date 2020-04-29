@@ -21,14 +21,14 @@ Default table:
 -->
 
 # Current Fresh Finds
-## 4/27/2020
+## 4/29/2020
 
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Silk Hat | Silk Hat | シルクハット | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-557.html) |
-| Pure Maid Brim | Pure Maid Brim | ピュアメイドブリム | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-634.html) |
-| Reading Eye: Red | Red Reading Eye | リーディングアイ　赤 | 160 | [Click here](https://www.google.com/search?q="リーディングアイ　赤"+pso2&tbm=isch) |
-| Leg Pack B | Hard Leg Pouch B | ハードレッグポーチＢ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1353.html) |
+| ?? | Lady Butler Coat | レディバトラーコート | 80 | [Click here](https://www.google.com/search?q="レディバトラーコート"+pso2&tbm=isch) |
+| ?? | Goron Pillars | ゴロンピラー | 80 | [Click here](https://www.google.com/search?q="ゴロンピラー"+pso2&tbm=isch) |
+| ?? | Pastry Cap A | パティシエキャップＡ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-523.html) |
+| ?? | Monochrome Mini Hat | モノクロミニハット | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-13.html) |
 
 ## Weekly Set for 4/28/2020 - 5/12/2020
 <!---
@@ -77,6 +77,15 @@ This purchase includes the following item(s):
 | ?? | China Chignon | チャイナシニヨン | Hair | [Click here](http://renge7777.blog.fc2.com/blog-entry-163.html) |
 
 # Previous Fresh Finds
+## 4/28/2020
+
+| Official Name | Fan Name | JP Name | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Silk Hat | Silk Hat | シルクハット | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-557.html) |
+| Pure Maid Brim | Pure Maid Brim | ピュアメイドブリム | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-634.html) |
+| Reading Eye: Red | Red Reading Eye | リーディングアイ　赤 | 160 | [Click here](https://www.google.com/search?q="リーディングアイ　赤"+pso2&tbm=isch) |
+| Leg Pack B | Hard Leg Pouch B | ハードレッグポーチＢ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1353.html) |
+
 ## Weekly Set for 4/14/2020 - 4/27/2020
 
 ### Yoshino Tefura Set (Packages) [520 SG]
