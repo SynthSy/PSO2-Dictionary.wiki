@@ -356,6 +356,7 @@
 | Japanese | Fan Translation | NA Official |
 |----------|------------------|-------------|
 | ラッピー | Rappy | Rappy |
+|アクス・ラッピー | ARKS Rappy | ARKS Rappy |
 | サマー・ラッピー | Summer Rappy | ?? |
 | ラタン・ラッピー | Latan Rappy | ?? |
 | セント・ラッピー | Saint Rappy | ?? |
