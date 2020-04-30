@@ -21,14 +21,14 @@ Default table:
 -->
 
 # Current Fresh Finds
-## 4/29/2020
+## 4/30/2020
 
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Lady Butler Coat | レディバトラーコート | 80 | [Click here](https://www.google.com/search?q="レディバトラーコート"+pso2&tbm=isch) |
-| ?? | Goron Pillars | ゴロンピラー | 80 | [Click here](https://www.google.com/search?q="ゴロンピラー"+pso2&tbm=isch) |
-| ?? | Pastry Cap A | パティシエキャップＡ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-523.html) |
-| ?? | Monochrome Mini Hat | モノクロミニハット | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-13.html) |
+| ?? | Gas Mask A | ガスマスクＡ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1012.html) |
+| ?? | Gothic Hair Accessory A | ゴシックヘアアクセＡ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-620.html) |
+| ?? | Panda Lantern | パンダランタン | 160 | [Click here](https://www.google.com/search?q="パンダランタン"+pso2&tbm=isch) |
+| ?? | ?? | シールドピアス　銀 | 80 | [Click here](https://www.google.com/search?q="シールドピアス　銀"+pso2&tbm=isch) |
 
 ## Weekly Set for 4/28/2020 - 5/12/2020
 <!---
@@ -77,6 +77,15 @@ This purchase includes the following item(s):
 | ?? | China Chignon | チャイナシニヨン | Hair | [Click here](http://renge7777.blog.fc2.com/blog-entry-163.html) |
 
 # Previous Fresh Finds
+## 4/29/2020
+
+| Official Name | Fan Name | JP Name | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ?? | Lady Butler Coat | レディバトラーコート | 80 | [Click here](https://www.google.com/search?q="レディバトラーコート"+pso2&tbm=isch) |
+| ?? | Goron Pillars | ゴロンピラー | 80 | [Click here](https://www.google.com/search?q="ゴロンピラー"+pso2&tbm=isch) |
+| ?? | Pastry Cap A | パティシエキャップＡ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-523.html) |
+| ?? | Monochrome Mini Hat | モノクロミニハット | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-13.html) |
+
 ## 4/28/2020
 
 | Official Name | Fan Name | JP Name | SG | Preview |
