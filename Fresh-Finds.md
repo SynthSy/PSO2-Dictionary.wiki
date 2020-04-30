@@ -27,7 +27,7 @@ Default table:
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ?? | Gas Mask A | ガスマスクＡ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1012.html) |
 | ?? | Gothic Hair Accessory A | ゴシックヘアアクセＡ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-620.html) |
-| ?? | Panda Lantern | パンダランタン | 160 | [Click here](https://www.google.com/search?q="パンダランタン"+pso2&tbm=isch) |
+| ?? | Panda Lantern | パンダランタン | 160 | [Click here](https://www.bumped.org/psublog/wp-content/uploads/2015/11/Panda-Lantern.jpg) |
 | ?? | Silver Shield Earrings | シールドピアス　銀 | 80 | [Click here](https://i.imgur.com/IdARNG7.png) |
 
 ## Weekly Set for 4/28/2020 - 5/12/2020
