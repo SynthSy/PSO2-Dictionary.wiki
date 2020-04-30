@@ -28,7 +28,7 @@ Default table:
 | ?? | Gas Mask A | ガスマスクＡ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1012.html) |
 | ?? | Gothic Hair Accessory A | ゴシックヘアアクセＡ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-620.html) |
 | ?? | Panda Lantern | パンダランタン | 160 | [Click here](https://www.google.com/search?q="パンダランタン"+pso2&tbm=isch) |
-| ?? | ?? | シールドピアス　銀 | 80 | [Click here](https://www.google.com/search?q="シールドピアス　銀"+pso2&tbm=isch) |
+| ?? | Silver Shield Earrings | シールドピアス　銀 | 80 | [Click here](https://pso2.swiki.jp/index.php?plugin=attach&refer=%E3%82%A8%E3%82%B9%E3%83%86%2F%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B5%E3%83%AA%E3%83%BC%EF%BC%88%E9%A0%AD%E9%83%A8%E4%B8%AD%E6%AE%B5%EF%BC%89&openfile=%E3%82%B7%E3%83%BC%E3%83%AB%E3%83%89%E3%83%94%E3%82%A2%E3%82%B9%E3%80%80%E9%8A%80.jpg) |
 
 ## Weekly Set for 4/28/2020 - 5/12/2020
 <!---
