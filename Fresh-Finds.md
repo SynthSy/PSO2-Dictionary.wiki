@@ -26,10 +26,11 @@ There appears to be a package currently being sold in the SG Shop? The details a
 
 | Official Name | Fan Name | JP Name | Preview |
 | ------------- | ------------- | ------------- | ------------- |
-| ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
-| ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
-| ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
-| ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| ?? | 267 "Cooking" | 267「料理する」 | [Click here](https://www.youtube.com/watch?v=wsdvt74rI1M) |
+| ?? | 341 "Pitfall" | 341「落とし穴」 | [Click here](https://www.youtube.com/watch?v=gPKxIdfvfy4) |
+| ?? | 344 "Teleport" | 344「瞬間移動」 | [Click here](https://www.youtube.com/watch?v=bujY08mLyjo) |
+| ?? | Shampoo Style M | シャンプースタイルＭ | [Click here](https://www.google.com/search?q="シャンプースタイルＭ"+pso2&tbm=isch) |
+| ?? | Shampoo Style F | シャンプースタイルＦ | [Click here](https://www.google.com/search?q="シャンプースタイルＦ"+pso2&tbm=isch) |
 
 ## 5/1/2020
 
