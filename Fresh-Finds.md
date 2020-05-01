@@ -22,6 +22,12 @@ Default table:
 
 # Current Fresh Finds
 ## SG Sale Shop
+Please keep in mind the following when purchasing items from the SG Shop:
+* SG Shop costumes cannot be dyed _except the default starting outfit variants_. You should check the Couturier shop (Next to the Unit Broker) in the Shopping Plaza to see the other variants of them first before blowing SG on these specific ones.
+* Some accessories will change color depending on your outfit/cast settings
+* SG Shop items are not tradeable
+* SG Shop items can _typically_ only be bought once, so that means consumables will only apply to the character you use it on, _not_ all characters.
+
 There appears to be a package currently being sold in the SG Shop? The details are as follows:
 
 | Official Name | Fan Name | JP Name | Preview |
