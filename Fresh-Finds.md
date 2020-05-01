@@ -21,7 +21,7 @@ Default table:
 -->
 
 # Current Fresh Finds
-##SG Sale Shop
+## SG Sale Shop
 There appears to be a package currently being sold in the SG Shop? The details are as follows:
 
 | Official Name | Fan Name | JP Name | Preview |
