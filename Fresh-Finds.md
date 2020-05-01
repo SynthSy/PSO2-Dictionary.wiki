@@ -21,6 +21,16 @@ Default table:
 -->
 
 # Current Fresh Finds
+##SG Sale Shop
+There appears to be a package currently being sold in the SG Shop? The details are as follows:
+
+| Official Name | Fan Name | JP Name | Preview |
+| ------------- | ------------- | ------------- | ------------- |
+| ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+
 ## 5/1/2020
 
 | Official Name | Fan Name | JP Name | SG | Preview |
