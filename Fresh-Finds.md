@@ -95,6 +95,10 @@ This purchase includes the following item(s):
 | ?? | China Chignon | チャイナシニヨン | Hair | [Click here](http://renge7777.blog.fc2.com/blog-entry-163.html) |
 
 # Previous Fresh Finds
+
+<details>
+  <summary>Click to view previous Fresh Finds</summary>
+
 ## 4/30/2020
 
 | Official Name | Fan Name | JP Name | SG | Preview |
@@ -289,3 +293,4 @@ Notes: The 3rd item, Rose Ribbon Corsage (ローズリボンコサージュ) loo
 | Iguana Shoulder-mount | Shoulder Iguana | 肩乗りイグアナ | 160 | [Click here](https://www.google.com/search?q="肩乗りイグアナ"+pso2&tbm=isch) |
 | Electric Guitar | Electric Guitar Accessory | エレキギターアクセ | 160 | [Click here](https://www.google.com/search?q="エレキギターアクセ"+pso2&tbm=isch) |
 | Pink Ribbon | Pink Ribbon | ピンクリボン | 80 | [Click here](https://www.google.com/search?q="ピンクリボン"+pso2&tbm=isch) |
+</details>
