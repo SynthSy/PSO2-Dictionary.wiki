@@ -21,14 +21,14 @@ Default table:
 -->
 
 # Current Fresh Finds
-## 4/30/2020
+## 5/1/2020
 
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Gas Mask A | Gas Mask A | ガスマスクＡ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1012.html) |
-| Gothic Hair Accessory A | Gothic Hair Accessory A | ゴシックヘアアクセＡ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-620.html) |
-| Panda Lantern | Panda Lantern | パンダランタン | 160 | [Click here](https://www.bumped.org/psublog/wp-content/uploads/2015/11/Panda-Lantern.jpg) |
-| Shield Earrings: Silver | Silver Shield Earrings | シールドピアス　銀 | 80 | [Click here](https://i.imgur.com/IdARNG7.png) |
+| ?? | Pure Maid Dress Shadow | ピュアメイドドレス影 | 400 | [Click here](https://www.google.com/search?q="ピュアメイドドレス影"+pso2&tbm=isch) |
+| ?? | Waist Ribbon A | ウェストリボンＡ | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1597.html) |
+| ?? | Stuffed Toy Hat | ぬいぐるみハット | 160 | [Click here](https://www.google.com/search?q="ぬいぐるみハット"+pso2&tbm=isch) |
+| ?? | Brown Argyle Bag | アーガイルバッグ　茶 | 80 | [Click here](https://www.google.com/search?q="アーガイルバッグ茶"+pso2&tbm=isch) |
 
 ## Weekly Set for 4/28/2020 - 5/12/2020
 <!---
@@ -77,6 +77,15 @@ This purchase includes the following item(s):
 | ?? | China Chignon | チャイナシニヨン | Hair | [Click here](http://renge7777.blog.fc2.com/blog-entry-163.html) |
 
 # Previous Fresh Finds
+## 4/30/2020
+
+| Official Name | Fan Name | JP Name | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Gas Mask A | Gas Mask A | ガスマスクＡ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1012.html) |
+| Gothic Hair Accessory A | Gothic Hair Accessory A | ゴシックヘアアクセＡ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-620.html) |
+| Panda Lantern | Panda Lantern | パンダランタン | 160 | [Click here](https://www.bumped.org/psublog/wp-content/uploads/2015/11/Panda-Lantern.jpg) |
+| Shield Earrings: Silver | Silver Shield Earrings | シールドピアス　銀 | 80 | [Click here](https://i.imgur.com/IdARNG7.png) |
+
 ## 4/29/2020
 
 | Official Name | Fan Name | JP Name | SG | Preview |
