@@ -32,20 +32,20 @@ There appears to be a package currently being sold in the SG Shop? The details a
 
 | Official Name | Fan Name | JP Name | Preview |
 | ------------- | ------------- | ------------- | ------------- |
-| ?? | 267 "Cooking" | 267「料理する」 | [Click here](https://www.youtube.com/watch?v=wsdvt74rI1M) |
-| ?? | 341 "Pitfall" | 341「落とし穴」 | [Click here](https://www.youtube.com/watch?v=gPKxIdfvfy4) |
-| ?? | 344 "Teleport" | 344「瞬間移動」 | [Click here](https://www.youtube.com/watch?v=bujY08mLyjo) |
-| ?? | Shampoo Style M | シャンプースタイルＭ | [Click here](https://www.google.com/search?q="シャンプースタイルＭ"+pso2&tbm=isch) |
-| ?? | Shampoo Style F | シャンプースタイルＦ | [Click here](https://www.google.com/search?q="シャンプースタイルＦ"+pso2&tbm=isch) |
+| 267: Cook | 267 "Cooking" | 267「料理する」 | [Click here](https://www.youtube.com/watch?v=wsdvt74rI1M) |
+| 341: Pitfall | 341 "Pitfall" | 341「落とし穴」 | [Click here](https://www.youtube.com/watch?v=gPKxIdfvfy4) |
+| 344: Flash Step | 344 "Teleport" | 344「瞬間移動」 | [Click here](https://www.youtube.com/watch?v=bujY08mLyjo) |
+| Sudsy Style M | Shampoo Style M | シャンプースタイルＭ | [Click here](https://www.google.com/search?q="シャンプースタイルＭ"+pso2&tbm=isch) |
+| Sudsy Style F | Shampoo Style F | シャンプースタイルＦ | [Click here](https://www.google.com/search?q="シャンプースタイルＦ"+pso2&tbm=isch) |
 
 ## 5/1/2020
 
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Pure Maid Dress Shadow | ピュアメイドドレス影 | 400 | [Click here](https://www.google.com/search?q="ピュアメイドドレス影"+pso2&tbm=isch) |
-| ?? | Waist Ribbon A | ウェストリボンＡ | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1597.html) |
-| ?? | Stuffed Toy Hat | ぬいぐるみハット | 160 | [Click here](https://www.google.com/search?q="ぬいぐるみハット"+pso2&tbm=isch) |
-| ?? | Brown Argyle Bag | アーガイルバッグ　茶 | 80 | [Click here](https://www.google.com/search?q="アーガイルバッグ茶"+pso2&tbm=isch) |
+| Pure Maid Dress: Shadow | Pure Maid Dress Shadow | ピュアメイドドレス影 | 400 | [Click here](https://www.google.com/search?q="ピュアメイドドレス影"+pso2&tbm=isch) |
+| Waist Ribbon A | Waist Ribbon A | ウェストリボンＡ | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1597.html) |
+| Stuffed Hat | Stuffed Toy Hat | ぬいぐるみハット | 160 | [Click here](https://www.google.com/search?q="ぬいぐるみハット"+pso2&tbm=isch) |
+| Argyle Handbag: Brown | Brown Argyle Bag | アーガイルバッグ　茶 | 80 | [Click here](https://www.google.com/search?q="アーガイルバッグ茶"+pso2&tbm=isch) |
 
 ## Weekly Set for 4/28/2020 - 5/12/2020
 <!---
