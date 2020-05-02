@@ -39,14 +39,14 @@ Default table:
 
 -->
 
-## 5/1/2020
+## 5/2/2020
 
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Pure Maid Dress: Shadow | Pure Maid Dress Shadow | ピュアメイドドレス影 | 400 | [Click here](https://www.google.com/search?q="ピュアメイドドレス影"+pso2&tbm=isch) |
-| Waist Ribbon A | Waist Ribbon A | ウェストリボンＡ | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1597.html) |
-| Stuffed Hat | Stuffed Toy Hat | ぬいぐるみハット | 160 | [Click here](https://www.google.com/search?q="ぬいぐるみハット"+pso2&tbm=isch) |
-| Argyle Handbag: Brown | Brown Argyle Bag | アーガイルバッグ　茶 | 80 | [Click here](https://www.google.com/search?q="アーガイルバッグ茶"+pso2&tbm=isch) |
+| ?? | Black Ribbon Braid L | リボンおさげＬ　黒 | 80 | [Click here](https://www.google.com/search?q="リボンおさげＬ黒"+pso2&tbm=isch) |
+| ?? | Butler Tailcoat Shadow | バトラーテイルコート影 | 400 | [Click here](https://www.google.com/search?q="バトラーテイルコート影"+pso2&tbm=isch) |
+| ?? | Black Thick Square Glasses | 縁太スクエアメガネ　黒 | 80 | [Click here](https://www.google.com/search?q="縁太スクエアメガネ　黒"+pso2&tbm=isch) |
+| ?? | Pink Fur Bracelet | ピンクファーブレス | 80 | [Click here](https://www.google.com/search?q="ピンクファーブレス"+pso2&tbm=isch) |
 
 ## Weekly Set for 4/28/2020 - 5/12/2020
 <!---
@@ -98,6 +98,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 5/1/2020
+
+| Official Name | Fan Name | JP Name | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Pure Maid Dress: Shadow | Pure Maid Dress Shadow | ピュアメイドドレス影 | 400 | [Click here](https://www.google.com/search?q="ピュアメイドドレス影"+pso2&tbm=isch) |
+| Waist Ribbon A | Waist Ribbon A | ウェストリボンＡ | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1597.html) |
+| Stuffed Hat | Stuffed Toy Hat | ぬいぐるみハット | 160 | [Click here](https://www.google.com/search?q="ぬいぐるみハット"+pso2&tbm=isch) |
+| Argyle Handbag: Brown | Brown Argyle Bag | アーガイルバッグ　茶 | 80 | [Click here](https://www.google.com/search?q="アーガイルバッグ茶"+pso2&tbm=isch) |
 
 ## 4/30/2020
 
