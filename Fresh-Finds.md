@@ -48,7 +48,7 @@ Default table:
 | Thick Frame Square Glasses: Black | Black Thick Square Glasses | 縁太スクエアメガネ　黒 | 80 | [Click here](https://www.google.com/search?q="縁太スクエアメガネ　黒"+pso2&tbm=isch) |
 | Fur Bracelet & Ring: Pink | Pink Fur Bracelet | ピンクファーブレス | 80 | [Click here](https://www.google.com/search?q="ピンクファーブレス"+pso2&tbm=isch) |
 
-## Weekly Set for 4/28/2020 - 5/12/2020
+## Bi-weekly Set for 4/28/2020 - 5/12/2020
 <!---
 Default weekly:
 ### ?? (??) [?? SG]
