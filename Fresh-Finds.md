@@ -43,10 +43,10 @@ Default table:
 
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Black Ribbon Braid L | リボンおさげＬ　黒 | 80 | [Click here](https://www.google.com/search?q="リボンおさげＬ黒"+pso2&tbm=isch) |
-| ?? | Butler Tailcoat Shadow | バトラーテイルコート影 | 400 | [Click here](https://www.google.com/search?q="バトラーテイルコート影"+pso2&tbm=isch) |
-| ?? | Black Thick Square Glasses | 縁太スクエアメガネ　黒 | 80 | [Click here](https://www.google.com/search?q="縁太スクエアメガネ　黒"+pso2&tbm=isch) |
-| ?? | Pink Fur Bracelet | ピンクファーブレス | 80 | [Click here](https://www.google.com/search?q="ピンクファーブレス"+pso2&tbm=isch) |
+| Ribbon Braid L: Black| Black Ribbon Braid L | リボンおさげＬ　黒 | 80 | [Click here](https://www.google.com/search?q="リボンおさげＬ黒"+pso2&tbm=isch) |
+| Butler's Tailcoat: Shadow | Butler Tailcoat Shadow | バトラーテイルコート影 | 400 | [Click here](https://www.google.com/search?q="バトラーテイルコート影"+pso2&tbm=isch) |
+| Thick Frame Square Glasses: Black | Black Thick Square Glasses | 縁太スクエアメガネ　黒 | 80 | [Click here](https://www.google.com/search?q="縁太スクエアメガネ　黒"+pso2&tbm=isch) |
+| Fur Bracelet & Ring: Pink | Pink Fur Bracelet | ピンクファーブレス | 80 | [Click here](https://www.google.com/search?q="ピンクファーブレス"+pso2&tbm=isch) |
 
 ## Weekly Set for 4/28/2020 - 5/12/2020
 <!---
