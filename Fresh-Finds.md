@@ -303,3 +303,10 @@ Notes: The 3rd item, Rose Ribbon Corsage (ローズリボンコサージュ) loo
 | Electric Guitar | Electric Guitar Accessory | エレキギターアクセ | 160 | [Click here](https://www.google.com/search?q="エレキギターアクセ"+pso2&tbm=isch) |
 | Pink Ribbon | Pink Ribbon | ピンクリボン | 80 | [Click here](https://www.google.com/search?q="ピンクリボン"+pso2&tbm=isch) |
 </details>
+
+# Previous SG Sale Packages
+
+<details>
+  <summary>Click to view previous SG sale packages</summary>
+
+</details>
