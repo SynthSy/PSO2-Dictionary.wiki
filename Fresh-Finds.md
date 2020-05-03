@@ -43,10 +43,10 @@ Default table:
 
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | 187 "Sweeping" | 187「掃除」 | 200 | [Click here](https://www.youtube.com/watch?v=YNNGFHz0uGs) |
-| ?? | Silver Panja | シルバーパンジャ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-619.html) |
-| ?? | Burning Eyes S | バーニングアイ　小 | 60 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1282.html) |
-| ?? | Navigator Dress | ナビゲータードレス | 400 | [Click here](https://www.google.com/search?q="ナビゲータードレス"+pso2&tbm=isch) |
+| 187: Tidy Up | 187 "Sweeping" | 187「掃除」 | 200 | [Click here](https://www.youtube.com/watch?v=YNNGFHz0uGs) |
+| Silver Panja | Silver Panja | シルバーパンジャ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-619.html) |
+| Burning Eyes (S) | Burning Eyes S | バーニングアイ　小 | 60 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1282.html) |
+| Navigator Dress | Navigator Dress | ナビゲータードレス | 400 | [Click here](https://www.google.com/search?q="ナビゲータードレス"+pso2&tbm=isch) |
 
 ## Bi-weekly Set for 4/28/2020 - 5/12/2020
 <!---
