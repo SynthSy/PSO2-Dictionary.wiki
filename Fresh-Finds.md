@@ -39,14 +39,14 @@ Default table:
 
 -->
 
-## 5/2/2020
+## 5/3/2020
 
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Ribbon Braid L: Black| Black Ribbon Braid L | リボンおさげＬ　黒 | 80 | [Click here](https://www.google.com/search?q="リボンおさげＬ黒"+pso2&tbm=isch) |
-| Butler's Tailcoat: Shadow | Butler Tailcoat Shadow | バトラーテイルコート影 | 400 | [Click here](https://www.google.com/search?q="バトラーテイルコート影"+pso2&tbm=isch) |
-| Thick Frame Square Glasses: Black | Black Thick Square Glasses | 縁太スクエアメガネ　黒 | 80 | [Click here](https://www.google.com/search?q="縁太スクエアメガネ　黒"+pso2&tbm=isch) |
-| Fur Bracelet & Ring: Pink | Pink Fur Bracelet | ピンクファーブレス | 80 | [Click here](https://www.google.com/search?q="ピンクファーブレス"+pso2&tbm=isch) |
+| ?? | 187 "Sweeping" | 187「掃除」 | 200 | [Click here](https://www.youtube.com/watch?v=YNNGFHz0uGs) |
+| ?? | Silver Panja | シルバーパンジャ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-619.html) |
+| ?? | Burning Eyes S | バーニングアイ　小 | 60 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1282.html) |
+| ?? | Navigator Dress | ナビゲータードレス | 400 | [Click here](https://www.google.com/search?q="ナビゲータードレス"+pso2&tbm=isch) |
 
 ## Bi-weekly Set for 4/28/2020 - 5/12/2020
 <!---
@@ -98,6 +98,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+## 5/2/2020
+
+| Official Name | Fan Name | JP Name | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Ribbon Braid L: Black| Black Ribbon Braid L | リボンおさげＬ　黒 | 80 | [Click here](https://www.google.com/search?q="リボンおさげＬ黒"+pso2&tbm=isch) |
+| Butler's Tailcoat: Shadow | Butler Tailcoat Shadow | バトラーテイルコート影 | 400 | [Click here](https://www.google.com/search?q="バトラーテイルコート影"+pso2&tbm=isch) |
+| Thick Frame Square Glasses: Black | Black Thick Square Glasses | 縁太スクエアメガネ　黒 | 80 | [Click here](https://www.google.com/search?q="縁太スクエアメガネ　黒"+pso2&tbm=isch) |
+| Fur Bracelet & Ring: Pink | Pink Fur Bracelet | ピンクファーブレス | 80 | [Click here](https://www.google.com/search?q="ピンクファーブレス"+pso2&tbm=isch) |
+
 
 ## 5/1/2020
 
