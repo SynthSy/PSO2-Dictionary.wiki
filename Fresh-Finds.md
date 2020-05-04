@@ -39,14 +39,14 @@ Default table:
 
 -->
 
-## 5/3/2020
+## 5/4/2020
 
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 187: Tidy Up | 187 "Sweeping" | 187「掃除」 | 200 | [Click here](https://www.youtube.com/watch?v=YNNGFHz0uGs) |
-| Silver Panja | Silver Panja | シルバーパンジャ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-619.html) |
-| Burning Eyes (S) | Burning Eyes S | バーニングアイ　小 | 60 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1282.html) |
-| Navigator Dress | Navigator Dress | ナビゲータードレス | 400 | [Click here](https://www.google.com/search?q="ナビゲータードレス"+pso2&tbm=isch) |
+| ?? | Guard Wing | ガードウイング | 160 | [Click here](https://www.google.com/search?q="ガードウイング"+pso2&tbm=isch) |
+| ?? | China Chignon | チャイナシニヨン | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-163.html) |
+| ?? | Red Jewel Chain | ジュエルチェーン　赤 | 80 | [Click here](https://www.google.com/search?q="ジュエルチェーン赤"+pso2&tbm=isch) |
+| ?? | Peach Cosmos Hairpin | コスモスヘアピン　桃 | 80 | [Click here](https://www.google.com/search?q="コスモスヘアピン"+pso2&tbm=isch) |
 
 ## Bi-weekly Set for 4/28/2020 - 5/12/2020
 <!---
@@ -98,6 +98,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+## 5/3/2020
+
+| Official Name | Fan Name | JP Name | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| 187: Tidy Up | 187 "Sweeping" | 187「掃除」 | 200 | [Click here](https://www.youtube.com/watch?v=YNNGFHz0uGs) |
+| Silver Panja | Silver Panja | シルバーパンジャ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-619.html) |
+| Burning Eyes (S) | Burning Eyes S | バーニングアイ　小 | 60 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1282.html) |
+| Navigator Dress | Navigator Dress | ナビゲータードレス | 400 | [Click here](https://www.google.com/search?q="ナビゲータードレス"+pso2&tbm=isch) |
+
 ## 5/2/2020
 
 | Official Name | Fan Name | JP Name | SG | Preview |
