@@ -43,10 +43,10 @@ Default table:
 
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Guard Wing | ガードウイング | 160 | [Click here](https://www.google.com/search?q="ガードウイング"+pso2&tbm=isch) |
-| ?? | China Chignon | チャイナシニヨン | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-163.html) |
-| ?? | Red Jewel Chain | ジュエルチェーン　赤 | 80 | [Click here](https://www.google.com/search?q="ジュエルチェーン赤"+pso2&tbm=isch) |
-| ?? | Peach Cosmos Hairpin | コスモスヘアピン　桃 | 80 | [Click here](https://www.google.com/search?q="コスモスヘアピン"+pso2&tbm=isch) |
+| Metal Wings | Guard Wing | ガードウイング | 160 | [Click here](https://www.google.com/search?q="ガードウイング"+pso2&tbm=isch) |
+| Chinese Bun | China Chignon | チャイナシニヨン | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-163.html) |
+| Jewel Chain: Red | Red Jewel Chain | ジュエルチェーン　赤 | 80 | [Click here](https://www.google.com/search?q="ジュエルチェーン赤"+pso2&tbm=isch) |
+| Cosmos Hairpin: Pink | Peach Cosmos Hairpin | コスモスヘアピン　桃 | 80 | [Click here](https://www.google.com/search?q="コスモスヘアピン"+pso2&tbm=isch) |
 
 ## Bi-weekly Set for 4/28/2020 - 5/12/2020
 <!---
