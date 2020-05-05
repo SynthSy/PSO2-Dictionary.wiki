@@ -26,10 +26,10 @@ Default table:
 
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Rough Layer | ラフレイヤー | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1961.html) |
-| ?? | Ultion | ウルティオン | 400 | [Click here](https://www.google.com/search?q="ウルティオン"+pso2&tbm=isch) |
-| ?? | Berry Mini Hat | ベリーミニハット | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-968.html) |
-| ?? | White Hairpin | 白かんざし | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-10.html) |
+| Rough Layers | Rough Layer | ラフレイヤー | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1961.html) |
+| Ultion | Ultion | ウルティオン | 400 | [Click here](https://www.google.com/search?q="ウルティオン"+pso2&tbm=isch) |
+| Berry Mini-Hat | Berry Mini Hat | ベリーミニハット | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-968.html) |
+| Ornamental Hairpin: White | White Hairpin | 白かんざし | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-10.html) |
 
 ## Bi-weekly Set for 4/28/2020 - 5/12/2020
 <!---
