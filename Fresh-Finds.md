@@ -1,20 +1,3 @@
-# SG Sale Shop
-
-Please keep in mind the following when purchasing items from the SG Shop:
-* SG Shop costumes cannot be dyed _except the default starting outfit variants_. You should check the Couturier shop (Next to the Unit Broker) in the Shopping Plaza to see the other variants of them first before blowing SG on these specific ones.
-* Some accessories will change color depending on your outfit/cast settings
-* SG Shop items are not tradeable
-* SG Shop items can _typically_ only be bought once, so that means consumables will only apply to the character you use it on, _not_ all characters.
-
-## Emote & Fashion Set 1 (5/1/2020 - 5/4/2020) [850SG]
-| Official Name | Fan Name | JP Name | Preview |
-| ------------- | ------------- | ------------- | ------------- |
-| 267: Cook | 267 "Cooking" | 267「料理する」 | [Click here](https://www.youtube.com/watch?v=wsdvt74rI1M) |
-| 341: Pitfall | 341 "Pitfall" | 341「落とし穴」 | [Click here](https://www.youtube.com/watch?v=gPKxIdfvfy4) |
-| 344: Flash Step | 344 "Teleport" | 344「瞬間移動」 | [Click here](https://www.youtube.com/watch?v=bujY08mLyjo) |
-| Sudsy Style M | Shampoo Style M | シャンプースタイルＭ | [Click here](https://www.google.com/search?q="シャンプースタイルＭ"+pso2&tbm=isch) |
-| Sudsy Style F | Shampoo Style F | シャンプースタイルＦ | [Click here](https://www.google.com/search?q="シャンプースタイルＦ"+pso2&tbm=isch) |
-
 # Current Fresh Finds
 
 Please keep in mind the following when purchasing items from Fresh Finds:
@@ -39,14 +22,14 @@ Default table:
 
 -->
 
-## 5/4/2020
+## 5/5/2020
 
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Metal Wings | Guard Wing | ガードウイング | 160 | [Click here](https://www.google.com/search?q="ガードウイング"+pso2&tbm=isch) |
-| Chinese Bun | China Chignon | チャイナシニヨン | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-163.html) |
-| Jewel Chain: Red | Red Jewel Chain | ジュエルチェーン　赤 | 80 | [Click here](https://www.google.com/search?q="ジュエルチェーン赤"+pso2&tbm=isch) |
-| Cosmos Hairpin: Pink | Peach Cosmos Hairpin | コスモスヘアピン　桃 | 80 | [Click here](https://www.google.com/search?q="コスモスヘアピン"+pso2&tbm=isch) |
+| ?? | ?? | ?? | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| ?? | ?? | ?? | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| ?? | ?? | ?? | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| ?? | ?? | ?? | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
 
 ## Bi-weekly Set for 4/28/2020 - 5/12/2020
 <!---
@@ -98,6 +81,16 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 5/4/2020
+
+| Official Name | Fan Name | JP Name | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Metal Wings | Guard Wing | ガードウイング | 160 | [Click here](https://www.google.com/search?q="ガードウイング"+pso2&tbm=isch) |
+| Chinese Bun | China Chignon | チャイナシニヨン | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-163.html) |
+| Jewel Chain: Red | Red Jewel Chain | ジュエルチェーン　赤 | 80 | [Click here](https://www.google.com/search?q="ジュエルチェーン赤"+pso2&tbm=isch) |
+| Cosmos Hairpin: Pink | Peach Cosmos Hairpin | コスモスヘアピン　桃 | 80 | [Click here](https://www.google.com/search?q="コスモスヘアピン"+pso2&tbm=isch) |
+
 ## 5/3/2020
 
 | Official Name | Fan Name | JP Name | SG | Preview |
@@ -326,5 +319,22 @@ Notes: The 3rd item, Rose Ribbon Corsage (ローズリボンコサージュ) loo
 
 <details>
   <summary>Click to view previous SG sale packages</summary>
+
+# SG Sale Shop
+
+Please keep in mind the following when purchasing items from the SG Shop:
+* SG Shop costumes cannot be dyed _except the default starting outfit variants_. You should check the Couturier shop (Next to the Unit Broker) in the Shopping Plaza to see the other variants of them first before blowing SG on these specific ones.
+* Some accessories will change color depending on your outfit/cast settings
+* SG Shop items are not tradeable
+* SG Shop items can _typically_ only be bought once, so that means consumables will only apply to the character you use it on, _not_ all characters.
+
+## Emote & Fashion Set 1 (5/1/2020 - 5/4/2020) [850SG]
+| Official Name | Fan Name | JP Name | Preview |
+| ------------- | ------------- | ------------- | ------------- |
+| 267: Cook | 267 "Cooking" | 267「料理する」 | [Click here](https://www.youtube.com/watch?v=wsdvt74rI1M) |
+| 341: Pitfall | 341 "Pitfall" | 341「落とし穴」 | [Click here](https://www.youtube.com/watch?v=gPKxIdfvfy4) |
+| 344: Flash Step | 344 "Teleport" | 344「瞬間移動」 | [Click here](https://www.youtube.com/watch?v=bujY08mLyjo) |
+| Sudsy Style M | Shampoo Style M | シャンプースタイルＭ | [Click here](https://www.google.com/search?q="シャンプースタイルＭ"+pso2&tbm=isch) |
+| Sudsy Style F | Shampoo Style F | シャンプースタイルＦ | [Click here](https://www.google.com/search?q="シャンプースタイルＦ"+pso2&tbm=isch) |
 
 </details>
