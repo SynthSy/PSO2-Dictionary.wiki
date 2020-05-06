@@ -22,14 +22,14 @@ Default table:
 
 -->
 
-## 5/5/2020
+## 5/6/2020
 
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Rough Layers | Rough Layer | ラフレイヤー | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1961.html) |
-| Ultion | Ultion | ウルティオン | 400 | [Click here](https://www.google.com/search?q="ウルティオン"+pso2&tbm=isch) |
-| Berry Mini-Hat | Berry Mini Hat | ベリーミニハット | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-968.html) |
-| Ornamental Hairpin: White | White Hairpin | 白かんざし | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-10.html) |
+| ?? | ?? | セクシーチャイナ影 | 400| [Click here](https://www.google.com/search?q="セクシーチャイナ影"+pso2&tbm=isch) |
+| ?? | ?? | アンティークモノクル | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-122.html) |
+| ?? | ?? | チャイナドレス影 | 400 | [Click here](https://www.google.com/search?q="チャイナドレス影"+pso2&tbm=isch) |
+| ?? | ?? | パーティーメイク　赤 | 60 | [Click here](http://renge7777.blog.fc2.com/blog-entry-783.html) |
 
 ## Bi-weekly Set for 4/28/2020 - 5/12/2020
 <!---
@@ -81,6 +81,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 5/5/2020
+
+| Official Name | Fan Name | JP Name | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Rough Layers | Rough Layer | ラフレイヤー | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1961.html) |
+| Ultion | Ultion | ウルティオン | 400 | [Click here](https://www.google.com/search?q="ウルティオン"+pso2&tbm=isch) |
+| Berry Mini-Hat | Berry Mini Hat | ベリーミニハット | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-968.html) |
+| Ornamental Hairpin: White | White Hairpin | 白かんざし | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-10.html) |
 
 ## 5/4/2020
 
