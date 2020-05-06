@@ -26,10 +26,10 @@ Default table:
 
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | ?? | セクシーチャイナ影 | 400| [Click here](https://www.google.com/search?q="セクシーチャイナ影"+pso2&tbm=isch) |
-| ?? | ?? | アンティークモノクル | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-122.html) |
-| ?? | ?? | チャイナドレス影 | 400 | [Click here](https://www.google.com/search?q="チャイナドレス影"+pso2&tbm=isch) |
-| ?? | ?? | パーティーメイク　赤 | 60 | [Click here](http://renge7777.blog.fc2.com/blog-entry-783.html) |
+| ?? | Sexy China Shadow | セクシーチャイナ影 | 400| [Click here](https://www.google.com/search?q="セクシーチャイナ影"+pso2&tbm=isch) |
+| ?? | Antique Monocle | アンティークモノクル | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-122.html) |
+| ?? | China Dress Shadow | チャイナドレス影 | 400 | [Click here](https://www.google.com/search?q="チャイナドレス影"+pso2&tbm=isch) |
+| ?? | Party Makeup Red | パーティーメイク　赤 | 60 | [Click here](http://renge7777.blog.fc2.com/blog-entry-783.html) |
 
 ## Bi-weekly Set for 4/28/2020 - 5/12/2020
 <!---
