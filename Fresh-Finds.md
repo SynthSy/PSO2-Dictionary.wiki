@@ -28,8 +28,8 @@ Default table:
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ?? | Dance 4 | 27「ダンス４」 | 100 | [Click here](https://www.youtube.com/watch?v=hDoykgnMM_c) |
 | ?? | Pure Maid Dress Winter | ピュアメイドドレス冬 | 400 | [Click here](https://www.google.com/search?q="ピュアメイドドレス冬"+pso2&tbm=isch) |
-| ?? | Brown Gemstone Bracelet | 玉石ブレスレット　茶 | 80 | [Click here](https://www.google.com/search?q="玉石ブレスレット茶"+pso2&tbm=isch) |
-| ?? | Brown Gemstone Necklace | 玉石ネックレス　茶 | 80 | [Click here](https://www.google.com/search?q="玉石ネックレス茶"+pso2&tbm=isch) |
+| ?? | Brown Gemstone Bracelet | 玉石ブレスレット　茶 | 80 | [Click here](https://i.imgur.com/b0Aff1F.png) |
+| ?? | Brown Gemstone Necklace | 玉石ネックレス　茶 | 80 | [Click here](https://i.imgur.com/faOS5Fp.png) |
 
 ## Bi-weekly Set for 4/28/2020 - 5/12/2020
 <!---
