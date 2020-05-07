@@ -22,14 +22,14 @@ Default table:
 
 -->
 
-## 5/6/2020
+## 5/7/2020
 
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Short Chinese Dress: Shadow | Sexy China Shadow | セクシーチャイナ影 | 400| [Click here](https://www.google.com/search?q="セクシーチャイナ影"+pso2&tbm=isch) |
-| Antique Monocle | Antique Monocle | アンティークモノクル | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-122.html) |
-| Chinese Dress: Shadow | China Dress Shadow | チャイナドレス影 | 400 | [Click here](https://www.google.com/search?q="チャイナドレス影"+pso2&tbm=isch) |
-| Party Makeup: Red | Party Makeup Red | パーティーメイク　赤 | 60 | [Click here](http://renge7777.blog.fc2.com/blog-entry-783.html) |
+| ?? | Dance 4 | 27「ダンス４」 | 100 | [Click here](https://www.youtube.com/watch?v=hDoykgnMM_c) |
+| ?? | Pure Maid Dress Winter | ピュアメイドドレス冬 | 400 | [Click here](https://www.google.com/search?q="ピュアメイドドレス冬"+pso2&tbm=isch) |
+| ?? | Brown Gemstone Bracelet | 玉石ブレスレット　茶 | 80 | [Click here](https://www.google.com/search?q="玉石ブレスレット茶"+pso2&tbm=isch) |
+| ?? | Brown Gemstone Necklace | 玉石ネックレス　茶 | 80 | [Click here](https://www.google.com/search?q="玉石ネックレス茶"+pso2&tbm=isch) |
 
 ## Bi-weekly Set for 4/28/2020 - 5/12/2020
 <!---
@@ -81,6 +81,14 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+## 5/6/2020
+
+| Official Name | Fan Name | JP Name | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Short Chinese Dress: Shadow | Sexy China Shadow | セクシーチャイナ影 | 400| [Click here](https://www.google.com/search?q="セクシーチャイナ影"+pso2&tbm=isch) |
+| Antique Monocle | Antique Monocle | アンティークモノクル | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-122.html) |
+| Chinese Dress: Shadow | China Dress Shadow | チャイナドレス影 | 400 | [Click here](https://www.google.com/search?q="チャイナドレス影"+pso2&tbm=isch) |
+| Party Makeup: Red | Party Makeup Red | パーティーメイク　赤 | 60 | [Click here](http://renge7777.blog.fc2.com/blog-entry-783.html) |
 
 ## 5/5/2020
 
