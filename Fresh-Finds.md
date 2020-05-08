@@ -1,3 +1,19 @@
+# SG Sale Shop
+
+Please keep in mind the following when purchasing items from the SG Shop:
+* SG Shop costumes cannot be dyed _except the default starting outfit variants_. You should check the Couturier shop (Next to the Unit Broker) in the Shopping Plaza to see the other variants of them first before blowing SG on these specific ones.
+* Some accessories will change color depending on your outfit/cast settings
+* SG Shop items are not tradeable
+* SG Shop items can _typically_ only be bought once, so that means consumables will only apply to the character you use it on, _not_ all characters.
+
+## Emote & Fashion Set 2 (5/8/2020 - 5/11/2020) [500SG]
+| Official Name | Fan Name | JP Name | Preview |
+| ------------- | ------------- | ------------- | ------------- |
+| ?? | 335 "Missile" | 335「ミサイル」 | [Click here](https://www.youtube.com/watch?v=8yzfalVCM4k) |
+| ?? | 268 "Flight Form" | 268「飛行形態」 | [Click here](https://www.youtube.com/watch?v=mTOIXQ6LE10) |
+| ?? | Simple Bath Towel | シンプルバスタオル | [Click here](https://www.google.com/search?q="シンプルバスタオル"+pso2&tbm=isch) |
+| ?? | Blindfold Towel | 目隠しタオル | [Click here](https://www.google.com/search?q="目隠しタオル"+pso2&tbm=isch) |
+
 # Current Fresh Finds
 
 Please keep in mind the following when purchasing items from Fresh Finds:
