@@ -11,7 +11,7 @@ Please keep in mind the following when purchasing items from the SG Shop:
 | ------------- | ------------- | ------------- | ------------- |
 | 335: Missle | 335 "Missile" | 335「ミサイル」 | [Click here](https://www.youtube.com/watch?v=8yzfalVCM4k) |
 | 268: Flight Mode | 268 "Flight Form" | 268「飛行形態」 | [Click here](https://www.youtube.com/watch?v=mTOIXQ6LE10) |
-| Simple Bath Towel | Simple Bath Towel | シンプルバスタオル | [Click here](https://blog-imgs-90.fc2.com/d/a/i/daikoukaimio/pso20160324_115430_008.jpg) |
+| Simple Bath Towel (Female Only)| Simple Bath Towel (Female Only) | シンプルバスタオル | [Click here](https://blog-imgs-90.fc2.com/d/a/i/daikoukaimio/pso20160324_115430_008.jpg) |
 | Towel Blindfold | Blindfold Towel | 目隠しタオル | [Click here](https://blog-imgs-90.fc2.com/d/a/i/daikoukaimio/pso20160324_115924_015.jpg) |
 
 # Current Fresh Finds
