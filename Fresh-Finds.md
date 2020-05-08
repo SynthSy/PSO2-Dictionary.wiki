@@ -12,7 +12,7 @@ Please keep in mind the following when purchasing items from the SG Shop:
 | ?? | 335 "Missile" | 335「ミサイル」 | [Click here](https://www.youtube.com/watch?v=8yzfalVCM4k) |
 | ?? | 268 "Flight Form" | 268「飛行形態」 | [Click here](https://www.youtube.com/watch?v=mTOIXQ6LE10) |
 | ?? | Simple Bath Towel | シンプルバスタオル | [Click here](https://www.google.com/search?q="シンプルバスタオル"+pso2&tbm=isch) |
-| ?? | Blindfold Towel | 目隠しタオル | [Click here](https://www.google.com/search?q="目隠しタオル"+pso2&tbm=isch) |
+| ?? | Blindfold Towel | 目隠しタオル | [Click here](https://blog-imgs-90.fc2.com/d/a/i/daikoukaimio/pso20160324_115924_015.jpg) |
 
 # Current Fresh Finds
 
