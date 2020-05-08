@@ -15,21 +15,21 @@ Google: https://www.google.com/search?q="ハーフヘルメット"+pso2&tbm=isch
 Default table:
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | ?? | ?? | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
-| ?? | ?? | ?? | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
-| ?? | ?? | ?? | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
-| ?? | ?? | ?? | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| ?? | Braided Pigtails | 編みこみおさげ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1091.html) |
+| ?? | Black Pegasus Barrette | ブラックペガサスバレッタ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1049.html) |
+| ?? | Perched White Falcon | 肩乗り白鷹 | 160 | [Click here](https://www.google.com/search?q="肩乗り白鷹"+pso2&tbm=isch) |
+| ?? | Jyan Do | ジャン・ドゥ | 400 | [Click here](https://www.google.com/search?q="ジャン・ドゥ"+pso2&tbm=isch) |
 
 -->
 
-## 5/7/2020
+## 5/8/2020
 
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 27: Dance 4 | 27 "Dance 4" | 27「ダンス４」 | 100 | [Click here](https://www.youtube.com/watch?v=hDoykgnMM_c) |
-| Pure Maid Dress: Winter | Pure Maid Dress Winter | ピュアメイドドレス冬 | 400 | [Click here](https://www.google.com/search?q="ピュアメイドドレス冬"+pso2&tbm=isch) |
-| Stone Bead Bracelet: Brown | Brown Gemstone Bracelet | 玉石ブレスレット　茶 | 80 | [Click here](https://i.imgur.com/b0Aff1F.png) |
-| Stone Bead Necklace: Brown | Brown Gemstone Necklace | 玉石ネックレス　茶 | 80 | [Click here](https://i.imgur.com/faOS5Fp.png) |
+| ?? | ?? | ?? | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| ?? | ?? | ?? | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| ?? | ?? | ?? | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| ?? | ?? | ?? | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
 
 ## Bi-weekly Set for 4/28/2020 - 5/12/2020
 <!---
@@ -81,6 +81,16 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 5/7/2020
+
+| Official Name | Fan Name | JP Name | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| 27: Dance 4 | 27 "Dance 4" | 27「ダンス４」 | 100 | [Click here](https://www.youtube.com/watch?v=hDoykgnMM_c) |
+| Pure Maid Dress: Winter | Pure Maid Dress Winter | ピュアメイドドレス冬 | 400 | [Click here](https://www.google.com/search?q="ピュアメイドドレス冬"+pso2&tbm=isch) |
+| Stone Bead Bracelet: Brown | Brown Gemstone Bracelet | 玉石ブレスレット　茶 | 80 | [Click here](https://i.imgur.com/b0Aff1F.png) |
+| Stone Bead Necklace: Brown | Brown Gemstone Necklace | 玉石ネックレス　茶 | 80 | [Click here](https://i.imgur.com/faOS5Fp.png) |
+
 ## 5/6/2020
 
 | Official Name | Fan Name | JP Name | SG | Preview |
