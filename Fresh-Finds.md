@@ -9,10 +9,10 @@ Please keep in mind the following when purchasing items from the SG Shop:
 ## Emote & Fashion Set 2 (5/8/2020 - 5/11/2020) [500SG]
 | Official Name | Fan Name | JP Name | Preview |
 | ------------- | ------------- | ------------- | ------------- |
-| ?? | 335 "Missile" | 335「ミサイル」 | [Click here](https://www.youtube.com/watch?v=8yzfalVCM4k) |
-| ?? | 268 "Flight Form" | 268「飛行形態」 | [Click here](https://www.youtube.com/watch?v=mTOIXQ6LE10) |
-| ?? | Simple Bath Towel | シンプルバスタオル | [Click here](https://blog-imgs-90.fc2.com/d/a/i/daikoukaimio/pso20160324_115430_008.jpg) |
-| ?? | Blindfold Towel | 目隠しタオル | [Click here](https://blog-imgs-90.fc2.com/d/a/i/daikoukaimio/pso20160324_115924_015.jpg) |
+| 335: Missle | 335 "Missile" | 335「ミサイル」 | [Click here](https://www.youtube.com/watch?v=8yzfalVCM4k) |
+| 268: Flight Mode | 268 "Flight Form" | 268「飛行形態」 | [Click here](https://www.youtube.com/watch?v=mTOIXQ6LE10) |
+| Simple Bath Towel | Simple Bath Towel | シンプルバスタオル | [Click here](https://blog-imgs-90.fc2.com/d/a/i/daikoukaimio/pso20160324_115430_008.jpg) |
+| Towel Blindfold | Blindfold Towel | 目隠しタオル | [Click here](https://blog-imgs-90.fc2.com/d/a/i/daikoukaimio/pso20160324_115924_015.jpg) |
 
 # Current Fresh Finds
 
@@ -42,10 +42,10 @@ Default table:
 
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Braided Pigtails | 編みこみおさげ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1091.html) |
-| ?? | Black Pegasus Barrette | ブラックペガサスバレッタ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1049.html) |
-| ?? | Perched White Falcon | 肩乗り白鷹 | 160 | [Click here](https://www.google.com/search?q="肩乗り白鷹"+pso2&tbm=isch) |
-| ?? | Jyan Do | ジャン・ドゥ | 400 | [Click here](https://www.google.com/search?q="ジャン・ドゥ"+pso2&tbm=isch) |
+| Long Braid | Braided Pigtails | 編みこみおさげ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1091.html) |
+| Pegasus Barrettes: Black | Black Pegasus Barrette | ブラックペガサスバレッタ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1049.html) |
+| Perched Hawk: White | Perched White Falcon | 肩乗り白鷹 | 160 | [Click here](https://www.google.com/search?q="肩乗り白鷹"+pso2&tbm=isch) |
+| Jean Du | Jyan Do | ジャン・ドゥ | 400 | [Click here](https://www.google.com/search?q="ジャン・ドゥ"+pso2&tbm=isch) |
 
 ## Bi-weekly Set for 4/28/2020 - 5/12/2020
 <!---
