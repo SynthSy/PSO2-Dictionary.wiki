@@ -31,21 +31,21 @@ Google: https://www.google.com/search?q="ハーフヘルメット"+pso2&tbm=isch
 Default table:
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | ?? | ?? | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
-| ?? | ?? | ?? | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
-| ?? | ?? | ?? | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
-| ?? | ?? | ?? | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| ?? | Mr. Lillipan | リリーパさん | 80 | [Click here](https://www.google.com/search?q="リリーパさん"+pso2&tbm=isch) |
+| ?? | Lady Butler Coat Winter | レディバトラーコート冬 | 400 | [Click here](https://www.google.com/search?q="レディバトラーコート冬"+pso2&tbm=isch) |
+| ?? | Red Satin Long Earrings | サテンロングピアス　赤 | 80 | [Click here](https://www.google.com/search?q="サテンロングピアス　赤"+pso2&tbm=isch) |
+| ?? | Botan Corsage B | ぼたんコサージュＢ | 80 | [Click here](https://www.google.com/search?q="ぼたんコサージュＢ"+pso2&tbm=isch) |
 
 -->
 
-## 5/8/2020
+## 5/9/2020
 
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Long Braid | Braided Pigtails | 編みこみおさげ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1091.html) |
-| Pegasus Barrettes: Black | Black Pegasus Barrette | ブラックペガサスバレッタ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1049.html) |
-| Perched Hawk: White | Perched White Falcon | 肩乗り白鷹 | 160 | [Click here](https://www.google.com/search?q="肩乗り白鷹"+pso2&tbm=isch) |
-| Jean Du | Jyan Do | ジャン・ドゥ | 400 | [Click here](https://www.google.com/search?q="ジャン・ドゥ"+pso2&tbm=isch) |
+| ?? | ?? | ?? | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| ?? | ?? | ?? | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| ?? | ?? | ?? | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| ?? | ?? | ?? | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
 
 ## Bi-weekly Set for 4/28/2020 - 5/12/2020
 <!---
@@ -97,6 +97,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 5/8/2020
+
+| Official Name | Fan Name | JP Name | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Long Braid | Braided Pigtails | 編みこみおさげ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1091.html) |
+| Pegasus Barrettes: Black | Black Pegasus Barrette | ブラックペガサスバレッタ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1049.html) |
+| Perched Hawk: White | Perched White Falcon | 肩乗り白鷹 | 160 | [Click here](https://www.google.com/search?q="肩乗り白鷹"+pso2&tbm=isch) |
+| Jean Du | Jyan Do | ジャン・ドゥ | 400 | [Click here](https://www.google.com/search?q="ジャン・ドゥ"+pso2&tbm=isch) |
 
 ## 5/7/2020
 
