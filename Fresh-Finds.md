@@ -43,9 +43,9 @@ Default table:
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ?? | Mr. Lillipan | リリーパさん | 80 | [Click here](https://www.google.com/search?q="リリーパさん"+pso2&tbm=isch) |
-| ?? | Lady Butler Coat Winter | レディバトラーコート冬 | 400 | [Click here](https://www.google.com/search?q="レディバトラーコート冬"+pso2&tbm=isch) |
+| ?? | Lady Butler Coat Winter | レディバトラーコート冬 | 400 | [Click here](https://pso2.jp/players/catalog/image/item/img/3115361.jpg) |
 | ?? | Red Satin Long Earrings | サテンロングピアス　赤 | 80 | [Click here](https://www.google.com/search?q="サテンロングピアス　赤"+pso2&tbm=isch) |
-| ?? | Botan Corsage B | ぼたんコサージュＢ | 80 | [Click here](https://www.google.com/search?q="ぼたんコサージュＢ"+pso2&tbm=isch) |
+| ?? | Botan Corsage B | ぼたんコサージュＢ | 80 | [Click here](https://stat.ameba.jp/user_images/20150104/23/cureros/0d/00/j/t02200182_0800066213180321679.jpg?caw=800) |
 
 ## Bi-weekly Set for 4/28/2020 - 5/12/2020
 <!---
