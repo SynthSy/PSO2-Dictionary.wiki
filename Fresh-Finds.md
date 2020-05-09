@@ -31,10 +31,10 @@ Google: https://www.google.com/search?q="ハーフヘルメット"+pso2&tbm=isch
 Default table:
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Mr. Lillipan | リリーパさん | 80 | [Click here](https://www.google.com/search?q="リリーパさん"+pso2&tbm=isch) |
-| ?? | Lady Butler Coat Winter | レディバトラーコート冬 | 400 | [Click here](https://www.google.com/search?q="レディバトラーコート冬"+pso2&tbm=isch) |
-| ?? | Red Satin Long Earrings | サテンロングピアス　赤 | 80 | [Click here](https://www.google.com/search?q="サテンロングピアス　赤"+pso2&tbm=isch) |
-| ?? | Botan Corsage B | ぼたんコサージュＢ | 80 | [Click here](https://www.google.com/search?q="ぼたんコサージュＢ"+pso2&tbm=isch) |
+| ?? | ?? | ?? | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| ?? | ?? | ?? | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| ?? | ?? | ?? | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| ?? | ?? | ?? | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
 
 -->
 
@@ -42,10 +42,10 @@ Default table:
 
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | ?? | ?? | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
-| ?? | ?? | ?? | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
-| ?? | ?? | ?? | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
-| ?? | ?? | ?? | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| ?? | Mr. Lillipan | リリーパさん | 80 | [Click here](https://www.google.com/search?q="リリーパさん"+pso2&tbm=isch) |
+| ?? | Lady Butler Coat Winter | レディバトラーコート冬 | 400 | [Click here](https://www.google.com/search?q="レディバトラーコート冬"+pso2&tbm=isch) |
+| ?? | Red Satin Long Earrings | サテンロングピアス　赤 | 80 | [Click here](https://www.google.com/search?q="サテンロングピアス　赤"+pso2&tbm=isch) |
+| ?? | Botan Corsage B | ぼたんコサージュＢ | 80 | [Click here](https://www.google.com/search?q="ぼたんコサージュＢ"+pso2&tbm=isch) |
 
 ## Bi-weekly Set for 4/28/2020 - 5/12/2020
 <!---
