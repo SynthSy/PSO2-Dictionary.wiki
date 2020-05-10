@@ -45,7 +45,7 @@ Default table:
 | Winged Long Hair | Outward Curls Long | 外ハネロング | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-100.html) |
 | Lillipack | Lillipan Backpack | リリーパリュック | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-536.html) |
 | Party Makeup: Blue | Party Makeup Blue | パーティーメイク　青 | 60 | [Click here](http://renge7777.blog.fc2.com/blog-entry-781.html) |
-| Piercing Tiger | Tiger Pierce | タイガーピアス | 400 | [Click here](https://www.google.com/search?q="タイガーピアス"+pso2&tbm=isch) |
+| Piercing Tiger (Dyeable)| Tiger Pierce (Dyeable) | タイガーピアス | 400 | [Click here](https://www.google.com/search?q="タイガーピアス"+pso2&tbm=isch) |
 
 ## Bi-weekly Set for 4/28/2020 - 5/12/2020
 <!---
