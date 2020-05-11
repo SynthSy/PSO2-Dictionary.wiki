@@ -29,7 +29,7 @@ Default table:
 | ?? | Celestial Robe B | 天女の羽衣Ｂ | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1634.html) |
 | ?? | Sexy China (Not dyeable) | セクシーチャイナ | 400 | [Click here](https://www.google.com/search?q="セクシーチャイナ"+pso2&tbm=isch) |
 | ?? | Burning Eyes L | バーニングアイ　大 | 60 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1283.html) |
-| ?? | Strapped Old Book Red | 古書ストラップ　赤 | 80 | [Click here](https://pso2.swiki.jp/index.php?plugin=attach&refer=%E3%82%A8%E3%82%B9%E3%83%86%2F%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B5%E3%83%AA%E3%83%BC%EF%BC%88%E3%81%9D%E3%81%AE%E4%BB%96%EF%BC%89&openfile=%E5%8F%A4%E6%9B%B8%E3%82%B9%E3%83%88%E3%83%A9%E3%83%83%E3%83%97%E3%80%80%E8%B5%A4.jpg) |
+| ?? | Strapped Old Book Red | 古書ストラップ　赤 | 80 | [Click here](https://i.imgur.com/0qhlelH.png) |
 
 ## Bi-weekly Set for 4/28/2020 - 5/12/2020
 <!---
