@@ -22,14 +22,14 @@ Default table:
 
 -->
 
-## 5/10/2020
+## 5/11/2020
 
-| Official Name | Fan Name | JP Name | SG | Preview |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| Heavenly Raiment B | Celestial Robe B | 天女の羽衣Ｂ | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1634.html) |
-| Short Chinese Dress (Not dyeable) | Sexy China (Not dyeable) | セクシーチャイナ | 400 | [Click here](https://www.google.com/search?q="セクシーチャイナ"+pso2&tbm=isch) |
-| Burning Eyes (L) | Burning Eyes L | バーニングアイ　大 | 60 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1283.html) |
-| Belted Tome: Red | Strapped Old Book Red | 古書ストラップ　赤 | 80 | [Click here](https://i.imgur.com/0qhlelH.png) |
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Heavenly Raiment B | Celestial Robe B | 天女の羽衣Ｂ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1634.html) |
+| Short Chinese Dress | Sexy China | セクシーチャイナ | F Costume (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="セクシーチャイナ"+pso2&tbm=isch) |
+| Burning Eyes (L) | Burning Eyes L | バーニングアイ　大 | Eyes | 60 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1283.html) |
+| Belted Tome: Red | Strapped Old Book Red | 古書ストラップ　赤 | Accessory | 80 | [Click here](https://i.imgur.com/0qhlelH.png) |
 
 ## Bi-weekly Set for 4/28/2020 - 5/12/2020
 <!---
