@@ -67,15 +67,17 @@ This purchase includes the following item(s):
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ?? | Count's Coat | カウンタコート | Male Costume (Not Dyeable) | [Click here](https://www.google.com/search?q="カウンタコート"+pso2&tbm=isch) |
 
-### ?? (??) [?? SG]
-JP Name: ??
+### ?? (??) [820 SG]
+JP Name: シッドスクレデル箱
 
-Fan Name: ??
+Fan Name: Sid Schraedel Box
 
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| ?? | Sid Schraedel | シッドスクレデル | Female Costume (Not Dyeable) | [Click here](https://www.google.com/search?q="シッドスクレデル"+pso2&tbm=isch) |
+| ?? | Schraedel Hair Accessory B | スクレデルヘアアクセＢ | Accessory | [Click here](https://www.google.com/search?q="スクレデルヘアアクセＢ"+pso2&tbm=isch) |
+| ?? | Schraedel Hair | スクレデルヘアー | Hair | [Click here](https://www.google.com/search?q="スクレデルヘアー"+pso2&tbm=isch) |
 
 # Previous Fresh Finds
 
