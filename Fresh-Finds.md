@@ -25,10 +25,10 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Bat Headband | コウモリカチューシャ | Accessory | 80 | [Click here](https://www.google.com/search?q="コウモリカチューシャ"+pso2&tbm=isch) |
-| ?? | Three Star Earrings | 三連星ピアス | Accessory | 80 | [Click here](https://www.google.com/search?q="三連星ピアス"+pso2&tbm=isch) |
-| ?? | Leg Devil Wings | レッグデビルウィング | Accessory | 160 | [Click here](https://www.google.com/search?q="レッグデビルウィング"+pso2&tbm=isch) |
-| ?? | Lillipan Sack | リリーパザック | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-533.html) |
+| Bat Wing Hairband | Bat Headband | コウモリカチューシャ | Accessory | 80 | [Click here](https://www.google.com/search?q="コウモリカチューシャ"+pso2&tbm=isch) |
+| Tri-star Earrings | Three Star Earrings | 三連星ピアス | Accessory | 80 | [Click here](https://www.google.com/search?q="三連星ピアス"+pso2&tbm=isch) |
+| Leg Devil Wings | Leg Devil Wings | レッグデビルウィング | Accessory | 160 | [Click here](https://www.google.com/search?q="レッグデビルウィング"+pso2&tbm=isch) |
+| Lillipan Backpack | Lillipan Sack | リリーパザック | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-533.html) |
 
 
 ## Bi-weekly Set for 5/12/2020 - 5/25/2020
@@ -46,7 +46,7 @@ This purchase includes the following item(s):
 
 -->
 
-### ?? (??) [460 SG]
+### Lorette Beldia Set B (Packages) [460 SG]
 JP Name: ロレットベルディア箱
 
 Fan Name: Lorette Beldia Box
@@ -54,10 +54,10 @@ Fan Name: Lorette Beldia Box
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Lorette Beldia | ロレットベルディア影 | Female Costume (Not Dyeable) | [Click here](https://www.google.com/search?q="ロレットベルディア影"+pso2&tbm=isch) |
-| ?? | Lorette Headband | ロレットカチューシャ | Accessory | [Click here](https://www.google.com/search?q="ロレットカチューシャ"+pso2&tbm=isch) |
+| Lorette Beldia | Lorette Beldia | ロレットベルディア影 | Female Costume (Not Dyeable) | [Click here](https://www.google.com/search?q="ロレットベルディア影"+pso2&tbm=isch) |
+| Lorette Beldia | Lorette Headband | ロレットカチューシャ | Accessory | [Click here](https://www.google.com/search?q="ロレットカチューシャ"+pso2&tbm=isch) |
 
-### ?? (??) [400 SG]
+### Count's Vestment (Men's Outfits) [400 SG]
 JP Name: カウンタコート
 
 Fan Name: Count's Coat
@@ -65,9 +65,9 @@ Fan Name: Count's Coat
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Count's Coat | カウンタコート | Male Costume (Not Dyeable) | [Click here](https://www.google.com/search?q="カウンタコート"+pso2&tbm=isch) |
+| Count's Vestment | Count's Coat | カウンタコート | Male Costume (Not Dyeable) | [Click here](https://www.google.com/search?q="カウンタコート"+pso2&tbm=isch) |
 
-### ?? (??) [820 SG]
+### Sid Schraedel Set (Packages) [820 SG]
 JP Name: シッドスクレデル箱
 
 Fan Name: Sid Schraedel Box
@@ -75,7 +75,7 @@ Fan Name: Sid Schraedel Box
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Sid Schraedel | シッドスクレデル | Female Costume (Not Dyeable) | [Click here](https://www.google.com/search?q="シッドスクレデル"+pso2&tbm=isch) |
+| Sid Schraedel | Sid Schraedel | シッドスクレデル | Female Costume (Not Dyeable) | [Click here](https://www.google.com/search?q="シッドスクレデル"+pso2&tbm=isch) |
 | ?? | Schraedel Hair Accessory B | スクレデルヘアアクセＢ | Accessory | [Click here](https://i.imgur.com/XnfVWfK.png) |
 | ?? | Schraedel Hair | スクレデルヘアー | Hair | [Click here](https://www.google.com/search?q="スクレデルヘアー"+pso2&tbm=isch) |
 
