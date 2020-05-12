@@ -72,6 +72,8 @@ JP Name: シッドスクレデル箱
 
 Fan Name: Sid Schraedel Box
 
+# Please wait, this item is currently being investigated and redone!!!
+
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
