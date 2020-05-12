@@ -72,14 +72,13 @@ JP Name: シッドスクレデル箱
 
 Fan Name: Sid Schraedel Box
 
-# Please wait, this item is currently being investigated and redone!!!
-
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Sid Schraedel | Sid Schraedel | シッドスクレデル | Female Costume (Not Dyeable) | [Click here](https://www.google.com/search?q="シッドスクレデル"+pso2&tbm=isch) |
-| ?? | Schraedel Hair Accessory B | スクレデルヘアアクセＢ | Accessory | [Click here](https://i.imgur.com/XnfVWfK.png) |
-| ?? | Schraedel Hair | スクレデルヘアー | Hair | [Click here](https://www.google.com/search?q="スクレデルヘアー"+pso2&tbm=isch) |
+| Schraedel Hair | Schraedel Hair | スクレデルヘアー | Hair | [Click here](https://www.google.com/search?q="スクレデルヘアー"+pso2&tbm=isch) |
+| Schraedel Ornamental Blades | Schraedel Decorative Sword | スクレデル飾り刀 | Accessory | [Click here](https://www.google.com/search?q="スクレデル飾り刀"+pso2&tbm=isch) |
+| Schraedel Thrusters | Schraedel Vernier | スクレデルバーニア | Accessory | [Click here](https://www.google.com/search?q="スクレデルバーニア"+pso2&tbm=isch) |
 
 # Previous Fresh Finds
 
