@@ -31,7 +31,7 @@ Default table:
 | ?? | Lillipan Sack | リリーパザック | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-533.html) |
 
 
-## Bi-weekly Set for 5/12/2020 - 5/24/2020??
+## Bi-weekly Set for 5/12/2020 - 5/25/2020
 <!---
 Default weekly:
 ### ?? (??) [?? SG]
@@ -46,15 +46,16 @@ This purchase includes the following item(s):
 
 -->
 
-### ?? (??) [?? SG]
-JP Name: ??
+### ?? (??) [460 SG]
+JP Name: ロレットベルディア箱
 
-Fan Name: ??
+Fan Name: Lorette Beldia Box
 
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| ?? | Lorette Beldia | ロレットベルディア影 | Female Costume (Not dyeable) | [Click here](https://www.google.com/search?q="ロレットベルディア影"+pso2&tbm=isch) |
+| ?? | Lorette Headband | ロレットカチューシャ | Accessory | [Click here](https://www.google.com/search?q="ロレットカチューシャ"+pso2&tbm=isch) |
 
 ### ?? (??) [?? SG]
 JP Name: ??
