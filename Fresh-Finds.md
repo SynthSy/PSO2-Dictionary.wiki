@@ -54,18 +54,18 @@ Fan Name: Lorette Beldia Box
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Lorette Beldia | ロレットベルディア影 | Female Costume (Not dyeable) | [Click here](https://www.google.com/search?q="ロレットベルディア影"+pso2&tbm=isch) |
+| ?? | Lorette Beldia | ロレットベルディア影 | Female Costume (Not Dyeable) | [Click here](https://www.google.com/search?q="ロレットベルディア影"+pso2&tbm=isch) |
 | ?? | Lorette Headband | ロレットカチューシャ | Accessory | [Click here](https://www.google.com/search?q="ロレットカチューシャ"+pso2&tbm=isch) |
 
-### ?? (??) [?? SG]
-JP Name: ??
+### ?? (??) [400 SG]
+JP Name: カウンタコート
 
-Fan Name: ??
+Fan Name: Count's Coat
 
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| ?? | Count's Coat | カウンタコート | Male Costume (Not Dyeable) | [Click here](https://www.google.com/search?q="カウンタコート"+pso2&tbm=isch) |
 
 ### ?? (??) [?? SG]
 JP Name: ??
