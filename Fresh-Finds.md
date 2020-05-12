@@ -21,16 +21,17 @@ Default table:
 
 -->
 
-## 5/11/2020
+## 5/12/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Heavenly Raiment B | Celestial Robe B | 天女の羽衣Ｂ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1634.html) |
-| Short Chinese Dress | Sexy China | セクシーチャイナ | F Costume (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="セクシーチャイナ"+pso2&tbm=isch) |
-| Burning Eyes (L) | Burning Eyes L | バーニングアイ　大 | Eyes | 60 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1283.html) |
-| Belted Tome: Red | Strapped Old Book Red | 古書ストラップ　赤 | Accessory | 80 | [Click here](https://i.imgur.com/0qhlelH.png) |
+| ?? | Bat Headband | コウモリカチューシャ | Accessory | 80 | [Click here](https://www.google.com/search?q="コウモリカチューシャ"+pso2&tbm=isch) |
+| ?? | Three Star Earrings | 三連星ピアス | Accessory | 80 | [Click here](https://www.google.com/search?q="三連星ピアス"+pso2&tbm=isch) |
+| ?? | Leg Devil Wings | レッグデビルウィング | Accessory | 160 | [Click here](https://www.google.com/search?q="レッグデビルウィング"+pso2&tbm=isch) |
+| ?? | Lillipan Sack | リリーパザック | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-533.html) |
 
-## Bi-weekly Set for 4/28/2020 - 5/12/2020
+
+## Bi-weekly Set for 5/12/2020 - 5/24/2020??
 <!---
 Default weekly:
 ### ?? (??) [?? SG]
@@ -44,6 +45,43 @@ This purchase includes the following item(s):
 | ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
 
 -->
+
+### ?? (??) [?? SG]
+JP Name: ??
+
+Fan Name: ??
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+
+### ?? (??) [?? SG]
+JP Name: ??
+
+Fan Name: ??
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+
+### ?? (??) [?? SG]
+JP Name: ??
+
+Fan Name: ??
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+
+# Previous Fresh Finds
+
+<details>
+  <summary>Click to view previous Fresh Finds</summary>
+
+## Bi-weekly Set for 4/28/2020 - 5/12/2020
 
 ### Butler's Tailcoat (Men's Outfits) [400 SG]
 JP Name: バトラーテイルコート
@@ -76,10 +114,14 @@ This purchase includes the following item(s):
 | Chinese Dress | China Dress | チャイナドレス | Costume | [Click here](https://www.google.com/search?q="チャイナドレス"+pso2&tbm=isch) |
 | ?? | China Chignon | チャイナシニヨン | Hair | [Click here](http://renge7777.blog.fc2.com/blog-entry-163.html) |
 
-# Previous Fresh Finds
+## 5/11/2020
 
-<details>
-  <summary>Click to view previous Fresh Finds</summary>
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Heavenly Raiment B | Celestial Robe B | 天女の羽衣Ｂ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1634.html) |
+| Short Chinese Dress | Sexy China | セクシーチャイナ | F Costume (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="セクシーチャイナ"+pso2&tbm=isch) |
+| Burning Eyes (L) | Burning Eyes L | バーニングアイ　大 | Eyes | 60 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1283.html) |
+| Belted Tome: Red | Strapped Old Book Red | 古書ストラップ　赤 | Accessory | 80 | [Click here](https://i.imgur.com/0qhlelH.png) |
 
 ## 5/10/2020
 
