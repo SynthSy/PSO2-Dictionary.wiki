@@ -42,12 +42,12 @@
 | スティグマ | Stigma | Stigma |
 | ミューテーション | Mutation  | Mutation |
 | リターナー | Returner | Veteran's Resolve |
-| パワー・ブースト | Power Boost | ?? |
-| シュート・ブースト | Shoot Boost | ?? |
-| テクニック・ブースト | Technique Boost | ?? |
-| スタミナ・ブースト | Stamina Boost | ?? |
-| スピリタ・ブースト | Spirita Boost | ?? |
-| スピリタ・アルファ | Spirita Alpha | ?? |
+| パワー・ブースト | Power Boost | Might Boost |
+| シュート・ブースト | Shoot Boost | Precision Boost |
+| テクニック・ブースト | Technique Boost | Casting Boost |
+| スタミナ・ブースト | Stamina Boost | Stamina Boost |
+| スピリタ・ブースト | Spirita Boost | Spirit Boost |
+| スピリタ・アルファ | Spirita Alpha | Spirit Alpha |
 | ノーブル・パワー | Noble Power | Noble Might
 | ノーブル・シュート | Noble Shot | Noble Precision
 | ノーブル・テクニック | Noble Tech | Noble Casting
@@ -55,7 +55,7 @@
 | アクト・ジ・ソール | Act the Soul | Acto Di Soul
 | ティル・ジ・ソール | Till the Soul | Till Di Soul
 | マギー・ジ・ソール | Magi the Soul | Magi Di Soul
-
+| ＮＴウェポンブースト | NT Weapon Boost | NT Weapon Boost
 ## Resistance
 |Japanese|Fan Translation|NA Official|
 |--------|---------------|-----------|
@@ -76,38 +76,38 @@
 | ロックベア・ソール | Rockbear Soul | Rockbear Soul |
 | グワナ・ソール | Gwana Soul | Gwana Soul |
 | ラグネ・ソール | Ragne Soul | Ragne Soul |
-| ウォルガ・ソール | Wolga Soul | ?? |
+| ウォルガ・ソール | Wolga Soul | Wolga Soul |
 | エルダー・ソール | Elder Soul | Elder Soul |
 | シグノ・ソール | Signo Soul | Signo Soul |
-| マイザー・ソール | Mizer Soul | ?? |
+| マイザー・ソール | Mizer Soul | Mizer Soul |
 | ヴァーダー・ソール | Vardha Soul | Varder Soul |
-| キャタ・ソール | Cater Soul | ?? |
+| キャタ・ソール | Cater Soul | Catre Soul |
 | ヴォル・ソール | Vol Soul | Vol Soul |
 | クォーツ・ソール | Quartz Soul | Quartz Soul |
-| マルモ・ソール | Malmo Soul | ?? |
-| ファング・ソール | Fang Soul | ?? |
+| マルモ・ソール | Malmo Soul | Marmoth Soul |
+| ファング・ソール | Fang Soul | Fang Soul |
 | スノウ・ソール | Snow Soul | Snow Soul |
-| ラッピー・ソール | Rappy Soul | ?? |
-| ランサ・ソール | Ran'sa Soul | ?? |
-| シュレイダ・ソール | Shrayda Soul | ?? |
+| ラッピー・ソール | Rappy Soul | Rappy Soul |
+| ランサ・ソール | Ran'sa Soul | Ransa Soul |
+| シュレイダ・ソール | Shrayda Soul | Shraider Soul |
 | クローム・ソール | Chrome Soul | Chrome Soul |
 | ゴロン・ソール | Goron Soul | ?? |
-| エクス・ソール | Ex Soul | ?? |
+| エクス・ソール | Ex Soul | X Soul |
 | オルグ・ソール | Org Soul | ?? |
-| バル・ソール | Bal Soul | ?? |
+| バル・ソール | Bal Soul | Bar Soul |
 | ペルソナ・ソール | Persona Soul | Persona Soul |
-| リンガ・ソール | Ringa Soul | ?? |
-| ソーマ・ソール | Soma Soul | ?? |
-| タガミカヅチ・ソール | Tagamikazuchi Soul | ?? |
-| メデューナ・ソール | Meduna Soul | ?? |
+| リンガ・ソール | Ringa Soul | Ringa Soul |
+| ソーマ・ソール | Soma Soul | Soma Soul |
+| タガミカヅチ・ソール | Tagamikazuchi Soul | Tagamikazuchi Soul |
+| メデューナ・ソール | Meduna Soul | Meduna |
 | ビブラス・ソール | Vibrace Soul | ?? |
-| ルーサー・ソール | Loser Soul | ?? |
+| ルーサー・ソール | Loser Soul | Luther Soul |
 | リーリー・ソール | Lilli Soul | ?? |
-| グンネ・ソール | Gunne Soul | ?? |
-| イーデッタ・ソール | Idetta Soul | ?? |
-| ジャドゥ・ソール | Jhadu Soul | ?? |
+| グンネ・ソール | Gunne Soul | Gunne Soul |
+| イーデッタ・ソール | Idetta Soul | Idihta Soul |
+| ジャドゥ・ソール | Jhadu Soul | Jadeu Soul |
 | ジグモル・ソール | Zigmor Soul | Jigmol Soul |
-| マドゥ・ソール | Madu Soul | ?? |
+| マドゥ・ソール | Madu Soul | Madu Soul |
 | ネプト・ソール | Nepto Soul | ?? |
 | ニャウ・ソール | Nyau Soul | ?? |
 | アンガ・ソール | Anga Soul | ?? |
@@ -118,8 +118,8 @@
 | ベーアリ・ソール | Bayari Soul | ?? |
 | グランゾ・ソール | Guranz Soul | ?? |
 | マガツ・ソール | Magatsu Soul | ?? |
-| アプレンティス・ソール | Apprentice Soul | ?? |
-| グリフォン・ソール | Gryphon Soul | ?? |
+| アプレンティス・ソール | Apprentice Soul | Apprentice Soul |
+| グリフォン・ソール | Gryphon Soul | Grypthon Soul |
 | シノワ・ソール | Sinow Soul | ?? |
 | ダブル・ソール | Double Soul | ?? |
 | ダークネス・ソール | Darkness Soul | ?? |
@@ -143,7 +143,7 @@
 | ＥＸＰブースト | EXP Fever | Increased EXP  |
 | アナザーヒストリー | Another History | Alternate History |
 | ラッキーライズ | Lucky Rise | Lucky Charm |
-| テンプテーション | Temptation | ?? |
+| テンプテーション | Temptation | Temptation |
 | フレッシュ・サイン | Fresh Sign | Fresh Sign |
 | エンペ・エンブレイス | Emper Embrace | Empy Embrace |
 | フォトンコレクト | Photon Collect | ?? |
