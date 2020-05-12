@@ -76,7 +76,7 @@ This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ?? | Sid Schraedel | シッドスクレデル | Female Costume (Not Dyeable) | [Click here](https://www.google.com/search?q="シッドスクレデル"+pso2&tbm=isch) |
-| ?? | Schraedel Hair Accessory B | スクレデルヘアアクセＢ | Accessory | [Click here](https://www.google.com/search?q="スクレデルヘアアクセＢ"+pso2&tbm=isch) |
+| ?? | Schraedel Hair Accessory B | スクレデルヘアアクセＢ | Accessory | [Click here](https://i.imgur.com/XnfVWfK.png) |
 | ?? | Schraedel Hair | スクレデルヘアー | Hair | [Click here](https://www.google.com/search?q="スクレデルヘアー"+pso2&tbm=isch) |
 
 # Previous Fresh Finds
