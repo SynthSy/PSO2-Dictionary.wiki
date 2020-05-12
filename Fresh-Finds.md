@@ -77,6 +77,7 @@ This purchase includes the following item(s):
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Sid Schraedel | Sid Schraedel | シッドスクレデル | Female Costume (Not Dyeable) | [Click here](https://www.google.com/search?q="シッドスクレデル"+pso2&tbm=isch) |
 | Schraedel Hair | Schraedel Hair | スクレデルヘアー | Hair | [Click here](https://www.google.com/search?q="スクレデルヘアー"+pso2&tbm=isch) |
+| Schraedel Hair Accessory | Schraedel Hair Accessory | スクレデルヘアアクセ | Accessory | [Click here](https://www.google.com/search?q="スクレデルヘアアクセ"+pso2&tbm=isch) |
 | Schraedel Ornamental Blades | Schraedel Decorative Sword | スクレデル飾り刀 | Accessory | [Click here](https://www.google.com/search?q="スクレデル飾り刀"+pso2&tbm=isch) |
 | Schraedel Thrusters | Schraedel Vernier | スクレデルバーニア | Accessory | [Click here](https://www.google.com/search?q="スクレデルバーニア"+pso2&tbm=isch) |
 
