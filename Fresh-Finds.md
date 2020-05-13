@@ -21,14 +21,14 @@ Default table:
 
 -->
 
-## 5/12/2020
+## 5/13/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Bat Wing Hairband | Bat Headband | コウモリカチューシャ | Accessory | 80 | [Click here](https://www.google.com/search?q="コウモリカチューシャ"+pso2&tbm=isch) |
-| Tri-star Earrings | Three Star Earrings | 三連星ピアス | Accessory | 80 | [Click here](https://www.google.com/search?q="三連星ピアス"+pso2&tbm=isch) |
-| Leg Devil Wings | Leg Devil Wings | レッグデビルウィング | Accessory | 160 | [Click here](https://www.google.com/search?q="レッグデビルウィング"+pso2&tbm=isch) |
-| Lillipan Backpack | Lillipan Sack | リリーパザック | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-533.html) |
+| ?? | Double Ahoge Medium | 二本アホ毛　中 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-355.html) |
+| ?? | Photon Radiator | フォトンラジエーター | Accessory | 160 | [Click here](https://www.google.com/search?q="フォトンラジエーター"+pso2&tbm=isch) |
+| ?? | Bear Ears | クマ耳 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-107.html) |
+| ?? | Black Fringe Boots | フリンジブーツ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q="フリンジブーツ　黒"+pso2&tbm=isch) |
 
 
 ## Bi-weekly Set for 5/12/2020 - 5/25/2020
@@ -85,6 +85,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 5/12/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Bat Wing Hairband | Bat Headband | コウモリカチューシャ | Accessory | 80 | [Click here](https://www.google.com/search?q="コウモリカチューシャ"+pso2&tbm=isch) |
+| Tri-star Earrings | Three Star Earrings | 三連星ピアス | Accessory | 80 | [Click here](https://www.google.com/search?q="三連星ピアス"+pso2&tbm=isch) |
+| Leg Devil Wings | Leg Devil Wings | レッグデビルウィング | Accessory | 160 | [Click here](https://www.google.com/search?q="レッグデビルウィング"+pso2&tbm=isch) |
+| Lillipan Backpack | Lillipan Sack | リリーパザック | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-533.html) |
 
 ## Bi-weekly Set for 4/28/2020 - 5/12/2020
 
