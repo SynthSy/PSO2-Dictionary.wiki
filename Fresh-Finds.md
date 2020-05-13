@@ -25,10 +25,10 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Double Ahoge Medium | 二本アホ毛　中 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-355.html) |
-| ?? | Photon Radiator | フォトンラジエーター | Accessory | 160 | [Click here](https://www.google.com/search?q="フォトンラジエーター"+pso2&tbm=isch) |
-| ?? | Bear Ears | クマ耳 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-107.html) |
-| ?? | Black Fringe Boots | フリンジブーツ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q="フリンジブーツ　黒"+pso2&tbm=isch) |
+| Double Cowlick M | Double Ahoge Medium | 二本アホ毛　中 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-355.html) |
+| Photon Radiator | Photon Radiator | フォトンラジエーター | Accessory | 160 | [Click here](https://www.google.com/search?q="フォトンラジエーター"+pso2&tbm=isch) |
+| Bear Ears | Bear Ears | クマ耳 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-107.html) |
+| Fringe Boots: Black | Black Fringe Boots | フリンジブーツ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q="フリンジブーツ　黒"+pso2&tbm=isch) |
 
 
 ## Bi-weekly Set for 5/12/2020 - 5/25/2020
