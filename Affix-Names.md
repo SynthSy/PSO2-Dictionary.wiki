@@ -119,7 +119,7 @@
 | グランゾ・ソール | Guranz Soul | ?? |
 | マガツ・ソール | Magatsu Soul | ?? |
 | アプレンティス・ソール | Apprentice Soul | Apprentice Soul |
-| グリフォン・ソール | Gryphon Soul | Grypthon Soul |
+| グリフォン・ソール | Gryphon Soul | Gryphon Soul |
 | シノワ・ソール | Sinow Soul | ?? |
 | ダブル・ソール | Double Soul | ?? |
 | ダークネス・ソール | Darkness Soul | ?? |
