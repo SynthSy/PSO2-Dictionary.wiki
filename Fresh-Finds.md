@@ -21,14 +21,14 @@ Default table:
 
 -->
 
-## 5/13/2020
+## 5/14/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Double Cowlick M | Double Ahoge Medium | 二本アホ毛　中 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-355.html) |
-| Photon Radiator | Photon Radiator | フォトンラジエーター | Accessory | 160 | [Click here](https://www.google.com/search?q="フォトンラジエーター"+pso2&tbm=isch) |
-| Bear Ears | Bear Ears | クマ耳 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-107.html) |
-| Fringe Boots: Black | Black Fringe Boots | フリンジブーツ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q="フリンジブーツ　黒"+pso2&tbm=isch) |
+| ?? | Wing Barrette | ウィングバレッタ | Accessory| 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-658.html) |
+| ?? | Schraedel Vernier | スクレデルバーニア | Type | 160 | [Click here](https://www.google.com/search?q="スクレデルバーニア"+pso2&tbm=isch) |
+| ?? | Scratches | 擦り傷 | Type | 80 | [Click here](https://www.google.com/search?q="擦り傷"+pso2&tbm=isch) |
+| ?? | Slight Suit | スライトスーツ | Type | 400 | [Click here](https://www.google.com/search?q="スライトスーツ"+pso2&tbm=isch) |
 
 
 ## Bi-weekly Set for 5/12/2020 - 5/25/2020
@@ -85,6 +85,14 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+## 5/13/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Double Cowlick M | Double Ahoge Medium | 二本アホ毛　中 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-355.html) |
+| Photon Radiator | Photon Radiator | フォトンラジエーター | Accessory | 160 | [Click here](https://www.google.com/search?q="フォトンラジエーター"+pso2&tbm=isch) |
+| Bear Ears | Bear Ears | クマ耳 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-107.html) |
+| Fringe Boots: Black | Black Fringe Boots | フリンジブーツ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q="フリンジブーツ　黒"+pso2&tbm=isch) |
 
 ## 5/12/2020
 
