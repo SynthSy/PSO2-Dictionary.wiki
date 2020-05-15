@@ -1,3 +1,24 @@
+<!---
+# SG Sale Shop
+
+Please keep in mind the following when purchasing items from the SG Shop:
+* Some accessories will change color depending on your outfit/cast settings
+* SG Shop items are not tradeable
+* SG Shop items can _typically_ only be bought once, so that means consumables will only apply to the character you use it on, _not_ all characters.
+
+## Ethan (M) & Karen (F) Set (5/15/2020 - 5/18/2020) [950SG]
+| Official Name | Fan Name | JP Name | Preview |
+| ------------- | ------------- | ------------- | ------------- |
+| Ethan Replica | Ethan Repca | イーサン・レプカ | [Click here](http://www.bumped.org/psublog/wp-content/uploads/2016/08/Ethan-Repca.jpg) |
+| Karen Replica | Karen Repca | カレン・レプカ | [Click here](http://www.bumped.org/psublog/wp-content/uploads/2016/08/Karen-Repca.jpg) |
+| Ethan Hair | Ethan Hair | イーサンヘアー | [Click here](http://www.bumped.org/psublog/wp-content/uploads/2016/08/Ethan-Hair.jpg) |
+| Karen Hair | Karen Hair | カレンヘアー | [Click here](http://www.bumped.org/psublog/wp-content/uploads/2016/08/Karen-Hair.jpg) |
+| 246: Airboard | 246 "Air Board" | 246「エアボード」 | [Click here](https://www.youtube.com/watch?v=t5dxedXSVmo) |
+| Defense Operation: Deperation Trigger | Mining Base Despair Trigger | 防衛戦：絶望トリガー | N/A |
+| EX Rare Item Drop Rate +50% | EX Rare Drop Rate +50% | ＥＸレアドロップ倍率＋５０％ | N/A |
+
+-->
+
 # Current Fresh Finds
 
 Please keep in mind the following when purchasing items from Fresh Finds:
@@ -80,6 +101,20 @@ This purchase includes the following item(s):
 | Schraedel Hair Accessory | Schraedel Hair Accessory | スクレデルヘアアクセ | Accessory | [Click here](https://www.google.com/search?q="スクレデルヘアアクセ"+pso2&tbm=isch) |
 | Schraedel Ornamental Blades | Schraedel Decorative Sword | スクレデル飾り刀 | Accessory | [Click here](https://www.google.com/search?q="スクレデル飾り刀"+pso2&tbm=isch) |
 | Schraedel Thrusters | Schraedel Vernier | スクレデルバーニア | Accessory | [Click here](https://www.google.com/search?q="スクレデルバーニア"+pso2&tbm=isch) |
+
+# Fresh Finds Cost Table
+
+| Type of Cosmetic | Price Range|
+| ------------- | ------------- |
+| Outfit | 400 |
+| ?? | ?? |
+| ?? | ?? |
+| ?? | ?? |
+| ?? | ?? |
+| ?? | ?? |
+| ?? | ?? |
+| ?? | ?? |
+
 
 # Previous Fresh Finds
 
