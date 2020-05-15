@@ -91,24 +91,24 @@
 | ランサ・ソール | Ran'sa Soul | Ransa Soul |
 | シュレイダ・ソール | Shrayda Soul | Shraider Soul |
 | クローム・ソール | Chrome Soul | Chrome Soul |
-| ゴロン・ソール | Goron Soul | ?? |
+| ゴロン・ソール | Goron Soul | Goron Soul |
 | エクス・ソール | Ex Soul | X Soul |
-| オルグ・ソール | Org Soul | ?? |
+| オルグ・ソール | Org Soul | Org Soul |
 | バル・ソール | Bal Soul | Bar Soul |
 | ペルソナ・ソール | Persona Soul | Persona Soul |
 | リンガ・ソール | Ringa Soul | Ringa Soul |
 | ソーマ・ソール | Soma Soul | Soma Soul |
 | タガミカヅチ・ソール | Tagamikazuchi Soul | Tagamikazuchi Soul |
 | メデューナ・ソール | Meduna Soul | Meduna |
-| ビブラス・ソール | Vibrace Soul | ?? |
+| ビブラス・ソール | Vibrace Soul | Vibras Soul |
 | ルーサー・ソール | Loser Soul | Luther Soul |
-| リーリー・ソール | Lilli Soul | ?? |
+| リーリー・ソール | Lilli Soul | Lilli Soul |
 | グンネ・ソール | Gunne Soul | Gunne Soul |
 | イーデッタ・ソール | Idetta Soul | Idihta Soul |
 | ジャドゥ・ソール | Jhadu Soul | Jadeu Soul |
 | ジグモル・ソール | Zigmor Soul | Jigmol Soul |
 | マドゥ・ソール | Madu Soul | Madu Soul |
-| ネプト・ソール | Nepto Soul | ?? |
+| ネプト・ソール | Nepto Soul | Nept Soul |
 | ニャウ・ソール | Nyau Soul | ?? |
 | アンガ・ソール | Anga Soul | ?? |
 | レオパード・ソール | Leopard Soul | ?? |
@@ -121,7 +121,7 @@
 | アプレンティス・ソール | Apprentice Soul | Apprentice Soul |
 | グリフォン・ソール | Gryphon Soul | Gryphon Soul |
 | シノワ・ソール | Sinow Soul | ?? |
-| ダブル・ソール | Double Soul | ?? |
+| ダブル・ソール | Double Soul | Gemini Soul |
 | ダークネス・ソール | Darkness Soul | ?? |
 | アストラル・ソール | Astral Soul | ?? |
 
