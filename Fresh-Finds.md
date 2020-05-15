@@ -109,7 +109,7 @@ This purchase includes the following item(s):
 | Outfit | 400 |
 | Hair | 160 |
 | Emotes | 160 |
-| Accessories | 60 - 80 |
+| Accessories | 60 - 160 |
 | Eyes | 80 |
 | Makeup | 80 |
 
