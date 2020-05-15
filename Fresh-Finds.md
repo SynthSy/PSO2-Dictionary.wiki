@@ -46,10 +46,10 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Wing Barrette | ウィングバレッタ | Accessory| 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-658.html) |
-| ?? | Schraedel Vernier | スクレデルバーニア | Accessory | 160 | [Click here](https://www.google.com/search?q="スクレデルバーニア"+pso2&tbm=isch) |
-| ?? | Scratches | 擦り傷 | Face Paint | 80 | [Click here](https://www.google.com/search?q="擦り傷"+pso2&tbm=isch) |
-| ?? | Slight Suit | スライトスーツ | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="スライトスーツ"+pso2&tbm=isch) |
+| Wing Barrettes | Wing Barrette | ウィングバレッタ | Accessory| 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-658.html) |
+| Schraedel Thrusters | Schraedel Vernier | スクレデルバーニア | Accessory | 160 | [Click here](https://www.google.com/search?q="スクレデルバーニア"+pso2&tbm=isch) |
+| Scrape Marks | Scratches | 擦り傷 | Face Paint | 80 | [Click here](https://www.google.com/search?q="擦り傷"+pso2&tbm=isch) |
+| Civilian's Suit | Slight Suit | スライトスーツ | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="スライトスーツ"+pso2&tbm=isch) |
 
 
 ## Bi-weekly Set for 5/12/2020 - 5/25/2020
