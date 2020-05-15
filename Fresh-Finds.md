@@ -107,13 +107,11 @@ This purchase includes the following item(s):
 | Type of Cosmetic | Price Range|
 | ------------- | ------------- |
 | Outfit | 400 |
-| ?? | ?? |
-| ?? | ?? |
-| ?? | ?? |
-| ?? | ?? |
-| ?? | ?? |
-| ?? | ?? |
-| ?? | ?? |
+| Hair | 160 |
+| Emotes | 160 |
+| Accessories | 60 - 80 |
+| Eyes | 80 |
+| Makeup | 80 |
 
 
 # Previous Fresh Finds
