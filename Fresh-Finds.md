@@ -43,10 +43,10 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Double Antenna | ダブルアンテナ | Accessory | 80 | [Click here](https://www.google.com/search?q="ダブルアンテナ"+pso2&tbm=isch) |
-| ?? | Raccoon Tail | アライグマのシッポ | Accessory | 80 | [Click here](https://www.google.com/search?q="アライグマのシッポ"+pso2&tbm=isch) |
-| ?? | Sid Schraedel Snow | シッドスクレデル雪 | Female Outfit (Non Dyeable) | 400 | [Click here](https://www.google.com/search?q="シッドスクレデル雪"+pso2&tbm=isch) |
-| ?? | Gold Star Piercings | ゴールドスターピアス | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-385.html) |
+| Dual Antennas | Double Antenna | ダブルアンテナ | Accessory | 80 | [Click here](https://www.google.com/search?q="ダブルアンテナ"+pso2&tbm=isch) |
+| Raccoon Tail | Raccoon Tail | アライグマのシッポ | Accessory | 80 | [Click here](https://www.google.com/search?q="アライグマのシッポ"+pso2&tbm=isch) |
+| Sid Schraedel: Snow | Sid Schraedel Snow | シッドスクレデル雪 | Female Outfit (Non Dyeable) | 400 | [Click here](https://www.google.com/search?q="シッドスクレデル雪"+pso2&tbm=isch) |
+| Gold Star Earrings | Gold Star Piercings | ゴールドスターピアス | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-385.html) |
 
 ## Bi-weekly Set for 5/12/2020 - 5/25/2020
 <!---
