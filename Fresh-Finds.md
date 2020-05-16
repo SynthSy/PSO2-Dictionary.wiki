@@ -1,4 +1,4 @@
-# SG Sale Shop
+# Current SG Sale Shop
 
 Please keep in mind the following when purchasing items from the SG Shop:
 * Some accessories will change color depending on your outfit/cast settings
