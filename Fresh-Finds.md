@@ -43,7 +43,7 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Schraedel Hair | スクレデルヘアー | Hair| 160 | [Click here](https://www.google.com/search?q="スクレデルヘアー "+pso2&tbm=isch) |
+| ?? | Schraedel Hair | スクレデルヘアー | Hair| 160 | [Click here](https://www.google.com/search?q="スクレデルヘアー"+pso2&tbm=isch) |
 | ?? | Schraedel Hair Accessory | スクレデルヘアアクセ | Accessory | 80 | [Click here](https://www.google.com/search?q="スクレデルヘアアクセ"+pso2&tbm=isch) |
 | ?? | White Cossack Hat | ホワイトコサックハット | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-571.html) |
 | ?? | Slight Cross | スライトクロス | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="スライトクロス"+pso2&tbm=isch) |
