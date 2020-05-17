@@ -39,14 +39,14 @@ Default table:
 
 -->
 
-## 5/16/2020
+## 5/17/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Schraedel Hair | Schraedel Hair | スクレデルヘアー | Hair| 160 | [Click here](https://www.google.com/search?q="スクレデルヘアー"+pso2&tbm=isch) |
-| Schraedel Hair Accessory | Schraedel Hair Accessory | スクレデルヘアアクセ | Accessory | 80 | [Click here](https://www.google.com/search?q="スクレデルヘアアクセ"+pso2&tbm=isch) |
-| Cossack Hat: White | White Cossack Hat | ホワイトコサックハット | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-571.html) |
-| Civilian's Dress | Slight Cross | スライトクロス | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="スライトクロス"+pso2&tbm=isch) |
+| ?? | Rose Eyepatch | ローズアイパッチ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-125.html) |
+| ?? |Mini Gold Crown | ミニゴールドクラウン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1235.html) |
+| ?? | Lorette Beldia Winter | ロレットベルディア冬 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="ロレットベルディア冬"+pso2&tbm=isch) |
+| ?? | Black Side Twin Extensions | サイドツインエクステ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q="サイドツインエクステ　黒"+pso2&tbm=isch) |
 
 ## Bi-weekly Set for 5/12/2020 - 5/25/2020
 <!---
@@ -114,6 +114,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 5/16/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Schraedel Hair | Schraedel Hair | スクレデルヘアー | Hair| 160 | [Click here](https://www.google.com/search?q="スクレデルヘアー"+pso2&tbm=isch) |
+| Schraedel Hair Accessory | Schraedel Hair Accessory | スクレデルヘアアクセ | Accessory | 80 | [Click here](https://www.google.com/search?q="スクレデルヘアアクセ"+pso2&tbm=isch) |
+| Cossack Hat: White | White Cossack Hat | ホワイトコサックハット | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-571.html) |
+| Civilian's Dress | Slight Cross | スライトクロス | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="スライトクロス"+pso2&tbm=isch) |
 
 ## 5/15/2020
 
