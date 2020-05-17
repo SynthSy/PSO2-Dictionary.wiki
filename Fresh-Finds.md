@@ -43,10 +43,10 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Rose Eyepatch | ローズアイパッチ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-125.html) |
-| ?? |Mini Gold Crown | ミニゴールドクラウン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1235.html) |
-| ?? | Lorette Beldia Winter | ロレットベルディア冬 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="ロレットベルディア冬"+pso2&tbm=isch) |
-| ?? | Black Side Twin Extensions | サイドツインエクステ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q="サイドツインエクステ　黒"+pso2&tbm=isch) |
+| Rose Eyepatch | Rose Eyepatch | ローズアイパッチ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-125.html) |
+| Mini Golden Crown |Mini Gold Crown | ミニゴールドクラウン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1235.html) |
+| Lorette Beldia: Winter | Lorette Beldia Winter | ロレットベルディア冬 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="ロレットベルディア冬"+pso2&tbm=isch) |
+| Side Bang Extensions: Black | Black Side Twin Extensions | サイドツインエクステ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q="サイドツインエクステ　黒"+pso2&tbm=isch) |
 
 ## Bi-weekly Set for 5/12/2020 - 5/25/2020
 <!---
