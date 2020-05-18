@@ -26,8 +26,8 @@ Default table:
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ?? | 25 "Leg Pride" | 25「脚自慢」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=6CFABma8-iI) |
-| ?? | Soft and Fluffy Sidelock R | ゆるふわもみあげ　Ｒ | Accessory | 80 | [Click here](https://www.google.com/search?q="ゆるふわもみあげ　Ｒ"+pso2&tbm=isch) |
-| ?? | Black Large Shield | ラージシールド　黒 | Accessory | 160 | [Click here](https://www.google.com/search?q="ラージシールド　黒"+pso2&tbm=isch) |
+| ?? | Soft and Fluffy Sidelock R | ゆるふわもみあげ　Ｒ | Accessory | 80 | [Click here](https://www.bumped.org/psublog/wp-content/uploads/2016/06/Soft-Fluffy-Sidelock-R.jpg) |
+| ?? | Black Large Shield | ラージシールド　黒 | Accessory | 160 | [Click here](https://www.bumped.org/psublog/wp-content/uploads/2018/02/Black-Large-Shield.jpg) |
 | ?? | Sequin Bag B | スパンコールバッグＢ | Accessory | 80 | [Click here](https://stat.ameba.jp/user_images/20150116/12/blueblue0204/2a/53/j/o0519060613190857533.jpg?caw=800) |
 
 ## Bi-weekly Set for 5/12/2020 - 5/25/2020
