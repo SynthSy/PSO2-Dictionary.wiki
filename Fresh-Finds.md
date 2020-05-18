@@ -1,21 +1,3 @@
-# Current SG Sale Shop
-
-Please keep in mind the following when purchasing items from the SG Shop:
-* Some accessories will change color depending on your outfit/cast settings
-* SG Shop items are not tradeable
-* SG Shop items can _typically_ only be bought once, so that means consumables will only apply to the character you use it on, _not_ all characters.
-
-## Ethan (M) & Karen (F) Set (5/15/2020 - 5/18/2020) [950SG]
-| Official Name | Fan Name | JP Name | Type | Preview |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| Ethan Replica | Ethan Repca | イーサン・レプカ | Male Outfit (Not Dyeable) | [Click here](http://www.bumped.org/psublog/wp-content/uploads/2016/08/Ethan-Repca.jpg) |
-| Karen Replica | Karen Repca | カレン・レプカ | Female Outfit (Not Dyeable) | [Click here](http://www.bumped.org/psublog/wp-content/uploads/2016/08/Karen-Repca.jpg) |
-| Ethan Hair | Ethan Hair | イーサンヘアー | Hair | [Click here](http://www.bumped.org/psublog/wp-content/uploads/2016/08/Ethan-Hair.jpg) |
-| Karen Hair | Karen Hair | カレンヘアー | Hair | [Click here](http://www.bumped.org/psublog/wp-content/uploads/2016/08/Karen-Hair.jpg) |
-| 246: Airboard | 246 "Air Board" | 246「エアボード」 | Emote | [Click here](https://www.youtube.com/watch?v=t5dxedXSVmo) |
-| Defense Operation: Deperation Trigger | Mining Base Despair Trigger | 防衛戦：絶望トリガー | Trigger | N/A |
-| EX Rare Item Drop Rate +50% | EX Rare Drop Rate +50% | ＥＸレアドロップ倍率＋５０％ | Boost | N/A |
-
 # Current Fresh Finds
 
 Please keep in mind the following when purchasing items from Fresh Finds:
@@ -43,10 +25,10 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Rose Eyepatch | Rose Eyepatch | ローズアイパッチ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-125.html) |
-| Mini Golden Crown |Mini Gold Crown | ミニゴールドクラウン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1235.html) |
-| Lorette Beldia: Winter | Lorette Beldia Winter | ロレットベルディア冬 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="ロレットベルディア冬"+pso2&tbm=isch) |
-| Side Bang Extensions: Black | Black Side Twin Extensions | サイドツインエクステ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q="サイドツインエクステ　黒"+pso2&tbm=isch) |
+| ?? | 25 "Leg Pride" | 25「脚自慢」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=6CFABma8-iI) |
+| ?? | Soft and Fluffy Sidelock R | ゆるふわもみあげ　Ｒ | Accessory | 80 | [Click here](https://www.google.com/search?q="ゆるふわもみあげ　Ｒ"+pso2&tbm=isch) |
+| ?? | Black Large Shield | ラージシールド　黒 | Accessory | 160 | [Click here](https://www.google.com/search?q="ラージシールド　黒"+pso2&tbm=isch) |
+| ?? | Sequin Bag B | スパンコールバッグＢ | Accessory | 80 | [Click here](https://www.google.com/search?q="スパンコールバッグＢ"+pso2&tbm=isch) |
 
 ## Bi-weekly Set for 5/12/2020 - 5/25/2020
 <!---
@@ -501,6 +483,17 @@ Please keep in mind the following when purchasing items from the SG Shop:
 * Some accessories will change color depending on your outfit/cast settings
 * SG Shop items are not tradeable
 * SG Shop items can _typically_ only be bought once, so that means consumables will only apply to the character you use it on, _not_ all characters.
+
+## Ethan (M) & Karen (F) Set (5/15/2020 - 5/18/2020) [950SG]
+| Official Name | Fan Name | JP Name | Type | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Ethan Replica | Ethan Repca | イーサン・レプカ | Male Outfit (Not Dyeable) | [Click here](http://www.bumped.org/psublog/wp-content/uploads/2016/08/Ethan-Repca.jpg) |
+| Karen Replica | Karen Repca | カレン・レプカ | Female Outfit (Not Dyeable) | [Click here](http://www.bumped.org/psublog/wp-content/uploads/2016/08/Karen-Repca.jpg) |
+| Ethan Hair | Ethan Hair | イーサンヘアー | Hair | [Click here](http://www.bumped.org/psublog/wp-content/uploads/2016/08/Ethan-Hair.jpg) |
+| Karen Hair | Karen Hair | カレンヘアー | Hair | [Click here](http://www.bumped.org/psublog/wp-content/uploads/2016/08/Karen-Hair.jpg) |
+| 246: Airboard | 246 "Air Board" | 246「エアボード」 | Emote | [Click here](https://www.youtube.com/watch?v=t5dxedXSVmo) |
+| Defense Operation: Deperation Trigger | Mining Base Despair Trigger | 防衛戦：絶望トリガー | Trigger | N/A |
+| EX Rare Item Drop Rate +50% | EX Rare Drop Rate +50% | ＥＸレアドロップ倍率＋５０％ | Boost | N/A |
 
 ## Emote & Fashion Set 2 (5/8/2020 - 5/11/2020) [500SG]
 | Official Name | Fan Name | JP Name | Preview |
