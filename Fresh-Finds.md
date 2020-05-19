@@ -21,14 +21,15 @@ Default table:
 
 -->
 
-## 5/18/2020
+## 5/19/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 25: Show off Legs | 25 "Leg Pride" | 25「脚自慢」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=6CFABma8-iI) |
-| Loose Fluffy Sidelock R | Soft and Fluffy Sidelock R | ゆるふわもみあげ　Ｒ | Accessory | 80 | [Click here](https://www.bumped.org/psublog/wp-content/uploads/2016/06/Soft-Fluffy-Sidelock-R.jpg) |
-| Large Shield: Black | Black Large Shield | ラージシールド　黒 | Accessory | 160 | [Click here](https://www.bumped.org/psublog/wp-content/uploads/2018/02/Black-Large-Shield.jpg) |
-| Spangly Bag B | Sequin Bag B | スパンコールバッグＢ | Accessory | 80 | [Click here](https://stat.ameba.jp/user_images/20150116/12/blueblue0204/2a/53/j/o0519060613190857533.jpg?caw=800) |
+| ?? | Lillipan Head | リリーパヘッド | Accessory | 160 | [Click here](https://www.google.com/search?q="リリーパヘッド"+pso2&tbm=isch) |
+| ?? | Mini Silk Hat | ミニシルクハット | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-911.html) |
+| ?? | Black Wrapped Ribbon Tights | 巻きリボン柄タイツ黒 | Body Paint | 60 | [Click here](https://www.google.com/search?q="巻きリボン柄タイツ黒"+pso2&tbm=isch) |
+| ?? | Ranks Box | ランクス箱 | Cast Set?  | 400 | [Click here](http://pso2cast.com/product/f5) (Only the first top part) |
+
 
 ## Bi-weekly Set for 5/12/2020 - 5/25/2020
 <!---
@@ -96,6 +97,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 5/18/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 25: Show off Legs | 25 "Leg Pride" | 25「脚自慢」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=6CFABma8-iI) |
+| Loose Fluffy Sidelock R | Soft and Fluffy Sidelock R | ゆるふわもみあげ　Ｒ | Accessory | 80 | [Click here](https://www.bumped.org/psublog/wp-content/uploads/2016/06/Soft-Fluffy-Sidelock-R.jpg) |
+| Large Shield: Black | Black Large Shield | ラージシールド　黒 | Accessory | 160 | [Click here](https://www.bumped.org/psublog/wp-content/uploads/2018/02/Black-Large-Shield.jpg) |
+| Spangly Bag B | Sequin Bag B | スパンコールバッグＢ | Accessory | 80 | [Click here](https://stat.ameba.jp/user_images/20150116/12/blueblue0204/2a/53/j/o0519060613190857533.jpg?caw=800) |
 
 ## 5/16/2020
 
