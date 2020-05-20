@@ -25,10 +25,10 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Ankle Wings | アンクルウィング | Accessory | 80 | [Click here](https://www.google.com/search?q="アンクルウィング"+pso2&tbm=isch) |
-| ?? | Lorette Beldia Mysterious | ロレットベルディア玄 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="ロレットベルディア玄"+pso2&tbm=isch) |
-| ?? | Red Checkered Casquette | チェックキャスケット　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q="チェックキャスケット　赤"+pso2&tbm=isch) |
-| ?? | Monochrome Pretty Ribbon | モノクロプリティリボン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-373.html) |
+| Winged Boots | Ankle Wings | アンクルウィング | Accessory | 80 | [Click here](https://www.google.com/search?q="アンクルウィング"+pso2&tbm=isch) |
+| Lorette Beldia: Enigma | Lorette Beldia Mysterious | ロレットベルディア玄 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="ロレットベルディア玄"+pso2&tbm=isch) |
+| Checkered Casquette Hat: Red | Red Checkered Casquette | チェックキャスケット　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q="チェックキャスケット　赤"+pso2&tbm=isch) |
+| Monochrome Pretty Ribbon | Monochrome Pretty Ribbon | モノクロプリティリボン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-373.html) |
 
 
 ## Bi-weekly Set for 5/12/2020 - 5/25/2020
