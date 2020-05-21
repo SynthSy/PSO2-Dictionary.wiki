@@ -6,6 +6,10 @@ Notes on Mission Pass:
 * Mission Pass items are not tradeable.
 * Some tiers will ask you to select one reward from multiple choices.
 * Tiers 31 - 35 are "over run" tiers - They will give you a change to get some of the cosmetics you may have passed over in previous tiers. These are unlocked when you unlock tier 30, and also require 10 points each.
+* Theoretically, passed on patterns for the free tier:
+  * Tier 04 is a weapon camo
+  * Tier 12 is a room decoration
+  * Tier 24 is an emote
 
 <!---
 
@@ -16,27 +20,27 @@ Default Mission Pass Layout Table:
 | Tier | Normal Rewards | Gold Rewards |
 | ------------- | ------------- | ------------- | 
 | 01 | None | ?? |
-| 02 | ?? | ?? |
+| 02 | Rising Weapons Badge 1 x3 | ?? |
 | 03 | None | ?? |
-| 04 | ?? | ?? |
+| 04 | * Weapon Camo [FIX THIS] | ?? |
 | 05 | None | ?? |
-| 06 | ?? | ?? |
+| 06 | SG 5 Ticket x5 | ?? |
 | 07 | None | ?? |
 | 08 | ?? | ?? |
 | 09 | None | ?? |
-| 10 | ?? | ?? |
+| 10 | Rising Weapons Badge 1 x3 | ?? |
 | 11 | None | ?? |
 | 12 | ?? | ?? |
 | 13 | None | ?? |
-| 14 | ?? | ?? |
+| 14 | SG 5 Ticket x5 | ?? |
 | 15 | None | ?? |
 | 16 | ?? | ?? |
 | 17 | None | ?? |
-| 18 | ?? | ?? |
+| 18 | Rising Weapons Badge 1 x3 | ?? |
 | 19 | None | ?? |
 | 20 | ?? | ?? |
 | 21 | None | ?? |
-| 22 | ?? | ?? |
+| 22 | SG 5 Ticket x5 | ?? |
 | 23 | None | ?? |
 | 24 | ?? | ?? |
 | 25 | None | ?? |
@@ -57,7 +61,7 @@ Default Mission Pass Layout Table:
 | Tier | Normal Rewards | Gold Rewards |
 | ------------- | ------------- | ------------- | 
 | 01 | None | ?? |
-| 02 | ?? | ?? |
+| 02 | Rising  | ?? |
 | 03 | None | ?? |
 | 04 | ?? | ?? |
 | 05 | None | ?? |
