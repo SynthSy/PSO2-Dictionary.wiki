@@ -21,14 +21,14 @@ Default table:
 
 -->
 
-## 5/20/2020
+## 5/21/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Winged Boots | Ankle Wings | アンクルウィング | Accessory | 80 | [Click here](https://www.google.com/search?q="アンクルウィング"+pso2&tbm=isch) |
-| Lorette Beldia: Enigma | Lorette Beldia Mysterious | ロレットベルディア玄 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="ロレットベルディア玄"+pso2&tbm=isch) |
-| Checkered Casquette Hat: Red | Red Checkered Casquette | チェックキャスケット　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q="チェックキャスケット　赤"+pso2&tbm=isch) |
-| Monochrome Pretty Ribbon | Monochrome Pretty Ribbon | モノクロプリティリボン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-373.html) |
+| ?? | Restraint Belt | 拘束ベルト | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-872.html) |
+| ?? | Lycoris Corsage | リコリスコサージュ | Accessory | 80 | [Click here](https://www.google.com/search?q="リコリスコサージュ"+pso2&tbm=isch) |
+| ?? | Lillipan Pochette | リリーパポシェット | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-537.html) |
+| ?? | Black Punk Pouch | ブラックパンクポーチ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1488.html) |
 
 
 ## Bi-weekly Set for 5/12/2020 - 5/25/2020
@@ -97,6 +97,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 5/20/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Winged Boots | Ankle Wings | アンクルウィング | Accessory | 80 | [Click here](https://www.google.com/search?q="アンクルウィング"+pso2&tbm=isch) |
+| Lorette Beldia: Enigma | Lorette Beldia Mysterious | ロレットベルディア玄 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="ロレットベルディア玄"+pso2&tbm=isch) |
+| Checkered Casquette Hat: Red | Red Checkered Casquette | チェックキャスケット　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q="チェックキャスケット　赤"+pso2&tbm=isch) |
+| Monochrome Pretty Ribbon | Monochrome Pretty Ribbon | モノクロプリティリボン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-373.html) |
 
 ## 5/19/2020
 
