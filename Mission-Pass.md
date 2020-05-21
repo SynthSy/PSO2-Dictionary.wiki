@@ -106,19 +106,19 @@ Default Mission Pass Layout Table:
 | 03 | None | Lambda Grinder, Grinder x5|
 | 04 | * HUnewearl | Triboost +50% x3 |
 | 05 | None | Medium Head, Medium Body, Medium Arms, Other x3<br><b>or</b><br>Photon Sphere x3, Triboost + 100% x2, EX-Cube, Other x1 |
-| 06 | SG 5 Ticket x5 | Laced Knee Socks: Black, Laced Knee Socks: Pink, Laced Knee Socks: White, Other x1<br>or<br>Mission Badge x3, Triboost +100% x2, SG 5 Ticket x5|
+| 06 | SG 5 Ticket x5 | Laced Knee Socks: Black, Laced Knee Socks: Pink, Laced Knee Socks: White, Other x1<br><b>or</b><br>Mission Badge x3, Triboost +100% x2, SG 5 Ticket x5|
 | 07 | None | Great Enhancement Aid +50% x2 |
-| 08 | Mission Badge x 10 | Flamegash, Mission Badge x 10<br>or<br>Triboost x100% x2, Mission Badge x11 |
+| 08 | Mission Badge x 10 | Flamegash, Mission Badge x 10<br><b>or</b><br>Triboost x100% x2, Mission Badge x11 |
 | 09 | None | Augmentation Aid + 10% x2 |
-| 10 | Rising Weapons Badge 1 x3 | Melder Head, Melder Body, Melder Arms, Other x3<br>or<br>Mission Badge x4, Triboost +100% x2, Salon Free Pass, Other x1 |
+| 10 | Rising Weapons Badge 1 x3 | Melder Head, Melder Body, Melder Arms, Other x3<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Salon Free Pass, Other x1 |
 | 11 | None | Half Scape Doll x2, Izane Crystal x2 |
 | 12 | Codebreaker Game | Triboost +50% x3 |
 | 13 | None | Lambda Grinder, Grinder x5 |
 | 14 | SG 5 Ticket x5 | SG 5 Ticket x5 |
-| 15 | None | Affix Augment (Melee), EX-Cube, Photon Sphere x3<br>or<br>Affix Augment (Ranged), EX-Cube, Photon Sphere x3<br>or<br>Affix Augment (Technique), EX-Cube, Photon Sphere x3|
+| 15 | None | Affix Augment (Melee), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Ranged), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Technique), EX-Cube, Photon Sphere x3|
 | 16 | Mission Badge x 10 | Mission Badge x 10 |
 | 17 | None | Great Enhancement Aid +50% x2 |
-| 18 | Nav Rappy Fake | Heartbreaker, Another Side Ponytail, Breaker's Hat, Other x1<br>or<br>Mission Badge x3, Triboost +100% x2, Rising Weapons Badge 1 x5 |
+| 18 | Nav Rappy Fake | Heartbreaker, Another Side Ponytail, Breaker's Hat, Other x1<br><b>or</b><br>Mission Badge x3, Triboost +100% x2, Rising Weapons Badge 1 x5 |
 | 19 | None | Augmentation Aid +10% x2 |
 | 20 | Triboost +50% | * Keikoutou, Color-Change Pass, Triboost +50% x3 |
 | 21 | None | Half Scape Doll x2, Izane Crystal x2 |
@@ -126,15 +126,15 @@ Default Mission Pass Layout Table:
 | 23 | None | Lambda Grinder, Ginder x5 |
 | 24 | 16: Bed 1 | Evolution Device: Eat-ster, Mission Badge x10 |
 | 25 | None | EX-Cube, Photon Sphere x3 |
-| 26 | Rising Weapons Badge 1 x3 | * Fun Fun Bazooka, Rising Weapons Badge 1 x5<br>or<br>Mission Badge, Triboost +100% x2, Rising Weapons Badge 1 x5|
-| 27 | None | Adventos, Great Enhancement Aid +50% x2<br>or<br>Mission Badge, Triboost +100% x2, Great Enhancement Aid +50% x2 |
-| 28 | Triboost +50%. | Ballistic Coat, Triboost +50% x3<br>or<br>Mission Badge, Triboost +100% x2, Triboost +50% x3 |
-| 29 | None | Angriff Head, Angriff Body, Angriff Arms, Other x2<br>or<br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
-| 30 | Mission Badge x10 | Ionia Head, Ionia Body, Ionia Arms, Other x1<br>or<br>Mission Badge x4, Triboost +100% x2 |
-| 31 (OVER RUN) | EXP Earned +100% x3 | Flamegash, Mission Badge x3<br>or<br>Heartbreaker, Another Side Ponytail, Breaker's Hat, Other x1<br>or<br>Melder Head, Melder Body, Melder Arms, Other x1<br>or<br>Medium Head, Medium Body, Medium Arms, Other x1|
-| 32 (OVER RUN) | SG 5 Ticket x5 | Laced Knee Socks: Black, SG 5 Ticket x5, Salon Free Pass<br>or<br>Laced Knee Socks: Pink, SG 5 Ticket x5, Salon Free Pass<br>or<br>Laced Knee Socks: White, SG 5 Ticket x5, Salon Free Pass |
-| 33 (OVER RUN) | Triboost +50% x3 | Affix Augment (Melee)<br>or<br>Affix Augment (Ranged)<br>or<br>Affix Augment (Technique) |
-| 34 (OVER RUN) | Mission Badge x 10 | Maid Hairband, Mission Badge x 10, Color-Change Pass<br>or<br>Wallet Chain, Mission Badge x 10, Color-Change Pass |
-| 35 (OVER RUN) | Rare Drop Rate +250% x3 | Adventos, Mission Badge x3<br>or<br>Ballistic Coat, Mission Badge x3<br>or<br>Angriff Head, Angriff Body, Angriff Arms, Other x1<br>or<br>Ionia Head, Ionia Body, Ionia Arms, Other x1 |
+| 26 | Rising Weapons Badge 1 x3 | * Fun Fun Bazooka, Rising Weapons Badge 1 x5<br><b>or</b><br>Mission Badge, Triboost +100% x2, Rising Weapons Badge 1 x5|
+| 27 | None | Adventos, Great Enhancement Aid +50% x2<br><b>or</b><br>Mission Badge, Triboost +100% x2, Great Enhancement Aid +50% x2 |
+| 28 | Triboost +50%. | Ballistic Coat, Triboost +50% x3<br><b>or</b><br>Mission Badge, Triboost +100% x2, Triboost +50% x3 |
+| 29 | None | Angriff Head, Angriff Body, Angriff Arms, Other x2<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
+| 30 | Mission Badge x10 | Ionia Head, Ionia Body, Ionia Arms, Other x1<br><b>or</b><br>Mission Badge x4, Triboost +100% x2 |
+| 31 (OVER RUN) | EXP Earned +100% x3 | Flamegash, Mission Badge x3<br><b>or</b><br>Heartbreaker, Another Side Ponytail, Breaker's Hat, Other x1<br><b>or</b><br>Melder Head, Melder Body, Melder Arms, Other x1<br><b>or</b><br>Medium Head, Medium Body, Medium Arms, Other x1|
+| 32 (OVER RUN) | SG 5 Ticket x5 | Laced Knee Socks: Black, SG 5 Ticket x5, Salon Free Pass<br><b>or</b><br>Laced Knee Socks: Pink, SG 5 Ticket x5, Salon Free Pass<br><b>or</b><br>Laced Knee Socks: White, SG 5 Ticket x5, Salon Free Pass |
+| 33 (OVER RUN) | Triboost +50% x3 | Affix Augment (Melee)<br><b>or</b><br>Affix Augment (Ranged)<br><b>or</b><br>Affix Augment (Technique) |
+| 34 (OVER RUN) | Mission Badge x 10 | Maid Hairband, Mission Badge x 10, Color-Change Pass<br><b>or</b><br>Wallet Chain, Mission Badge x 10, Color-Change Pass |
+| 35 (OVER RUN) | Rare Drop Rate +250% x3 | Adventos, Mission Badge x3<br><b>or</b><br>Ballistic Coat, Mission Badge x3<br><b>or</b><br>Angriff Head, Angriff Body, Angriff Arms, Other x1<br><b>or</b><br>Ionia Head, Ionia Body, Ionia Arms, Other x1 |
 
 </details>
