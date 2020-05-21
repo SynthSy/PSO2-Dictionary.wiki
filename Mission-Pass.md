@@ -6,6 +6,8 @@ Notes on Mission Pass:
 * Mission Pass items are not tradeable.
 * Some tiers will ask you to select one reward from multiple choices.
 * Tiers 31 - 35 are "over run" tiers - They will give you a chance to get some of the cosmetics you may have passed over in previous tiers. These are unlocked when you unlock tier 30, and also require 10 points each.
+* Please note that you may not change your reward later, even if you cannot equip some of the items.
+* Each account may claim a reward only once. Please make sure you choose the right ship/character to receive your reward on.
 
 Each Mission Pass has multiple tiers that remain the same. Based on these patterns, these are the items you will be <b>guaranteed<b> to receive <b>at minimum<b> from each tier:
 
