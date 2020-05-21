@@ -111,16 +111,16 @@ Default Mission Pass Layout Table:
 | 08 | Mission Badge x 10 | Flamegash, Mission Badge x 10<br>or<br>Triboost x100% x2, Mission Badge x11 |
 | 09 | None | Augmentation Aid + 10% x2 |
 | 10 | Rising Weapons Badge 1 x3 | Melder Head, Melder Body, Melder Arms, Other x3<br>or<br>Mission Badge x4, Triboost +100% x2, Salon Free Pass, Other x1 |
-| 11 | None | ?? |
-| 12 | Codebreaker Game | ?? |
-| 13 | None | ?? |
-| 14 | SG 5 Ticket x5 | ?? |
-| 15 | None | ?? |
-| 16 | Mission Badge x 10 | ?? |
-| 17 | None | ?? |
-| 18 | Nav Rappy Fake | ?? |
-| 19 | None | ?? |
-| 20 | Triboost +50% | ?? |
+| 11 | None | Half Scape Doll x2, Izane Crystal x2 |
+| 12 | Codebreaker Game | Triboost +50% x3 |
+| 13 | None | Lambda Grinder, Grinder x5 |
+| 14 | SG 5 Ticket x5 | SG 5 Ticket x5 |
+| 15 | None | Affix Augment (Melee), EX-Cube, Photon Sphere x3<br>or<br>Affix Augment (Ranged), EX-Cube, Photon Sphere x3<br>or<br>Affix Augment (Technique), EX-Cube, Photon Sphere x3|
+| 16 | Mission Badge x 10 | Mission Badge x 10 |
+| 17 | None | Great Enhancement Aid +50% x2 |
+| 18 | Nav Rappy Fake | Heartbreaker, Another Side Ponytail, Breaker's Hat, Other x1<br>or<br>Mission Badge x3, Triboost +100% x2, Rising Weapons Badge 1 x5 |
+| 19 | None | Augmentation Aid +10% x2 |
+| 20 | Triboost +50% | * Keikoutou, Color-Change Pass, Triboost +50% x3 |
 | 21 | None | ?? |
 | 22 | SG 5 Ticket x5 | ?? |
 | 23 | None | ?? |
