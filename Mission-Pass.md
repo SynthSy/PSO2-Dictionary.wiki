@@ -6,10 +6,56 @@ Notes on Mission Pass:
 * Mission Pass items are not tradeable.
 * Some tiers will ask you to select one reward from multiple choices.
 * Tiers 31 - 35 are "over run" tiers - They will give you a change to get some of the cosmetics you may have passed over in previous tiers. These are unlocked when you unlock tier 30, and also require 10 points each.
-* Theoretically, based on patterns for the free tier:
-  * Tier 04 is a weapon camo
-  * Tier 12 is a room decoration
-  * Tier 24 is an emote
+
+Each Mission Pass has multiple tiers that remain the same. Based on these patterns, these are the items you will be <b>guaranteed<b> to receive <b>at minimum<b> from each tier:
+
+### Normal Tier
+
+* Rising Badge x12
+* 100 SG
+* 40 Mission Badges
+* Triboost 50% x5
+* EXP Earned + 100% x3
+* Rare Drop Rate +250% x3
+* One weapon camo
+* One room decoration
+* One emote
+
+### Gold Tier
+
+* Rising Badge x10
+* Lambda Grinder x3
+* Grinder x15
+* Triboost +50% x12
+* Great Enhancement Aid +50% x6
+* Augmentation Aid + 10% x4
+* Half Scape Doll x4, Izane Crystal x4
+* 50 SG
+* EX-Cube x2
+* Photon Sphere x6
+* Mission Badge x20
+* Color-Change Pass
+
+### Combined
+
+* 150 SG
+* Rising Badge x22
+* 60 Mission Badges
+* Triboost +50% x17
+* EXP Earned +100% x3
+* Rare Drop Rate +250% x3
+* Lambda Grinder x3
+* Grinder x15
+* Great Enhancement Aid +50% x6
+* Augmentation Aid + 10% x4
+* Half Scape Doll x4, Izane Crystal x4
+* EX-Cube x2
+* Photon Sphere x6
+* Color-Change Pass
+* One weapon camo
+* One room decoration
+* One emote
+
 <!--
 
 Default Mission Pass Layout Table:
