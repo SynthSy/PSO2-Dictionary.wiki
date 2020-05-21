@@ -7,7 +7,7 @@ Notes on Mission Pass:
 * Some tiers will ask you to select one reward from multiple choices.
 * Tiers 31 - 35 are "over run" tiers - They will give you a chance to get some of the cosmetics you may have passed over in previous tiers. These are unlocked when you unlock tier 30, and also require 10 points each.
 
-Each Mission Pass has multiple tiers that remain the same. Based on these patterns, these are the items you will be <b>guaranteed<b> to receive <b>at minimum<b> from each tier:
+Each Mission Pass has multiple tiers that remain the same. Based on these patterns (not counting cosmetic tiers until we have more data, as these vary based on the number of cosmetics), these are the items you will be <b>guaranteed<b> to receive <b>at minimum<b> from each tier:
 
 ### Normal Tier
 
@@ -57,6 +57,15 @@ Each Mission Pass has multiple tiers that remain the same. Based on these patter
 * One emote
 
 <!--
+These are too random to be added to the tier list automatically:
+
+Tier 1 should be 1 - 3? accessories/body paints, Half Scape Doll x2 + 1 other or Mission Badge x2, Triboost +100% x2, Half Scape Doll x2 + 1 other
+Tier 5 should be Female Cast Set + 2 others or Photon Sphere x3, Triboost + 100% x2, EX-Cube, Other x1
+Tier 6 should be 1 - 3? accessories/body paints? + SG 5 Ticket x5 (Check this!!!) or Mission Badge xThe amount of cosmetics in the other group, Triboost +100% x2, SG 5 Ticket x5
+Tier 8 should be something male (set or outfit), Mission Badge x10 or Triboost +100% x2, Mission Badge x11
+Tier 10 should be Male Cast Set + 2 others or Mission Badge x4, Triboost +100% x2, Salon Free Pass + 1 other
+Tier 18 should be something female (set or outfit) + 1 other, or Mission Badge x3, Triboost +100% x2, Rising Weapons Badge x5
+
 
 Default Mission Pass Layout Table:
 
@@ -64,16 +73,16 @@ Default Mission Pass Layout Table:
 
 | Tier | Normal Rewards | Gold Rewards |
 | ------------- | ------------- | ------------- | 
-| 01 | None | ?? |
+| 01 | None | 1 - 3 accessories/body paints, Half Scape Doll x2, 1 other <br><b>or</b><br>Mission Badge x2, Triboost +100% x2, Half Scape Doll x2 + 1 other |
 | 02 | Rising Weapons Badge 1 x3 | Rising Weapons Badge 1 x5 |
 | 03 | None | Lambda Grinder, Grinder x5|
 | 04 | * Weapon Camo [FIX THIS] | Triboost +50% x3 |
-| 05 | None | ?? |
-| 06 | SG 5 Ticket x5 | ?? |
+| 05 | None | Female Cast Set + 2 others<br><b>or</b><br>Photon Sphere x3, Triboost + 100% x2, EX-Cube, Other x1 |
+| 06 | SG 5 Ticket x5 | 1 - 3? accessories/body paints?, SG 5 Ticket x5 <br><b>or</b><br>Mission Badge x(The amount of cosmetics in the other group), Triboost +100% x2, SG 5 Ticket x5 |
 | 07 | None | Great Enhancement Aid +50% x2 |
-| 08 | Mission Badge x10 | ?? |
+| 08 | Mission Badge x10 | something male (set or outfit), Mission Badge x10<br><b>or</b><br>Triboost +100% x2, Mission Badge x(10 + The amount of cosmetics in the other group)  |
 | 09 | None | Augmentation Aid + 10% x2 |
-| 10 | Rising Weapons Badge 1 x3 | ?? |
+| 10 | Rising Weapons Badge 1 x3 | Male Cast Set, 2 others<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Salon Free Pass + 1 other |
 | 11 | None | Half Scape Doll x2, Izane Crystal x2 |
 | 12 | Room Decoration [FIX THIS] | Triboost +50% x3 |
 | 13 | None | Lambda Grinder, Grinder x5 |
@@ -81,7 +90,7 @@ Default Mission Pass Layout Table:
 | 15 | None | Affix Augment (Melee), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Ranged), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Technique), EX-Cube, Photon Sphere x3|
 | 16 | Mission Badge x 10 | Mission Badge x 10 |
 | 17 | None | Great Enhancement Aid +50% x2 |
-| 18 | Rising Weapons Badge 1 x3 | ?? |
+| 18 | Rising Weapons Badge 1 x3 | something female (set or outfit), 1 other,<br><b>or</b><br>Mission Badge x(The amount of cosmetics in the other group), Triboost +100% x2, Rising Weapons Badge x5 |
 | 19 | None | Augmentation Aid +10% x2 |
 | 20 | Triboost +50% | * Weapon Camo [FIX THIS], Color-Change Pass, Triboost +50% x3 |
 | 21 | None | Half Scape Doll x2, Izane Crystal x2 |
@@ -106,14 +115,14 @@ Default Mission Pass Layout Table:
 
 | Tier | Normal Rewards | Gold Rewards |
 | ------------- | ------------- | ------------- | 
-| 01 | None | ?? |
+| 01 | None | Maid Hairband, Wallet Chain, Half Scape Doll x2, Other x1<br><b>or</b><br>Mission Badge x2, Triboost +100% x2, Half Scape Doll x2, Other x1 |
 | 02 | Rising Weapons Badge 1 x3 | Rising Weapons Badge 1 x5 |
 | 03 | None | Lambda Grinder, Grinder x5|
 | 04 | * Rose Bouquet | Triboost +50% x3 |
-| 05 | None | ?? |
-| 06 | SG 5 Ticket x5 | ?? |
+| 05 | None | Medium Head, Medium Body, Medium Arms, Other x3<br><b>or</b><br> Photon Sphere x3, Triboost +100% x2, EX-Cube, Other x1 |
+| 06 | SG 5 Ticket x5 | Helicopter Pilot Helmet, Helicopter Pilot Helmet NV, SG 5 Ticket x5 (Check this!!!)<br><b>or</b><br>Mission Badge xThe amount of cosmetics in the other group, Triboost +100% x2, SG 5 Ticket x5 |
 | 07 | None | Great Enhancement Aid +50% x2 |
-| 08 | Mission Badge x10 | ?? |
+| 08 | Mission Badge x10 | Lark Barbatos, Barbatos Ponytail, Barbatos Hat, Mission Badge x10<br><b>or</b><br>Triboost +100% x2, Mission Badge x13 |
 | 09 | None | Augmentation Aid + 10% x2 |
 | 10 | Rising Weapons Badge 1 x3 | ?? |
 | 11 | None | Half Scape Doll x2, Izane Crystal x2 |
