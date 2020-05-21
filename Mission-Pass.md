@@ -227,10 +227,10 @@ Default Mission Pass Layout Table:
 | 23 | None | Lambda Grinder, Ginder x5 |
 | 24 | 136: Air Guitar | Unknown [FIX THIS], Mission Badge x10 |
 | 25 | None | EX-Cube, Photon Sphere x3 |
-| 26 | Rising Weapons Badge 1 x3 | * Weapon Camo [FIX THIS], Rising Weapons Badge 1 x5<br><b>or</b><br>Mission Badge, Triboost +100% x2, Rising Weapons Badge 1 x5|
-| 27 | None | Male? Outfit [FIX THIS], Great Enhancement Aid +50% x2<br><b>or</b><br>Mission Badge, Triboost +100% x2, Great Enhancement Aid +50% x2 |
+| 26 | Rising Weapons Badge 1 x3 | * Seven Lillipan, Rising Weapons Badge 1 x5<br><b>or</b><br>Mission Badge, Triboost +100% x2, Rising Weapons Badge 1 x5|
+| 27 | None | Heretic Lord, Great Enhancement Aid +50% x2<br><b>or</b><br>Mission Badge, Triboost +100% x2, Great Enhancement Aid +50% x2 |
 | 28 | Triboost +50%. | Candy Crown, Candy Headgear, Triboost +50% x3<br><b>or</b><br>Mission Badge, Triboost +100% x2, Triboost +50% x3 |
-| 29 | None | Male CAST? Set [FIX THIS], 1 other<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
+| 29 | None | Joker Cast Set, 1 other<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
 | 30 | Mission Badge x10 | Lamia Cast Set<br><b>or</b><br>Mission Badge x4, Triboost +100% x2 |
 | 31 | EXP Earned +100% x3 | Tier 8 cosmetics, Mission Badge x(4 - number of cosmetics)<br><b>or</b><br>Tier 18 cosmetics, Mission Badge x(4 - number of cosmetics)<br><b>or</b><br>Tier 10 Cast Set<br><b>or</b><br>Tier 5 Cast Set |
 | 32 | SG 5 Ticket x5 | Tier 6 cosmetic (Choose one), SG 5 Ticket x5, Salon Free Pass |
