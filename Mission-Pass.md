@@ -7,7 +7,7 @@ Notes on Mission Pass:
 * Some tiers will ask you to select one reward from multiple choices.
 * Tiers 31 - 35 are "over run" tiers - They will give you a chance to get some of the cosmetics you may have passed over in previous tiers. These are unlocked when you unlock tier 30, and also require 10 points each.
 
-Each Mission Pass has multiple tiers that remain the same. Based on these patterns (not counting cosmetic tiers until we have more data, as these vary based on the number of cosmetics), these are the items you will be <b>guaranteed<b> to receive <b>at minimum<b> from each tier:
+Each Mission Pass has multiple tiers that remain the same. Based on these patterns, these are the items you will be <b>guaranteed<b> to receive <b>at minimum<b> from each tier:
 
 ### Normal Tier
 
@@ -30,17 +30,18 @@ Each Mission Pass has multiple tiers that remain the same. Based on these patter
 * Great Enhancement Aid +50% x6
 * Augmentation Aid + 10% x4
 * Half Scape Doll x4, Izane Crystal x4
-* 50 SG
+* 75 SG
 * EX-Cube x2
 * Photon Sphere x6
-* Mission Badge x20
-* Color-Change Pass
+* Mission Badge x30
+* Color-Change Pass x2
+* Salon Free Pass
 
 ### Combined
 
-* 150 SG
+* 175 SG
 * Rising Badge x22
-* 60 Mission Badges
+* Mission Badges x70
 * Triboost +50% x17
 * EXP Earned +100% x3
 * Rare Drop Rate +250% x3
@@ -51,7 +52,8 @@ Each Mission Pass has multiple tiers that remain the same. Based on these patter
 * Half Scape Doll x4, Izane Crystal x4
 * EX-Cube x2
 * Photon Sphere x6
-* Color-Change Pass
+* Color-Change Pass x2
+* Salon Free Pass
 * One weapon camo
 * One room decoration
 * One emote
