@@ -52,7 +52,7 @@ Default Mission Pass Layout Table:
 | 35 (OVER RUN) | ?? | ?? |
 -->
 
-## Season 3 (?? - June 9th, 2020)
+## Season 3 (May 12th, 2020 - June 9th, 2020)
 
 | Tier | Normal Rewards | Gold Rewards |
 | ------------- | ------------- | ------------- | 
@@ -97,7 +97,7 @@ Default Mission Pass Layout Table:
 <details>
   <summary>Click to view previous mission passes</summary>
 
-## Season 2 (?? - May 26th, 2020)
+## Season 2 (April 14th, 2020 - May 26th, 2020)
 
 | Tier | Normal Rewards | Gold Rewards |
 | ------------- | ------------- | ------------- | 
@@ -136,5 +136,45 @@ Default Mission Pass Layout Table:
 | 33 (OVER RUN) | Triboost +50% x3 | Affix Augment (Melee)<br><b>or</b><br>Affix Augment (Ranged)<br><b>or</b><br>Affix Augment (Technique) |
 | 34 (OVER RUN) | Mission Badge x 10 | Maid Hairband, Mission Badge x 10, Color-Change Pass<br><b>or</b><br>Wallet Chain, Mission Badge x 10, Color-Change Pass |
 | 35 (OVER RUN) | Rare Drop Rate +250% x3 | Adventos, Mission Badge x3<br><b>or</b><br>Ballistic Coat, Mission Badge x3<br><b>or</b><br>Angriff Head, Angriff Body, Angriff Arms, Other x1<br><b>or</b><br>Ionia Head, Ionia Body, Ionia Arms, Other x1 |
+
+## Season 1 (March 17th, 2020 - April 14th, 2020)
+
+| Tier | Normal Rewards | Gold Rewards |
+| ------------- | ------------- | ------------- | 
+| 01 | None | ?? |
+| 02 | ?? | ?? |
+| 03 | None | ?? |
+| 04 | ?? | ?? |
+| 05 | None | ?? |
+| 06 | ?? | ?? |
+| 07 | None | ?? |
+| 08 | ?? | ?? |
+| 09 | None | ?? |
+| 10 | ?? | ?? |
+| 11 | None | ?? |
+| 12 | ?? | ?? |
+| 13 | None | ?? |
+| 14 | ?? | ?? |
+| 15 | None | ?? |
+| 16 | ?? | ?? |
+| 17 | None | ?? |
+| 18 | ?? | ?? |
+| 19 | None | ?? |
+| 20 | ?? | ?? |
+| 21 | None | ?? |
+| 22 | ?? | ?? |
+| 23 | None | ?? |
+| 24 | ?? | ?? |
+| 25 | None | ?? |
+| 26 | ?? | ?? |
+| 27 | None | ?? |
+| 28 | ?? | ?? |
+| 29 | None | ?? |
+| 30 | ?? | ?? |
+| 31 (OVER RUN) | ?? | ?? |
+| 32 (OVER RUN) | ?? | ?? |
+| 33 (OVER RUN) | ?? | ?? |
+| 34 (OVER RUN) | ?? | ?? |
+| 35 (OVER RUN) | ?? | ?? |
 
 </details>
