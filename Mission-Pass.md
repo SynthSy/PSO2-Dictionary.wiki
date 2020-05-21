@@ -103,11 +103,11 @@ Default Mission Pass Layout Table:
 | 28 | Triboost +50%. | Female? Outfit [FIX THIS], Triboost +50% x3<br><b>or</b><br>Mission Badge, Triboost +100% x2, Triboost +50% x3 |
 | 29 | None | Male CAST? Set [FIX THIS], 1 other<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
 | 30 | Mission Badge x10 | Female? Cast Set [FIX THIS]<br><b>or</b><br>Mission Badge x4, Triboost +100% x2 |
-| 31 (OVERRUN) | EXP Earned +100% x3 | ?? |
-| 32 (OVERRUN) | SG 5 Ticket x5 | ?? |
-| 33 (OVERRUN) | Triboost +50% x3 | Affix Augment (Melee)<br><b>or</b><br>Affix Augment (Ranged)<br><b>or</b><br>Affix Augment (Technique) |
-| 34 (OVERRUN) | Mission Badge x10 | ?? |
-| 35 (OVERRUN) | Rare Drop Rate +250% x3 | ?? |
+| 31 | EXP Earned +100% x3 | Tier 8 cosmetics, Mission Badge x(4 - number of cosmetics)<br><b>or</b><br>Tier 18 cosmetics, Mission Badge x(4 - number of cosmetics)<br><b>or</b><br>Tier 10 Cast Set<br><b>or</b><br>Tier 5 Cast Set |
+| 32 | SG 5 Ticket x5 | Tier 6 cosmetic (Choose one), SG 5 Ticket x5, Salon Free Pass |
+| 33 | Triboost +50% x3 | Affix Augment (Melee)<br><b>or</b><br>Affix Augment (Ranged)<br><b>or</b><br>Affix Augment (Technique) |
+| 34 | Mission Badge x10 | Tier 1 cosmetic (Choose one), Mission Badge x10, Color-Change Pass |
+| 35 | Rare Drop Rate +250% x3 | Tier 27 outfit, Mission Badge x3<br><b>or</b><br>Tier 28 outfit, Mission Badge x3<br><b>or</b><br>Tier 29 Cast Set<br><b>or</b><br>Tier 30 Cast Set |
 
 -->
 
@@ -145,11 +145,11 @@ Default Mission Pass Layout Table:
 | 28 | Triboost +50%. | Irisia Staff, Triboost +50% x3<br><b>or</b><br>Mission Badge, Triboost +100% x2, Triboost +50% x3 |
 | 29 | None | Regia Cast Set, 1 other<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
 | 30 | Mission Badge x10 | Rosemary Cast Set<br><b>or</b><br>Mission Badge x4, Triboost +100% x2 |
-| 31 | EXP Earned +100% x3 | ?? |
-| 32 | SG 5 Ticket x5 | ?? |
+| 31 | EXP Earned +100% x3 | Tier 8 cosmetics, Mission Badge x(4 - number of cosmetics)<br><b>or</b><br>Tier 18 cosmetics, Mission Badge x(4 - number of cosmetics)<br><b>or</b><br>Tier 10 Cast Set<br><b>or</b><br>Tier 5 Cast Set |
+| 32 | SG 5 Ticket x5 | Tier 6 cosmetic (Choose one), SG 5 Ticket x5, Salon Free Pass |
 | 33 | Triboost +50% x3 | Affix Augment (Melee)<br><b>or</b><br>Affix Augment (Ranged)<br><b>or</b><br>Affix Augment (Technique) |
-| 34 | Mission Badge x10 | ?? |
-| 35 | Rare Drop Rate +250% x3 | ?? |
+| 34 | Mission Badge x10 | Tier 1 cosmetic (Choose one), Mission Badge x10, Color-Change Pass |
+| 35 | Rare Drop Rate +250% x3 | Tier 27 outfit, Mission Badge x3<br><b>or</b><br>Tier 28 outfit, Mission Badge x3<br><b>or</b><br>Tier 29 Cast Set<br><b>or</b><br>Tier 30 Cast Set |
 
 # Previous Mission Passes
 
@@ -190,26 +190,26 @@ Default Mission Pass Layout Table:
 | 28 | Triboost +50%. | Ballistic Coat, Triboost +50% x3<br><b>or</b><br>Mission Badge, Triboost +100% x2, Triboost +50% x3 |
 | 29 | None | Angriff Head, Angriff Body, Angriff Arms, Other x2<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
 | 30 | Mission Badge x10 | Ionia Head, Ionia Body, Ionia Arms, Other x1<br><b>or</b><br>Mission Badge x4, Triboost +100% x2 |
-| 31 | EXP Earned +100% x3 | Flamegash, Mission Badge x3<br><b>or</b><br>Heartbreaker, Another Side Ponytail, Breaker's Hat, Other x1<br><b>or</b><br>Melder Head, Melder Body, Melder Arms, Other x1<br><b>or</b><br>Medium Head, Medium Body, Medium Arms, Other x1|
-| 32 | SG 5 Ticket x5 | Laced Knee Socks: Black, SG 5 Ticket x5, Salon Free Pass<br><b>or</b><br>Laced Knee Socks: Pink, SG 5 Ticket x5, Salon Free Pass<br><b>or</b><br>Laced Knee Socks: White, SG 5 Ticket x5, Salon Free Pass |
+| 31 | EXP Earned +100% x3 | Tier 8 cosmetics, Mission Badge x(4 - number of cosmetics)<br><b>or</b><br>Tier 18 cosmetics, Mission Badge x(4 - number of cosmetics)<br><b>or</b><br>Tier 10 Cast Set<br><b>or</b><br>Tier 5 Cast Set |
+| 32 | SG 5 Ticket x5 | Tier 6 cosmetic (Choose one), SG 5 Ticket x5, Salon Free Pass |
 | 33 | Triboost +50% x3 | Affix Augment (Melee)<br><b>or</b><br>Affix Augment (Ranged)<br><b>or</b><br>Affix Augment (Technique) |
-| 34 | Mission Badge x 10 | Maid Hairband, Mission Badge x 10, Color-Change Pass<br><b>or</b><br>Wallet Chain, Mission Badge x 10, Color-Change Pass |
-| 35 | Rare Drop Rate +250% x3 | Adventos, Mission Badge x3<br><b>or</b><br>Ballistic Coat, Mission Badge x3<br><b>or</b><br>Angriff Head, Angriff Body, Angriff Arms, Other x1<br><b>or</b><br>Ionia Head, Ionia Body, Ionia Arms, Other x1 |
+| 34 | Mission Badge x10 | Tier 1 cosmetic (Choose one), Mission Badge x10, Color-Change Pass |
+| 35 | Rare Drop Rate +250% x3 | Tier 27 outfit, Mission Badge x3<br><b>or</b><br>Tier 28 outfit, Mission Badge x3<br><b>or</b><br>Tier 29 Cast Set<br><b>or</b><br>Tier 30 Cast Set |
 
 ## Season 1 (March 17th, 2020 - April 14th, 2020)
 
 | Tier | Normal Rewards | Gold Rewards |
 | ------------- | ------------- | ------------- | 
-| 01 | None | ?? |
+| 01 | None | 1 - 3 accessories/body paints, Half Scape Doll x2, 1 other <br><b>or</b><br>Mission Badge x2, Triboost +100% x2, Half Scape Doll x2 + 1 other |
 | 02 | Rising Weapons Badge 1 x3 | Rising Weapons Badge 1 x5 |
 | 03 | None | Lambda Grinder, Grinder x5|
 | 04 | * Rose Saber | Triboost +50% x3 |
-| 05 | None | ?? |
-| 06 | SG 5 Ticket x5 | ?? |
+| 05 | None | Female Cast Set + 2 others<br><b>or</b><br>Photon Sphere x3, Triboost + 100% x2, EX-Cube, Other x1 |
+| 06 | SG 5 Ticket x5 | 1 - 3? accessories/body paints?, SG 5 Ticket x5 <br><b>or</b><br>Mission Badge x(The amount of cosmetics in the other group), Triboost +100% x2, SG 5 Ticket x5 |
 | 07 | None | Great Enhancement Aid +50% x2 |
-| 08 | Mission Badge x10 | ?? |
+| 08 | Mission Badge x10 | something male (set or outfit), Mission Badge x10<br><b>or</b><br>Triboost +100% x2, Mission Badge x(10 + The amount of cosmetics in the other group)  |
 | 09 | None | Augmentation Aid + 10% x2 |
-| 10 | Rising Weapons Badge 1 x3 | ?? |
+| 10 | Rising Weapons Badge 1 x3 | Male Cast Set, 2 others<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Salon Free Pass, 1 other |
 | 11 | None | Half Scape Doll x2, Izane Crystal x2 |
 | 12 | Rappy Plate | Triboost +50% x3 |
 | 13 | None | Lambda Grinder, Grinder x5 |
@@ -217,7 +217,7 @@ Default Mission Pass Layout Table:
 | 15 | None | Affix Augment (Melee), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Ranged), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Technique), EX-Cube, Photon Sphere x3|
 | 16 | Mission Badge x 10 | Mission Badge x 10 |
 | 17 | None | Great Enhancement Aid +50% x2 |
-| 18 | Rising Weapons Badge 1 x3 | ?? |
+| 18 | Rising Weapons Badge 1 x3 | something female (set or outfit), 1 other,<br><b>or</b><br>Mission Badge x(The amount of cosmetics in the other group), Triboost +100% x2, Rising Weapons Badge x5 |
 | 19 | None | Augmentation Aid +10% x2 |
 | 20 | Triboost +50% | * Weapon Camo [FIX THIS], Color-Change Pass, Triboost +50% x3 |
 | 21 | None | Half Scape Doll x2, Izane Crystal x2 |
@@ -230,10 +230,10 @@ Default Mission Pass Layout Table:
 | 28 | Triboost +50%. | Female? Outfit [FIX THIS], Triboost +50% x3<br><b>or</b><br>Mission Badge, Triboost +100% x2, Triboost +50% x3 |
 | 29 | None | Male CAST? Set [FIX THIS], 1 other<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
 | 30 | Mission Badge x10 | Female? Cast Set [FIX THIS]<br><b>or</b><br>Mission Badge x4, Triboost +100% x2 |
-| 31 | EXP Earned +100% x3 | ?? |
-| 32 | SG 5 Ticket x5 | ?? |
+| 31 | EXP Earned +100% x3 | Tier 8 cosmetics, Mission Badge x(4 - number of cosmetics)<br><b>or</b><br>Tier 18 cosmetics, Mission Badge x(4 - number of cosmetics)<br><b>or</b><br>Tier 10 Cast Set<br><b>or</b><br>Tier 5 Cast Set |
+| 32 | SG 5 Ticket x5 | Tier 6 cosmetic (Choose one), SG 5 Ticket x5, Salon Free Pass |
 | 33 | Triboost +50% x3 | Affix Augment (Melee)<br><b>or</b><br>Affix Augment (Ranged)<br><b>or</b><br>Affix Augment (Technique) |
-| 34 | Mission Badge x10 | ?? |
-| 35 | Rare Drop Rate +250% x3 | ?? |
+| 34 | Mission Badge x10 | Tier 1 cosmetic (Choose one), Mission Badge x10, Color-Change Pass |
+| 35 | Rare Drop Rate +250% x3 | Tier 27 outfit, Mission Badge x3<br><b>or</b><br>Tier 28 outfit, Mission Badge x3<br><b>or</b><br>Tier 29 Cast Set<br><b>or</b><br>Tier 30 Cast Set |
 
 </details>
