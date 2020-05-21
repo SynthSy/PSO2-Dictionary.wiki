@@ -94,7 +94,7 @@ Default Mission Pass Layout Table:
 | 15 | None | Affix Augment (Melee), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Ranged), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Technique), EX-Cube, Photon Sphere x3|
 | 16 | Mission Badge x 10 | Mission Badge x 10 |
 | 17 | None | Great Enhancement Aid +50% x2 |
-| 18 | Rising Weapons Badge 1 x3 | something female (set or outfit), 1 other,<br><b>or</b><br>Mission Badge x(The amount of cosmetics in the other group), Triboost +100% x2, Rising Weapons Badge x5 |
+| 18 | Rising Weapons Badge 1 x3 | something female (set or outfit), Rising Weapons Badge x5,<br><b>or</b><br>Mission Badge x(The amount of cosmetics in the other group), Triboost +100% x2, Rising Weapons Badge x5 |
 | 19 | None | Augmentation Aid +10% x2 |
 | 20 | Triboost +50% | * Weapon Camo [FIX THIS], Color-Change Pass, Triboost +50% x3 |
 | 21 | None | Half Scape Doll x2, Izane Crystal x2 |
@@ -136,7 +136,7 @@ Default Mission Pass Layout Table:
 | 15 | None | Affix Augment (Melee), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Ranged), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Technique), EX-Cube, Photon Sphere x3|
 | 16 | Mission Badge x 10 | Mission Badge x 10 |
 | 17 | None | Great Enhancement Aid +50% x2 |
-| 18 | Rising Weapons Badge 1 x3 | Pirate Attire, Wild Ponytail, Pirate Hat, 1 other,<br><b>or</b><br>Mission Badge x3, Triboost +100% x2, Rising Weapons Badge x5 |
+| 18 | Rising Weapons Badge 1 x3 | Pirate Attire, Wild Ponytail, Pirate Hat, Rising Weapons Badge x5<br><b>or</b><br>Mission Badge x3, Triboost +100% x2, Rising Weapons Badge x5 |
 | 19 | None | Augmentation Aid +10% x2 |
 | 20 | Triboost +50% | * Twin Paper Fans, Color-Change Pass, Triboost +50% x3 |
 | 21 | None | Half Scape Doll x2, Izane Crystal x2 |
@@ -181,7 +181,7 @@ Default Mission Pass Layout Table:
 | 15 | None | Affix Augment (Melee), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Ranged), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Technique), EX-Cube, Photon Sphere x3|
 | 16 | Mission Badge x 10 | Mission Badge x 10 |
 | 17 | None | Great Enhancement Aid +50% x2 |
-| 18 | Nav Rappy Fake | Heartbreaker, Another Side Ponytail, Breaker's Hat, Other x1<br><b>or</b><br>Mission Badge x3, Triboost +100% x2, Rising Weapons Badge 1 x5 |
+| 18 | Nav Rappy Fake | Heartbreaker, Another Side Ponytail, Breaker's Hat, Rising Weapons Badge x5<br><b>or</b><br>Mission Badge x3, Triboost +100% x2, Rising Weapons Badge 1 x5 |
 | 19 | None | Augmentation Aid +10% x2 |
 | 20 | Triboost +50% | * Keikoutou, Color-Change Pass, Triboost +50% x3 |
 | 21 | None | Half Scape Doll x2, Izane Crystal x2 |
@@ -221,7 +221,7 @@ Default Mission Pass Layout Table:
 | 15 | None | Affix Augment (Melee), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Ranged), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Technique), EX-Cube, Photon Sphere x3|
 | 16 | Mission Badge x 10 | Mission Badge x 10 |
 | 17 | None | Great Enhancement Aid +50% x2 |
-| 18 | Rising Weapons Badge 1 x3 | Zelsius, Rough Pigtails GV, Zelsius Headgear, 1 other,<br><b>or</b><br>Mission Badge x1, Triboost +100% x2, Rising Weapons Badge x5 |
+| 18 | Rising Weapons Badge 1 x3 | Zelsius, Rough Pigtails GV, Zelsius Headgear, Rising Weapons Badge x5<br><b>or</b><br>Mission Badge x1, Triboost +100% x2, Rising Weapons Badge x5 |
 | 19 | None | Augmentation Aid +10% x2 |
 | 20 | Triboost +50% | * Kagiya Tsuzumi, Color-Change Pass, Triboost +50% x3 |
 | 21 | None | Half Scape Doll x2, Izane Crystal x2 |
