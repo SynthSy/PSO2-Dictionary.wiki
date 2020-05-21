@@ -206,7 +206,7 @@ Default Mission Pass Layout Table:
 | 02 | Rising Weapons Badge 1 x3 | Rising Weapons Badge 1 x5 |
 | 03 | None | Lambda Grinder, Grinder x5|
 | 04 | * Rose Saber | Triboost +50% x3 |
-| 05 | None | Female Cast Set + 2 others<br><b>or</b><br>Photon Sphere x3, Triboost + 100% x2, EX-Cube, Other x1 |
+| 05 | None | Belga Cast Set, 2 others<br><b>or</b><br>Photon Sphere x3, Triboost + 100% x2, EX-Cube, Other x1 |
 | 06 | SG 5 Ticket x5 | Chin Beauty Mark A, Chin Beauty Mark B, SG 5 Ticket x5 <br><b>or</b><br>Mission Badge x2, Triboost +100% x2, SG 5 Ticket x5 |
 | 07 | None | Great Enhancement Aid +50% x2 |
 | 08 | Mission Badge x10 | something male (set or outfit), Mission Badge x10<br><b>or</b><br>Triboost +100% x2, Mission Badge x(10 + The amount of cosmetics in the other group)  |
