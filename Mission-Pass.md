@@ -225,7 +225,7 @@ Default Mission Pass Layout Table:
 | 21 | None | Half Scape Doll x2, Izane Crystal x2 |
 | 22 | SG 5 Ticket x5 | SG 5 Ticket x5 |
 | 23 | None | Lambda Grinder, Ginder x5 |
-| 24 | 136: Air Guitar | Unknown [FIX THIS], Mission Badge x10 |
+| 24 | 136: Air Guitar | Mission Badge x10 |
 | 25 | None | EX-Cube, Photon Sphere x3 |
 | 26 | Rising Weapons Badge 1 x3 | * Seven Lillipan, Rising Weapons Badge 1 x5<br><b>or</b><br>Mission Badge, Triboost +100% x2, Rising Weapons Badge 1 x5|
 | 27 | None | Heretic Lord, Great Enhancement Aid +50% x2<br><b>or</b><br>Mission Badge, Triboost +100% x2, Great Enhancement Aid +50% x2 |
