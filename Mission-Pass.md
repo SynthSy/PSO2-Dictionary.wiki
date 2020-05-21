@@ -63,7 +63,7 @@ Default Mission Pass Layout Table:
 | 01 | None | ?? |
 | 02 | Rising Weapons Badge 1 x3 | ?? |
 | 03 | None | ?? |
-| 04 | * Weapon Camo [FIX THIS] | ?? |
+| 04 | * Rose Bouquet | ?? |
 | 05 | None | ?? |
 | 06 | SG 5 Ticket x5 | ?? |
 | 07 | None | ?? |
@@ -71,7 +71,7 @@ Default Mission Pass Layout Table:
 | 09 | None | ?? |
 | 10 | Rising Weapons Badge 1 x3 | ?? |
 | 11 | None | ?? |
-| 12 | Room Decoration [FIX THIS] | ?? |
+| 12 | Rainy Day Rappy | ?? |
 | 13 | None | ?? |
 | 14 | SG 5 Ticket x5 | ?? |
 | 15 | None | ?? |
@@ -83,7 +83,7 @@ Default Mission Pass Layout Table:
 | 21 | None | ?? |
 | 22 | SG 5 Ticket x5 | ?? |
 | 23 | None | ?? |
-| 24 | Emote [FIX THIS] | ?? |
+| 24 | 47: Pull Out Camera | ?? |
 | 25 | None | ?? |
 | 26 | Rising Weapons Badge 1 x3 | ?? |
 | 27 | None | ?? |
