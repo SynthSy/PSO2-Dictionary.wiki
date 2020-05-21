@@ -32,7 +32,7 @@ Each Mission Pass has multiple tiers that remain the same. Based on these patter
 * Great Enhancement Aid +50% x6
 * Augmentation Aid + 10% x4
 * Half Scape Doll x4, Izane Crystal x4
-* 75 SG
+* 100 SG
 * EX-Cube x2
 * Photon Sphere x6
 * Mission Badge x30
@@ -41,7 +41,7 @@ Each Mission Pass has multiple tiers that remain the same. Based on these patter
 
 ### Combined
 
-* 175 SG
+* 200 SG
 * Rising Badge x22
 * Mission Badges x70
 * Triboost +50% x17
