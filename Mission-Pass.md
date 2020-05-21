@@ -103,11 +103,11 @@ Default Mission Pass Layout Table:
 | 28 | Triboost +50%. | Female? Outfit [FIX THIS], Triboost +50% x3<br><b>or</b><br>Mission Badge, Triboost +100% x2, Triboost +50% x3 |
 | 29 | None | Male CAST? Set [FIX THIS], 1 other<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
 | 30 | Mission Badge x10 | Female? Cast Set [FIX THIS]<br><b>or</b><br>Mission Badge x4, Triboost +100% x2 |
-| 31 (OVER RUN) | EXP Earned +100% x3 | ?? |
-| 32 (OVER RUN) | SG 5 Ticket x5 | ?? |
-| 33 (OVER RUN) | Triboost +50% x3 | Affix Augment (Melee)<br><b>or</b><br>Affix Augment (Ranged)<br><b>or</b><br>Affix Augment (Technique) |
-| 34 (OVER RUN) | Mission Badge x10 | ?? |
-| 35 (OVER RUN) | Rare Drop Rate +250% x3 | ?? |
+| 31 (OVERRUN) | EXP Earned +100% x3 | ?? |
+| 32 (OVERRUN) | SG 5 Ticket x5 | ?? |
+| 33 (OVERRUN) | Triboost +50% x3 | Affix Augment (Melee)<br><b>or</b><br>Affix Augment (Ranged)<br><b>or</b><br>Affix Augment (Technique) |
+| 34 (OVERRUN) | Mission Badge x10 | ?? |
+| 35 (OVERRUN) | Rare Drop Rate +250% x3 | ?? |
 
 -->
 
@@ -145,11 +145,11 @@ Default Mission Pass Layout Table:
 | 28 | Triboost +50%. | Irisia Staff, Triboost +50% x3<br><b>or</b><br>Mission Badge, Triboost +100% x2, Triboost +50% x3 |
 | 29 | None | Regia Cast Set, 1 other<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
 | 30 | Mission Badge x10 | Rosemary Cast Set<br><b>or</b><br>Mission Badge x4, Triboost +100% x2 |
-| 31 (OVER RUN) | EXP Earned +100% x3 | ?? |
-| 32 (OVER RUN) | SG 5 Ticket x5 | ?? |
-| 33 (OVER RUN) | Triboost +50% x3 | Affix Augment (Melee)<br><b>or</b><br>Affix Augment (Ranged)<br><b>or</b><br>Affix Augment (Technique) |
-| 34 (OVER RUN) | Mission Badge x10 | ?? |
-| 35 (OVER RUN) | Rare Drop Rate +250% x3 | ?? |
+| 31 | EXP Earned +100% x3 | ?? |
+| 32 | SG 5 Ticket x5 | ?? |
+| 33 | Triboost +50% x3 | Affix Augment (Melee)<br><b>or</b><br>Affix Augment (Ranged)<br><b>or</b><br>Affix Augment (Technique) |
+| 34 | Mission Badge x10 | ?? |
+| 35 | Rare Drop Rate +250% x3 | ?? |
 
 # Previous Mission Passes
 
@@ -190,11 +190,11 @@ Default Mission Pass Layout Table:
 | 28 | Triboost +50%. | Ballistic Coat, Triboost +50% x3<br><b>or</b><br>Mission Badge, Triboost +100% x2, Triboost +50% x3 |
 | 29 | None | Angriff Head, Angriff Body, Angriff Arms, Other x2<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
 | 30 | Mission Badge x10 | Ionia Head, Ionia Body, Ionia Arms, Other x1<br><b>or</b><br>Mission Badge x4, Triboost +100% x2 |
-| 31 (OVER RUN) | EXP Earned +100% x3 | Flamegash, Mission Badge x3<br><b>or</b><br>Heartbreaker, Another Side Ponytail, Breaker's Hat, Other x1<br><b>or</b><br>Melder Head, Melder Body, Melder Arms, Other x1<br><b>or</b><br>Medium Head, Medium Body, Medium Arms, Other x1|
-| 32 (OVER RUN) | SG 5 Ticket x5 | Laced Knee Socks: Black, SG 5 Ticket x5, Salon Free Pass<br><b>or</b><br>Laced Knee Socks: Pink, SG 5 Ticket x5, Salon Free Pass<br><b>or</b><br>Laced Knee Socks: White, SG 5 Ticket x5, Salon Free Pass |
-| 33 (OVER RUN) | Triboost +50% x3 | Affix Augment (Melee)<br><b>or</b><br>Affix Augment (Ranged)<br><b>or</b><br>Affix Augment (Technique) |
-| 34 (OVER RUN) | Mission Badge x 10 | Maid Hairband, Mission Badge x 10, Color-Change Pass<br><b>or</b><br>Wallet Chain, Mission Badge x 10, Color-Change Pass |
-| 35 (OVER RUN) | Rare Drop Rate +250% x3 | Adventos, Mission Badge x3<br><b>or</b><br>Ballistic Coat, Mission Badge x3<br><b>or</b><br>Angriff Head, Angriff Body, Angriff Arms, Other x1<br><b>or</b><br>Ionia Head, Ionia Body, Ionia Arms, Other x1 |
+| 31 | EXP Earned +100% x3 | Flamegash, Mission Badge x3<br><b>or</b><br>Heartbreaker, Another Side Ponytail, Breaker's Hat, Other x1<br><b>or</b><br>Melder Head, Melder Body, Melder Arms, Other x1<br><b>or</b><br>Medium Head, Medium Body, Medium Arms, Other x1|
+| 32 | SG 5 Ticket x5 | Laced Knee Socks: Black, SG 5 Ticket x5, Salon Free Pass<br><b>or</b><br>Laced Knee Socks: Pink, SG 5 Ticket x5, Salon Free Pass<br><b>or</b><br>Laced Knee Socks: White, SG 5 Ticket x5, Salon Free Pass |
+| 33 | Triboost +50% x3 | Affix Augment (Melee)<br><b>or</b><br>Affix Augment (Ranged)<br><b>or</b><br>Affix Augment (Technique) |
+| 34 | Mission Badge x 10 | Maid Hairband, Mission Badge x 10, Color-Change Pass<br><b>or</b><br>Wallet Chain, Mission Badge x 10, Color-Change Pass |
+| 35 | Rare Drop Rate +250% x3 | Adventos, Mission Badge x3<br><b>or</b><br>Ballistic Coat, Mission Badge x3<br><b>or</b><br>Angriff Head, Angriff Body, Angriff Arms, Other x1<br><b>or</b><br>Ionia Head, Ionia Body, Ionia Arms, Other x1 |
 
 ## Season 1 (March 17th, 2020 - April 14th, 2020)
 
@@ -230,10 +230,10 @@ Default Mission Pass Layout Table:
 | 28 | Triboost +50%. | Female? Outfit [FIX THIS], Triboost +50% x3<br><b>or</b><br>Mission Badge, Triboost +100% x2, Triboost +50% x3 |
 | 29 | None | Male CAST? Set [FIX THIS], 1 other<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
 | 30 | Mission Badge x10 | Female? Cast Set [FIX THIS]<br><b>or</b><br>Mission Badge x4, Triboost +100% x2 |
-| 31 (OVER RUN) | EXP Earned +100% x3 | ?? |
-| 32 (OVER RUN) | SG 5 Ticket x5 | ?? |
-| 33 (OVER RUN) | Triboost +50% x3 | Affix Augment (Melee)<br><b>or</b><br>Affix Augment (Ranged)<br><b>or</b><br>Affix Augment (Technique) |
-| 34 (OVER RUN) | Mission Badge x10 | ?? |
-| 35 (OVER RUN) | Rare Drop Rate +250% x3 | ?? |
+| 31 | EXP Earned +100% x3 | ?? |
+| 32 | SG 5 Ticket x5 | ?? |
+| 33 | Triboost +50% x3 | Affix Augment (Melee)<br><b>or</b><br>Affix Augment (Ranged)<br><b>or</b><br>Affix Augment (Technique) |
+| 34 | Mission Badge x10 | ?? |
+| 35 | Rare Drop Rate +250% x3 | ?? |
 
 </details>
