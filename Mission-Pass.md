@@ -5,7 +5,7 @@ Notes on Mission Pass:
 * You can unlock the bottom level (gold level) of the Mission Pass by paying either 200 SG or using a "Mission Pass Gold Ticket". You get one of these for free when you purchase premium.
 * Mission Pass items are not tradeable.
 * Some tiers will ask you to select one reward from multiple choices.
-* Tiers 31 - 35 are "over run" tiers - They will give you a change to get some of the cosmetics you may have passed over in previous tiers. These are unlocked when you unlock tier 30, and also require 10 points each.
+* Tiers 31 - 35 are "over run" tiers - They will give you a chance to get some of the cosmetics you may have passed over in previous tiers. These are unlocked when you unlock tier 30, and also require 10 points each.
 
 Each Mission Pass has multiple tiers that remain the same. Based on these patterns, these are the items you will be <b>guaranteed<b> to receive <b>at minimum<b> from each tier:
 
