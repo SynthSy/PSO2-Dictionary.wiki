@@ -121,16 +121,16 @@ Default Mission Pass Layout Table:
 | 18 | Nav Rappy Fake | Heartbreaker, Another Side Ponytail, Breaker's Hat, Other x1<br>or<br>Mission Badge x3, Triboost +100% x2, Rising Weapons Badge 1 x5 |
 | 19 | None | Augmentation Aid +10% x2 |
 | 20 | Triboost +50% | * Keikoutou, Color-Change Pass, Triboost +50% x3 |
-| 21 | None | ?? |
-| 22 | SG 5 Ticket x5 | ?? |
-| 23 | None | ?? |
-| 24 | 16: Bed 1 | ?? |
-| 25 | None | ?? |
-| 26 | Rising Weapons Badge 1 x3 | ?? |
-| 27 | None | ?? |
-| 28 | Triboost +50%. | ?? |
-| 29 | None | ?? |
-| 30 | Mission Badge x1O | ?? |
+| 21 | None | Half Scape Doll x2, Izane Crystal x2 |
+| 22 | SG 5 Ticket x5 | SG 5 Ticket x5 |
+| 23 | None | Lambda Grinder, Ginder x5 |
+| 24 | 16: Bed 1 | Evolution Device: Eat-ster, Mission Badge x10 |
+| 25 | None | EX-Cube, Photon Sphere x3 |
+| 26 | Rising Weapons Badge 1 x3 | * Fun Fun Bazooka, Rising Weapons Badge 1 x5<br>or<br>Mission Badge, Triboost +100% x2, Rising Weapons Badge 1 x5|
+| 27 | None | Adventos, Great Enhancement Aid +50% x2<br>or<br>Mission Badge, Triboost +100% x2, Great Enhancement Aid +50% x2 |
+| 28 | Triboost +50%. | Ballistic Coat, Triboost +50% x3<br>or<br>Mission Badge, Triboost +100% x2, Triboost +50% x3 |
+| 29 | None | Angriff Head, Angriff Body, Angriff Arms, Other x2<br>or<br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
+| 30 | Mission Badge x10 | Ionia Head, Ionia Body, Ionia Arms, Other x1<br>or<br>Mission Badge x4, Triboost +100% x2 |
 | 31 (OVER RUN) | EXP Earned +100% x3 | ?? |
 | 32 (OVER RUN) | SG 5 Ticket x5 | ?? |
 | 33 (OVER RUN) | Triboost +50% x3 | ?? |
