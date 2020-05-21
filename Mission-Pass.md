@@ -10,8 +10,7 @@ Notes on Mission Pass:
   * Tier 04 is a weapon camo
   * Tier 12 is a room decoration
   * Tier 24 is an emote
-
-<!---
+<!--
 
 Default Mission Pass Layout Table:
 
@@ -51,9 +50,10 @@ Default Mission Pass Layout Table:
 | 30 | Mission Badge x10 | Female? Cast Set [FIX THIS]<br><b>or</b><br>Mission Badge x4, Triboost +100% x2 |*
 | 31 (OVER RUN) | EXP Earned +100% x3 | ?? |
 | 32 (OVER RUN) | SG 5 Ticket x5 | ?? |
-| 33 (OVER RUN) | Triboost +50% x3 | ?? |
+| 33 (OVER RUN) | Triboost +50% x3 | Affix Augment (Melee)<br><b>or</b><br>Affix Augment (Ranged)<br><b>or</b><br>Affix Augment (Technique) |
 | 34 (OVER RUN) | Mission Badge x10 | ?? |
 | 35 (OVER RUN) | Rare Drop Rate +250% x3 | ?? |
+
 -->
 
 ## Season 3 (May 12th, 2020 - June 9th, 2020)
