@@ -75,7 +75,7 @@ Default Mission Pass Layout Table:
 
 | Tier | Normal Rewards | Gold Rewards |
 | ------------- | ------------- | ------------- | 
-| 01 | None | 1 - 3 accessories/body paints, Half Scape Doll x2, 1 other <br><b>or</b><br>Mission Badge x2, Triboost +100% x2, Half Scape Doll x2 + 1 other |
+| 01 | None | 1 - 3 accessories/body paints, Half Scape Doll x2, 1 other <br><b>or</b><br>Mission Badge x(The amount of cosmetics in the other group), Triboost +100% x2, Half Scape Doll x2 + 1 other |
 | 02 | Rising Weapons Badge 1 x3 | Rising Weapons Badge 1 x5 |
 | 03 | None | Lambda Grinder, Grinder x5|
 | 04 | * Weapon Camo [FIX THIS] | Triboost +50% x3 |
@@ -202,7 +202,7 @@ Default Mission Pass Layout Table:
 
 | Tier | Normal Rewards | Gold Rewards |
 | ------------- | ------------- | ------------- | 
-| 01 | None | 1 - 3 accessories/body paints, Half Scape Doll x2, 1 other <br><b>or</b><br>Mission Badge x2, Triboost +100% x2, Half Scape Doll x2 + 1 other |
+| 01 | None | Bunny-Eared Ribbon A, Bunny-Eared Ribbon B, Bunny-Eared Ribbon C, Half Scape Doll x2, 1 other <br><b>or</b><br>Mission Badge x3, Triboost +100% x2, Half Scape Doll x2 + 1 other |
 | 02 | Rising Weapons Badge 1 x3 | Rising Weapons Badge 1 x5 |
 | 03 | None | Lambda Grinder, Grinder x5|
 | 04 | * Rose Saber | Triboost +50% x3 |
