@@ -6,7 +6,7 @@ Notes on Mission Pass:
 * Mission Pass items are not tradeable.
 * Some tiers will ask you to select one reward from multiple choices.
 * Tiers 31 - 35 are "over run" tiers - They will give you a change to get some of the cosmetics you may have passed over in previous tiers. These are unlocked when you unlock tier 30, and also require 10 points each.
-* Theoretically, passed on patterns for the free tier:
+* Theoretically, based on patterns for the free tier:
   * Tier 04 is a weapon camo
   * Tier 12 is a room decoration
   * Tier 24 is an emote
@@ -26,34 +26,34 @@ Default Mission Pass Layout Table:
 | 05 | None | ?? |
 | 06 | SG 5 Ticket x5 | ?? |
 | 07 | None | ?? |
-| 08 | ?? | ?? |
+| 08 | Mission Badge x10 | ?? |
 | 09 | None | ?? |
 | 10 | Rising Weapons Badge 1 x3 | ?? |
 | 11 | None | ?? |
-| 12 | ?? | ?? |
+| 12 | Room Decoration [FIX THIS] | ?? |
 | 13 | None | ?? |
 | 14 | SG 5 Ticket x5 | ?? |
 | 15 | None | ?? |
-| 16 | ?? | ?? |
+| 16 | Mission Badge x10 | ?? |
 | 17 | None | ?? |
 | 18 | Rising Weapons Badge 1 x3 | ?? |
 | 19 | None | ?? |
-| 20 | ?? | ?? |
+| 20 | Triboost +50% | ?? |
 | 21 | None | ?? |
 | 22 | SG 5 Ticket x5 | ?? |
 | 23 | None | ?? |
-| 24 | ?? | ?? |
+| 24 | Emote [FIX THIS] | ?? |
 | 25 | None | ?? |
-| 26 | ?? | ?? |
+| 26 | Rising Weapons Badge 1 x3 | ?? |
 | 27 | None | ?? |
-| 28 | ?? | ?? |
+| 28 | Triboost +50% | ?? |
 | 29 | None | ?? |
-| 30 | ?? | ?? |
-| 31 (OVER RUN) | ?? | ?? |
-| 32 (OVER RUN) | ?? | ?? |
-| 33 (OVER RUN) | ?? | ?? |
-| 34 (OVER RUN) | ?? | ?? |
-| 35 (OVER RUN) | ?? | ?? |
+| 30 | Mission Badge x10 | ?? |
+| 31 (OVER RUN) | EXP Earned +100% x3 | ?? |
+| 32 (OVER RUN) | SG 5 Ticket x5 | ?? |
+| 33 (OVER RUN) | Triboost +50% x3 | ?? |
+| 34 (OVER RUN) | Mission Badge x10 | ?? |
+| 35 (OVER RUN) | Rare Drop Rate +250% x3 | ?? |
 -->
 
 ## Season 3 (May 12th, 2020 - June 9th, 2020)
@@ -61,40 +61,40 @@ Default Mission Pass Layout Table:
 | Tier | Normal Rewards | Gold Rewards |
 | ------------- | ------------- | ------------- | 
 | 01 | None | ?? |
-| 02 | Rising  | ?? |
+| 02 | Rising Weapons Badge 1 x3 | ?? |
 | 03 | None | ?? |
-| 04 | ?? | ?? |
+| 04 | * Weapon Camo [FIX THIS] | ?? |
 | 05 | None | ?? |
-| 06 | ?? | ?? |
+| 06 | SG 5 Ticket x5 | ?? |
 | 07 | None | ?? |
-| 08 | ?? | ?? |
+| 08 | Mission Badge x10 | ?? |
 | 09 | None | ?? |
-| 10 | ?? | ?? |
+| 10 | Rising Weapons Badge 1 x3 | ?? |
 | 11 | None | ?? |
-| 12 | ?? | ?? |
+| 12 | Room Decoration [FIX THIS] | ?? |
 | 13 | None | ?? |
-| 14 | ?? | ?? |
+| 14 | SG 5 Ticket x5 | ?? |
 | 15 | None | ?? |
-| 16 | ?? | ?? |
+| 16 | Mission Badge x10 | ?? |
 | 17 | None | ?? |
-| 18 | ?? | ?? |
+| 18 | Rising Weapons Badge 1 x3 | ?? |
 | 19 | None | ?? |
-| 20 | ?? | ?? |
+| 20 | Triboost +50% | ?? |
 | 21 | None | ?? |
-| 22 | ?? | ?? |
+| 22 | SG 5 Ticket x5 | ?? |
 | 23 | None | ?? |
-| 24 | ?? | ?? |
+| 24 | Emote [FIX THIS] | ?? |
 | 25 | None | ?? |
-| 26 | ?? | ?? |
+| 26 | Rising Weapons Badge 1 x3 | ?? |
 | 27 | None | ?? |
-| 28 | ?? | ?? |
+| 28 | Triboost +50% | ?? |
 | 29 | None | ?? |
-| 30 | ?? | ?? |
-| 31 (OVER RUN) | ?? | ?? |
-| 32 (OVER RUN) | ?? | ?? |
-| 33 (OVER RUN) | ?? | ?? |
-| 34 (OVER RUN) | ?? | ?? |
-| 35 (OVER RUN) | ?? | ?? |
+| 30 | Mission Badge x10 | ?? |
+| 31 (OVER RUN) | EXP Earned +100% x3 | ?? |
+| 32 (OVER RUN) | SG 5 Ticket x5 | ?? |
+| 33 (OVER RUN) | Triboost +50% x3 | ?? |
+| 34 (OVER RUN) | Mission Badge x10 | ?? |
+| 35 (OVER RUN) | Rare Drop Rate +250% x3 | ?? |
 
 # Previous Mission Passes
 
@@ -146,39 +146,39 @@ Default Mission Pass Layout Table:
 | Tier | Normal Rewards | Gold Rewards |
 | ------------- | ------------- | ------------- | 
 | 01 | None | ?? |
-| 02 | ?? | ?? |
+| 02 | Rising Weapons Badge 1 x3 | ?? |
 | 03 | None | ?? |
-| 04 | ?? | ?? |
+| 04 | * Weapon Camo [FIX THIS] | ?? |
 | 05 | None | ?? |
-| 06 | ?? | ?? |
+| 06 | SG 5 Ticket x5 | ?? |
 | 07 | None | ?? |
-| 08 | ?? | ?? |
+| 08 | Mission Badge x10 | ?? |
 | 09 | None | ?? |
-| 10 | ?? | ?? |
+| 10 | Rising Weapons Badge 1 x3 | ?? |
 | 11 | None | ?? |
-| 12 | ?? | ?? |
+| 12 | Room Decoration [FIX THIS] | ?? |
 | 13 | None | ?? |
-| 14 | ?? | ?? |
+| 14 | SG 5 Ticket x5 | ?? |
 | 15 | None | ?? |
-| 16 | ?? | ?? |
+| 16 | Mission Badge x10 | ?? |
 | 17 | None | ?? |
-| 18 | ?? | ?? |
+| 18 | Rising Weapons Badge 1 x3 | ?? |
 | 19 | None | ?? |
-| 20 | ?? | ?? |
+| 20 | Triboost +50% | ?? |
 | 21 | None | ?? |
-| 22 | ?? | ?? |
+| 22 | SG 5 Ticket x5 | ?? |
 | 23 | None | ?? |
-| 24 | ?? | ?? |
+| 24 | Emote [FIX THIS] | ?? |
 | 25 | None | ?? |
-| 26 | ?? | ?? |
+| 26 | Rising Weapons Badge 1 x3 | ?? |
 | 27 | None | ?? |
-| 28 | ?? | ?? |
+| 28 | Triboost +50% | ?? |
 | 29 | None | ?? |
-| 30 | ?? | ?? |
-| 31 (OVER RUN) | ?? | ?? |
-| 32 (OVER RUN) | ?? | ?? |
-| 33 (OVER RUN) | ?? | ?? |
-| 34 (OVER RUN) | ?? | ?? |
-| 35 (OVER RUN) | ?? | ?? |
+| 30 | Mission Badge x10 | ?? |
+| 31 (OVER RUN) | EXP Earned +100% x3 | ?? |
+| 32 (OVER RUN) | SG 5 Ticket x5 | ?? |
+| 33 (OVER RUN) | Triboost +50% x3 | ?? |
+| 34 (OVER RUN) | Mission Badge x10 | ?? |
+| 35 (OVER RUN) | Rare Drop Rate +250% x3 | ?? |
 
 </details>
