@@ -106,11 +106,11 @@ Default Mission Pass Layout Table:
 | 03 | None | Lambda Grinder, Grinder x5|
 | 04 | * HUnewearl | Triboost +50% x3 |
 | 05 | None | Group 1 - Medium Head, Medium Body, Medium Arms, Other x3<br>or<br>Group 2 - Photon Sphere x3, Triboost + 100% x2, EX-Cube, Other x1 |
-| 06 | SG 5 Ticket x5 | ?? |
-| 07 | None | ?? |
-| 08 | Mission Badge x 10 | ?? |
-| 09 | None | ?? |
-| 10 | Rising Weapons Badge 1 x3 | ?? |
+| 06 | SG 5 Ticket x5 | Group 1 - Laced Knee Socks: Black, Laced Knee Socks: Pink, Laced Knee Socks: White, Other x1<br>or<br>Mission Badge x3, Triboost +100% x2, SG 5 Ticket x5|
+| 07 | None | Great Enhancement Aid +50% x2 |
+| 08 | Mission Badge x 10 | Group 1 - Flamegash, Mission Badge x 10<br>or<br>Group 2 - Triboost x100% x2, Mission Badge x11 |
+| 09 | None | Augmentation Aid + 10% x2 |
+| 10 | Rising Weapons Badge 1 x3 | Group 1 - Melder Head, Melder Body, Melder Arms, Other x3<br>or<br>Group 2 - Mission Badge x4, Triboost +100% x2, Salon Free Pass, Other x1 |
 | 11 | None | ?? |
 | 12 | Codebreaker Game | ?? |
 | 13 | None | ?? |
