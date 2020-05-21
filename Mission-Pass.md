@@ -57,40 +57,40 @@ Default Mission Pass Layout Table:
 | Tier | Normal Rewards | Gold Rewards |
 | ------------- | ------------- | ------------- | 
 | 01 | None | ?? |
-| 02 | ?? | ?? |
-| 03 | None | ?? |
-| 04 | ?? | ?? |
+| 02 | Rising Weapons Badge 1 x3 | ?? |
+| 03 | None | ??|
+| 04 | * HUnewearl | ?? |
 | 05 | None | ?? |
-| 06 | ?? | ?? |
+| 06 | SG 5 Ticket x5 | ?? |
 | 07 | None | ?? |
-| 08 | ?? | ?? |
+| 08 | Mission Badge x 10 | ?? |
 | 09 | None | ?? |
-| 10 | ?? | ?? |
+| 10 | Rising Weapons Badge 1 x3 | ?? |
 | 11 | None | ?? |
-| 12 | ?? | ?? |
+| 12 | Codebreaker Game | ?? |
 | 13 | None | ?? |
-| 14 | ?? | ?? |
+| 14 | SG 5 Ticket x5 | ?? |
 | 15 | None | ?? |
-| 16 | ?? | ?? |
+| 16 | Mission Badge x 10 | ?? |
 | 17 | None | ?? |
-| 18 | ?? | ?? |
+| 18 | Nav Rappy Fake | ?? |
 | 19 | None | ?? |
-| 20 | ?? | ?? |
+| 20 | Triboost +50% | ?? |
 | 21 | None | ?? |
-| 22 | ?? | ?? |
+| 22 | SG 5 Ticket x5 | ?? |
 | 23 | None | ?? |
-| 24 | ?? | ?? |
+| 24 | 16: Bed 1 | ?? |
 | 25 | None | ?? |
-| 26 | ?? | ?? |
+| 26 | Rising Weapons Badge 1 x3 | ?? |
 | 27 | None | ?? |
-| 28 | ?? | ?? |
+| 28 | Triboost +50%. | ?? |
 | 29 | None | ?? |
-| 30 | ?? | ?? |
-| 31 (OVER RUN) | ?? | ?? |
-| 32 (OVER RUN) | ?? | ?? |
-| 33 (OVER RUN) | ?? | ?? |
-| 34 (OVER RUN) | ?? | ?? |
-| 35 (OVER RUN) | ?? | ?? |
+| 30 | Mission Badge x1O | ?? |
+| 31 (OVER RUN) | EXP Earned +100% x3 | ?? |
+| 32 (OVER RUN) | SG 5 Ticket x5 | ?? |
+| 33 (OVER RUN) | Triboost +50% x3 | ?? |
+| 34 (OVER RUN) | Mission Badge x 10 | ?? |
+| 35 (OVER RUN) | Rare Drop Rate +250% x3 | ?? |
 
 # Previous Mission Passes
 
