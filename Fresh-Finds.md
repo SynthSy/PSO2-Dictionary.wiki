@@ -25,10 +25,10 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Restraint Belt | 拘束ベルト | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-872.html) |
-| ?? | Lycoris Corsage | リコリスコサージュ | Accessory | 80 | [Click here](https://www.google.com/search?q="リコリスコサージュ"+pso2&tbm=isch) |
-| ?? | Lillipan Pochette | リリーパポシェット | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-537.html) |
-| ?? | Black Punk Pouch | ブラックパンクポーチ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1488.html) |
+| Leg Belts | Restraint Belt | 拘束ベルト | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-872.html) |
+| Hurricane Lilly Corsage | Lycoris Corsage | リコリスコサージュ | Accessory | 80 | [Click here](https://www.google.com/search?q="リコリスコサージュ"+pso2&tbm=isch) |
+| Lillipan Pochette | Lillipan Pochette | リリーパポシェット | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-537.html) |
+| Punk Pouch: Black | Black Punk Pouch | ブラックパンクポーチ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1488.html) |
 
 
 ## Bi-weekly Set for 5/12/2020 - 5/25/2020
