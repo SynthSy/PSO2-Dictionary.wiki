@@ -82,7 +82,7 @@ Default Mission Pass Layout Table:
 | 07 | None | Great Enhancement Aid +50% x2 |
 | 08 | Mission Badge x10 | something male (set or outfit), Mission Badge x10<br><b>or</b><br>Triboost +100% x2, Mission Badge x(10 + The amount of cosmetics in the other group)  |
 | 09 | None | Augmentation Aid + 10% x2 |
-| 10 | Rising Weapons Badge 1 x3 | Male Cast Set, 2 others<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Salon Free Pass + 1 other |
+| 10 | Rising Weapons Badge 1 x3 | Male Cast Set, 2 others<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Salon Free Pass, 1 other |
 | 11 | None | Half Scape Doll x2, Izane Crystal x2 |
 | 12 | Room Decoration [FIX THIS] | Triboost +50% x3 |
 | 13 | None | Lambda Grinder, Grinder x5 |
@@ -101,8 +101,8 @@ Default Mission Pass Layout Table:
 | 26 | Rising Weapons Badge 1 x3 | * Weapon Camo [FIX THIS], Rising Weapons Badge 1 x5<br><b>or</b><br>Mission Badge, Triboost +100% x2, Rising Weapons Badge 1 x5|
 | 27 | None | Male? Outfit [FIX THIS], Great Enhancement Aid +50% x2<br><b>or</b><br>Mission Badge, Triboost +100% x2, Great Enhancement Aid +50% x2 |
 | 28 | Triboost +50%. | Female? Outfit [FIX THIS], Triboost +50% x3<br><b>or</b><br>Mission Badge, Triboost +100% x2, Triboost +50% x3 |
-| 29 | None | Male CAST? Set [FIX THIS]<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
-| 30 | Mission Badge x10 | Female? Cast Set [FIX THIS]<br><b>or</b><br>Mission Badge x4, Triboost +100% x2 |*
+| 29 | None | Male CAST? Set [FIX THIS], 1 other<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
+| 30 | Mission Badge x10 | Female? Cast Set [FIX THIS]<br><b>or</b><br>Mission Badge x4, Triboost +100% x2 |
 | 31 (OVER RUN) | EXP Earned +100% x3 | ?? |
 | 32 (OVER RUN) | SG 5 Ticket x5 | ?? |
 | 33 (OVER RUN) | Triboost +50% x3 | Affix Augment (Melee)<br><b>or</b><br>Affix Augment (Ranged)<br><b>or</b><br>Affix Augment (Technique) |
@@ -119,12 +119,12 @@ Default Mission Pass Layout Table:
 | 02 | Rising Weapons Badge 1 x3 | Rising Weapons Badge 1 x5 |
 | 03 | None | Lambda Grinder, Grinder x5|
 | 04 | * Rose Bouquet | Triboost +50% x3 |
-| 05 | None | Medium Head, Medium Body, Medium Arms, Other x3<br><b>or</b><br> Photon Sphere x3, Triboost +100% x2, EX-Cube, Other x1 |
-| 06 | SG 5 Ticket x5 | Helicopter Pilot Helmet, Helicopter Pilot Helmet NV, SG 5 Ticket x5 (Check this!!!)<br><b>or</b><br>Mission Badge xThe amount of cosmetics in the other group, Triboost +100% x2, SG 5 Ticket x5 |
+| 05 | None | Medium Cast Set, Other x3<br><b>or</b><br> Photon Sphere x3, Triboost +100% x2, EX-Cube, Other x1 |
+| 06 | SG 5 Ticket x5 | Helicopter Pilot Helmet, Helicopter Pilot Helmet NV, SG 5 Ticket x5<br><b>or</b><br>Mission Badge xThe amount of cosmetics in the other group, Triboost +100% x2, SG 5 Ticket x5 |
 | 07 | None | Great Enhancement Aid +50% x2 |
 | 08 | Mission Badge x10 | Lark Barbatos, Barbatos Ponytail, Barbatos Hat, Mission Badge x10<br><b>or</b><br>Triboost +100% x2, Mission Badge x13 |
 | 09 | None | Augmentation Aid + 10% x2 |
-| 10 | Rising Weapons Badge 1 x3 | ?? |
+| 10 | Rising Weapons Badge 1 x3 | Drake Cast Set, 2 others<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Salon Free Pass, 1 other |
 | 11 | None | Half Scape Doll x2, Izane Crystal x2 |
 | 12 | Rainy Day Rappy | Triboost +50% x3 |
 | 13 | None | Lambda Grinder, Grinder x5 |
@@ -132,19 +132,19 @@ Default Mission Pass Layout Table:
 | 15 | None | Affix Augment (Melee), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Ranged), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Technique), EX-Cube, Photon Sphere x3|
 | 16 | Mission Badge x 10 | Mission Badge x 10 |
 | 17 | None | Great Enhancement Aid +50% x2 |
-| 18 | Rising Weapons Badge 1 x3 | ?? |
+| 18 | Rising Weapons Badge 1 x3 | Pirate Attire, Wild Ponytail, Pirate Hat, 1 other,<br><b>or</b><br>Mission Badge x3, Triboost +100% x2, Rising Weapons Badge x5 |
 | 19 | None | Augmentation Aid +10% x2 |
-| 20 | Triboost +50% | * Weapon Camo [FIX THIS], Color-Change Pass, Triboost +50% x3 |
+| 20 | Triboost +50% | * Twin Paper Fans, Color-Change Pass, Triboost +50% x3 |
 | 21 | None | Half Scape Doll x2, Izane Crystal x2 |
 | 22 | SG 5 Ticket x5 | SG 5 Ticket x5 |
 | 23 | None | Lambda Grinder, Ginder x5 |
-| 24 | 47: Pull Out Camera | Unknown [FIX THIS], Mission Badge x10 |
+| 24 | 47: Pull Out Camera | Mission Badge x10 |
 | 25 | None | EX-Cube, Photon Sphere x3 |
-| 26 | Rising Weapons Badge 1 x3 | * Weapon Camo [FIX THIS], Rising Weapons Badge 1 x5<br><b>or</b><br>Mission Badge, Triboost +100% x2, Rising Weapons Badge 1 x5|
-| 27 | None | Male? Outfit [FIX THIS], Great Enhancement Aid +50% x2<br><b>or</b><br>Mission Badge, Triboost +100% x2, Great Enhancement Aid +50% x2 |
-| 28 | Triboost +50%. | Female? Outfit [FIX THIS], Triboost +50% x3<br><b>or</b><br>Mission Badge, Triboost +100% x2, Triboost +50% x3 |
-| 29 | None | Male CAST? Set [FIX THIS]<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
-| 30 | Mission Badge x10 | Female? Cast Set [FIX THIS]<br><b>or</b><br>Mission Badge x4, Triboost +100% x2 |*
+| 26 | Rising Weapons Badge 1 x3 | * Love Rosa, Rising Weapons Badge 1 x5<br><b>or</b><br>Mission Badge, Triboost +100% x2, Rising Weapons Badge 1 x5|
+| 27 | None | Hero's Quarter, Great Enhancement Aid +50% x2<br><b>or</b><br>Mission Badge, Triboost +100% x2, Great Enhancement Aid +50% x2 |
+| 28 | Triboost +50%. | Irisia Staff, Triboost +50% x3<br><b>or</b><br>Mission Badge, Triboost +100% x2, Triboost +50% x3 |
+| 29 | None | Regia Cast Set, 1 other<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
+| 30 | Mission Badge x10 | Rosemary Cast Set<br><b>or</b><br>Mission Badge x4, Triboost +100% x2 |
 | 31 (OVER RUN) | EXP Earned +100% x3 | ?? |
 | 32 (OVER RUN) | SG 5 Ticket x5 | ?? |
 | 33 (OVER RUN) | Triboost +50% x3 | Affix Augment (Melee)<br><b>or</b><br>Affix Augment (Ranged)<br><b>or</b><br>Affix Augment (Technique) |
@@ -228,8 +228,8 @@ Default Mission Pass Layout Table:
 | 26 | Rising Weapons Badge 1 x3 | * Weapon Camo [FIX THIS], Rising Weapons Badge 1 x5<br><b>or</b><br>Mission Badge, Triboost +100% x2, Rising Weapons Badge 1 x5|
 | 27 | None | Male? Outfit [FIX THIS], Great Enhancement Aid +50% x2<br><b>or</b><br>Mission Badge, Triboost +100% x2, Great Enhancement Aid +50% x2 |
 | 28 | Triboost +50%. | Female? Outfit [FIX THIS], Triboost +50% x3<br><b>or</b><br>Mission Badge, Triboost +100% x2, Triboost +50% x3 |
-| 29 | None | Male CAST? Set [FIX THIS]<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
-| 30 | Mission Badge x10 | Female? Cast Set [FIX THIS]<br><b>or</b><br>Mission Badge x4, Triboost +100% x2 |*
+| 29 | None | Male CAST? Set [FIX THIS], 1 other<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
+| 30 | Mission Badge x10 | Female? Cast Set [FIX THIS]<br><b>or</b><br>Mission Badge x4, Triboost +100% x2 |
 | 31 (OVER RUN) | EXP Earned +100% x3 | ?? |
 | 32 (OVER RUN) | SG 5 Ticket x5 | ?? |
 | 33 (OVER RUN) | Triboost +50% x3 | Affix Augment (Melee)<br><b>or</b><br>Affix Augment (Ranged)<br><b>or</b><br>Affix Augment (Technique) |
