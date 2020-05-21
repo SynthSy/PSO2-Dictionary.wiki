@@ -131,10 +131,10 @@ Default Mission Pass Layout Table:
 | 28 | Triboost +50%. | Ballistic Coat, Triboost +50% x3<br>or<br>Mission Badge, Triboost +100% x2, Triboost +50% x3 |
 | 29 | None | Angriff Head, Angriff Body, Angriff Arms, Other x2<br>or<br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
 | 30 | Mission Badge x10 | Ionia Head, Ionia Body, Ionia Arms, Other x1<br>or<br>Mission Badge x4, Triboost +100% x2 |
-| 31 (OVER RUN) | EXP Earned +100% x3 | ?? |
-| 32 (OVER RUN) | SG 5 Ticket x5 | ?? |
-| 33 (OVER RUN) | Triboost +50% x3 | ?? |
-| 34 (OVER RUN) | Mission Badge x 10 | ?? |
-| 35 (OVER RUN) | Rare Drop Rate +250% x3 | ?? |
+| 31 (OVER RUN) | EXP Earned +100% x3 | Flamegash, Mission Badge x3<br>or<br>Heartbreaker, Another Side Ponytail, Breaker's Hat, Other x1<br>or<br>Melder Head, Melder Body, Melder Arms, Other x1<br>or<br>Medium Head, Medium Body, Medium Arms, Other x1|
+| 32 (OVER RUN) | SG 5 Ticket x5 | Laced Knee Socks: Black, SG 5 Ticket x5, Salon Free Pass<br>or<br>Laced Knee Socks: Pink, SG 5 Ticket x5, Salon Free Pass<br>or<br>Laced Knee Socks: White, SG 5 Ticket x5, Salon Free Pass |
+| 33 (OVER RUN) | Triboost +50% x3 | Affix Augment (Melee)<br>or<br>Affix Augment (Ranged)<br>or<br>Affix Augment (Technique) |
+| 34 (OVER RUN) | Mission Badge x 10 | Maid Hairband, Mission Badge x 10, Color-Change Pass<br>or<br>Wallet Chain, Mission Badge x 10, Color-Change Pass |
+| 35 (OVER RUN) | Rare Drop Rate +250% x3 | Adventos, Mission Badge x3<br>or<br>Ballistic Coat, Mission Badge x3<br>or<br>Angriff Head, Angriff Body, Angriff Arms, Other x1<br>or<br>Ionia Head, Ionia Body, Ionia Arms, Other x1 |
 
 </details>
