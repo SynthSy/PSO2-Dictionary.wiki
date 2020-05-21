@@ -1,7 +1,7 @@
 # Current Mission Pass
 
 Notes on Mission Pass:
-* You unlock tiers in the mission pass by completing weekly "tier missions". Each one will give you a certain amount of points, and once you earn 10 points, you advance a tier and gain that reward (if it has one).
+* You unlock tiers in the mission pass by completing weekly "tier missions" or paying 25SG per tier. Each one will give you a certain amount of points, and once you earn 10 points, you advance a tier and gain that reward (if it has one).
 * You can unlock the bottom level (gold level) of the Mission Pass by paying either 200 SG or using a "Mission Pass Gold Ticket". You get one of these for free when you purchase premium.
 * Mission Pass items are not tradeable.
 * Some tiers will ask you to select one reward from multiple choices.
