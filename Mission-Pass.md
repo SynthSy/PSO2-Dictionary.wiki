@@ -57,10 +57,55 @@ Default Mission Pass Layout Table:
 | Tier | Normal Rewards | Gold Rewards |
 | ------------- | ------------- | ------------- | 
 | 01 | None | ?? |
-| 02 | Rising Weapons Badge 1 x3 | ?? |
-| 03 | None | ??|
-| 04 | * HUnewearl | ?? |
+| 02 | ?? | ?? |
+| 03 | None | ?? |
+| 04 | ?? | ?? |
 | 05 | None | ?? |
+| 06 | ?? | ?? |
+| 07 | None | ?? |
+| 08 | ?? | ?? |
+| 09 | None | ?? |
+| 10 | ?? | ?? |
+| 11 | None | ?? |
+| 12 | ?? | ?? |
+| 13 | None | ?? |
+| 14 | ?? | ?? |
+| 15 | None | ?? |
+| 16 | ?? | ?? |
+| 17 | None | ?? |
+| 18 | ?? | ?? |
+| 19 | None | ?? |
+| 20 | ?? | ?? |
+| 21 | None | ?? |
+| 22 | ?? | ?? |
+| 23 | None | ?? |
+| 24 | ?? | ?? |
+| 25 | None | ?? |
+| 26 | ?? | ?? |
+| 27 | None | ?? |
+| 28 | ?? | ?? |
+| 29 | None | ?? |
+| 30 | ?? | ?? |
+| 31 (OVER RUN) | ?? | ?? |
+| 32 (OVER RUN) | ?? | ?? |
+| 33 (OVER RUN) | ?? | ?? |
+| 34 (OVER RUN) | ?? | ?? |
+| 35 (OVER RUN) | ?? | ?? |
+
+# Previous Mission Passes
+
+<details>
+  <summary>Click to view previous mission passes</summary>
+
+## Season 2 (?? - May 26th, 2020)
+
+| Tier | Normal Rewards | Gold Rewards |
+| ------------- | ------------- | ------------- | 
+| 01 | None | Group 1 - Maid Hairband, Wallet Chain, Half Scape Doll x2, Other x1<br>or<br>Group 2 - Mission Badge x2, Triboost +100% x2, Half Scape Doll x2, Other x1|
+| 02 | Rising Weapons Badge 1 x3 | Rising Weapons Badge 1 x5 |
+| 03 | None | Lambda Grinder, Grinder x5|
+| 04 | * HUnewearl | Triboost +50% x3 |
+| 05 | None | Group 1 - Medium Head, Medium Body, Medium Arms, Other x3<br>or<br>Group 2 - Photon Sphere x3, Triboost + 100% x2, EX-Cube, Other x1 |
 | 06 | SG 5 Ticket x5 | ?? |
 | 07 | None | ?? |
 | 08 | Mission Badge x 10 | ?? |
@@ -91,11 +136,5 @@ Default Mission Pass Layout Table:
 | 33 (OVER RUN) | Triboost +50% x3 | ?? |
 | 34 (OVER RUN) | Mission Badge x 10 | ?? |
 | 35 (OVER RUN) | Rare Drop Rate +250% x3 | ?? |
-
-# Previous Mission Passes
-
-<details>
-  <summary>Click to view previous mission passes</summary>
-
 
 </details>
