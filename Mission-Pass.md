@@ -75,16 +75,16 @@ Default Mission Pass Layout Table:
 
 | Tier | Normal Rewards | Gold Rewards |
 | ------------- | ------------- | ------------- | 
-| 01 | None | 1 - 3 accessories/body paints, Half Scape Doll x2, 1 other <br><b>or</b><br>Mission Badge x(The amount of cosmetics in the other group), Triboost +100% x2, Half Scape Doll x2 + 1 other |
+| 01 | None | 1 - 3 accessories/body paints, Half Scape Doll x2, 1 other <br><b>or</b><br>Mission Badge x(The amount of cosmetics in the other group), Triboost +100% x2, Half Scape Doll x2, 1 other |
 | 02 | Rising Weapons Badge 1 x3 | Rising Weapons Badge 1 x5 |
 | 03 | None | Lambda Grinder, Grinder x5|
 | 04 | * Weapon Camo [FIX THIS] | Triboost +50% x3 |
-| 05 | None | Female Cast Set + 2 others<br><b>or</b><br>Photon Sphere x3, Triboost + 100% x2, EX-Cube, Other x1 |
+| 05 | None | Cast Set, 2 others<br><b>or</b><br>Photon Sphere x3, Triboost + 100% x2, EX-Cube, Other x1 |
 | 06 | SG 5 Ticket x5 | 1 - 3? accessories/body paints?, SG 5 Ticket x5 <br><b>or</b><br>Mission Badge x(The amount of cosmetics in the other group), Triboost +100% x2, SG 5 Ticket x5 |
 | 07 | None | Great Enhancement Aid +50% x2 |
 | 08 | Mission Badge x10 | something male (set or outfit), Mission Badge x10<br><b>or</b><br>Triboost +100% x2, Mission Badge x(10 + The amount of cosmetics in the other group)  |
 | 09 | None | Augmentation Aid + 10% x2 |
-| 10 | Rising Weapons Badge 1 x3 | Male Cast Set, 2 others<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Salon Free Pass, 1 other |
+| 10 | Rising Weapons Badge 1 x3 | Cast Set, 2 others<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Salon Free Pass, 1 other |
 | 11 | None | Half Scape Doll x2, Izane Crystal x2 |
 | 12 | Room Decoration [FIX THIS] | Triboost +50% x3 |
 | 13 | None | Lambda Grinder, Grinder x5 |
@@ -211,7 +211,7 @@ Default Mission Pass Layout Table:
 | 07 | None | Great Enhancement Aid +50% x2 |
 | 08 | Mission Badge x10 | something male (set or outfit), Mission Badge x10<br><b>or</b><br>Triboost +100% x2, Mission Badge x(10 + The amount of cosmetics in the other group)  |
 | 09 | None | Augmentation Aid + 10% x2 |
-| 10 | Rising Weapons Badge 1 x3 | Male Cast Set, 2 others<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Salon Free Pass, 1 other |
+| 10 | Rising Weapons Badge 1 x3 | Nadine Cast Set, 2 others<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Salon Free Pass, 1 other |
 | 11 | None | Half Scape Doll x2, Izane Crystal x2 |
 | 12 | Rappy Plate | Triboost +50% x3 |
 | 13 | None | Lambda Grinder, Grinder x5 |
@@ -229,9 +229,9 @@ Default Mission Pass Layout Table:
 | 25 | None | EX-Cube, Photon Sphere x3 |
 | 26 | Rising Weapons Badge 1 x3 | * Weapon Camo [FIX THIS], Rising Weapons Badge 1 x5<br><b>or</b><br>Mission Badge, Triboost +100% x2, Rising Weapons Badge 1 x5|
 | 27 | None | Male? Outfit [FIX THIS], Great Enhancement Aid +50% x2<br><b>or</b><br>Mission Badge, Triboost +100% x2, Great Enhancement Aid +50% x2 |
-| 28 | Triboost +50%. | Female? Outfit [FIX THIS], Triboost +50% x3<br><b>or</b><br>Mission Badge, Triboost +100% x2, Triboost +50% x3 |
+| 28 | Triboost +50%. | Candy Crown, Candy Headgear, Triboost +50% x3<br><b>or</b><br>Mission Badge, Triboost +100% x2, Triboost +50% x3 |
 | 29 | None | Male CAST? Set [FIX THIS], 1 other<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
-| 30 | Mission Badge x10 | Female? Cast Set [FIX THIS]<br><b>or</b><br>Mission Badge x4, Triboost +100% x2 |
+| 30 | Mission Badge x10 | Lamia Cast Set<br><b>or</b><br>Mission Badge x4, Triboost +100% x2 |
 | 31 | EXP Earned +100% x3 | Tier 8 cosmetics, Mission Badge x(4 - number of cosmetics)<br><b>or</b><br>Tier 18 cosmetics, Mission Badge x(4 - number of cosmetics)<br><b>or</b><br>Tier 10 Cast Set<br><b>or</b><br>Tier 5 Cast Set |
 | 32 | SG 5 Ticket x5 | Tier 6 cosmetic (Choose one), SG 5 Ticket x5, Salon Free Pass |
 | 33 | Triboost +50% x3 | Affix Augment (Melee)<br><b>or</b><br>Affix Augment (Ranged)<br><b>or</b><br>Affix Augment (Technique) |
