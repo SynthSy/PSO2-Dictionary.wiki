@@ -69,10 +69,10 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Lorette Beldia Shadow | ロレットベルディア影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="ロレットベルディア影"+pso2&tbm=isch) |
-| ?? | Lorette Headband B | ロレットカチューシャＢ | Accessory | 80 | [Click here](https://www.google.com/search?q="ロレットカチューシャＢ"+pso2&tbm=isch) |
-| ?? | Purple Cross Scarf | パープルクロスマフラー | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1393.html) |
-| ?? | Cat Ear Cap B | ネコ耳キャップＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1594.html) |
+| Lorette Beldia: Shadow | Lorette Beldia Shadow | ロレットベルディア影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="ロレットベルディア影"+pso2&tbm=isch) |
+| Lorette Hairband B | Lorette Headband B | ロレットカチューシャＢ | Accessory | 80 | [Click here](https://www.google.com/search?q="ロレットカチューシャＢ"+pso2&tbm=isch) |
+| Knotted Scarf: Purple | Purple Cross Scarf | パープルクロスマフラー | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1393.html) |
+| Cat-Eared Cap B | Cat Ear Cap B | ネコ耳キャップＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1594.html) |
 
 
 ## Bi-weekly Set for 5/12/2020 - 5/25/2020
