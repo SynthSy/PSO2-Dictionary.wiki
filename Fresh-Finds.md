@@ -14,8 +14,6 @@ Please keep in mind the following when purchasing items from the SG Shop:
 | ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
 -->
 
-<!--
-
 # Current SG Sale Shop
 
 Please keep in mind the following when purchasing items from the SG Shop:
@@ -43,7 +41,6 @@ Please keep in mind the following when purchasing items from the SG Shop:
 | Tylor’s Pendant | Tylor Pendant | タイラーのペンダント | Accessory | [Click here](https://cdn.pso2.com/editor-SG_SALE_522_Thumbnail_04-87867.png) |
 | Beast Face F | Female Beast Face | 女性ビースト顔 | Face Variant | [Click here](https://cdn.pso2.com/editor-SG_SALE_522_Thumbnail_07-69045.png) |
 
--->
 
 # Current Fresh Finds
 
@@ -68,14 +65,14 @@ Default table:
 
 -->
 
-## 5/21/2020
+## 5/22/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Leg Belts | Restraint Belt | 拘束ベルト | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-872.html) |
-| Hurricane Lilly Corsage | Lycoris Corsage | リコリスコサージュ | Accessory | 80 | [Click here](https://www.google.com/search?q="リコリスコサージュ"+pso2&tbm=isch) |
-| Lillipan Pochette | Lillipan Pochette | リリーパポシェット | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-537.html) |
-| Punk Pouch: Black | Black Punk Pouch | ブラックパンクポーチ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1488.html) |
+| ?? | Lorette Beldia Shadow | ロレットベルディア影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="ロレットベルディア影"+pso2&tbm=isch) |
+| ?? | Lorette Headband B | ロレットカチューシャＢ | Accessory | 80 | [Click here](https://www.google.com/search?q="ロレットカチューシャＢ"+pso2&tbm=isch) |
+| ?? | Purple Cross Scarf | パープルクロスマフラー | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1393.html) |
+| ?? | Cat Ear Cap B | ネコ耳キャップＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1594.html) |
 
 
 ## Bi-weekly Set for 5/12/2020 - 5/25/2020
@@ -144,6 +141,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 5/21/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Leg Belts | Restraint Belt | 拘束ベルト | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-872.html) |
+| Hurricane Lilly Corsage | Lycoris Corsage | リコリスコサージュ | Accessory | 80 | [Click here](https://www.google.com/search?q="リコリスコサージュ"+pso2&tbm=isch) |
+| Lillipan Pochette | Lillipan Pochette | リリーパポシェット | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-537.html) |
+| Punk Pouch: Black | Black Punk Pouch | ブラックパンクポーチ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1488.html) |
 
 ## 5/20/2020
 
