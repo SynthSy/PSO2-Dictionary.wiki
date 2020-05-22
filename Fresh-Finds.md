@@ -490,6 +490,41 @@ Notes: The 3rd item, Rose Ribbon Corsage (ローズリボンコサージュ) loo
 | Handheld Fan | Fan B | うちわＢ | 80 | [Click here](https://www.google.com/search?q="うちわＢ"+pso2&tbm=isch) |
 | Floral Ribbon: Red | Red Oriental Ribbon | レッドオリエンタルリボン | 80 | [Click here](https://www.google.com/search?q="レッドオリエンタルリボン"+pso2&tbm=isch) |
 
+## Bi-weekly Set for 3/31/2020 - 4/13/2020
+
+### Punkishly Vivid (Women's Outfits) [400 SG]
+JP Name: ビビッドパンキッシュ
+
+Fan Name: Vivid Punkish
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Punkishly Vivid | Vivid Punkish | ビビッドパンキッシュ | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q="ビビッドパンキッシュ"+pso2&tbm=isch) |
+
+### Punkishly Cool Set (Packages) [520 SG]
+JP Name: クールパンキッシュセット
+
+Fan Name: Cool Punkish Set
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Punkishly Cool | Cool Punkish | クールパンキッシュ | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q="クールパンキッシュ"+pso2&tbm=isch) |
+| ?? | Punkish Hair | パンキッシュヘアー | Hair | [Click here](https://www.google.com/search?q="パンキッシュヘアー"+pso2&tbm=isch) |
+
+### Slick Mechanic Set (Packages) [460 SG]
+JP Name: オールブリンクセット
+
+Fan Name: Ol Blink Set
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ?? | Ol Blink F | オールブリンク | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q="オールブリンク"+pso2&tbm=isch) |
+| ?? | Blink Visor | ブリンクバイザー | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-559.html) |
+
+
 ## 4/13/2020
 | Official Translation  | Fan Translation | Japanese Name | SG | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -507,7 +542,6 @@ Notes: The 3rd item, Rose Ribbon Corsage (ローズリボンコサージュ) loo
 # SG Sale Shop
 
 Please keep in mind the following when purchasing items from the SG Shop:
-* ~~SG Shop costumes cannot be dyed _except the default starting outfit variants_. You should check the Couturier shop (Next to the Unit Broker) in the Shopping Plaza to see the other variants of them first before blowing SG on these specific ones.~~ This is incorrect, and I'll be noting what outfits are dyeable in the future (and retroactively adding it).
 * Some accessories will change color depending on your outfit/cast settings
 * SG Shop items are not tradeable
 * SG Shop items can _typically_ only be bought once, so that means consumables will only apply to the character you use it on, _not_ all characters.
