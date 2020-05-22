@@ -532,6 +532,42 @@ This purchase includes the following item(s):
 | Iguana Shoulder-mount | Shoulder Iguana | 肩乗りイグアナ | 160 | [Click here](https://www.google.com/search?q="肩乗りイグアナ"+pso2&tbm=isch) |
 | Electric Guitar | Electric Guitar Accessory | エレキギターアクセ | 160 | [Click here](https://www.google.com/search?q="エレキギターアクセ"+pso2&tbm=isch) |
 | Pink Ribbon | Pink Ribbon | ピンクリボン | 80 | [Click here](https://www.google.com/search?q="ピンクリボン"+pso2&tbm=isch) |
+
+## Bi-weekly Set for 3/17/2020 - 3/31/2020
+
+### ?? (??) [?? SG]
+JP Name: アークス研修生女制服　鋼Ｓ
+
+Fan Name: ARKS Trainee F Steel Set
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ?? | ARKS Trainee F Steel | アークス研修生女制服 鋼 | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q="アークス研修生女制服 鋼"+pso2&tbm=isch) |
+| ?? | ARKS Officer Cap B | アークス士官帽Ｂ | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-548.html) |
+
+### ARKS Trainee Uniform F: Steel S (Packages) [460 SG]
+JP Name: アークス研修生男制服　茜Ｓ
+
+Fan Name: ARKS Trainee M Madder Set
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ?? | ARKS Trainee M Madder | アークス研修生男制服　茜 | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q="アークス研修生男制服　茜"+pso2&tbm=isch) |
+| ?? | ARKS Officer Cap E | アークス士官帽Ｅ | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-1986.html) |
+
+### Pop Singer (Women's Outfits) [400 SG]
+JP Name: ポップスコア
+
+Fan Name: Pop Score
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ?? | Pop Score | ポップスコア | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q="ポップスコア"+pso2&tbm=isch) |
+
+
 </details>
 
 # Previous SG Sale Packages
