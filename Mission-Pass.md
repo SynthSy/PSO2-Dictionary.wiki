@@ -119,12 +119,12 @@ Default Mission Pass Layout Table:
 
 | Tier | Normal Rewards | Gold Rewards |
 | ------------- | ------------- | ------------- | 
-| 01 | None | Maid Hairband, Wallet Chain, Half Scape Doll x2, Other x1<br><b>or</b><br>Mission Badge x2, Triboost +100% x2, Half Scape Doll x2, Other x1 |
+| 01 | None | Fox Tail: White, Fox Tail: Yellow, Fox Tail: Brown, Half Scape Doll x2, EX-Cube x1<br><b>or</b><br>Mission Badge x2, Triboost +100% x2, Half Scape Doll x2, Other x1 |
 | 02 | Rising Weapons Badge 1 x3 | Rising Weapons Badge 1 x5 |
 | 03 | None | Lambda Grinder, Grinder x5|
 | 04 | * Rose Bouquet | Triboost +50% x3 |
-| 05 | None | Medium Cast Set, Other x3<br><b>or</b><br> Photon Sphere x3, Triboost +100% x2, EX-Cube, Other x1 |
-| 06 | SG 5 Ticket x5 | Helicopter Pilot Helmet, Helicopter Pilot Helmet NV, SG 5 Ticket x5<br><b>or</b><br>Mission Badge xThe amount of cosmetics in the other group, Triboost +100% x2, SG 5 Ticket x5 |
+| 05 | None | Alvida Cast Set, Other x2<br><b>or</b><br> Photon Sphere x3, Triboost +100% x2, EX-Cube, Mission Badge x4|
+| 06 | SG 5 Ticket x5 | Helicopter Pilot Helmet, Helicopter Pilot Helmet NV, SG 5 Ticket x5<br><b>or</b><br>Mission Badge x2, Triboost +100% x2, SG 5 Ticket x5 |
 | 07 | None | Great Enhancement Aid +50% x2 |
 | 08 | Mission Badge x10 | Lark Barbatos, Barbatos Ponytail, Barbatos Hat, Mission Badge x10<br><b>or</b><br>Triboost +100% x2, Mission Badge x13 |
 | 09 | None | Augmentation Aid + 10% x2 |
@@ -164,7 +164,7 @@ Default Mission Pass Layout Table:
 
 | Tier | Normal Rewards | Gold Rewards |
 | ------------- | ------------- | ------------- | 
-| 01 | None | Maid Hairband, Wallet Chain, Half Scape Doll x2, Other x1<br><b>or</b><br>Mission Badge x2, Triboost +100% x2, Half Scape Doll x2, Other x1|
+| 01 | None | Maid Hairband, Wallet Chain, Half Scape Doll x2, Izane Crystal x4<br><b>or</b><br>Mission Badge x2, Triboost +100% x2, Half Scape Doll x2, Izane Crystal x4|
 | 02 | Rising Weapons Badge 1 x3 | Rising Weapons Badge 1 x5 |
 | 03 | None | Lambda Grinder, Grinder x5|
 | 04 | * HUnewearl | Triboost +50% x3 |
