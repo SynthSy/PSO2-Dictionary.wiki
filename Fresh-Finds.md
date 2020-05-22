@@ -24,7 +24,7 @@ Please keep in mind the following when purchasing items from the SG Shop:
 ## Tylor Replica M Set (May 22nd, 2020 - May 25th, 2020) [550SG]
 | Official Name | Fan Name | JP Name | Type | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Tylor Replica M [Ou] | Tylor Repca M [Ou] | タイラー・レプカＭ[Ou] | Outerwear (Not Dyeable) | [Click here](https://cdn.pso2.com/editor-SG_SALE_522_Thumbnail_01-39403.png) |
+| Tylor Replica M [Ou] | Tylor Repca M [Ou] | タイラー・レプカＭ[Ou] | Outerwear (Dyeable) | [Click here](https://cdn.pso2.com/editor-SG_SALE_522_Thumbnail_01-39403.png) |
 | Tylor Replica M [Ba] | Tylor Repca M [Ba] | タイラー・レプカＭ[Ba] | Basewear (Not Dyeable) | [Click here](https://cdn.pso2.com/editor-SG_SALE_522_Thumbnail_03-68770.png) |
 | Tylor Scar | Tylor Scar | タイラーの傷 | Makeup | [Click here](https://cdn.pso2.com/editor-SG_SALE_522_Thumbnail_09-09342.png) |
 | Tylor’s Sunglasses | Tylor Sunglasses | タイラーのサングラス | Accessory | [Click here](https://cdn.pso2.com/editor-SG_SALE_522_Thumbnail_05-36375.png) |
@@ -35,7 +35,7 @@ Please keep in mind the following when purchasing items from the SG Shop:
 ## Tylor Replica F Set (May 22nd, 2020 - May 25th, 2020) [380SG]
 | Official Name | Fan Name | JP Name | Type | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Tylor Replica F [Ou] | Tylor Repca F [Ou] | タイラー・レプカＦ[Ou] | Outerwear (Not Dyeable) | [Click here](https://cdn.pso2.com/editor-SG_SALE_522_Thumbnail_10-94628.png) |
+| Tylor Replica F [Ou] | Tylor Repca F [Ou] | タイラー・レプカＦ[Ou] | Outerwear (Dyeable) | [Click here](https://cdn.pso2.com/editor-SG_SALE_522_Thumbnail_10-94628.png) |
 | Tylor Scar | Tylor Scar | タイラーの傷 | Makeup | [Click here](https://cdn.pso2.com/editor-SG_SALE_522_Thumbnail_09-09342.png) |
 | Tylor’s Sunglasses | Tylor Sunglasses | タイラーのサングラス | Accessory | [Click here](https://cdn.pso2.com/editor-SG_SALE_522_Thumbnail_05-36375.png) |
 | Tylor’s Pendant | Tylor Pendant | タイラーのペンダント | Accessory | [Click here](https://cdn.pso2.com/editor-SG_SALE_522_Thumbnail_04-87867.png) |
