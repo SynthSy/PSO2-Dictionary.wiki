@@ -535,7 +535,7 @@ This purchase includes the following item(s):
 
 ## Bi-weekly Set for 3/17/2020 - 3/31/2020
 
-### ?? (??) [?? SG]
+### ARKS Trainee Uniform F: Steel S (Packages) [460 SG]
 JP Name: アークス研修生女制服　鋼Ｓ
 
 Fan Name: ARKS Trainee F Steel Set
