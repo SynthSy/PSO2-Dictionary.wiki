@@ -105,7 +105,7 @@ Default Mission Pass Layout Table:
 | 26 | Rising Weapons Badge 1 x3 | * Weapon Camo [FIX THIS], Rising Weapons Badge 1 x5<br><b>or</b><br>Mission Badge, Triboost +100% x2, Rising Weapons Badge 1 x5|
 | 27 | None | Male? Outfit [FIX THIS], Great Enhancement Aid +50% x2<br><b>or</b><br>Mission Badge, Triboost +100% x2, Great Enhancement Aid +50% x2 |
 | 28 | Triboost +50%. | Female? Outfit [FIX THIS], Triboost +50% x3<br><b>or</b><br>Mission Badge, Triboost +100% x2, Triboost +50% x3 |
-| 29 | None | Male CAST? Set [FIX THIS], 1 other<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
+| 29 | None | Male CAST? Set [FIX THIS], Augmentation Aid +10% x2<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
 | 30 | Mission Badge x10 | Female? Cast Set [FIX THIS]<br><b>or</b><br>Mission Badge x4, Triboost +100% x2 |
 | 31 | EXP Earned +100% x3 | Tier 8 cosmetics, Mission Badge x(4 - number of cosmetics)<br><b>or</b><br>Tier 18 cosmetics, Mission Badge x(4 - number of cosmetics)<br><b>or</b><br>Tier 10 Cast Set<br><b>or</b><br>Tier 5 Cast Set |
 | 32 | SG 5 Ticket x5 | Tier 6 cosmetic (Choose one), SG 5 Ticket x5, Salon Free Pass |
@@ -147,7 +147,7 @@ Default Mission Pass Layout Table:
 | 26 | Rising Weapons Badge 1 x3 | * Love Rosa, Rising Weapons Badge 1 x5<br><b>or</b><br>Mission Badge, Triboost +100% x2, Rising Weapons Badge 1 x5|
 | 27 | None | Hero's Quarter, Great Enhancement Aid +50% x2<br><b>or</b><br>Mission Badge, Triboost +100% x2, Great Enhancement Aid +50% x2 |
 | 28 | Triboost +50%. | Irisia Staff, Triboost +50% x3<br><b>or</b><br>Mission Badge, Triboost +100% x2, Triboost +50% x3 |
-| 29 | None | Regia Cast Set, 1 other<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
+| 29 | None | Regia Cast Set, Augmentation Aid +10% x2<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
 | 30 | Mission Badge x10 | Rosemary Cast Set<br><b>or</b><br>Mission Badge x4, Triboost +100% x2 |
 | 31 | EXP Earned +100% x3 | Tier 8 cosmetics, Mission Badge x(4 - number of cosmetics)<br><b>or</b><br>Tier 18 cosmetics, Mission Badge x(4 - number of cosmetics)<br><b>or</b><br>Tier 10 Cast Set<br><b>or</b><br>Tier 5 Cast Set |
 | 32 | SG 5 Ticket x5 | Tier 6 cosmetic (Choose one), SG 5 Ticket x5, Salon Free Pass |
@@ -192,8 +192,8 @@ Default Mission Pass Layout Table:
 | 26 | Rising Weapons Badge 1 x3 | * Fun Fun Bazooka, Rising Weapons Badge 1 x5<br><b>or</b><br>Mission Badge, Triboost +100% x2, Rising Weapons Badge 1 x5|
 | 27 | None | Adventos, Great Enhancement Aid +50% x2<br><b>or</b><br>Mission Badge, Triboost +100% x2, Great Enhancement Aid +50% x2 |
 | 28 | Triboost +50%. | Ballistic Coat, Triboost +50% x3<br><b>or</b><br>Mission Badge, Triboost +100% x2, Triboost +50% x3 |
-| 29 | None | Angriff Head, Angriff Body, Angriff Arms, Other x2<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
-| 30 | Mission Badge x10 | Ionia Head, Ionia Body, Ionia Arms, Other x1<br><b>or</b><br>Mission Badge x4, Triboost +100% x2 |
+| 29 | None | Angriff Cast Set, Augmentation Aid +10% x2<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
+| 30 | Mission Badge x10 | Ionia Cast Set<br><b>or</b><br>Mission Badge x4, Triboost +100% x2 |
 | 31 | EXP Earned +100% x3 | Tier 8 cosmetics, Mission Badge x(4 - number of cosmetics)<br><b>or</b><br>Tier 18 cosmetics, Mission Badge x(4 - number of cosmetics)<br><b>or</b><br>Tier 10 Cast Set<br><b>or</b><br>Tier 5 Cast Set |
 | 32 | SG 5 Ticket x5 | Tier 6 cosmetic (Choose one), SG 5 Ticket x5, Salon Free Pass |
 | 33 | Triboost +50% x3 | Affix Augment (Melee)<br><b>or</b><br>Affix Augment (Ranged)<br><b>or</b><br>Affix Augment (Technique) |
@@ -232,7 +232,7 @@ Default Mission Pass Layout Table:
 | 26 | Rising Weapons Badge 1 x3 | * Seven Lillipan, Rising Weapons Badge 1 x5<br><b>or</b><br>Mission Badge, Triboost +100% x2, Rising Weapons Badge 1 x5|
 | 27 | None | Heretic Lord, Great Enhancement Aid +50% x2<br><b>or</b><br>Mission Badge, Triboost +100% x2, Great Enhancement Aid +50% x2 |
 | 28 | Triboost +50%. | Candy Crown, Candy Headgear, Triboost +50% x3<br><b>or</b><br>Mission Badge, Triboost +100% x2, Triboost +50% x3 |
-| 29 | None | Joker Cast Set, 1 other<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
+| 29 | None | Joker Cast Set, Augmentation Aid +10% x2<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
 | 30 | Mission Badge x10 | Lamia Cast Set<br><b>or</b><br>Mission Badge x4, Triboost +100% x2 |
 | 31 | EXP Earned +100% x3 | Tier 8 cosmetics, Mission Badge x(4 - number of cosmetics)<br><b>or</b><br>Tier 18 cosmetics, Mission Badge x(4 - number of cosmetics)<br><b>or</b><br>Tier 10 Cast Set<br><b>or</b><br>Tier 5 Cast Set |
 | 32 | SG 5 Ticket x5 | Tier 6 cosmetic (Choose one), SG 5 Ticket x5, Salon Free Pass |
