@@ -69,10 +69,10 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | 201 "Dance 36" | 201「ダンス３６」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=JjFfRPi3j4w) |
-| ?? | Sailor Fur Beret | セーラーファーベレー | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-568.html) |
-| ?? | Sid Schraedel Shadow | シッドスクレデル影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="シッドスクレデル影"+pso2&tbm=isch) |
-| ?? | Purple Stole Scarf | パープルストールマフラー | Accessory | 80 | [Click here](https://www.google.com/search?q="パープルストールマフラー"+pso2&tbm=isch) |
+| 201: Dance 36 | 201 "Dance 36" | 201「ダンス３６」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=JjFfRPi3j4w) |
+| Fur Sailor Beret | Sailor Fur Beret | セーラーファーベレー | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-568.html) |
+| Sid Schraedel: Shadow | Sid Schraedel Shadow | シッドスクレデル影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="シッドスクレデル影"+pso2&tbm=isch) |
+| Wrapped Stole: Purple | Purple Stole Scarf | パープルストールマフラー | Accessory | 80 | [Click here](https://www.google.com/search?q="パープルストールマフラー"+pso2&tbm=isch) |
 
 
 ## Bi-weekly Set for 5/12/2020 - 5/25/2020
