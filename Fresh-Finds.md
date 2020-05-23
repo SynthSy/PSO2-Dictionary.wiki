@@ -65,14 +65,14 @@ Default table:
 
 -->
 
-## 5/22/2020
+## 5/23/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Lorette Beldia: Shadow | Lorette Beldia Shadow | ロレットベルディア影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="ロレットベルディア影"+pso2&tbm=isch) |
-| Lorette Hairband B | Lorette Headband B | ロレットカチューシャＢ | Accessory | 80 | [Click here](https://www.google.com/search?q="ロレットカチューシャＢ"+pso2&tbm=isch) |
-| Knotted Scarf: Purple | Purple Cross Scarf | パープルクロスマフラー | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1393.html) |
-| Cat-Eared Cap B | Cat Ear Cap B | ネコ耳キャップＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1594.html) |
+| ?? | 201 "Dance 36" | 201「ダンス３６」 | Emote | 200 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| ?? | Sailor Fur Beret | セーラーファーベレー | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-568.html) |
+| ?? | Sid Schraedel Shadow | シッドスクレデル影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="シッドスクレデル影"+pso2&tbm=isch) |
+| ?? | Purple Stole Scarf | パープルストールマフラー | Accessory | 80 | [Click here](https://www.google.com/search?q="パープルストールマフラー"+pso2&tbm=isch) |
 
 
 ## Bi-weekly Set for 5/12/2020 - 5/25/2020
@@ -141,6 +141,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 5/22/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Lorette Beldia: Shadow | Lorette Beldia Shadow | ロレットベルディア影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="ロレットベルディア影"+pso2&tbm=isch) |
+| Lorette Hairband B | Lorette Headband B | ロレットカチューシャＢ | Accessory | 80 | [Click here](https://www.google.com/search?q="ロレットカチューシャＢ"+pso2&tbm=isch) |
+| Knotted Scarf: Purple | Purple Cross Scarf | パープルクロスマフラー | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1393.html) |
+| Cat-Eared Cap B | Cat Ear Cap B | ネコ耳キャップＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1594.html) |
 
 ## 5/21/2020
 
