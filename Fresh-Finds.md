@@ -65,14 +65,14 @@ Default table:
 
 -->
 
-## 5/23/2020
+## 5/24/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 201: Dance 36 | 201 "Dance 36" | 201「ダンス３６」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=JjFfRPi3j4w) |
-| Fur Sailor Beret | Sailor Fur Beret | セーラーファーベレー | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-568.html) |
-| Sid Schraedel: Shadow | Sid Schraedel Shadow | シッドスクレデル影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="シッドスクレデル影"+pso2&tbm=isch) |
-| Wrapped Stole: Purple | Purple Stole Scarf | パープルストールマフラー | Accessory | 80 | [Click here](https://www.google.com/search?q="パープルストールマフラー"+pso2&tbm=isch) |
+| ?? | Ouka Pony | オウカポニー | Hair | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1748.html) |
+| ?? | Ouka Tenkou | オウカテンコウ | Female Outfit (Dyeable!) | 400 | [Click here](https://www.google.com/search?q="オウカテンコウ"+pso2&tbm=isch) |
+| ?? | Ouka Ornament | オウカカザリ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1761.html) |
+| ?? | Purple Lorette Headband | ロレットカチューシャ　紫 | Accessory | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
 
 
 ## Bi-weekly Set for 5/12/2020 - 5/25/2020
@@ -141,6 +141,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 5/23/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 201: Dance 36 | 201 "Dance 36" | 201「ダンス３６」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=JjFfRPi3j4w) |
+| Fur Sailor Beret | Sailor Fur Beret | セーラーファーベレー | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-568.html) |
+| Sid Schraedel: Shadow | Sid Schraedel Shadow | シッドスクレデル影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="シッドスクレデル影"+pso2&tbm=isch) |
+| Wrapped Stole: Purple | Purple Stole Scarf | パープルストールマフラー | Accessory | 80 | [Click here](https://www.google.com/search?q="パープルストールマフラー"+pso2&tbm=isch) |
 
 ## 5/22/2020
 
