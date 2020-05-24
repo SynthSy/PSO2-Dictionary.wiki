@@ -69,10 +69,10 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Ouka Pony | オウカポニー | Hair | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1748.html) |
-| ?? | Ouka Tenkou | オウカテンコウ | Female Outfit (Dyeable!) | 400 | [Click here](https://www.google.com/search?q="オウカテンコウ"+pso2&tbm=isch) |
-| ?? | Ouka Ornament | オウカカザリ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1761.html) |
-| ?? | Purple Lorette Headband | ロレットカチューシャ　紫 | Accessory | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| Ouka Ponytail | Ouka Pony | オウカポニー | Hair | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1748.html) |
+| Bright Blossom | Ouka Tenkou | オウカテンコウ | Female Outfit (Dyeable!) | 400 | [Click here](https://www.google.com/search?q="オウカテンコウ"+pso2&tbm=isch) |
+| Ouka Hair Ornament | Ouka Ornament | オウカカザリ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1761.html) |
+| Lorette Hairband: Purple | Purple Lorette Headband | ロレットカチューシャ　紫 | Accessory | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
 
 
 ## Bi-weekly Set for 5/12/2020 - 5/25/2020
