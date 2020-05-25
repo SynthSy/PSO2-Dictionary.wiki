@@ -168,12 +168,12 @@ Default Mission Pass Layout Table:
 | 02 | Rising Weapons Badge 1 x3 | Rising Weapons Badge 1 x5 |
 | 03 | None | Lambda Grinder, Grinder x5|
 | 04 | * HUnewearl | Triboost +50% x3 |
-| 05 | None | Medium Head, Medium Body, Medium Arms, Other x3<br><b>or</b><br>Photon Sphere x3, Triboost + 100% x2, EX-Cube, Other x1 |
+| 05 | None | Medium Cast Set, Other x2<br><b>or</b><br>Photon Sphere x3, Triboost + 100% x2, EX-Cube, Other x1 |
 | 06 | SG 5 Ticket x5 | Laced Knee Socks: Black, Laced Knee Socks: Pink, Laced Knee Socks: White, Other x1<br><b>or</b><br>Mission Badge x3, Triboost +100% x2, SG 5 Ticket x5|
 | 07 | None | Great Enhancement Aid +50% x2 |
 | 08 | Mission Badge x 10 | Flamegash, Mission Badge x 10<br><b>or</b><br>Triboost x100% x2, Mission Badge x11 |
 | 09 | None | Augmentation Aid + 10% x2 |
-| 10 | Rising Weapons Badge 1 x3 | Melder Head, Melder Body, Melder Arms, Other x3<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Salon Free Pass, Other x1 |
+| 10 | Rising Weapons Badge 1 x3 | Melder Cast Set, Other x2<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Salon Free Pass, Other x1 |
 | 11 | None | Half Scape Doll x2, Izane Crystal x2 |
 | 12 | Codebreaker Game | Triboost +50% x3 |
 | 13 | None | Lambda Grinder, Grinder x5 |
