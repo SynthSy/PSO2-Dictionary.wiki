@@ -41,10 +41,10 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Schraedel Decorative Sword | スクレデル飾り刀 | Accessory | 160 | [Click here](https://www.google.com/search?q="スクレデル飾り刀"+pso2&tbm=isch) |
-| ?? | Mini Silver Crown | ミニシルバークラウン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1237.html) |
-| ?? | Raid Sfida | レイドスフィーダ | Female Outfit (Dyeable!) | 400 | [Click here](https://www.google.com/search?q="レイドスフィーダ"+pso2&tbm=isch) |
-| ?? | Sfida Headgear | スフィーダヘッドギア | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-866.html) |
+| Schraedel Ornamental Blades | Schraedel Decorative Sword | スクレデル飾り刀 | Accessory | 160 | [Click here](https://www.google.com/search?q="スクレデル飾り刀"+pso2&tbm=isch) |
+| Mini Silver Crown | Mini Silver Crown | ミニシルバークラウン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1237.html) |
+| Aggressive Challenger | Raid Sfida | レイドスフィーダ | Female Outfit (Dyeable!) | 400 | [Click here](https://www.google.com/search?q="レイドスフィーダ"+pso2&tbm=isch) |
+| Sfida Headgear | Sfida Headgear | スフィーダヘッドギア | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-866.html) |
 
 
 ## Bi-weekly Set for 5/12/2020 - 5/25/2020
