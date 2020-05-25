@@ -1,6 +1,6 @@
 <!--
 
-# SG Sale Shop
+# Current SG Sale Shop
 
 Please keep in mind the following when purchasing items from the SG Shop:
 * Some accessories will change color depending on your outfit/cast settings
@@ -13,34 +13,6 @@ Please keep in mind the following when purchasing items from the SG Shop:
 | ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
 | ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
 -->
-
-# Current SG Sale Shop
-
-Please keep in mind the following when purchasing items from the SG Shop:
-* Some accessories will change color depending on your outfit/cast settings
-* SG Shop items are not tradeable
-* SG Shop items can _typically_ only be bought once, so that means consumables will only apply to the character you use it on, _not_ all characters.
-
-## Tylor Replica M Set (May 22nd, 2020 - May 25th, 2020) [550SG]
-| Official Name | Fan Name | JP Name | Type | Preview |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| Tylor Replica M [Ou] | Tylor Repca M [Ou] | タイラー・レプカＭ[Ou] | Outerwear (Dyeable) | [Click here](https://cdn.pso2.com/editor-SG_SALE_522_Thumbnail_01-39403.png) |
-| Tylor Replica M [Ba] | Tylor Repca M [Ba] | タイラー・レプカＭ[Ba] | Basewear (Not Dyeable) | [Click here](https://cdn.pso2.com/editor-SG_SALE_522_Thumbnail_03-68770.png) |
-| Tylor Scar | Tylor Scar | タイラーの傷 | Makeup | [Click here](https://cdn.pso2.com/editor-SG_SALE_522_Thumbnail_09-09342.png) |
-| Tylor’s Sunglasses | Tylor Sunglasses | タイラーのサングラス | Accessory | [Click here](https://cdn.pso2.com/editor-SG_SALE_522_Thumbnail_05-36375.png) |
-| Tylor’s Pendant | Tylor Pendant | タイラーのペンダント | Accessory | [Click here](https://cdn.pso2.com/editor-SG_SALE_522_Thumbnail_04-87867.png) |
-| Beast Face M | Male Beast Face | 男性ビースト顔 | Face Variant | [Click here](https://cdn.pso2.com/editor-SG_SALE_522_Thumbnail_06-99390.png) |
-
-
-## Tylor Replica F Set (May 22nd, 2020 - May 25th, 2020) [380SG]
-| Official Name | Fan Name | JP Name | Type | Preview |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| Tylor Replica F [Ou] | Tylor Repca F [Ou] | タイラー・レプカＦ[Ou] | Outerwear (Dyeable) | [Click here](https://cdn.pso2.com/editor-SG_SALE_522_Thumbnail_10-94628.png) |
-| Tylor Scar | Tylor Scar | タイラーの傷 | Makeup | [Click here](https://cdn.pso2.com/editor-SG_SALE_522_Thumbnail_09-09342.png) |
-| Tylor’s Sunglasses | Tylor Sunglasses | タイラーのサングラス | Accessory | [Click here](https://cdn.pso2.com/editor-SG_SALE_522_Thumbnail_05-36375.png) |
-| Tylor’s Pendant | Tylor Pendant | タイラーのペンダント | Accessory | [Click here](https://cdn.pso2.com/editor-SG_SALE_522_Thumbnail_04-87867.png) |
-| Beast Face F | Female Beast Face | 女性ビースト顔 | Face Variant | [Click here](https://cdn.pso2.com/editor-SG_SALE_522_Thumbnail_07-69045.png) |
-
 
 # Current Fresh Finds
 
@@ -65,14 +37,14 @@ Default table:
 
 -->
 
-## 5/24/2020
+## 5/25/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Ouka Ponytail | Ouka Pony | オウカポニー | Hair | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1748.html) |
-| Bright Blossom | Ouka Tenkou | オウカテンコウ | Female Outfit (Dyeable!) | 400 | [Click here](https://www.google.com/search?q="オウカテンコウ"+pso2&tbm=isch) |
-| Ouka Hair Ornament | Ouka Ornament | オウカカザリ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1761.html) |
-| Lorette Hairband: Purple | Purple Lorette Headband | ロレットカチューシャ　紫 | Accessory | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| ?? | Schraedel Decorative Sword | スクレデル飾り刀 | Accessory | 160 | [Click here](https://www.google.com/search?q="クレデル飾り刀"+pso2&tbm=isch) |
+| ?? | Mini Silver Crown | ミニシルバークラウン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1237.html) |
+| ?? | Raid Sfida | レイドスフィーダ | Female Outfit (Dyeable!) | 400 | [Click here](https://www.google.com/search?q="レイドスフィーダ"+pso2&tbm=isch) |
+| ?? | Sfida Headgear | スフィーダヘッドギア | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-866.html) |
 
 
 ## Bi-weekly Set for 5/12/2020 - 5/25/2020
@@ -141,6 +113,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 5/24/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Ouka Ponytail | Ouka Pony | オウカポニー | Hair | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1748.html) |
+| Bright Blossom | Ouka Tenkou | オウカテンコウ | Female Outfit (Dyeable!) | 400 | [Click here](https://www.google.com/search?q="オウカテンコウ"+pso2&tbm=isch) |
+| Ouka Hair Ornament | Ouka Ornament | オウカカザリ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1761.html) |
+| Lorette Hairband: Purple | Purple Lorette Headband | ロレットカチューシャ　紫 | Accessory | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
 
 ## 5/23/2020
 
@@ -652,6 +633,26 @@ Please keep in mind the following when purchasing items from the SG Shop:
 * Some accessories will change color depending on your outfit/cast settings
 * SG Shop items are not tradeable
 * SG Shop items can _typically_ only be bought once, so that means consumables will only apply to the character you use it on, _not_ all characters.
+
+## Tylor Replica M Set (May 22nd, 2020 - May 25th, 2020) [550SG]
+| Official Name | Fan Name | JP Name | Type | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Tylor Replica M [Ou] | Tylor Repca M [Ou] | タイラー・レプカＭ[Ou] | Outerwear (Dyeable) | [Click here](https://cdn.pso2.com/editor-SG_SALE_522_Thumbnail_01-39403.png) |
+| Tylor Replica M [Ba] | Tylor Repca M [Ba] | タイラー・レプカＭ[Ba] | Basewear (Not Dyeable) | [Click here](https://cdn.pso2.com/editor-SG_SALE_522_Thumbnail_03-68770.png) |
+| Tylor Scar | Tylor Scar | タイラーの傷 | Makeup | [Click here](https://cdn.pso2.com/editor-SG_SALE_522_Thumbnail_09-09342.png) |
+| Tylor’s Sunglasses | Tylor Sunglasses | タイラーのサングラス | Accessory | [Click here](https://cdn.pso2.com/editor-SG_SALE_522_Thumbnail_05-36375.png) |
+| Tylor’s Pendant | Tylor Pendant | タイラーのペンダント | Accessory | [Click here](https://cdn.pso2.com/editor-SG_SALE_522_Thumbnail_04-87867.png) |
+| Beast Face M | Male Beast Face | 男性ビースト顔 | Face Variant | [Click here](https://cdn.pso2.com/editor-SG_SALE_522_Thumbnail_06-99390.png) |
+
+
+## Tylor Replica F Set (May 22nd, 2020 - May 25th, 2020) [380SG]
+| Official Name | Fan Name | JP Name | Type | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Tylor Replica F [Ou] | Tylor Repca F [Ou] | タイラー・レプカＦ[Ou] | Outerwear (Dyeable) | [Click here](https://cdn.pso2.com/editor-SG_SALE_522_Thumbnail_10-94628.png) |
+| Tylor Scar | Tylor Scar | タイラーの傷 | Makeup | [Click here](https://cdn.pso2.com/editor-SG_SALE_522_Thumbnail_09-09342.png) |
+| Tylor’s Sunglasses | Tylor Sunglasses | タイラーのサングラス | Accessory | [Click here](https://cdn.pso2.com/editor-SG_SALE_522_Thumbnail_05-36375.png) |
+| Tylor’s Pendant | Tylor Pendant | タイラーのペンダント | Accessory | [Click here](https://cdn.pso2.com/editor-SG_SALE_522_Thumbnail_04-87867.png) |
+| Beast Face F | Female Beast Face | 女性ビースト顔 | Face Variant | [Click here](https://cdn.pso2.com/editor-SG_SALE_522_Thumbnail_07-69045.png) |
 
 ## Ethan (M) & Karen (F) Set (5/15/2020 - 5/18/2020) [950SG]
 | Official Name | Fan Name | JP Name | Type | Preview |
