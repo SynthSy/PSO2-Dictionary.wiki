@@ -41,10 +41,10 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Drooping Bunny Ear Hairclip | たれうさ耳カチューシャ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-457.html) |
-| ?? | Wedding Hat | ウェディングハット | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-566.html) |
-| ?? | Gray Checkered Casquette | チェックキャスケット　灰 | Accessory | 80 | [Click here](https://www.google.com/search?q="チェックキャスケット　灰"+pso2&tbm=isch) |
-| ?? | Yellow Feather Brooch | フェザーブローチ　黄 | Accessory | 80 | [Click here](https://www.google.com/search?q="フェザーブローチ　黄"+pso2&tbm=isch) |
+| Droopy Bunny Band | Drooping Bunny Ear Hairclip | たれうさ耳カチューシャ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-457.html) |
+| Wedding Hat | Wedding Hat | ウェディングハット | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-566.html) |
+| Checkered Casquette Hat: Grey | Gray Checkered Casquette | チェックキャスケット　灰 | Accessory | 80 | [Click here](https://www.google.com/search?q="チェックキャスケット　灰"+pso2&tbm=isch) |
+| Feather Broach: Yellow | Yellow Feather Brooch | フェザーブローチ　黄 | Accessory | 80 | [Click here](https://www.google.com/search?q="フェザーブローチ　黄"+pso2&tbm=isch) |
 
 
 <!---
