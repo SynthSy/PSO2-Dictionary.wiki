@@ -37,17 +37,16 @@ Default table:
 
 -->
 
-## 5/25/2020
+## 5/26/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Schraedel Ornamental Blades | Schraedel Decorative Sword | スクレデル飾り刀 | Accessory | 160 | [Click here](https://www.google.com/search?q="スクレデル飾り刀"+pso2&tbm=isch) |
-| Mini Silver Crown | Mini Silver Crown | ミニシルバークラウン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1237.html) |
-| Aggressive Challenger | Raid Sfida | レイドスフィーダ | Female Outfit (Dyeable!) | 400 | [Click here](https://www.google.com/search?q="レイドスフィーダ"+pso2&tbm=isch) |
-| Sfida Headgear | Sfida Headgear | スフィーダヘッドギア | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-866.html) |
+| ?? | Drooping Bunny Ear Hairclip | たれうさ耳カチューシャ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-457.html) |
+| ?? | Wedding Hat | ウェディングハット | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-566.html) |
+| ?? | Gray Checkered Casquette | チェックキャスケット　灰 | Accessory | 80 | [Click here](https://www.google.com/search?q="チェックキャスケット　灰"+pso2&tbm=isch) |
+| ?? | Yellow Feather Brooch | フェザーブローチ　黄 | Accessory | 80 | [Click here](https://www.google.com/search?q="フェザーブローチ　黄"+pso2&tbm=isch) |
 
 
-## Bi-weekly Set for 5/12/2020 - 5/25/2020
 <!---
 Default weekly:
 ### ?? (??) [?? SG]
@@ -59,6 +58,8 @@ This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+
+-->
 
 ## Bi-weekly Set for 5/25/2020 - 6/9/2020
 
@@ -82,7 +83,7 @@ This purchase includes the following item(s):
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Ceremony Tuxedo | Ceremony Tuxedo | セレモニータキシード | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q="セレモニータキシード"+pso2&tbm=isch) |
 
-### Bridal Outfit Set C (Female Package) [?? SG]
+### Bridal Outfit Set C (Female Package) [640 SG]
 JP Name: ブライダルセットＣ
 
 Fan Name: Bridal Set C
@@ -95,7 +96,25 @@ This purchase includes the following item(s):
 | Wedding Veil | Marriage Veil | マリアージュヴェール | Accessory | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
 | Wedding Flowers: Blue | Blue Marriage Flowers | ?? | Accessory | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
 
--->
+
+# Fresh Finds Cost Table
+
+| Type of Cosmetic | Price Range|
+| ------------- | ------------- |
+| Outfit | 400 |
+| Hair | 160 |
+| Emotes | 160 - 200 |
+| Accessories | 60 - 160 |
+| Eyes | 80 |
+| Makeup | 80 |
+
+
+# Previous Fresh Finds
+
+<details>
+  <summary>Click to view previous Fresh Finds</summary>
+
+## Bi-weekly Set for 5/12/2020 - 5/25/2020
 
 ### Lorette Beldia Set B (Packages) [460 SG]
 JP Name: ロレットベルディア箱
@@ -132,22 +151,14 @@ This purchase includes the following item(s):
 | Schraedel Ornamental Blades | Schraedel Decorative Sword | スクレデル飾り刀 | Accessory | [Click here](https://www.google.com/search?q="スクレデル飾り刀"+pso2&tbm=isch) |
 | Schraedel Thrusters | Schraedel Vernier | スクレデルバーニア | Accessory | [Click here](https://www.google.com/search?q="スクレデルバーニア"+pso2&tbm=isch) |
 
-# Fresh Finds Cost Table
+## 5/25/2020
 
-| Type of Cosmetic | Price Range|
-| ------------- | ------------- |
-| Outfit | 400 |
-| Hair | 160 |
-| Emotes | 160 - 200 |
-| Accessories | 60 - 160 |
-| Eyes | 80 |
-| Makeup | 80 |
-
-
-# Previous Fresh Finds
-
-<details>
-  <summary>Click to view previous Fresh Finds</summary>
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Schraedel Ornamental Blades | Schraedel Decorative Sword | スクレデル飾り刀 | Accessory | 160 | [Click here](https://www.google.com/search?q="スクレデル飾り刀"+pso2&tbm=isch) |
+| Mini Silver Crown | Mini Silver Crown | ミニシルバークラウン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1237.html) |
+| Aggressive Challenger | Raid Sfida | レイドスフィーダ | Female Outfit (Dyeable!) | 400 | [Click here](https://www.google.com/search?q="レイドスフィーダ"+pso2&tbm=isch) |
+| Sfida Headgear | Sfida Headgear | スフィーダヘッドギア | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-866.html) |
 
 ## 5/24/2020
 
