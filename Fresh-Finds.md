@@ -60,6 +60,41 @@ This purchase includes the following item(s):
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
 
+## Bi-weekly Set for 5/25/2020 - 6/9/2020
+
+### Wedding Dress (Female Outfit) [400 SG]
+JP Name: ウェディングドレス
+
+Fan Name: Wedding Dress
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Wedding Dress | Wedding Dress | ウェディングドレス | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q="ウェディングドレス"+pso2&tbm=isch) |
+
+### Ceremony Tuxedo (Male Outfit) [400 SG]
+JP Name: セレモニータキシード
+
+Fan Name: Ceremony Tuxedo
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Ceremony Tuxedo | Ceremony Tuxedo | セレモニータキシード | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q="セレモニータキシード"+pso2&tbm=isch) |
+
+### Bridal Outfit Set C (Female Package) [?? SG]
+JP Name: ブライダルセットＣ
+
+Fan Name: Bridal Set C
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Bridal Outfit | Bridal Dress | ブライダルドレス | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q="ブライダルドレス"+pso2&tbm=isch) |
+| Twin Buns | ?? | ?? | Hairstyle | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| Wedding Veil | Marriage Veil | マリアージュヴェール | Accessory | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| Wedding Flowers: Blue | Blue Marriage Flowers | ?? | Accessory | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+
 -->
 
 ### Lorette Beldia Set B (Packages) [460 SG]
