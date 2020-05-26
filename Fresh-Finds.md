@@ -73,10 +73,10 @@ This purchase includes the following item(s):
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Wedding Dress | Wedding Dress | ウェディングドレス | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q="ウェディングドレス"+pso2&tbm=isch) |
 
-### Ceremony Tuxedo (Male Outfit) [400 SG]
+### Ceremonial Tuxedo (Male Outfit) [400 SG]
 JP Name: セレモニータキシード
 
-Fan Name: Ceremony Tuxedo
+Fan Name: Ceremonial Tuxedo
 
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
@@ -86,13 +86,13 @@ This purchase includes the following item(s):
 ### Bridal Outfit Set C (Female Package) [640 SG]
 JP Name: ブライダルセットＣ
 
-Fan Name: Bridal Set C
+Fan Name: Bridal Outfit Set C
 
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Bridal Outfit | Bridal Dress | ブライダルドレス | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q="ブライダルドレス"+pso2&tbm=isch) |
-| Twin Buns | ?? | ?? | Hairstyle | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| Twin Buns | Twin Chignon | ツインシニヨン | Hairstyle | [Click here](https://www.google.com/search?q="ツインシニヨン"+pso2&tbm=isch) |
 | Wedding Veil | Marriage Veil | マリアージュヴェール | Accessory | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
 | Wedding Flowers: Blue | Blue Marriage Flowers | ?? | Accessory | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
 
