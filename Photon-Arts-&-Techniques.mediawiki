@@ -22,7 +22,7 @@
 |-	
 | サクリファイスバイト || Sacrifice Bite || Sacrificial Bite	
 |-	
-| イグナイトパリング || Ignition Parry || ???	
+| イグナイトパリング || Ignition Parry || Blaze Parry	
 |}	
 
 ==Wired Lances==	
@@ -340,7 +340,7 @@
 |-	
 | ミリオンストーム || Million Storm || Million Storm	
 |-	
-| チェイスアロウ || Chase Arrow || ??	
+| チェイスアロウ || Chase Arrow || Chaser Arrow	
 |}	
 
 ==Jet Boots==	
