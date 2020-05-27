@@ -37,14 +37,14 @@ Default table:
 
 -->
 
-## 5/26/2020
+## 5/27/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Droopy Bunny Band | Drooping Bunny Ear Hairclip | たれうさ耳カチューシャ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-457.html) |
-| Wedding Hat | Wedding Hat | ウェディングハット | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-566.html) |
-| Checkered Casquette Hat: Grey | Gray Checkered Casquette | チェックキャスケット　灰 | Accessory | 80 | [Click here](https://www.google.com/search?q="チェックキャスケット　灰"+pso2&tbm=isch) |
-| Feather Broach: Yellow | Yellow Feather Brooch | フェザーブローチ　黄 | Accessory | 80 | [Click here](https://www.google.com/search?q="フェザーブローチ　黄"+pso2&tbm=isch) |
+| ?? | Bridal Dress | ブライダルドレス | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="ブライダルドレス"+pso2&tbm=isch) |
+| ?? | Bridal Makeup | ブライダルメイク | Makeup | 60 | [Click here](https://www.google.com/search?q="ブライダルメイク"+pso2&tbm=isch) |
+| ?? | White Side Twin Extensions | サイドツインエクステ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q="サイドツインエクステ　白"+pso2&tbm=isch) |
+| ?? | Brown Tail | ブラウンテイル | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-319.htmlddd) |
 
 
 <!---
@@ -113,6 +113,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 5/26/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Droopy Bunny Band | Drooping Bunny Ear Hairclip | たれうさ耳カチューシャ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-457.html) |
+| Wedding Hat | Wedding Hat | ウェディングハット | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-566.html) |
+| Checkered Casquette Hat: Grey | Gray Checkered Casquette | チェックキャスケット　灰 | Accessory | 80 | [Click here](https://www.google.com/search?q="チェックキャスケット　灰"+pso2&tbm=isch) |
+| Feather Broach: Yellow | Yellow Feather Brooch | フェザーブローチ　黄 | Accessory | 80 | [Click here](https://www.google.com/search?q="フェザーブローチ　黄"+pso2&tbm=isch) |
 
 ## Bi-weekly Set for 5/12/2020 - 5/25/2020
 
