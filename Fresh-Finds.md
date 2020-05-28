@@ -37,14 +37,14 @@ Default table:
 
 -->
 
-## 5/27/2020
+## 5/28/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Bridal Dress | ブライダルドレス | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="ブライダルドレス"+pso2&tbm=isch) |
-| ?? | Bridal Makeup | ブライダルメイク | Makeup | 60 | [Click here](https://www.google.com/search?q="ブライダルメイク"+pso2&tbm=isch) |
-| ?? | White Side Twin Extensions | サイドツインエクステ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q="サイドツインエクステ　白"+pso2&tbm=isch) |
-| ?? | Brown Tail | ブラウンテイル | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-319.htmlddd) |
+| ?? | Maedare | 前垂れ | Accessory | 80 | [Click here](https://www.google.com/search?q="前垂れ"+pso2&tbm=isch) |
+| ?? | Black Tuxedo | ブラックタキシード | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="ブラックタキシード"+pso2&tbm=isch) |
+| ?? | White Skull Belt | ホワイトスカルベルト | Accessory | 80 | [Click here](https://www.google.com/search?q="ホワイトスカルベルト"+pso2&tbm=isch) |
+| ?? | Black Chiffon Ribbons | シフォンリボン　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q="シフォンリボン　黒"+pso2&tbm=isch) |
 
 
 <!---
@@ -113,6 +113,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 5/27/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ?? | Bridal Dress | ブライダルドレス | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="ブライダルドレス"+pso2&tbm=isch) |
+| ?? | Bridal Makeup | ブライダルメイク | Makeup | 60 | [Click here](https://www.google.com/search?q="ブライダルメイク"+pso2&tbm=isch) |
+| ?? | White Side Twin Extensions | サイドツインエクステ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q="サイドツインエクステ　白"+pso2&tbm=isch) |
+| ?? | Brown Tail | ブラウンテイル | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-319.htmlddd) |
 
 ## 5/26/2020
 
