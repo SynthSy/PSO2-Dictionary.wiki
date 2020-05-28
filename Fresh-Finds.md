@@ -41,10 +41,10 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Maedare | 前垂れ | Accessory | 80 | [Click here](https://www.google.com/search?q="前垂れ"+pso2&tbm=isch) |
-| ?? | Black Tuxedo | ブラックタキシード | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="ブラックタキシード"+pso2&tbm=isch) |
-| ?? | White Skull Belt | ホワイトスカルベルト | Accessory | 80 | [Click here](https://www.google.com/search?q="ホワイトスカルベルト"+pso2&tbm=isch) |
-| ?? | Black Chiffon Ribbons | シフォンリボン　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q="シフォンリボン　黒"+pso2&tbm=isch) |
+| Waist-Bound Apron | Maedare | 前垂れ | Accessory | 80 | [Click here](https://www.google.com/search?q="前垂れ"+pso2&tbm=isch) |
+| Tuxedo: Black | Black Tuxedo | ブラックタキシード | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="ブラックタキシード"+pso2&tbm=isch) |
+| Skull Belt: White | White Skull Belt | ホワイトスカルベルト | Accessory | 80 | [Click here](https://www.google.com/search?q="ホワイトスカルベルト"+pso2&tbm=isch) |
+| Chiffon Ribbon: Black | Black Chiffon Ribbons | シフォンリボン　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q="シフォンリボン　黒"+pso2&tbm=isch) |
 
 
 <!---
