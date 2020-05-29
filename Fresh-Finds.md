@@ -30,10 +30,10 @@ Google: https://www.google.com/search?q="ハーフヘルメット"+pso2&tbm=isch
 Default table:
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Noble Scarf | ノーブルスカーフ | Accessory | 80 | [Click here](https://www.google.com/search?q="ノーブルスカーフ"+pso2&tbm=isch) |
-| ?? | Aqua Rain Earrings | レインイヤリング　水 | Accessory | 80 | [Click here](https://www.google.com/search?q="レインイヤリング　水"+pso2&tbm=isch) |
-| ?? | Sandogasa | 三度笠 | Accessory  | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1481.html) |
-| ?? | Red Lycoris Corsage | リコリスコサージュ　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q="リコリスコサージュ　赤"+pso2&tbm=isch) |
+| Noble Scarf | Noble Scarf | ノーブルスカーフ | Accessory | 80 | [Click here](https://www.google.com/search?q="ノーブルスカーフ"+pso2&tbm=isch) |
+| Droplet Earrings: Water | Aqua Rain Earrings | レインイヤリング　水 | Accessory | 80 | [Click here](https://www.google.com/search?q="レインイヤリング　水"+pso2&tbm=isch) |
+| Rounded Conical Hat | Sandogasa | 三度笠 | Accessory  | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1481.html) |
+| Hurrican Lilly Corsage: Red | Red Lycoris Corsage | リコリスコサージュ　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q="リコリスコサージュ　赤"+pso2&tbm=isch) |
 
 -->
 
