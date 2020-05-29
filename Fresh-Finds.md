@@ -41,10 +41,10 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Waist-Bound Apron | Maedare | 前垂れ | Accessory | 80 | [Click here](https://www.google.com/search?q="前垂れ"+pso2&tbm=isch) |
-| Tuxedo: Black | Black Tuxedo | ブラックタキシード | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="ブラックタキシード"+pso2&tbm=isch) |
-| Skull Belt: White | White Skull Belt | ホワイトスカルベルト | Accessory | 80 | [Click here](https://www.google.com/search?q="ホワイトスカルベルト"+pso2&tbm=isch) |
-| Chiffon Ribbon: Black | Black Chiffon Ribbons | シフォンリボン　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q="シフォンリボン　黒"+pso2&tbm=isch) |
+| ?? | Noble Scarf | ノーブルスカーフ | Accessory | 80 | [Click here](https://www.google.com/search?q="ノーブルスカーフ"+pso2&tbm=isch) |
+| ?? | Aqua Rain Earrings | レインイヤリング　水 | Accessory | 80 | [Click here](https://www.google.com/search?q="レインイヤリング　水"+pso2&tbm=isch) |
+| ?? | Sandogasa | 三度笠 | Accessory  | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1481.html) |
+| ?? | Red Lycoris Corsage | リコリスコサージュ　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q="リコリスコサージュ　赤"+pso2&tbm=isch) |
 
 
 <!---
@@ -113,6 +113,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 5/28/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Waist-Bound Apron | Maedare | 前垂れ | Accessory | 80 | [Click here](https://www.google.com/search?q="前垂れ"+pso2&tbm=isch) |
+| Tuxedo: Black | Black Tuxedo | ブラックタキシード | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="ブラックタキシード"+pso2&tbm=isch) |
+| Skull Belt: White | White Skull Belt | ホワイトスカルベルト | Accessory | 80 | [Click here](https://www.google.com/search?q="ホワイトスカルベルト"+pso2&tbm=isch) |
+| Chiffon Ribbon: Black | Black Chiffon Ribbons | シフォンリボン　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q="シフォンリボン　黒"+pso2&tbm=isch) |
 
 ## 5/27/2020
 
