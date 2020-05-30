@@ -16,13 +16,13 @@
 ## Fever
 |Japanese|Fan Translation|NA Official|
 |--------|---------------|-----------|
-| ラタン・フィーバー | Latan Fever | ?? |
-| セント・フィーバー | St. Fever | ?? |
-| ラブ・フィーバー | Love Fever | ?? |
-| ラヴィ・フィーバー | Lovey Fever | ?? |
-| エグ・フィーバー | Egg Fever | ?? |
-| フログ・フィーバー | Frog Fever | ?? |
-| サマー・フィーバー | Summer Fever | ?? |
+| ラタン・フィーバー | Latan Fever | Rattan Fever |
+| セント・フィーバー | St. Fever | Santa Fever |
+| ラブ・フィーバー | Love Fever | Love Fever |
+| ラヴィ・フィーバー | Lovey Fever | Lovey Fever |
+| エグ・フィーバー | Egg Fever | Egg Fever |
+| フログ・フィーバー | Frog Fever | Froggy Fever |
+| サマー・フィーバー | Summer Fever | Summer Fever |
 
 ## Stat Special
 |Japanese|Fan Translation|NA Official|
@@ -55,7 +55,8 @@
 | アクト・ジ・ソール | Act the Soul | Acto Di Soul
 | ティル・ジ・ソール | Till the Soul | Tir Di Soul
 | マギー・ジ・ソール | Magi the Soul | Magia Di Soul
-| ＮＴウェポンブースト | NT Weapon Boost | NT Weapon Boost
+| ＮＴウェポンブースト | NT Weapon Boost | Weapon Boost
+
 ## Resistance
 |Japanese|Fan Translation|NA Official|
 |--------|---------------|-----------|
@@ -109,21 +110,21 @@
 | ジグモル・ソール | Zigmor Soul | Jigmol Soul |
 | マドゥ・ソール | Madu Soul | Madu Soul |
 | ネプト・ソール | Nepto Soul | Nept Soul |
-| ニャウ・ソール | Nyau Soul | ?? |
-| アンガ・ソール | Anga Soul | ?? |
-| レオパード・ソール | Leopard Soul | ?? |
-| ディアボ・ソール | Diabo Soul | ?? |
-| レオーネ・ソール | Leone Soul | ?? |
-| ジオーグ・ソール | Siorg Soul | ?? |
-| ベーアリ・ソール | Bayari Soul | ?? |
-| グランゾ・ソール | Guranz Soul | ?? |
-| マガツ・ソール | Magatsu Soul | ?? |
+| ニャウ・ソール | Nyau Soul | Nyau Soul |
+| アンガ・ソール | Anga Soul | Anga Soul |
+| レオパード・ソール | Leopard Soul | Leopod Soul |
+| ディアボ・ソール | Diabo Soul | Diabo Soul |
+| レオーネ・ソール | Leone Soul | Leone Soul |
+| ジオーグ・ソール | Siorg Soul | Siogr Soul |
+| ベーアリ・ソール | Bayari Soul | Beari Soul |
+| グランゾ・ソール | Guranz Soul | Granz Soul |
+| マガツ・ソール | Magatsu Soul | Magatsu Soul |
 | アプレンティス・ソール | Apprentice Soul | Apprentice Soul |
 | グリフォン・ソール | Gryphon Soul | Gryphon Soul |
-| シノワ・ソール | Sinow Soul | ?? |
+| シノワ・ソール | Sinow Soul | Sinow Soul |
 | ダブル・ソール | Double Soul | Gemini Soul |
-| ダークネス・ソール | Darkness Soul | ?? |
-| アストラル・ソール | Astral Soul | ?? |
+| ダークネス・ソール | Darkness Soul | Soul of Darkness |
+| アストラル・ソール | Astral Soul | Astral Soul |
 
 
 ## Status Infliction
@@ -146,4 +147,4 @@
 | テンプテーション | Temptation | Temptation |
 | フレッシュ・サイン | Fresh Sign | Fresh Sign |
 | エンペ・エンブレイス | Emper Embrace | Empy Embrace |
-| フォトンコレクト | Photon Collect | ?? |
+| フォトンコレクト | Photon Collect | Photon Collection |
