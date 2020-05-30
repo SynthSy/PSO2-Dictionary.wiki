@@ -44,7 +44,7 @@ Default table:
 | Camo Bandana | Camouflage Bandana | 迷彩バンダナ | Accessory | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
 | Bridal Outfit: Sky | Marriage Dress Sky | マリアージュドレス空 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="マリアージュドレス空"+pso2&tbm=isch) |
 | Military Leg Pouch: Green | Green Army Leg Belt | レッグアーミーベルト緑 | Accessory | 80 | [Click here](https://www.google.com/search?q="レッグアーミーベルト緑"+pso2&tbm=isch) |
-| Windblossom Set | Fuurinka Set | フウリンカセット | Female Cast Set (Head, Body, Legs, Arms) | 400 | [Click here](https://www.google.com/search?q="フウリンカセット"+pso2&tbm=isch) |
+| Windblossom Set | Fuurinka Set | フウリンカセット | Female Cast Set (Head, Body, Legs, Arms) | 400 | [Click here](https://www.google.com/search?q="フウリンカ"+pso2&tbm=isch) |
 
 <!---
 Default weekly:
