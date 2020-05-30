@@ -37,14 +37,14 @@ Default table:
 
 -->
 
-## 5/29/2020
+## 5/30/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Noble Scarf | Noble Scarf | ノーブルスカーフ | Accessory | 80 | [Click here](https://www.google.com/search?q="ノーブルスカーフ"+pso2&tbm=isch) |
-| Droplet Earrings: Water | Aqua Rain Earrings | レインイヤリング　水 | Accessory | 80 | [Click here](https://www.google.com/search?q="レインイヤリング　水"+pso2&tbm=isch) |
-| Rounded Conical Hat | Sandogasa | 三度笠 | Accessory  | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1481.html) |
-| Hurrican Lilly Corsage: Red | Red Lycoris Corsage | リコリスコサージュ　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q="リコリスコサージュ　赤"+pso2&tbm=isch) |
+| Camo Bandana | Camouflage Bandana | 迷彩バンダナ | Accessory | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| Bridal Outfit: Sky | Marriage Dress Sky | マリアージュドレス空 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="マリアージュドレス空"+pso2&tbm=isch) |
+| Military Leg Pouch: Green | Green Army Leg Belt | レッグアーミーベルト緑 | Accessory | 80 | [Click here](https://www.google.com/search?q="レッグアーミーベルト緑"+pso2&tbm=isch) |
+| Windblossom Set | Fuurinka Set | フウリンカセット | Female Cast Set (Head, Body, Legs, Arms) | 400 | [Click here](https://www.google.com/search?q="フウリンカセット"+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -112,6 +112,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 5/29/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Noble Scarf | Noble Scarf | ノーブルスカーフ | Accessory | 80 | [Click here](https://www.google.com/search?q="ノーブルスカーフ"+pso2&tbm=isch) |
+| Droplet Earrings: Water | Aqua Rain Earrings | レインイヤリング　水 | Accessory | 80 | [Click here](https://www.google.com/search?q="レインイヤリング　水"+pso2&tbm=isch) |
+| Rounded Conical Hat | Sandogasa | 三度笠 | Accessory  | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1481.html) |
+| Hurrican Lilly Corsage: Red | Red Lycoris Corsage | リコリスコサージュ　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q="リコリスコサージュ　赤"+pso2&tbm=isch) |
 
 ## 5/28/2020
 
