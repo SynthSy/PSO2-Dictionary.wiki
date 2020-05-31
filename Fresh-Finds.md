@@ -43,8 +43,8 @@ Default table:
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Bridal Outfit: Shadow | Marriage Dress Shadow | マリアージュドレス影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="マリアージュドレス影"+pso2&tbm=isch) |
 | Mini Wedding Crown | Wedding Mini Crown | ウェディングミニクラウン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-665.html) |
-| Wedding Flowers: Red | Red Marriage Flowers | マリアージュフラワー 赤 | Accessory | 80 | [Click here](https://www.google.com/search?q="マリアージュフラワー 赤"+pso2&tbm=isch) |
-| Rose Ribbon Corsage: Black | Black Rose Ribbon Corsage | ローズリボンコサージュ 黒 | Accessory | 80 | [Click here](https://www.google.com/search?q="ローズリボンコサージュ 黒"+pso2&tbm=isch) |
+| Wedding Flowers: Red | Red Marriage Flowers | マリアージュフラワー 赤 | Accessory | 80 | [Click here](https://www.google.com/search?q="マリアージュフラワー赤"+pso2&tbm=isch) |
+| Rose Ribbon Corsage: Black | Black Rose Ribbon Corsage | ローズリボンコサージュ 黒 | Accessory | 80 | [Click here](https://www.google.com/search?q="ローズリボンコサージュ黒"+pso2&tbm=isch) |
 
 <!---
 Default weekly:
