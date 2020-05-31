@@ -30,10 +30,10 @@ Google: https://www.google.com/search?q="ハーフヘルメット"+pso2&tbm=isch
 Default table:
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
-| ?? | ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
-| ?? | ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
-| ?? | ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| ?? | ?? | ?? | Type | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| ?? | ?? | ?? | Type | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| ?? | ?? | ?? | Type | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| ?? | ?? | ?? | Type | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
 
 -->
 
@@ -41,10 +41,10 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Camo Bandana | Camouflage Bandana | 迷彩バンダナ | Accessory | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
-| Bridal Outfit: Sky | Marriage Dress Sky | マリアージュドレス空 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="マリアージュドレス空"+pso2&tbm=isch) |
-| Military Leg Pouch: Green | Green Army Leg Belt | レッグアーミーベルト緑 | Accessory | 80 | [Click here](https://www.google.com/search?q="レッグアーミーベルト緑"+pso2&tbm=isch) |
-| Windblossom Set | Fuurinka Set | フウリンカセット | Female Cast Set (Head, Body, Legs, Arms) | 400 | [Click here](https://www.google.com/search?q="フウリンカ"+pso2&tbm=isch) |
+| Bridal Outfit: Shadow | Marriage Dress Shadow | マリアージュドレス影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="マリアージュドレス影"+pso2&tbm=isch) |
+| Mini Wedding Crown | Wedding Mini Crown | ウェディングミニクラウン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-665.html) |
+| Wedding Flowers: Red | Red Marriage Flowers | マリアージュフラワー 赤 | Accessory | 80 | [Click here](https://www.google.com/search?q="マリアージュフラワー 赤"+pso2&tbm=isch) |
+| Rose Ribbon Corsage: Black | Black Rose Ribbon Corsage | ローズリボンコサージュ 黒 | Accessory | 80 | [Click here](https://www.google.com/search?q="ローズリボンコサージュ 黒"+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -112,6 +112,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 5/30/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Camo Bandana | Camouflage Bandana | 迷彩バンダナ | Accessory | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| Bridal Outfit: Sky | Marriage Dress Sky | マリアージュドレス空 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="マリアージュドレス空"+pso2&tbm=isch) |
+| Military Leg Pouch: Green | Green Army Leg Belt | レッグアーミーベルト緑 | Accessory | 80 | [Click here](https://www.google.com/search?q="レッグアーミーベルト緑"+pso2&tbm=isch) |
+| Windblossom Set | Fuurinka Set | フウリンカセット | Female Cast Set (Head, Body, Legs, Arms) | 400 | [Click here](https://www.google.com/search?q="フウリンカ"+pso2&tbm=isch) |
 
 ## 5/29/2020
 
