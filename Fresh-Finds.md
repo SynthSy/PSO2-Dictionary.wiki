@@ -37,14 +37,15 @@ Default table:
 
 -->
 
-## 5/30/2020
+## 6/1/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Bridal Outfit: Shadow | Marriage Dress Shadow | マリアージュドレス影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="マリアージュドレス影"+pso2&tbm=isch) |
-| Mini Wedding Crown | Wedding Mini Crown | ウェディングミニクラウン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-665.html) |
-| Wedding Flowers: Red | Red Marriage Flowers | マリアージュフラワー赤 | Accessory | 80 | [Click here](https://www.google.com/search?q="マリアージュフラワー赤"+pso2&tbm=isch) |
-| Rose Ribbon Corsage: Black | Black Rose Ribbon Corsage | ローズリボンコサージュ黒 | Accessory | 80 | [Click here](https://www.google.com/search?q="ローズリボンコサージュ黒"+pso2&tbm=isch) |
+| Metal Gauntlets | Metal Gauntlets | メタルガントレット | Accessory | 160 | [Click here](https://www.google.com/search?q=%22メタルガントレット%22+pso2&tbm=isch) |
+| Kitty Eyepatch: White | Cat Eyepatch White | ネコアイパッチ白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ネコアイパッチ白%22+pso2&tbm=isch) |
+| Cat-Eared Cap C | Cat Ear Cap C | ネコ耳キャップＣ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1595.html) |
+| Twin Buns | Twin Chignon | ツインシニヨン | Hair | 160 | [Click here](https://www.google.com/search?q="ツインシニヨン"+pso2&tbm=isch) |
+
 
 <!---
 Default weekly:
@@ -112,6 +113,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 5/31/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Bridal Outfit: Shadow | Marriage Dress Shadow | マリアージュドレス影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="マリアージュドレス影"+pso2&tbm=isch) |
+| Mini Wedding Crown | Wedding Mini Crown | ウェディングミニクラウン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-665.html) |
+| Wedding Flowers: Red | Red Marriage Flowers | マリアージュフラワー赤 | Accessory | 80 | [Click here](https://www.google.com/search?q="マリアージュフラワー赤"+pso2&tbm=isch) |
+| Rose Ribbon Corsage: Black | Black Rose Ribbon Corsage | ローズリボンコサージュ黒 | Accessory | 80 | [Click here](https://www.google.com/search?q="ローズリボンコサージュ黒"+pso2&tbm=isch) |
 
 ## 5/30/2020
 
