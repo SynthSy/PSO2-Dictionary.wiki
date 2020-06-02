@@ -564,39 +564,39 @@ To be added
 {| 	
 ! Japanese !! Fan Translation !! NA Official	
 |-	
-| ライジングスラッシュ || Rising Slash || ??	
+| ライジングスラッシュ || Rising Slash || Rising Slash	
 |-	
-| ブライトネスエンド || Brightness End || ??	
+| ブライトネスエンド || Brightness End || Brightblade Buster	
 |-	
-| フラッシュオブトリック || Flash Trick || ??	
+| フラッシュオブトリック || Flash Trick || Trickflash	
 |-	
-| ヴェイパーオブバレット || Vapor Bullet || ??	
+| ヴェイパーオブバレット || Vapor Bullet || Bulletblitz	
 |}	
 
 ===Twin Machineguns===	
 {| 	
 ! Japanese !! Fan Translation !! NA Official	
 |-	
-| ブランニュースター || Brand New Star || ??	
+| ブランニュースター || Brand New Star || Starfire Squall	
 |-	
-| ファイナルストーム || Final Storm || ??	
+| ファイナルストーム || Final Storm || Final Storm	
 |-	
-| セカンドオブエッジ || Second Edge || ??	
+| セカンドオブエッジ || Second Edge || Switchfire Gambit	
 |-	
-| モーメントオブトリック || Moment Trick || ??	
+| モーメントオブトリック || Moment Trick || Sleightshot Gambit	
 |}	
 
 ===Talis===	
 {| 	
 ! Japanese !! Fan Translation !! NA Official	
 |-	
-| ジェットホイール || Jet Wheel || ??	
+| ジェットホイール || Jet Wheel || Jet Wheel	
 |-	
-| ワイズハウンド || Wise Hound || ??	
+| ワイズハウンド || Wise Hound || Houndblade	
 |-	
-| ダイブオブバレット || Dive Bullet || ??	
+| ダイブオブバレット || Dive Bullet || Fallback Gambit
 |-	
-| レーサーオブエッジ || Racer Edge || ??	
+| レーサーオブエッジ || Racer Edge || Edgeracer Gambit	
 |}	
 
 ==Phantom==	
@@ -604,39 +604,39 @@ To be added
 {| 	
 ! Japanese !! Fan Translation !! NA Official	
 |-	
-| シュメッターリング || Schmetterling || ??	
+| シュメッターリング || Schmetterling || Schmetterling	
 |-	
-| フォルターツァイト || Folterzeit || ??	
+| フォルターツァイト || Folterzeit || Folterzeit	
 |-	
-| ヴォルケンクラッツァー || Wolkenkratzer || ??	
+| ヴォルケンクラッツァー || Wolkenkratzer || Wolkenkratzer	
 |-	
-| ローゼシュヴェルト || Rose Schwert || ??	
+| ローゼシュヴェルト || Rose Schwert || Rosenschwert	
 |}	
 
 ===Rifles===	
 {| 	
 ! Japanese !! Fan Translation !! NA Official	
 |-	
-| クーゲルシュトゥルム || Kugelsturm || ??	
+| クーゲルシュトゥルム || Kugelsturm || Kugelsturm	
 |-	
-| ナハトアングリフ || Nachtangriff || ??	
+| ナハトアングリフ || Nachtangriff || Nachtangriff	
 |-	
-| フェアブレッヒェン || Verbrechen || ??	
+| フェアブレッヒェン || Verbrechen || Verbrechen	
 |-	
-| シュトラーフェ || Strafe || ??	
+| シュトラーフェ || Strafe || Strafe	
 |}	
 
 ===Rods===	
 {| 	
 ! Japanese !! Fan Translation !! NA Official	
 |-	
-| ルーフコンツェルト || Ruf Konzert || ??	
+| ルーフコンツェルト || Ruf Konzert || Rufkonzert	
 |-	
-| フォルカーモル || Voelkermord || ??	
+| フォルカーモル || Voelkermord || Massenvernichtungs	
 |-	
-| シュヴァルツカッツ || Schwartze Katze || ??	
+| シュヴァルツカッツ || Schwartze Katze || Schwarze Katze	
 |-	
-| アイゼンフリューゲル || Eisen Fluegel || ??	
+| アイゼンフリューゲル || Eisen Fluegel || Eisenflügel	
 |}	
 
 ==Etoile==	
