@@ -41,10 +41,10 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Metal Gauntlets | Metal Gauntlets | メタルガントレット | Accessory | 160 | [Click here](https://www.google.com/search?q=%22メタルガントレット%22+pso2&tbm=isch) |
-| Kitty Eyepatch: White | Cat Eyepatch White | ネコアイパッチ白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ネコアイパッチ白%22+pso2&tbm=isch) |
-| Cat-Eared Cap C | Cat Ear Cap C | ネコ耳キャップＣ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1595.html) |
-| Twin Buns | Twin Chignon | ツインシニヨン | Hair | 160 | [Click here](https://www.google.com/search?q="ツインシニヨン"+pso2&tbm=isch) |
+| Braided Half Updo | Braided Half Up | 編みこみハーフアップ | Hair | 160 | [Click here](https://www.google.com/search?q="編みこみハーフアップ"+pso2&tbm=isch) |
+| Bright Blossom: Grace | Ouka Tenkou Elegance | オウカテンコウ雅 | Female Outfit (Dyeable!) | 80 | [Click here](https://www.google.com/search?q=%22オウカテンコウ雅%22+pso2&tbm=isch) |
+| Ouka Hair Ornament: Grace | Ouka Ornament Elegance | オウカカザリ雅 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22オウカカザリ雅%22+pso2&tbm=isch) |
+| Triple-Pierce Earrings | Triple Earrings | ３連ピアス | Accessory | 80 | [Click here](https://www.google.com/search?q="３連ピアス"+pso2&tbm=isch) |
 
 
 <!---
@@ -113,6 +113,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 6/1/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Metal Gauntlets | Metal Gauntlets | メタルガントレット | Accessory | 160 | [Click here](https://www.google.com/search?q=%22メタルガントレット%22+pso2&tbm=isch) |
+| Kitty Eyepatch: White | Cat Eyepatch White | ネコアイパッチ白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ネコアイパッチ白%22+pso2&tbm=isch) |
+| Cat-Eared Cap C | Cat Ear Cap C | ネコ耳キャップＣ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1595.html) |
+| Twin Buns | Twin Chignon | ツインシニヨン | Hair | 160 | [Click here](https://www.google.com/search?q="ツインシニヨン"+pso2&tbm=isch) |
 
 ## 5/31/2020
 
