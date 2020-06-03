@@ -37,15 +37,14 @@ Default table:
 
 -->
 
-## 6/1/2020
+## 6/3/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Braided Half Updo | Braided Half Up | 編みこみハーフアップ | Hair | 160 | [Click here](https://www.google.com/search?q="編みこみハーフアップ"+pso2&tbm=isch) |
-| Bright Blossom: Grace | Ouka Tenkou Elegance | オウカテンコウ雅 | Female Outfit (Dyeable!) | 80 | [Click here](https://www.google.com/search?q=%22オウカテンコウ雅%22+pso2&tbm=isch) |
-| Ouka Hair Ornament: Grace | Ouka Ornament Elegance | オウカカザリ雅 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22オウカカザリ雅%22+pso2&tbm=isch) |
-| Triple-Pierce Earrings | Triple Earrings | ３連ピアス | Accessory | 80 | [Click here](https://www.google.com/search?q="３連ピアス"+pso2&tbm=isch) |
-
+| 24: Show off Arms | 24 "Arm Pride" | 24「腕自慢」 | Lobby Action | 100 | [Click here](https://www.youtube.com/watch?v=Sdffd6y5mKk) |
+| Gothic Umbrella: Black | Black Gothic Umbrella | ゴシックアンブレラ 黒 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ゴシックアンブレラ 黒%22+pso2&tbm=isch) |
+| Checkered Hat B | Checkered Hat B | チェックハットＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-331.html) |
+| Concentric Eyes (L) | 同心円瞳 大 | Concentric Eyes Large | Eyes | 60 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1075.html) |
 
 <!---
 Default weekly:
@@ -58,6 +57,7 @@ This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+
 
 -->
 
@@ -113,6 +113,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 6/2/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Braided Half Updo | Braided Half Up | 編みこみハーフアップ | Hair | 160 | [Click here](https://www.google.com/search?q="編みこみハーフアップ"+pso2&tbm=isch) |
+| Bright Blossom: Grace | Ouka Tenkou Elegance | オウカテンコウ雅 | Female Outfit (Dyeable!) | 80 | [Click here](https://www.google.com/search?q=%22オウカテンコウ雅%22+pso2&tbm=isch) |
+| Ouka Hair Ornament: Grace | Ouka Ornament Elegance | オウカカザリ雅 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22オウカカザリ雅%22+pso2&tbm=isch) |
+| Triple-Pierce Earrings | Triple Earrings | ３連ピアス | Accessory | 80 | [Click here](https://www.google.com/search?q="３連ピアス"+pso2&tbm=isch) |
 
 ## 6/1/2020
 
