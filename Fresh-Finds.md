@@ -42,7 +42,7 @@ Default table:
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Knee Spikes | Knee Edges | ニーエッジ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ニーエッジ%22+pso2&tbm=isch) |
-| Wedding Flowers: Black | Black Marriage Flowers | マリアージュフラワー 黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22マリアージュフラワー%20黒%22+pso2&tbm=isch) |
+| Wedding Flowers: Black | Black Marriage Flowers | マリアージュフラワー 黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22マリアージュフラワー%22+pso2&tbm=isch) |
 | Wedding Dress: Shadow | Wedding Dress Shadow | ウェディングドレス影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="ウェディングドレス影"+pso2&tbm=isch) |
 | Butterfly Makeup | Butterfly Makeup | バタフライメイク | Makeup | 60 | [Click here](https://www.google.com/search?q="バタフライメイク"+pso2&tbm=isch) |
 
