@@ -37,14 +37,14 @@ Default table:
 
 -->
 
-## 6/3/2020
+## 6/4/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 24: Show off Arms | 24 "Arm Pride" | 24「腕自慢」 | Lobby Action | 100 | [Click here](https://www.youtube.com/watch?v=Sdffd6y5mKk) |
-| Gothic Umbrella: Black | Black Gothic Umbrella | ゴシックアンブレラ 黒 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ゴシックアンブレラ%20黒%22+pso2&tbm=isch) |
-| Checkered Hat B | Checkered Hat B | チェックハットＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-331.html) |
-| Concentric Eyes (L) | 同心円瞳 大 | Concentric Eyes Large | Eyes | 60 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1075.html) |
+| Knee Spikes | Knee Edges | ニーエッジ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ニーエッジ%22+pso2&tbm=isch) |
+| Wedding Flowers: Black | Black Marriage Flowers | マリアージュフラワー 黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22マリアージュフラワー%20黒%22+pso2&tbm=isch) |
+| Wedding Dress: Shadow | Wedding Dress Shadow | ウェディングドレス影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="ウェディングドレス影"+pso2&tbm=isch) |
+| Butterfly Makeup | Butterfly Makeup | バタフライメイク | Makeup | 60 | [Click here](https://www.google.com/search?q="バタフライメイク"+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -113,6 +113,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 6/3/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 24: Show off Arms | 24 "Arm Pride" | 24「腕自慢」 | Lobby Action | 100 | [Click here](https://www.youtube.com/watch?v=Sdffd6y5mKk) |
+| Gothic Umbrella: Black | Black Gothic Umbrella | ゴシックアンブレラ 黒 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ゴシックアンブレラ%20黒%22+pso2&tbm=isch) |
+| Checkered Hat B | Checkered Hat B | チェックハットＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-331.html) |
+| Concentric Eyes (L) | 同心円瞳 大 | Concentric Eyes Large | Eyes | 60 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1075.html) |
 
 ## 6/2/2020
 
