@@ -37,14 +37,15 @@ Default table:
 
 -->
 
-## 6/5/2020
+## 6/6/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 211: Side Step | 211 "Sidestep Drill" | 211「反復横跳び」 | Lobby Action | 200 | [Click here](https://www.youtube.com/watch?v=dBw6X0BdWf4) |
-| Panda Cap | Panda Cap | パンダキャップ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22パンダキャップ%22+pso2&tbm=isch) |
-| Lariat | Lariat | ラリエット | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-662.html) |
-| Cyhadine Set | Saihajin Set | サイハジンセット | Male Cast Set (Head, Body, Arms, Legs) | 400 | [Click here](https://image.swiki.jp/img1/?host=pso2&page=%E3%82%B5%E3%82%A4%E3%83%8F%E3%82%B8%E3%83%B3%E3%83%BB%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA&src=%E3%82%B5%E3%82%A4%E3%83%8F%E3%82%B8%E3%83%B3%E3%83%BB%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E3%82%A4%E3%83%A1%E3%83%BC%E3%82%B8.jpg) |
+| Thigh Daggers: Black | Black Leg Knife | ブラックレッグナイフ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1447.html) |
+| Tuxedo: Crimson | Crimson Tuxedo | クリムゾンタキシード | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22クリムゾンタキシード%22+pso2&tbm=isch) |
+| Knotted Scarf: Black | Black Cross Scarf | ブラッククロスマフラー | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1394.html) |
+| Gold Panja | Gold Panja | ゴールドパンジャ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1848.html) |
+
 <!---
 Default weekly:
 ### ?? (??) [?? SG]
@@ -112,6 +113,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 6/5/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 211: Side Step | 211 "Sidestep Drill" | 211「反復横跳び」 | Lobby Action | 200 | [Click here](https://www.youtube.com/watch?v=dBw6X0BdWf4) |
+| Panda Cap | Panda Cap | パンダキャップ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22パンダキャップ%22+pso2&tbm=isch) |
+| Lariat | Lariat | ラリエット | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-662.html) |
+| Cyhadine Set | Saihajin Set | サイハジンセット | Male Cast Set (Head, Body, Arms, Legs) | 400 | [Click here](https://image.swiki.jp/img1/?host=pso2&page=%E3%82%B5%E3%82%A4%E3%83%8F%E3%82%B8%E3%83%B3%E3%83%BB%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA&src=%E3%82%B5%E3%82%A4%E3%83%8F%E3%82%B8%E3%83%B3%E3%83%BB%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E3%82%A4%E3%83%A1%E3%83%BC%E3%82%B8.jpg) |
 
 ## 6/4/2020
 
