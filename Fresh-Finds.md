@@ -37,14 +37,14 @@ Default table:
 
 -->
 
-## 6/7/2020
+## 6/8/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Pastry Apron | Pastry Apron | パティシエプロン | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="パティシエプロン"+pso2&tbm=isch) |
-| Eldest Naura Sister Hair | 1st Naura Sister Hairstyle | ナウラ長女髪型 | Hair | 160 | [Click here](https://www.google.com/search?q=%22ナウラ長女髪型%22+pso2&tbm=isch) |
-| Double Braid Ribbons: Black | Ribboned Twin Braids Black | リボンツインおさげ黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22リボンツインおさげ黒%22+pso2&tbm=isch) |
-| Skull Belt: Red | Red Skull Belt | レッドスカルベルト | Accessory | 80 | [Click here](https://www.google.com/search?q=%22レッドスカルベルト%22+pso2&tbm=isch) |
+| Short Cape | Short Cloak | ショートマント | Accessory | 80 | [Click here](https://www.google.com/search?q="ショートマント"+pso2&tbm=isch) |
+| Checkered Hunting Hat | Checkered Hunting Cap | チェックハンチング帽 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-555.html) |
+| Wedding Flowers: White | White Marriage Flowers | マリアージュフラワー 白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22マリアージュフラワー%20%22+pso2&tbm=isch) |
+| Concentric Eyes (S) | Concentric Eyes Small | 同心円瞳小 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22同心円瞳%20小%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -113,6 +113,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 6/7/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Pastry Apron | Pastry Apron | パティシエプロン | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="パティシエプロン"+pso2&tbm=isch) |
+| Eldest Naura Sister Hair | 1st Naura Sister Hairstyle | ナウラ長女髪型 | Hair | 160 | [Click here](https://www.google.com/search?q=%22ナウラ長女髪型%22+pso2&tbm=isch) |
+| Double Braid Ribbons: Black | Ribboned Twin Braids Black | リボンツインおさげ黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22リボンツインおさげ黒%22+pso2&tbm=isch) |
+| Skull Belt: Red | Red Skull Belt | レッドスカルベルト | Accessory | 80 | [Click here](https://www.google.com/search?q=%22レッドスカルベルト%22+pso2&tbm=isch) |
 
 ## 6/6/2020
 
