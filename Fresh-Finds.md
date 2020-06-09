@@ -43,8 +43,8 @@ Default table:
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Jumbo Guard L | Big Guarder L | ビッグガーダーＬ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ビッグガーダーＬ%22+pso2&tbm=isch) |
 | Jumbo Guard R | Big Guarder R | ビッグガーダーＲ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ビッグガーダーＲ%22+pso2&tbm=isch) |
-| Party Makeup: Orange | Double-Fold Eyelids White | 二重まぶた 白 | Makeup | 80 | [Click here](https://www.google.com/search?q=%22二重まぶた白%22+pso2&tbm=isch) |
-| Long Satin Earrings: White | White Satin Long Earrings | サテンロングピアス 白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22サテンロングピアス白%22+pso2&tbm=isch) |
+| Party Makeup: Orange | Double-Fold Eyelids White | 二重まぶた 白 | Makeup | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1490.html) |
+| Long Satin Earrings: White | White Satin Long Earrings | サテンロングピアス 白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22サテンロングピアス%20白%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
