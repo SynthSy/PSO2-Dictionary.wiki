@@ -61,7 +61,29 @@ This purchase includes the following item(s):
 
 -->
 
-### ?? (??) [?? SG]
+### Ursula Replica Set (Packages) [460 SG]
+JP Name: ウルスラ・レプカ箱
+
+Fan Name: Ursula Repca Set
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Ursula Replica Set | Ursula Repca | ウルスラ・レプカ | Female Outfit (Not dyeable) | [Click here](https://www.google.com/search?q="ウルスラ・レプカ"+pso2&tbm=isch) |
+| ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+
+### Emilia Replica Set (Packages) [520 SG]
+JP Name: エミリア・レプカ箱
+
+Fan Name: Emilia Replica Set
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Emilia Replica | Emilia Repca | エミリア・レプカ | Female Outfit (Not dyeable) | [Click here](https://www.google.com/search?q="エミリア・レプカ"+pso2&tbm=isch) |
+| ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+
+### Kraz Replica (Men's Outfits) [400 SG]
 JP Name: ??
 
 Fan Name: ??
@@ -69,29 +91,7 @@ Fan Name: ??
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
-
-
-### ?? (??) [?? SG]
-JP Name: ??
-
-Fan Name: ??
-
-This purchase includes the following item(s):
-| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
-
-
-### ?? (??) [?? SG]
-JP Name: ??
-
-Fan Name: ??
-
-This purchase includes the following item(s):
-| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| Kraz Replica | Kraz Repca | クラウチ・レプカ | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q="クラウチ・レプカ"+pso2&tbm=isch) |
 
 
 
