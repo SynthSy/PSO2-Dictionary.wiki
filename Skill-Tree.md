@@ -246,7 +246,7 @@
 | ムービングスナイプ | Moving Snipe | Mobile Fire |
 | ダイブロールシュート | Dive Roll Shoot | Dive Roll Shot |
 | ワンモアタイム | One More Time | Encore Time |
-| ロッドキープボーナス | Rod Keep Bonus | Rod Preseveration Bonus |
+| ロッドキープボーナス | Rod Keep Bonus | Rod Preservation Bonus |
 | リバースボーナス | Reverse Bonus | Reverse Bonus |
 | リバーサーフィールド | Reverser Field | Reverser Field |
 | スナッチJAコンボ | Snatch JA Combo | No longer in game |
