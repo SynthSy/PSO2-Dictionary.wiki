@@ -37,14 +37,14 @@ Default table:
 
 -->
 
-## 6/8/2020
+## 6/9/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Short Cape | Short Cloak | ショートマント | Accessory | 80 | [Click here](https://www.google.com/search?q="ショートマント"+pso2&tbm=isch) |
-| Checkered Hunting Hat | Checkered Hunting Cap | チェックハンチング帽 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-555.html) |
-| Wedding Flowers: White | White Marriage Flowers | マリアージュフラワー 白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22マリアージュフラワー%20%22+pso2&tbm=isch) |
-| Concentric Eyes (S) | Concentric Eyes Small | 同心円瞳小 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22同心円瞳%20小%22+pso2&tbm=isch) |
+| Jumbo Guard L | Big Guarder L | ビッグガーダーＬ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ビッグガーダーＬ%22+pso2&tbm=isch) |
+| Jumbo Guard R | Big Guarder R | ビッグガーダーＲ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ビッグガーダーＲ%22+pso2&tbm=isch) |
+| Party Makeup: Orange | Double-Fold Eyelids White | 二重まぶた 白 | Makeup | 80 | [Click here](https://www.google.com/search?q=%22二重まぶた白%22+pso2&tbm=isch) |
+| Long Satin Earrings: White | White Satin Long Earrings | サテンロングピアス 白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22サテンロングピアス白%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -60,6 +60,58 @@ This purchase includes the following item(s):
 
 
 -->
+
+### ?? (??) [?? SG]
+JP Name: ??
+
+Fan Name: ??
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+
+
+### ?? (??) [?? SG]
+JP Name: ??
+
+Fan Name: ??
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+
+
+### ?? (??) [?? SG]
+JP Name: ??
+
+Fan Name: ??
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+
+
+
+
+# Fresh Finds Cost Table
+
+| Type of Cosmetic | Price Range|
+| ------------- | ------------- |
+| Outfit | 400 |
+| Hair | 160 |
+| Emotes | 160 - 200 |
+| Accessories | 60 - 160 |
+| Eyes | 60 - 80 |
+| Makeup | 80 |
+
+
+# Previous Fresh Finds
+
+<details>
+  <summary>Click to view previous Fresh Finds</summary>
 
 ## Bi-weekly Set for 5/25/2020 - 6/9/2020
 
@@ -97,22 +149,14 @@ This purchase includes the following item(s):
 | Wedding Flowers: Blue | Blue Marriage Flowers | ?? | Accessory | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
 
 
-# Fresh Finds Cost Table
+## 6/8/2020
 
-| Type of Cosmetic | Price Range|
-| ------------- | ------------- |
-| Outfit | 400 |
-| Hair | 160 |
-| Emotes | 160 - 200 |
-| Accessories | 60 - 160 |
-| Eyes | 60 - 80 |
-| Makeup | 80 |
-
-
-# Previous Fresh Finds
-
-<details>
-  <summary>Click to view previous Fresh Finds</summary>
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Short Cape | Short Cloak | ショートマント | Accessory | 80 | [Click here](https://www.google.com/search?q="ショートマント"+pso2&tbm=isch) |
+| Checkered Hunting Hat | Checkered Hunting Cap | チェックハンチング帽 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-555.html) |
+| Wedding Flowers: White | White Marriage Flowers | マリアージュフラワー 白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22マリアージュフラワー%20%22+pso2&tbm=isch) |
+| Concentric Eyes (S) | Concentric Eyes Small | 同心円瞳小 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22同心円瞳%20小%22+pso2&tbm=isch) |
 
 ## 6/7/2020
 
