@@ -70,7 +70,7 @@ This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Ursula Replica Set | Ursula Repca | ウルスラ・レプカ | Female Outfit (Not dyeable) | [Click here](https://www.google.com/search?q="ウルスラ・レプカ"+pso2&tbm=isch) |
-| Ursula Earrings | Ursula Earrings | ウルスライヤリング | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ウルスライヤリング%22+pso2&tbm=isch) |
+| Ursula Earrings | Ursula Earrings | ウルスライヤリング | Accessory | [Click here](https://www.google.com/search?q=%22ウルスライヤリング%22+pso2&tbm=isch) |
 
 ### Emilia Replica Set (Packages) [520 SG]
 JP Name: エミリア・レプカ箱
@@ -81,7 +81,7 @@ This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Emilia Replica | Emilia Repca | エミリア・レプカ | Female Outfit (Not dyeable) | [Click here](https://www.google.com/search?q="エミリア・レプカ"+pso2&tbm=isch) |
-| Half-Up Ponytail | Half Up Pony | ハーフアップポニー | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ハーフアップポニー%22+pso2&tbm=isch) |
+| Half-Up Ponytail | Half Up Pony | ハーフアップポニー | Accessory | [Click here](https://www.google.com/search?q=%22ハーフアップポニー%22+pso2&tbm=isch) |
 
 ### Kraz Replica (Men's Outfits) [400 SG]
 JP Name: ??
