@@ -122,7 +122,7 @@ Default Mission Pass Layout Table:
 | 01 | None | Ten-Gallon Hat:Brown, Ten-Gallon Hat: White Half Scape Doll x2, Izane Crystal x4 <br><b>or</b><br>Mission Badge x2, Triboost +100% x2, Half Scape Doll x2, Izane Crystal x4 |
 | 02 | Rising Weapons Badge 1 x3 | Rising Weapons Badge 1 x5 |
 | 03 | None | Lambda Grinder, Grinder x5|
-| 04 | * DOnewearl | Triboost +50% x3 |
+| 04 | * FOnewearl | Triboost +50% x3 |
 | 05 | None | Roava Cast Set, EX-Cube, Photon Sphere x3<br><b>or</b><br>Mission Badge x4, Triboost + 100% x2, EX-Cube, Photon Sphere x3 |
 | 06 | SG 5 Ticket x5 | Slit Knee Socks: Black, Slit Knee Socks: Brown, Slit Knee Socks: White, SG 5 Ticket x5 <br><b>or</b><br>Mission Badge x3, Triboost +100% x2, SG 5 Ticket x5 |
 | 07 | None | Great Enhancement Aid +50% x2 |
