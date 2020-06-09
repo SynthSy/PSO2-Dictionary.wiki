@@ -67,11 +67,10 @@ JP Name: ウルスラ・レプカ箱
 Fan Name: Ursula Repca Set
 
 This purchase includes the following item(s):
-### This set does not exist on JP (or at all before today), so we will not know what items come with it until it is purchased. If you have bought this set, please DM Aida Enna#0001 on discord and let them know what came in it. Thank you!
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Ursula Replica Set | Ursula Repca | ウルスラ・レプカ | Female Outfit (Not dyeable) | [Click here](https://www.google.com/search?q="ウルスラ・レプカ"+pso2&tbm=isch) |
-| ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| Ursula Earrings | Ursula Earrings | ウルスライヤリング | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ウルスライヤリング%22+pso2&tbm=isch) |
 
 ### Emilia Replica Set (Packages) [520 SG]
 JP Name: エミリア・レプカ箱
@@ -79,11 +78,10 @@ JP Name: エミリア・レプカ箱
 Fan Name: Emilia Replica Set
 
 This purchase includes the following item(s):
-### This set does not exist on JP (or at all before today), so we will not know what items come with it until it is purchased. If you have bought this set, please DM Aida Enna#0001 on discord and let them know what came in it. Thank you!
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Emilia Replica | Emilia Repca | エミリア・レプカ | Female Outfit (Not dyeable) | [Click here](https://www.google.com/search?q="エミリア・レプカ"+pso2&tbm=isch) |
-| ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| Half-Up Ponytail | Half Up Pony | ハーフアップポニー | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ハーフアップポニー%22+pso2&tbm=isch) |
 
 ### Kraz Replica (Men's Outfits) [400 SG]
 JP Name: ??
