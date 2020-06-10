@@ -37,14 +37,14 @@ Default table:
 
 -->
 
-## 6/9/2020
+## 6/10/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Jumbo Guard L | Big Guarder L | ビッグガーダーＬ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ビッグガーダーＬ%22+pso2&tbm=isch) |
-| Jumbo Guard R | Big Guarder R | ビッグガーダーＲ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ビッグガーダーＲ%22+pso2&tbm=isch) |
-| Party Makeup: Orange | Double-Fold Eyelids White | 二重まぶた 白 | Makeup | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1490.html) |
-| Long Satin Earrings: White | White Satin Long Earrings | サテンロングピアス 白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22サテンロングピアス%20白%22+pso2&tbm=isch) |
+| Lower Wings: White | White Under Wings | アンダーウィング　白 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22アンダーウィング白%22+pso2&tbm=isch) |
+| Chrome Tattoo M | Chrome Tattoo M | クロームタトゥーＭ | Tattoo | 60 | [Click here](https://www.google.com/search?q=%22クロームタトゥーＭ%22+pso2&tbm=isch) |
+| Chrome Tattoo F | Chrome Tattoo F | クロームタトゥーＦ | Tattoo | 60 | [Click here](https://www.google.com/search?q=%22クロームタトゥーＦ%22+pso2&tbm=isch) |
+| Hurricane Lilly Corsage: Black | Black Lycoris Corsage | リコリスコサージュ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22リコリスコサージュ黒%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -112,6 +112,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 6/9/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Jumbo Guard L | Big Guarder L | ビッグガーダーＬ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ビッグガーダーＬ%22+pso2&tbm=isch) |
+| Jumbo Guard R | Big Guarder R | ビッグガーダーＲ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ビッグガーダーＲ%22+pso2&tbm=isch) |
+| Party Makeup: Orange | Double-Fold Eyelids White | 二重まぶた 白 | Makeup | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1490.html) |
+| Long Satin Earrings: White | White Satin Long Earrings | サテンロングピアス 白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22サテンロングピアス%20白%22+pso2&tbm=isch) |
 
 ## Bi-weekly Set for 5/25/2020 - 6/9/2020
 
