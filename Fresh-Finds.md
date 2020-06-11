@@ -41,10 +41,10 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Lower Wings: White | White Under Wings | アンダーウィング　白 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22アンダーウィング白%22+pso2&tbm=isch) |
-| Chrome Tattoo M | Chrome Tattoo M | クロームタトゥーＭ | Tattoo | 60 | [Click here](https://www.google.com/search?q=%22クロームタトゥーＭ%22+pso2&tbm=isch) |
-| Chrome Tattoo F | Chrome Tattoo F | クロームタトゥーＦ | Tattoo | 60 | [Click here](https://www.google.com/search?q=%22クロームタトゥーＦ%22+pso2&tbm=isch) |
-| Hurricane Lilly Corsage: Black | Black Lycoris Corsage | リコリスコサージュ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22リコリスコサージュ黒%22+pso2&tbm=isch) |
+| Metal Knuckles L | Metal Knuckle L | メタルナックルＬ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22メタルナックルＬ%22+pso2&tbm=isch) |
+| Metal Knuckles R | Metal Knuckle R | メタルナックルＲ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22メタルナックルＲ%22+pso2&tbm=isch) |
+| Pastry Apron: Blue | Blue Pastry Apron | ブルーパティシエプロン | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ブルーパティシエプロン%22+pso2&tbm=isch) |
+| Middle Naura Sister Hair | Natural Makeup C | ナチュラルメイクＣ | Hair | 160 | [Click here](https://www.google.com/search?q=%22ナチュラルメイクＣ%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -112,6 +112,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 6/10/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Lower Wings: White | White Under Wings | アンダーウィング　白 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22アンダーウィング白%22+pso2&tbm=isch) |
+| Chrome Tattoo M | Chrome Tattoo M | クロームタトゥーＭ | Tattoo | 60 | [Click here](https://www.google.com/search?q=%22クロームタトゥーＭ%22+pso2&tbm=isch) |
+| Chrome Tattoo F | Chrome Tattoo F | クロームタトゥーＦ | Tattoo | 60 | [Click here](https://www.google.com/search?q=%22クロームタトゥーＦ%22+pso2&tbm=isch) |
+| Hurricane Lilly Corsage: Black | Black Lycoris Corsage | リコリスコサージュ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22リコリスコサージュ黒%22+pso2&tbm=isch) |
 
 ## 6/9/2020
 
