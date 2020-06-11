@@ -86,7 +86,7 @@ Default Mission Pass Layout Table:
 | 07 | None | Great Enhancement Aid +50% x2 |
 | 08 | Mission Badge x10 | something male (set or outfit), Mission Badge x10<br><b>or</b><br>Triboost +100% x2, Mission Badge x(10 + The amount of cosmetics in the other group)  |
 | 09 | None | Augmentation Aid + 10% x2 |
-| 10 | Rising Weapons Badge 1 x3 | Cast Set, 2 others<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Salon Free Pass, 1 other |
+| 10 | Rising Weapons Badge 1/2 x3 | Cast Set, Salon Free Pass, Rising Weapnos Badge 2 x5<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Salon Free Pass, Rising Weapons Badge 2 x 5 |
 | 11 | None | Half Scape Doll x2, Izane Crystal x2 |
 | 12 | Room Decoration [FIX THIS] | Triboost +50% x3 |
 | 13 | None | Lambda Grinder, Grinder x5 |
@@ -136,7 +136,7 @@ Default Mission Pass Layout Table:
 | 15 | None | Affix Augment (Melee), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Ranged), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Technique), EX-Cube, Photon Sphere x3|
 | 16 | Mission Badge x 10 | Mission Badge x 10 |
 | 17 | None | Great Enhancement Aid +50% x2 |
-| 18 | Rising Weapons Badge 1 x3 | Magia Savior, Magia Ponytail, Magia Headgear, Other x1, Rising Weapons Badge x5,<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Rising Weapons Badge x5 |
+| 18 | Rising Weapons Badge 1 x3 | Magia Cast Set, Rising Weapons Badge x5,<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Rising Weapons Badge x5 |
 | 19 | None | Augmentation Aid +10% x2 |
 | 20 | Luther Head-mount| * Merry Machine Guns, Color-Change Pass, Triboost +50% x3 |
 | 21 | None | Half Scape Doll x2, Izane Crystal x2 |
