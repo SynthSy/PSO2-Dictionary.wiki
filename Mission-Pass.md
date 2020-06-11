@@ -78,7 +78,7 @@ Default Mission Pass Layout Table:
 | Tier | Normal Rewards | Gold Rewards |
 | ------------- | ------------- | ------------- | 
 | 01 | None | 1 - 3 accessories/body paints, Half Scape Doll x2, Izane Crystal x4 <br><b>or</b><br>Mission Badge x(The amount of cosmetics in the other group), Triboost +100% x2, Half Scape Doll x2, Izane Crystal x4 |
-| 02 | Rising Weapons Badge 1/2 x3 | Rising Weapons Badge 1/2 x5 |
+| 02 | Rising Weapons Badge x3 | Rising Weapons Badge x5 |
 | 03 | None | Lambda Grinder, Grinder x5|
 | 04 | * Weapon Camo [FIX THIS] | Triboost +50% x3 |
 | 05 | None | Cast Set, EX-Cube, Photon Sphere x3<br><b>or</b><br>Mission Badge x(The amount of cosmetics in the other group), Triboost + 100% x2, EX-Cube, Photon Sphere x3 |
@@ -86,7 +86,7 @@ Default Mission Pass Layout Table:
 | 07 | None | Great Enhancement Aid +50% x2 |
 | 08 | Mission Badge x10 | something male (set or outfit), Mission Badge x10<br><b>or</b><br>Triboost +100% x2, Mission Badge x(10 + The amount of cosmetics in the other group)  |
 | 09 | None | Augmentation Aid + 10% x2 |
-| 10 | Rising Weapons Badge 1/2/2 x3 | Cast Set, Salon Free Pass, Rising Weapnos Badge 2 x5<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Salon Free Pass, Rising Weapons Badge 1/2 x 5 |
+| 10 | Rising Weapons Badge/2 x3 | Cast Set, Salon Free Pass, Rising Weapnos Badge 2 x5<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Salon Free Pass, Rising Weapons Badge x 5 |
 | 11 | None | Half Scape Doll x2, Izane Crystal x2 |
 | 12 | Room Decoration [FIX THIS] | Triboost +50% x3 |
 | 13 | None | Lambda Grinder, Grinder x5 |
@@ -94,7 +94,7 @@ Default Mission Pass Layout Table:
 | 15 | None | Affix Augment (Melee), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Ranged), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Technique), EX-Cube, Photon Sphere x3|
 | 16 | Mission Badge x 10 | Mission Badge x 10 |
 | 17 | None | Great Enhancement Aid +50% x2 |
-| 18 | Rising Weapons Badge 1/2 x3 | something female (set or outfit), Rising Weapons Badge x5,<br><b>or</b><br>Mission Badge x(The amount of cosmetics in the other group), Triboost +100% x2, Rising Weapons Badge x5 |
+| 18 | Rising Weapons Badge x3 | something female (set or outfit), Rising Weapons Badge x5,<br><b>or</b><br>Mission Badge x(The amount of cosmetics in the other group), Triboost +100% x2, Rising Weapons Badge x5 |
 | 19 | None | Augmentation Aid +10% x2 |
 | 20 | Triboost +50% | * Weapon Camo [FIX THIS], Color-Change Pass, Triboost +50% x3 |
 | 21 | None | Half Scape Doll x2, Izane Crystal x2 |
@@ -102,7 +102,7 @@ Default Mission Pass Layout Table:
 | 23 | None | Lambda Grinder, Ginder x5 |
 | 24 | Emote [FIX THIS] | Unknown [FIX THIS], Mission Badge x10 |
 | 25 | None | EX-Cube, Photon Sphere x3 |
-| 26 | Rising Weapons Badge 1/2 x3 | * Weapon Camo [FIX THIS], Rising Weapons Badge 1/2 x5<br><b>or</b><br>Mission Badge, Triboost +100% x2, Rising Weapons Badge 1/2 x5|
+| 26 | Rising Weapons Badge x3 | * Weapon Camo [FIX THIS], Rising Weapons Badge x5<br><b>or</b><br>Mission Badge, Triboost +100% x2, Rising Weapons Badge x5|
 | 27 | None | Male? Outfit [FIX THIS], Great Enhancement Aid +50% x2<br><b>or</b><br>Mission Badge, Triboost +100% x2, Great Enhancement Aid +50% x2 |
 | 28 | Triboost +50% | Female? Outfit [FIX THIS], Triboost +50% x3<br><b>or</b><br>Mission Badge, Triboost +100% x2, Triboost +50% x3 |
 | 29 | None | Male CAST? Set [FIX THIS], Augmentation Aid +10% x2<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
@@ -120,7 +120,7 @@ Default Mission Pass Layout Table:
 | Tier | Normal Rewards | Gold Rewards |
 | ------------- | ------------- | ------------- | 
 | 01 | None | Ten-Gallon Hat:Brown, Ten-Gallon Hat: White Half Scape Doll x2, Izane Crystal x4 <br><b>or</b><br>Mission Badge x2, Triboost +100% x2, Half Scape Doll x2, Izane Crystal x4 |
-| 02 | Rising Weapons Badge 1/2 x3 | Rising Weapons Badge 1/2 x5 |
+| 02 | Rising Weapons Badge x3 | Rising Weapons Badge x5 |
 | 03 | None | Lambda Grinder, Grinder x5|
 | 04 | * FOnewearl | Triboost +50% x3 |
 | 05 | None | Roava Cast Set, EX-Cube, Photon Sphere x3<br><b>or</b><br>Mission Badge x4, Triboost + 100% x2, EX-Cube, Photon Sphere x3 |
@@ -128,7 +128,7 @@ Default Mission Pass Layout Table:
 | 07 | None | Great Enhancement Aid +50% x2 |
 | 08 | Mission Badge x10 | Savior's Roar, Mission Badge x10<br><b>or</b><br>Triboost +100% x2, Mission Badge x11  |
 | 09 | None | Augmentation Aid + 10% x2 |
-| 10 | Rising Weapons Badge 1/2 x3 | Freeva Cast Set, 2 others<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Salon Free Pass, 1 other |
+| 10 | Rising Weapons Badge x3 | Freeva Cast Set, 2 others<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Salon Free Pass, 1 other |
 | 11 | None | Half Scape Doll x2, Izane Crystal x2 |
 | 12 | Music Box | Triboost +50% x3 |
 | 13 | None | Lambda Grinder, Grinder x5 |
@@ -136,7 +136,7 @@ Default Mission Pass Layout Table:
 | 15 | None | Affix Augment (Melee), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Ranged), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Technique), EX-Cube, Photon Sphere x3|
 | 16 | Mission Badge x 10 | Mission Badge x 10 |
 | 17 | None | Great Enhancement Aid +50% x2 |
-| 18 | Rising Weapons Badge 1/2 x3 | Magia Cast Set, Rising Weapons Badge x5,<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Rising Weapons Badge x5 |
+| 18 | Rising Weapons Badge x3 | Magia Cast Set, Rising Weapons Badge x5,<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Rising Weapons Badge x5 |
 | 19 | None | Augmentation Aid +10% x2 |
 | 20 | Luther Head-mount| * Merry Machine Guns, Color-Change Pass, Triboost +50% x3 |
 | 21 | None | Half Scape Doll x2, Izane Crystal x2 |
@@ -144,7 +144,7 @@ Default Mission Pass Layout Table:
 | 23 | None | Lambda Grinder, Ginder x5 |
 | 24 | 109: Cheers | Mission Badge x10 |
 | 25 | None | EX-Cube, Photon Sphere x3 |
-| 26 | Rising Weapons Badge 1/2 x3 | * Sukuna Shinsen Pair, Rising Weapons Badge 1/2 x5<br><b>or</b><br>Mission Badge, Triboost +100% x2, Rising Weapons Badge 1/2 x5|
+| 26 | Rising Weapons Badge x3 | * Sukuna Shinsen Pair, Rising Weapons Badge x5<br><b>or</b><br>Mission Badge, Triboost +100% x2, Rising Weapons Badge x5|
 | 27 | None | Exvilants, Great Enhancement Aid +50% x2<br><b>or</b><br>Mission Badge, Triboost +100% x2, Great Enhancement Aid +50% x2 |
 | 28 | Matoi Head-mount | Crimpiacio, Euclyta Short, Triboost +50% x3<br><b>or</b><br>Mission Badge x2, Triboost +100% x2, Triboost +50% x3 |
 | 29 | None | Kongara Cast Set, Augmentation Aid +10% x2<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
@@ -165,7 +165,7 @@ Default Mission Pass Layout Table:
 | Tier | Normal Rewards | Gold Rewards |
 | ------------- | ------------- | ------------- | 
 | 01 | None | Fox Tail: White, Fox Tail: Yellow, Fox Tail: Brown, Half Scape Doll x2, EX-Cube x1<br><b>or</b><br>Mission Badge x2, Triboost +100% x2, Half Scape Doll x2, Other x1 |
-| 02 | Rising Weapons Badge 1/2 x3 | Rising Weapons Badge 1/2 x5 |
+| 02 | Rising Weapons Badge x3 | Rising Weapons Badge x5 |
 | 03 | None | Lambda Grinder, Grinder x5|
 | 04 | * Rose Bouquet | Triboost +50% x3 |
 | 05 | None | Alvida Cast Set, Other x2<br><b>or</b><br> Photon Sphere x3, Triboost +100% x2, EX-Cube, Mission Badge x4|
@@ -173,7 +173,7 @@ Default Mission Pass Layout Table:
 | 07 | None | Great Enhancement Aid +50% x2 |
 | 08 | Mission Badge x10 | Lark Barbatos, Barbatos Ponytail, Barbatos Hat, Mission Badge x10<br><b>or</b><br>Triboost +100% x2, Mission Badge x13 |
 | 09 | None | Augmentation Aid + 10% x2 |
-| 10 | Rising Weapons Badge 1/2 x3 | Drake Cast Set, 2 others<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Salon Free Pass, 1 other |
+| 10 | Rising Weapons Badge x3 | Drake Cast Set, 2 others<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Salon Free Pass, 1 other |
 | 11 | None | Half Scape Doll x2, Izane Crystal x2 |
 | 12 | Rainy Day Rappy | Triboost +50% x3 |
 | 13 | None | Lambda Grinder, Grinder x5 |
@@ -181,7 +181,7 @@ Default Mission Pass Layout Table:
 | 15 | None | Affix Augment (Melee), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Ranged), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Technique), EX-Cube, Photon Sphere x3|
 | 16 | Mission Badge x 10 | Mission Badge x 10 |
 | 17 | None | Great Enhancement Aid +50% x2 |
-| 18 | Rising Weapons Badge 1/2 x3 | Pirate Attire, Wild Ponytail, Pirate Hat, Rising Weapons Badge x5<br><b>or</b><br>Mission Badge x3, Triboost +100% x2, Rising Weapons Badge x5 |
+| 18 | Rising Weapons Badge x3 | Pirate Attire, Wild Ponytail, Pirate Hat, Rising Weapons Badge x5<br><b>or</b><br>Mission Badge x3, Triboost +100% x2, Rising Weapons Badge x5 |
 | 19 | None | Augmentation Aid +10% x2 |
 | 20 | Triboost +50% | * Twin Paper Fans, Color-Change Pass, Triboost +50% x3 |
 | 21 | None | Half Scape Doll x2, Izane Crystal x2 |
@@ -189,7 +189,7 @@ Default Mission Pass Layout Table:
 | 23 | None | Lambda Grinder, Ginder x5 |
 | 24 | 47: Pull Out Camera | Mission Badge x10 |
 | 25 | None | EX-Cube, Photon Sphere x3 |
-| 26 | Rising Weapons Badge 1/2 x3 | * Love Rosa, Rising Weapons Badge 1/2 x5<br><b>or</b><br>Mission Badge, Triboost +100% x2, Rising Weapons Badge 1/2 x5|
+| 26 | Rising Weapons Badge x3 | * Love Rosa, Rising Weapons Badge x5<br><b>or</b><br>Mission Badge, Triboost +100% x2, Rising Weapons Badge x5|
 | 27 | None | Hero's Quarter, Great Enhancement Aid +50% x2<br><b>or</b><br>Mission Badge, Triboost +100% x2, Great Enhancement Aid +50% x2 |
 | 28 | Triboost +50% | Irisia Staff, Triboost +50% x3<br><b>or</b><br>Mission Badge, Triboost +100% x2, Triboost +50% x3 |
 | 29 | None | Regia Cast Set, Augmentation Aid +10% x2<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
@@ -205,7 +205,7 @@ Default Mission Pass Layout Table:
 | Tier | Normal Rewards | Gold Rewards |
 | ------------- | ------------- | ------------- | 
 | 01 | None | Maid Hairband, Wallet Chain, Half Scape Doll x2, Izane Crystal x4<br><b>or</b><br>Mission Badge x2, Triboost +100% x2, Half Scape Doll x2, Izane Crystal x4|
-| 02 | Rising Weapons Badge 1/2 x3 | Rising Weapons Badge 1/2 x5 |
+| 02 | Rising Weapons Badge x3 | Rising Weapons Badge x5 |
 | 03 | None | Lambda Grinder, Grinder x5|
 | 04 | * HUnewearl | Triboost +50% x3 |
 | 05 | None | Medium Cast Set, Other x2<br><b>or</b><br>Photon Sphere x3, Triboost + 100% x2, EX-Cube, Other x1 |
@@ -213,7 +213,7 @@ Default Mission Pass Layout Table:
 | 07 | None | Great Enhancement Aid +50% x2 |
 | 08 | Mission Badge x 10 | Flamegash, Mission Badge x 10<br><b>or</b><br>Triboost x100% x2, Mission Badge x11 |
 | 09 | None | Augmentation Aid + 10% x2 |
-| 10 | Rising Weapons Badge 1/2 x3 | Melder Cast Set, Other x2<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Salon Free Pass, Other x1 |
+| 10 | Rising Weapons Badge x3 | Melder Cast Set, Other x2<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Salon Free Pass, Other x1 |
 | 11 | None | Half Scape Doll x2, Izane Crystal x2 |
 | 12 | Codebreaker Game | Triboost +50% x3 |
 | 13 | None | Lambda Grinder, Grinder x5 |
@@ -221,7 +221,7 @@ Default Mission Pass Layout Table:
 | 15 | None | Affix Augment (Melee), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Ranged), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Technique), EX-Cube, Photon Sphere x3|
 | 16 | Mission Badge x 10 | Mission Badge x 10 |
 | 17 | None | Great Enhancement Aid +50% x2 |
-| 18 | Nav Rappy Fake | Heartbreaker, Another Side Ponytail, Breaker's Hat, Rising Weapons Badge x5<br><b>or</b><br>Mission Badge x3, Triboost +100% x2, Rising Weapons Badge 1/2 x5 |
+| 18 | Nav Rappy Fake | Heartbreaker, Another Side Ponytail, Breaker's Hat, Rising Weapons Badge x5<br><b>or</b><br>Mission Badge x3, Triboost +100% x2, Rising Weapons Badge x5 |
 | 19 | None | Augmentation Aid +10% x2 |
 | 20 | Triboost +50% | * Keikoutou, Color-Change Pass, Triboost +50% x3 |
 | 21 | None | Half Scape Doll x2, Izane Crystal x2 |
@@ -229,7 +229,7 @@ Default Mission Pass Layout Table:
 | 23 | None | Lambda Grinder, Ginder x5 |
 | 24 | 16: Bed 1 | Evolution Device: Eat-ster, Mission Badge x10 |
 | 25 | None | EX-Cube, Photon Sphere x3 |
-| 26 | Rising Weapons Badge 1/2 x3 | * Fun Fun Bazooka, Rising Weapons Badge 1/2 x5<br><b>or</b><br>Mission Badge, Triboost +100% x2, Rising Weapons Badge 1/2 x5|
+| 26 | Rising Weapons Badge x3 | * Fun Fun Bazooka, Rising Weapons Badge x5<br><b>or</b><br>Mission Badge, Triboost +100% x2, Rising Weapons Badge x5|
 | 27 | None | Adventos, Great Enhancement Aid +50% x2<br><b>or</b><br>Mission Badge, Triboost +100% x2, Great Enhancement Aid +50% x2 |
 | 28 | Triboost +50% | Ballistic Coat, Triboost +50% x3<br><b>or</b><br>Mission Badge, Triboost +100% x2, Triboost +50% x3 |
 | 29 | None | Angriff Cast Set, Augmentation Aid +10% x2<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
@@ -245,7 +245,7 @@ Default Mission Pass Layout Table:
 | Tier | Normal Rewards | Gold Rewards |
 | ------------- | ------------- | ------------- | 
 | 01 | None | Bunny-Eared Ribbon A, Bunny-Eared Ribbon B, Bunny-Eared Ribbon C, Half Scape Doll x2, 1 other <br><b>or</b><br>Mission Badge x3, Triboost +100% x2, Half Scape Doll x2 + 1 other |
-| 02 | Rising Weapons Badge 1/2 x3 | Rising Weapons Badge 1/2 x5 |
+| 02 | Rising Weapons Badge x3 | Rising Weapons Badge x5 |
 | 03 | None | Lambda Grinder, Grinder x5|
 | 04 | * Rose Saber | Triboost +50% x3 |
 | 05 | None | Belga Cast Set, 2 others<br><b>or</b><br>Photon Sphere x3, Triboost + 100% x2, EX-Cube, Other x1 |
@@ -253,7 +253,7 @@ Default Mission Pass Layout Table:
 | 07 | None | Great Enhancement Aid +50% x2 |
 | 08 | Mission Badge x10 | Zamlord, Head Accessory, Mission Badge x10<br><b>or</b><br>Triboost +100% x2, Mission Badge x12  |
 | 09 | None | Augmentation Aid + 10% x2 |
-| 10 | Rising Weapons Badge 1/2 x3 | Nadine Cast Set, 2 others<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Salon Free Pass, 1 other |
+| 10 | Rising Weapons Badge x3 | Nadine Cast Set, 2 others<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Salon Free Pass, 1 other |
 | 11 | None | Half Scape Doll x2, Izane Crystal x2 |
 | 12 | Rappy Plate | Triboost +50% x3 |
 | 13 | None | Lambda Grinder, Grinder x5 |
@@ -261,7 +261,7 @@ Default Mission Pass Layout Table:
 | 15 | None | Affix Augment (Melee), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Ranged), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Technique), EX-Cube, Photon Sphere x3|
 | 16 | Mission Badge x 10 | Mission Badge x 10 |
 | 17 | None | Great Enhancement Aid +50% x2 |
-| 18 | Rising Weapons Badge 1/2 x3 | Zelsius, Rough Pigtails GV, Zelsius Headgear, Rising Weapons Badge x5<br><b>or</b><br>Mission Badge x1, Triboost +100% x2, Rising Weapons Badge x5 |
+| 18 | Rising Weapons Badge x3 | Zelsius, Rough Pigtails GV, Zelsius Headgear, Rising Weapons Badge x5<br><b>or</b><br>Mission Badge x1, Triboost +100% x2, Rising Weapons Badge x5 |
 | 19 | None | Augmentation Aid +10% x2 |
 | 20 | Triboost +50% | * Kagiya Tsuzumi, Color-Change Pass, Triboost +50% x3 |
 | 21 | None | Half Scape Doll x2, Izane Crystal x2 |
@@ -269,7 +269,7 @@ Default Mission Pass Layout Table:
 | 23 | None | Lambda Grinder, Ginder x5 |
 | 24 | 136: Air Guitar | Mission Badge x10 |
 | 25 | None | EX-Cube, Photon Sphere x3 |
-| 26 | Rising Weapons Badge 1/2 x3 | * Seven Lillipan, Rising Weapons Badge 1/2 x5<br><b>or</b><br>Mission Badge, Triboost +100% x2, Rising Weapons Badge 1/2 x5|
+| 26 | Rising Weapons Badge x3 | * Seven Lillipan, Rising Weapons Badge x5<br><b>or</b><br>Mission Badge, Triboost +100% x2, Rising Weapons Badge x5|
 | 27 | None | Heretic Lord, Great Enhancement Aid +50% x2<br><b>or</b><br>Mission Badge, Triboost +100% x2, Great Enhancement Aid +50% x2 |
 | 28 | Triboost +50% | Candy Crown, Candy Headgear, Triboost +50% x3<br><b>or</b><br>Mission Badge, Triboost +100% x2, Triboost +50% x3 |
 | 29 | None | Joker Cast Set, Augmentation Aid +10% x2<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
