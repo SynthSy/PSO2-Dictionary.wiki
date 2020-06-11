@@ -37,14 +37,14 @@ Default table:
 
 -->
 
-## 6/10/2020
+## 6/11/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Metal Knuckles L | Metal Knuckle L | メタルナックルＬ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22メタルナックルＬ%22+pso2&tbm=isch) |
 | Metal Knuckles R | Metal Knuckle R | メタルナックルＲ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22メタルナックルＲ%22+pso2&tbm=isch) |
 | Pastry Apron: Blue | Blue Pastry Apron | ブルーパティシエプロン | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ブルーパティシエプロン%22+pso2&tbm=isch) |
-| Middle Naura Sister Hair | Natural Makeup C | ナチュラルメイクＣ | Hair | 160 | [Click here](https://www.google.com/search?q=%22ナチュラルメイクＣ%22+pso2&tbm=isch) |
+| Middle Naura Sister Hair | 2nd Naura Sister Hairstyle | ナウラ次女髪型 | Hair | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-80.html) |
 
 <!---
 Default weekly:
