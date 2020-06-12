@@ -42,7 +42,7 @@ Default table:
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Slick Straw Hat | Straw-Hat | ストローハット | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1539.html) |
-| Bratty Cheek Makeup | Mischievous Cheeks | やんちゃほっぺ | Makeup | 60 | [Click here](https://www.google.com/search?q=%22??%22+pso2&tbm=isch) |
+| Bratty Cheek Makeup | Mischievous Cheeks | やんちゃほっぺ | Makeup | 60 | [Click here](https://www.google.com/search?q=%22やんちゃほっぺ%22+pso2&tbm=isch) |
 | Kraz Replica: Shadow | Kraz Repca Shadow | クラウチ・レプカ影 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22クラウチ・レプカ影%22+pso2&tbm=isch) |
 | Floral Ribbon: Blue | Blue Oriental Ribbon | ブルーオリエンタルリボン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-364.html) |
 
