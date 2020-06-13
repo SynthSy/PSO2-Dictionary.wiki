@@ -42,7 +42,7 @@ Default table:
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Long Beast Ears | Long Beast Ears | ロング獣耳 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ロング獣耳%22+pso2&tbm=isch) |
-| Youth Attire M: Sea | Slight Little M Sea | スライトリトルＭ海 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22??%22+pso2&tbm=isch) |
+| Youth Attire M: Sea | Slight Little M Sea | スライトリトルＭ海 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22スライトリトルＭ海%22+pso2&tbm=isch) |
 | Youth Beret | Little Beret | リトルベレー | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1853.html) |
 | School Tights M: Black | Black School Socks M | スクールソックスＭ　黒 | Type | 60 | [Click here](https://www.google.com/search?q=%22スクールソックスＭ黒%22+pso2&tbm=isch) |
 
