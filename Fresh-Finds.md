@@ -37,14 +37,14 @@ Default table:
 
 -->
 
-## 6/13/2020
+## 6/14/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Long Beast Ears | Long Beast Ears | ロング獣耳 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ロング獣耳%22+pso2&tbm=isch) |
-| Youth Attire M: Sea | Slight Little M Sea | スライトリトルＭ海 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22スライトリトルＭ海%22+pso2&tbm=isch) |
-| Youth Beret | Little Beret | リトルベレー | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1853.html) |
-| School Tights M: Black | Black School Socks M | スクールソックスＭ　黒 | Type | 60 | [Click here](https://www.google.com/search?q=%22スクールソックスＭ黒%22+pso2&tbm=isch) |
+| Leader Antenna | Leader Antenna | リーダーアンテナ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-601.html) |
+| Ursula Replica: Shadow | Ursula Repca Shadow | ウルスラ・レプカ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ウルスラ・レプカ影%22+pso2&tbm=isch) |
+| Flapping Hawk: White | Flapping White Falcon | 羽ばたく白鷹 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22羽ばたく白鷹%22+pso2&tbm=isch) |
+| Cosmos Hairpin: White | White Cosmos Hairpin | コスモスヘアピン　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22コスモスヘアピン白%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -112,6 +112,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 6/13/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Long Beast Ears | Long Beast Ears | ロング獣耳 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ロング獣耳%22+pso2&tbm=isch) |
+| Youth Attire M: Sea | Slight Little M Sea | スライトリトルＭ海 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22スライトリトルＭ海%22+pso2&tbm=isch) |
+| Youth Beret | Little Beret | リトルベレー | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1853.html) |
+| School Tights M: Black | Black School Socks M | スクールソックスＭ　黒 | Type | 60 | [Click here](https://www.google.com/search?q=%22スクールソックスＭ黒%22+pso2&tbm=isch) |
 
 ## 6/12/2020
 
