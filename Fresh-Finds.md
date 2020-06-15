@@ -37,14 +37,18 @@ Default table:
 
 -->
 
-## 6/14/2020
+## 6/15/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Leader Antenna | Leader Antenna | リーダーアンテナ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-601.html) |
-| Ursula Replica: Shadow | Ursula Repca Shadow | ウルスラ・レプカ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ウルスラ・レプカ影%22+pso2&tbm=isch) |
-| Flapping Hawk: White | Flapping White Falcon | 羽ばたく白鷹 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22羽ばたく白鷹%22+pso2&tbm=isch) |
-| Cosmos Hairpin: White | White Cosmos Hairpin | コスモスヘアピン　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22コスモスヘアピン白%22+pso2&tbm=isch) |
+| 19: Tipsy | 19 "Drunk" | 19「酔っ払い」 | Lobby Action | 100 |[Click here](https://www.youtube.com/watch?v=NDhEU_r8OLU) |
+| Emilia Replica: Snow | Emilia Repca Snow | エミリア・レプカ雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エミリア・レプカ雪%22+pso2&tbm=isch) |
+| Short Cape: Red | Red Short Cloak | レッドショートマント | Accessory | 80 | [Click here](https://www.google.com/search?q=%22レッドショートマント%22+pso2&tbm=isch) |
+| Gothic Hair Accessory B | Gothic Hair Accessory B | ゴシックヘアアクセＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-621.html) |
+
+
+
+
 
 <!---
 Default weekly:
@@ -112,6 +116,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 6/14/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Leader Antenna | Leader Antenna | リーダーアンテナ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-601.html) |
+| Ursula Replica: Shadow | Ursula Repca Shadow | ウルスラ・レプカ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ウルスラ・レプカ影%22+pso2&tbm=isch) |
+| Flapping Hawk: White | Flapping White Falcon | 羽ばたく白鷹 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22羽ばたく白鷹%22+pso2&tbm=isch) |
+| Cosmos Hairpin: White | White Cosmos Hairpin | コスモスヘアピン　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22コスモスヘアピン白%22+pso2&tbm=isch) |
 
 ## 6/13/2020
 
