@@ -37,18 +37,15 @@ Default table:
 
 -->
 
-## 6/15/2020
+## 6/16/2020
+
+Note: There only appears to be 3 cosmetics on sale today because ???
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 19: Tipsy | 19 "Drunk" | 19「酔っ払い」 | Lobby Action | 100 |[Click here](https://www.youtube.com/watch?v=NDhEU_r8OLU) |
-| Emilia Replica: Snow | Emilia Repca Snow | エミリア・レプカ雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エミリア・レプカ雪%22+pso2&tbm=isch) |
-| Short Cape: Red | Red Short Cloak | レッドショートマント | Accessory | 80 | [Click here](https://www.google.com/search?q=%22レッドショートマント%22+pso2&tbm=isch) |
-| Gothic Hair Accessory B | Gothic Hair Accessory B | ゴシックヘアアクセＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-621.html) |
-
-
-
-
+| Half-Up Ponytail | Half Up Pony | ハーフアップポニー | Hair | 160 | [Click here](https://www.google.com/search?q=%22ハーフアップポニー%22+pso2&tbm=isch) |
+| Body Circle F: Purple | Purple Body Circle F | ボディサークルＦ紫 | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22ボディサークルＦ紫%22+pso2&tbm=isch) |
+| Gothic Umbrella: White | White Gothic Umbrella | ゴシックアンブレラ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシックアンブレラ白%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -111,11 +108,19 @@ This purchase includes the following item(s):
 | Eyes | 60 - 80 |
 | Makeup | 80 |
 
-
 # Previous Fresh Finds
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 6/15/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 19: Tipsy | 19 "Drunk" | 19「酔っ払い」 | Lobby Action | 100 |[Click here](https://www.youtube.com/watch?v=NDhEU_r8OLU) |
+| Emilia Replica: Snow | Emilia Repca Snow | エミリア・レプカ雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エミリア・レプカ雪%22+pso2&tbm=isch) |
+| Short Cape: Red | Red Short Cloak | レッドショートマント | Accessory | 80 | [Click here](https://www.google.com/search?q=%22レッドショートマント%22+pso2&tbm=isch) |
+| Gothic Hair Accessory B | Gothic Hair Accessory B | ゴシックヘアアクセＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-621.html) |
 
 ## 6/14/2020
 
