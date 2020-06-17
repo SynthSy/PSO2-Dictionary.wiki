@@ -37,15 +37,14 @@ Default table:
 
 -->
 
-## 6/16/2020
-
-Note: There only appears to be 3 cosmetics on sale today because ???
+## 6/17/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Half-Up Ponytail | Half Up Pony | ハーフアップポニー | Hair | 160 | [Click here](https://www.google.com/search?q=%22ハーフアップポニー%22+pso2&tbm=isch) |
-| Body Circle F: Purple | Purple Body Circle F | ボディサークルＦ紫 | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22ボディサークルＦ紫%22+pso2&tbm=isch) |
-| Gothic Umbrella: White | White Gothic Umbrella | ゴシックアンブレラ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシックアンブレラ白%22+pso2&tbm=isch) |
+| Side-Swept Short Bob | Swept Short Bob | 流しショートボブ | Hair | 160 | [Click here](https://www.google.com/search?q=%22流しショートボブ%22+pso2&tbm=isch) |
+| Candy Neon | Candy Neon | キャンディーネオン | Female Outfit (Dyeable!) | 400 | [Click here](https://www.google.com/search?q=%22キャンディーネオン%22+pso2&tbm=isch) |
+| Candy Hat | Candy Hat | キャンディーハット | Accessory | 80 | [Click here](https://www.google.com/search?q=%22キャンディーハット%22+pso2&tbm=isch) |
+| Emilia Panel | Emilia Panel | エミリアパネル | Room Decoration??? | 60 | [Click here](https://www.google.com/search?q=%22エミリアパネル%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -112,6 +111,16 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 6/16/2020
+
+Note: There only appears to be 3 cosmetics on sale today because ???
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Half-Up Ponytail | Half Up Pony | ハーフアップポニー | Hair | 160 | [Click here](https://www.google.com/search?q=%22ハーフアップポニー%22+pso2&tbm=isch) |
+| Body Circle F: Purple | Purple Body Circle F | ボディサークルＦ紫 | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22ボディサークルＦ紫%22+pso2&tbm=isch) |
+| Gothic Umbrella: White | White Gothic Umbrella | ゴシックアンブレラ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシックアンブレラ白%22+pso2&tbm=isch) |
 
 ## 6/15/2020
 
