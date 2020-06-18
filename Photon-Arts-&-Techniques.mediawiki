@@ -128,7 +128,7 @@
 |-	
 | デッドリーサークル || Deadly Circle || Baleful Circle	
 |-	
-| ケイオスライザー || Chaos Riser || Chaos Slicer	
+| ケイオスライザー || Chaos Riser || Chaoslicer	
 |-	
 | ハリケーンセンダー || Hurricane Sender || Hurricane Hurl	
 |}	
