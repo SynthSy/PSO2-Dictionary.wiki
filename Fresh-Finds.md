@@ -37,14 +37,14 @@ Default table:
 
 -->
 
-## 6/17/2020
+## 6/18/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Side-Swept Short Bob | Swept Short Bob | 流しショートボブ | Hair | 160 | [Click here](https://www.google.com/search?q=%22流しショートボブ%22+pso2&tbm=isch) |
-| Candy Neon | Candy Neon | キャンディーネオン | Female Outfit (Dyeable!) | 400 | [Click here](https://www.google.com/search?q=%22キャンディーネオン%22+pso2&tbm=isch) |
-| Candy Hat | Candy Hat | キャンディーハット | Accessory | 80 | [Click here](https://www.google.com/search?q=%22キャンディーハット%22+pso2&tbm=isch) |
-| Emilia Panel | Emilia Panel | エミリアパネル | Room Decoration??? | 60 | [Click here](https://www.google.com/search?q=%22エミリアパネル%22+pso2&tbm=isch) |
+| Shield Wings | Shield Wings | シールドウィング | Accessory | 160 | [Click here](https://www.google.com/search?q=%22シールドウィング%22+pso2&tbm=isch) |
+| Straw Hat | Straw Hat | 麦わら帽子 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-158.html) |
+| Chiffon Ribbon: White | White Chiffon Ribbons | シフォンリボン　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シフォンリボン白%22+pso2&tbm=isch) |
+| Vivid Bandana | Vivid Bandana | ビビッドバンダナ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-871.html) |
 
 <!---
 Default weekly:
@@ -111,6 +111,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 6/17/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Side-Swept Short Bob | Swept Short Bob | 流しショートボブ | Hair | 160 | [Click here](https://www.google.com/search?q=%22流しショートボブ%22+pso2&tbm=isch) |
+| Candy Neon | Candy Neon | キャンディーネオン | Female Outfit (Dyeable!) | 400 | [Click here](https://www.google.com/search?q=%22キャンディーネオン%22+pso2&tbm=isch) |
+| Candy Hat | Candy Hat | キャンディーハット | Accessory | 80 | [Click here](https://www.google.com/search?q=%22キャンディーハット%22+pso2&tbm=isch) |
+| Emilia Panel | Emilia Panel | エミリアパネル | Room Decoration??? | 60 | [Click here](https://www.google.com/search?q=%22エミリアパネル%22+pso2&tbm=isch) |
 
 ## 6/16/2020
 
