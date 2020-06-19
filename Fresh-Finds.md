@@ -37,14 +37,14 @@ Default table:
 
 -->
 
-## 6/18/2020
+## 6/19/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Shield Wings | Shield Wings | シールドウィング | Accessory | 160 | [Click here](https://www.google.com/search?q=%22シールドウィング%22+pso2&tbm=isch) |
-| Straw Hat | Straw Hat | 麦わら帽子 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-158.html) |
-| Chiffon Ribbon: White | White Chiffon Ribbons | シフォンリボン　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シフォンリボン白%22+pso2&tbm=isch) |
-| Vivid Bandana | Vivid Bandana | ビビッドバンダナ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-871.html) |
+| Battery Unit | Battery Unit | バッテリーユニット | Accessory | 160 | [Click here](https://www.google.com/search?q=%22バッテリーユニット%22+pso2&tbm=isch) |
+| Ursula Replica: Enigma | Ursula Repca Mysterious | ウルスラ・レプカ玄 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ウルスラ・レプカ玄%22+pso2&tbm=isch) |
+| Kraz Replica: Snow | Kraz Repca Snow | クラウチ・レプカ雪 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22クラウチ・レプカ雪%22+pso2&tbm=isch) |
+| Hydrangea Earrings: Pink | Peach Hydrangea Earrings | あじさいピアス　桃 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22あじさいピアス桃%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -111,6 +111,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 6/18/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Shield Wings | Shield Wings | シールドウィング | Accessory | 160 | [Click here](https://www.google.com/search?q=%22シールドウィング%22+pso2&tbm=isch) |
+| Straw Hat | Straw Hat | 麦わら帽子 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-158.html) |
+| Chiffon Ribbon: White | White Chiffon Ribbons | シフォンリボン　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シフォンリボン白%22+pso2&tbm=isch) |
+| Vivid Bandana | Vivid Bandana | ビビッドバンダナ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-871.html) |
 
 ## 6/17/2020
 
