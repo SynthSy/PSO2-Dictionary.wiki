@@ -37,14 +37,14 @@ Default table:
 
 -->
 
-## 6/19/2020
+## 6/20/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Battery Unit | Battery Unit | バッテリーユニット | Accessory | 160 | [Click here](https://www.google.com/search?q=%22バッテリーユニット%22+pso2&tbm=isch) |
-| Ursula Replica: Enigma | Ursula Repca Mysterious | ウルスラ・レプカ玄 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ウルスラ・レプカ玄%22+pso2&tbm=isch) |
-| Kraz Replica: Snow | Kraz Repca Snow | クラウチ・レプカ雪 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22クラウチ・レプカ雪%22+pso2&tbm=isch) |
-| Hydrangea Earrings: Pink | Peach Hydrangea Earrings | あじさいピアス　桃 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22あじさいピアス桃%22+pso2&tbm=isch) |
+| Twin Ribbon | Twin Ribbons | ツインリボン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-369.html) |
+| Rappy Doll | Rappy Doll | ?? | Furnishing | 60 | [Click here](https://www.google.com/search?q=%22ラッピー・ヌイミ%22+pso2&tbm=isch) |
+| Emilia Replica: Shadow | Emilia Repca Shadow | エミリア・レプカ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エミリア・レプカ影%22+pso2&tbm=isch) |
+| Striped Casquette Hat: Black | Black Border Casquette | ボーダーキャスケット　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ボーダーキャスケット黒%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -111,6 +111,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 6/19/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Battery Unit | Battery Unit | バッテリーユニット | Accessory | 160 | [Click here](https://www.google.com/search?q=%22バッテリーユニット%22+pso2&tbm=isch) |
+| Ursula Replica: Enigma | Ursula Repca Mysterious | ウルスラ・レプカ玄 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ウルスラ・レプカ玄%22+pso2&tbm=isch) |
+| Kraz Replica: Snow | Kraz Repca Snow | クラウチ・レプカ雪 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22クラウチ・レプカ雪%22+pso2&tbm=isch) |
+| Hydrangea Earrings: Pink | Peach Hydrangea Earrings | あじさいピアス　桃 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22あじさいピアス桃%22+pso2&tbm=isch) |
 
 ## 6/18/2020
 
