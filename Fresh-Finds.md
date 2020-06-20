@@ -42,7 +42,7 @@ Default table:
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Twin Ribbon | Twin Ribbons | ツインリボン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-369.html) |
-| Rappy Doll | Rappy Doll | ?? | Furnishing | 60 | [Click here](https://www.google.com/search?q=%22ラッピー・ヌイミ%22+pso2&tbm=isch) |
+| Rappy Doll | Rappy Doll | ラッピー・ヌイミ | Furnishing | 60 | [Click here](https://www.google.com/search?q=%22ラッピー・ヌイミ%22+pso2&tbm=isch) |
 | Emilia Replica: Shadow | Emilia Repca Shadow | エミリア・レプカ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エミリア・レプカ影%22+pso2&tbm=isch) |
 | Striped Casquette Hat: Black | Black Border Casquette | ボーダーキャスケット　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ボーダーキャスケット黒%22+pso2&tbm=isch) |
 
