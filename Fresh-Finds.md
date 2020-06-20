@@ -128,7 +128,7 @@ This purchase includes the following item(s):
 | Side-Swept Short Bob | Swept Short Bob | 流しショートボブ | Hair | 160 | [Click here](https://www.google.com/search?q=%22流しショートボブ%22+pso2&tbm=isch) |
 | Candy Neon | Candy Neon | キャンディーネオン | Female Outfit (Dyeable!) | 400 | [Click here](https://www.google.com/search?q=%22キャンディーネオン%22+pso2&tbm=isch) |
 | Candy Hat | Candy Hat | キャンディーハット | Accessory | 80 | [Click here](https://www.google.com/search?q=%22キャンディーハット%22+pso2&tbm=isch) |
-| Emilia Panel | Emilia Panel | エミリアパネル | Room Decoration??? | 60 | [Click here](https://www.google.com/search?q=%22エミリアパネル%22+pso2&tbm=isch) |
+| Emilia Panel | Emilia Panel | エミリアパネル | Furnishing | 60 | [Click here](https://www.google.com/search?q=%22エミリアパネル%22+pso2&tbm=isch) |
 
 ## 6/16/2020
 
