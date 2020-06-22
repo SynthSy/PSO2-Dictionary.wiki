@@ -903,6 +903,66 @@ This purchase includes the following item(s):
 | Electric Guitar | Electric Guitar Accessory | エレキギターアクセ | 160 | [Click here](https://www.google.com/search?q="エレキギターアクセ"+pso2&tbm=isch) |
 | Pink Ribbon | Pink Ribbon | ピンクリボン | 80 | [Click here](https://www.google.com/search?q="ピンクリボン"+pso2&tbm=isch) |
 
+## 4/12/2020
+
+
+
+
+## 4/11/2020
+
+
+
+
+## 4/10/2020
+
+
+
+
+## 4/09/2020
+
+
+
+
+## 4/08/2020
+
+
+
+
+## 4/07/2020
+
+
+
+
+## 4/06/2020
+
+
+
+
+## 4/05/2020
+
+
+
+
+## 4/04/2020
+
+
+
+
+## 4/03/2020
+
+
+
+
+## 4/02/2020
+
+
+
+
+## 4/01/2020
+
+
+
+
 ## Bi-weekly Set for 3/17/2020 - 3/31/2020
 
 ### ARKS Trainee Uniform F: Steel S (Packages) [460 SG]
@@ -936,6 +996,82 @@ This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ?? | Pop Score | ポップスコア | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q="ポップスコア"+pso2&tbm=isch) |
+
+## 3/31/2020
+
+
+
+
+## 3/30/2020
+
+
+
+
+## 3/29/2020
+
+
+
+
+## 3/28/2020
+
+
+
+
+## 3/27/2020
+
+
+
+
+## 3/26/2020
+
+
+
+
+## 3/25/2020
+
+
+
+
+## 3/24/2020
+
+
+
+
+## 3/23/2020
+
+
+
+
+## 3/22/2020
+
+
+
+
+## 3/21/2020
+
+
+
+
+## 3/20/2020
+
+
+
+
+## 3/19/2020
+
+
+
+
+## 3/18/2020
+
+
+
+
+
+## 3/19/2020
+
+
+
 
 
 </details>
