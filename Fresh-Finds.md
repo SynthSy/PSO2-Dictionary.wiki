@@ -261,8 +261,8 @@ This purchase includes the following item(s):
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Bridal Outfit | Bridal Dress | ブライダルドレス | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q="ブライダルドレス"+pso2&tbm=isch) |
 | Twin Buns | Twin Chignon | ツインシニヨン | Hairstyle | [Click here](https://www.google.com/search?q="ツインシニヨン"+pso2&tbm=isch) |
-| Wedding Veil | Marriage Veil | マリアージュヴェール | Accessory | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
-| Wedding Flowers: Blue | Blue Marriage Flowers | ?? | Accessory | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| Wedding Veil | Marriage Veil | マリアージュヴェール | Accessory | [Click here](https://www.google.com/search?q="マリアージュヴェール"+pso2&tbm=isch) |
+| Wedding Flowers: Blue | Blue Marriage Flowers | マリアージュフラワー　青 | Accessory | [Click here](https://www.google.com/search?q="マリアージュフラワー青"+pso2&tbm=isch) |
 
 
 ## 6/8/2020
@@ -350,7 +350,7 @@ This purchase includes the following item(s):
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Camo Bandana | Camouflage Bandana | 迷彩バンダナ | Accessory | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| Camo Bandana | Camouflage Bandana | 迷彩バンダナ | Accessory | 80 | [Click here](https://www.google.com/search?q="迷彩バンダナ"+pso2&tbm=isch) |
 | Bridal Outfit: Sky | Marriage Dress Sky | マリアージュドレス空 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="マリアージュドレス空"+pso2&tbm=isch) |
 | Military Leg Pouch: Green | Green Army Leg Belt | レッグアーミーベルト緑 | Accessory | 80 | [Click here](https://www.google.com/search?q="レッグアーミーベルト緑"+pso2&tbm=isch) |
 | Windblossom Set | Fuurinka Set | フウリンカセット | Female Cast Set (Head, Body, Legs, Arms) | 400 | [Click here](https://www.google.com/search?q="フウリンカ"+pso2&tbm=isch) |
@@ -989,8 +989,8 @@ Fan Name: ARKS Trainee M Madder Set
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | ARKS Trainee M Madder | アークス研修生男制服　茜 | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q="アークス研修生男制服　茜"+pso2&tbm=isch) |
-| ?? | ARKS Officer Cap E | アークス士官帽Ｅ | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-1986.html) |
+| ARKS Trainee Uniform M: Madder | ARKS Trainee M Madder | アークス研修生男制服　茜 | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q="アークス研修生男制服　茜"+pso2&tbm=isch) |
+| ARKS Officer Hat C | ARKS Officer Cap E | アークス士官帽Ｅ | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-1986.html) |
 
 ### Pop Singer (Women's Outfits) [400 SG]
 JP Name: ポップスコア
@@ -1000,7 +1000,7 @@ Fan Name: Pop Score
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Pop Score | ポップスコア | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q="ポップスコア"+pso2&tbm=isch) |
+| Pop Singer | Pop Score | ポップスコア | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q="ポップスコア"+pso2&tbm=isch) |
 
 ## 3/31/2020
 
