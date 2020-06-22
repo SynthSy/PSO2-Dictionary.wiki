@@ -909,35 +909,47 @@ This purchase includes the following item(s):
 | Pink Ribbon | Pink Ribbon | ピンクリボン | 80 | [Click here](https://www.google.com/search?q="ピンクリボン"+pso2&tbm=isch) |
 
 ## 4/12/2020
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Sensius Coat: Sun | Sensuous Coat Sun | センシアスコート陽 | Male Outfit (Dyeable!) | ?? | [Click here](https://www.google.com/search?q=%22センシアスコート陽%22+pso2&tbm=isch) |
 | Punkish Headgear C | Punkish Headgear C | パンキッシュヘッドギアＣ | Accessory | ?? | [Click here](https://www.google.com/search?q=%22パンキッシュヘッドギアＣ%22+pso2&tbm=isch) |
 | Checkered Mini Hat | Checkered Mini Hat | チェックミニハット | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-14.html) |
 | Celeb Hat | ?? | ?? | Type | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1290.html) |
 
 ## 4/11/2020
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Evolution Device: Humpty | Evo. Device/Humpty | 進化デバイス／ハンプティ | Evolution Device | ?? | [Click here](https://www.google.com/search?q=%22進化デバイス／ハンプティ%22+pso2&tbm=isch) |
 | Egg Rappy Earrings | Egg Rappy Earrings | エグラッピーイヤリング | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-394.html) |
 | Eat-ster Earrings | Eatster Earrings | イーツターイヤリング | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-1401.html) |
 | Easter Bunny Hat A | Easter Bunny Hat A | イースターバニーハットＡ | Accessory | ?? | [Click here](https://www.google.com/search?q=%22イースターバニーハットＡ%22+pso2&tbm=isch) |
 
 ## 4/10/2020
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Pretty Ribbon | Pretty Ribbon | プリティリボン | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-372.html) |
 | Fur Earrings: Black | Black Fur Earrings | ブラックファーイヤリング | Accessory | ?? | [Click here](https://www.google.com/search?q=%22ブラックファーイヤリング%22+pso2&tbm=isch) |
 | Fur Bracelet & Ring: Black | Black Fur Bracelet | ブラックファーブレス | Accessory | ?? | [Click here](https://www.google.com/search?q=%22ブラックファーブレス%22+pso2&tbm=isch) |
 | Dragonfly Wings | Dragonfly | ドラゴンフライ | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-970.html) |
 
 ## 4/09/2020
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Stylish Commission: Leaf | Sharp Order Leaf | シャープオーダー葉 | Male Outfit (Dyeable!) | ?? | [Click here](https://www.google.com/search?q=%22シャープオーダー葉%22+pso2&tbm=isch) |
 | Skull Bandana Mask A | Skull Bandana Mask A | スカルバンダナマスクＡ | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-1982.html) |
 | Punkish Headgear B | Punkish Headgear B | パンキッシュヘッドギアＢ | Accessory | ?? | [Click here](https://www.google.com/search?q=%22パンキッシュヘッドギアＢ%22+pso2&tbm=isch) |
 | Cat-Eared Cap A | Cat Ear Cap A | ネコ耳キャップＡ | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-1593.html) |
 
 ## 4/08/2020
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Reading Eye: Blue | Blue Reading Eye | リーディングアイ　青 | Accessory | ?? | [Click here](https://www.google.com/search?q=%22リーディングアイ青%22+pso2&tbm=isch) |
 | Golden Crown | ?? | ?? | Type | ?? | [Click here](https://www.google.com/search?q=%22??%22+pso2&tbm=isch) |
 | Dotted Eyes | Dot Eyes | 点瞳 | Eyes | ?? | [Click here](https://www.google.com/search?q=%22??%22+pso2&tbm=isch) |
 
 ## 4/07/2020
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Nurse Hat B | Nurse Cap B | ナースキャップＢ | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-434.html) |
 | Nurse Dress | Nurse Dress | ナースドレス | Female Outfit (Not Dyeable) | ?? | [Click here](https://www.google.com/search?q=%22ナースドレス%22+pso2&tbm=isch) |
 | Checkered Hat A | Checkered Hat A | チェックハットＡ | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-330.html) |
@@ -945,35 +957,42 @@ This purchase includes the following item(s):
 
 
 ## 4/06/2020
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Warrior's Cape | Warrior Cloak | 武人マント | Accessory | ?? | [Click here](https://www.google.com/search?q=%22武人マント%22+pso2&tbm=isch) |
 | Navigator Dress: Leaf | Navigator Dress Leaf | ナビゲータードレス葉 | Female Outfit (Not Dyeable) | ?? | [Click here](https://www.google.com/search?q=%22ナビゲータードレス葉%22+pso2&tbm=isch) |
 | Lillipan Hood | Lillipan Hood | リリーパフード | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-534.html) |
 | Armband | Armband | 腕章 | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-335.html) |
 
 ## 4/05/2020
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Spiderweb Thigh-Highs | Cobweb Knee High Socks | クモの巣ニーソ | Body Paint | ?? | [Click here](https://www.google.com/search?q=%22??%22+pso2&tbm=isch) |
 | Slick Mechanic: Green | Green Ol Blink | グリーンオールブリンク | Female Outfit (Dyeable!) | ?? | [Click here](https://www.google.com/search?q=%22グリーンオールブリンク%22+pso2&tbm=isch) |
 | 154: Dance 32 | 154 "Dance 32" | 154「ダンス３２」 | Emote | ?? | [Click here](https://www.youtube.com/watch?v=bHVGzGYWgIY) |
 
 
 ## 4/04/2020
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Punkishly Vivid: Shadow | Vivid Punkish Shadow | ビビッドパンキッシュ影 | Female Outfit (Not Dyeable) | ?? | [Click here](https://www.google.com/search?q=%22ビビッドパンキッシュ影%22+pso2&tbm=isch) |
 | Punk Pouch | Punk Pouch | パンクポーチ | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-1487.html) |
 | Headpiece | Headpiece | ヘッドピース | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-1010.html) |
 
 ## 4/03/2020
-
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 
 
 
 ## 4/02/2020
-
-
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 
 
 ## 4/01/2020
-
-
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 
 
 ## Bi-weekly Set for 3/17/2020 - 3/31/2020
@@ -1011,78 +1030,91 @@ This purchase includes the following item(s):
 | Pop Singer | Pop Score | ポップスコア | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q="ポップスコア"+pso2&tbm=isch) |
 
 ## 3/31/2020
-
-
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 
 
 ## 3/30/2020
-
-
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 
 
 ## 3/29/2020
-
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 
 
 
 ## 3/28/2020
-
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 
 
 
 ## 3/27/2020
-
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 
 
 
 ## 3/26/2020
-
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 
 
 
 ## 3/25/2020
-
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 
 
 
 ## 3/24/2020
-
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 
 
 
 ## 3/23/2020
-
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 
 
 
 ## 3/22/2020
-
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 
 
 
 ## 3/21/2020
-
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 
 
 
 ## 3/20/2020
-
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 
 
 
 ## 3/19/2020
-
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 
 
 
 ## 3/18/2020
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 
 
 
 
-
-## 3/19/2020
-
+## 3/17/2020
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 
 
 
