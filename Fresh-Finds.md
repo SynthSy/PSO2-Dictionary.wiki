@@ -938,24 +938,28 @@ This purchase includes the following item(s):
 | Dotted Eyes | Dot Eyes | 点瞳 | Eyes | ?? | [Click here](https://www.google.com/search?q=%22??%22+pso2&tbm=isch) |
 
 ## 4/07/2020
-
-
+| Nurse Hat B | Nurse Cap B | ナースキャップＢ | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-434.html) |
+| Nurse Dress | Nurse Dress | ナースドレス | Female Outfit (Not Dyeable) | ?? | [Click here](https://www.google.com/search?q=%22ナースドレス%22+pso2&tbm=isch) |
+| Checkered Hat A | Checkered Hat A | チェックハットＡ | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-330.html) |
+| Blindfold | Blindfold | 目隠し | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-25.html) |
 
 
 ## 4/06/2020
-
-
-
+| Warrior's Cape | Warrior Cloak | 武人マント | Accessory | ?? | [Click here](https://www.google.com/search?q=%22武人マント%22+pso2&tbm=isch) |
+| Navigator Dress: Leaf | Navigator Dress Leaf | ナビゲータードレス葉 | Female Outfit (Not Dyeable) | ?? | [Click here](https://www.google.com/search?q=%22ナビゲータードレス葉%22+pso2&tbm=isch) |
+| Lillipan Hood | Lillipan Hood | リリーパフード | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-534.html) |
+| Armband | Armband | 腕章 | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-335.html) |
 
 ## 4/05/2020
-
-
+| Spiderweb Thigh-Highs | Cobweb Knee High Socks | クモの巣ニーソ | Body Paint | ?? | [Click here](https://www.google.com/search?q=%22??%22+pso2&tbm=isch) |
+| Slick Mechanic: Green | Green Ol Blink | グリーンオールブリンク | Female Outfit (Dyeable!) | ?? | [Click here](https://www.google.com/search?q=%22グリーンオールブリンク%22+pso2&tbm=isch) |
+| 154: Dance 32 | 154 "Dance 32" | 154「ダンス３２」 | Emote | ?? | [Click here](https://www.youtube.com/watch?v=bHVGzGYWgIY) |
 
 
 ## 4/04/2020
-
-
-
+| Punkishly Vivid: Shadow | Vivid Punkish Shadow | ビビッドパンキッシュ影 | Female Outfit (Not Dyeable) | ?? | [Click here](https://www.google.com/search?q=%22ビビッドパンキッシュ影%22+pso2&tbm=isch) |
+| Punk Pouch | Punk Pouch | パンクポーチ | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-1487.html) |
+| Headpiece | Headpiece | ヘッドピース | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-1010.html) |
 
 ## 4/03/2020
 
