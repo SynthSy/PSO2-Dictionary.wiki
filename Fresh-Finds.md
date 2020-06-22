@@ -37,17 +37,14 @@ Default table:
 
 -->
 
-## 6/21/2020
+## 6/22/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Medium Cool | Medium Cool | ミディアムクール | Hairstyle | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-69.html) |
-| Cursed Crune | Cursed Croon | カースドクルーン | Male Outfit (Dyeable!) | 400 | [Click here](https://www.google.com/search?q=%22カースドクルーン%22+pso2&tbm=isch) |
-| Body Circle M: Purple | Purple Body Circle M | ボディサークルＭ　紫 | Makeup | 60 | [Click here](https://www.google.com/search?q=%22ボディサークルＭ紫%22+pso2&tbm=isch) |
-| Double Braid Ribbons: Purple | Ribboned Twin Braids Purple | リボンツインおさげ　紫 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22リボンツインおさげ紫%22+pso2&tbm=isch) |
-
-
-
+| Crafter's Cape B | Crafter's Cloak B | クラフターズマントＢ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-294.html) |
+| Ursula Earrings | Ursula Earrings | ウルスライヤリング | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-292.html) |
+| Thick Frame Square Glasses: Red | Red Thick Square Glasses | 縁太スクエアメガネ　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22縁太スクエアメガネ赤%22+pso2&tbm=isch) |
+| Wrist Ribbon: Pink | Pink Wrist Ribbon | ピンクリストリボン | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-294.html) |
 
 <!---
 Default weekly:
@@ -113,6 +110,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 6/21/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Medium Cool | Medium Cool | ミディアムクール | Hairstyle | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-69.html) |
+| Cursed Crune | Cursed Croon | カースドクルーン | Male Outfit (Dyeable!) | 400 | [Click here](https://www.google.com/search?q=%22カースドクルーン%22+pso2&tbm=isch) |
+| Body Circle M: Purple | Purple Body Circle M | ボディサークルＭ　紫 | Makeup | 60 | [Click here](https://www.google.com/search?q=%22ボディサークルＭ紫%22+pso2&tbm=isch) |
+| Double Braid Ribbons: Purple | Ribboned Twin Braids Purple | リボンツインおさげ　紫 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22リボンツインおさげ紫%22+pso2&tbm=isch) |
 
 ## 6/20/2020
 
