@@ -982,18 +982,27 @@ This purchase includes the following item(s):
 ## 4/03/2020
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-
+| Slick Mechanic: Shadow | ?? | シャドウオールブリンク | Female Outfit (Dyeable!) | ?? | [Click here](https://www.google.com/search?q=%22??%22+pso2&tbm=isch) |
+| Pegasus Barrettes | Pegasus Barrette | ペガサスバレッタ | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-1048.html) |
+| Horse Tail | Horse Tail | ウマのしっぽ | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-1077.html) |
 
 
 ## 4/02/2020
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Skull Belt: Black | Black Skull Belt | ブラックスカルベルト | Accessory | ?? | [Click here](https://www.google.com/search?q=%22ブラックスカルベルト%22+pso2&tbm=isch) |
+| Gemstone Earrings | Bijou Piercings | ビジューピアス | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-967.html) |
+| Argyle Handbag: White | White Argyle Bag | アーガイルバッグ　白 | Accessory | ?? | [Click here](https://www.google.com/search?q=%22アーガイルバッグ白%22+pso2&tbm=isch) |
+| 153: Dance 31 | 153 "Dance 31" | 153「ダンス３１」 | Emote | ?? | [Click here](https://www.youtube.com/watch?v=BrbB4w5yEQ0) |
 
 
 ## 4/01/2020
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-
+| Punkishly Vivid /F | Vivid Punkish / F | ビビッドパンキッシュ／Ｆ | Female Outfit (Not Dyeable) | ?? | [Click here](https://www.google.com/search?q=%22ビビッドパンキッシュ／Ｆ%22+pso2&tbm=isch) |
+| Pallid Face | Pale Face | 顔面蒼白 | Type | ?? | [Click here](https://www.google.com/search?q=%22顔面蒼白%22+pso2&tbm=isch) |
+| Kitty Hairpin: Black | Black Cat Hairpin | ネコヘアピン　黒 | Accessory | ?? | [Click here](https://www.google.com/search?q=%22ネコヘアピン黒%22+pso2&tbm=isch) |
+| Grulf Mask | Gulf Mask | ガルフマスク | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-909.html) |
 
 ## Bi-weekly Set for 3/17/2020 - 3/31/2020
 
@@ -1032,36 +1041,52 @@ This purchase includes the following item(s):
 ## 3/31/2020
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Raven Schild: Sakura | Lebenschilt Sakura | レーベンシルト桜 | Male Outfit (Dyeable!) | ?? | [Click here](https://www.google.com/search?q=%22レーベンシルト桜%22+pso2&tbm=isch) |
+| PaTia Charms | P&T Mascots | Ｐ＆Ｔマスコット | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-116.html) |
+| Large Shield: White | White Large Shield | ラージシールド　白 | Accessory | ?? | [Click here](https://www.google.com/search?q=%22ラージシールド白%22+pso2&tbm=isch) |
+| Punkish Headgear | Punkish Headgear | パンキッシュヘッドギア | Accessory | ?? | [Click here](https://www.google.com/search?q=%22パンキッシュヘッドギア%22+pso2&tbm=isch) |
 
 
 ## 3/30/2020
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-
+| Star Earring R | Star Earring R | スターイヤリングＲ | Accessory | ?? | [Click here](https://www.google.com/search?q=%22スターイヤリングＲ%22+pso2&tbm=isch) |
+| Star Earring L | Star Earring L | スターイヤリングＬ | Accessory | ?? | [Click here](https://www.google.com/search?q=%22スターイヤリングＬ%22+pso2&tbm=isch) |
+| Civilian's Dress: Orange | Orange Slight Cross | オレンジスライトクロス | Female Outfit (Not Dyeable) | ?? | [Click here](https://www.google.com/search?q=%22オレンジスライトクロス%22+pso2&tbm=isch) |
+| Blade Balloons | Blade Balloons | ブレードバルーン | Accessory | ?? | [Click here](https://www.google.com/search?q=%22ブレードバルーン%22+pso2&tbm=isch) |
 
 ## 3/29/2020
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-
+| Wrapped Stole: Red | Red Stole Scarf | レッドストールマフラー | Accessory | ?? | [Click here](https://www.google.com/search?q=%22レッドストールマフラー%22+pso2&tbm=isch) |
+| Blitz Guards | Blitz Guarder | ブリッツガーダー | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-517.html) |
+| Blitz Ace | Blitz Ace | ブリッツエース | Male Outfit (Dyeable!) | ?? | [Click here](https://www.google.com/search?q=%22ブリッツエース%22+pso2&tbm=isch) |
+| Ankle Wings | Foot Wing | フットウィング | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-254.html) |
 
 
 ## 3/28/2020
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-
+| Slick Mechanic: Black | Black Ol Blink | ブラックオールブリンク | Female Outfit (Not Dyeable) | ?? | [Click here](https://www.google.com/search?q=%22??%22+pso2&tbm=isch) |
+| Side Bang Extensions | Side Twin Extensions | サイドツインエクステ | Accessory | ?? | [Click here](https://www.google.com/search?q=%22サイドツインエクステ%22+pso2&tbm=isch) |
+| Body Circle M: Red | Red Body Circle M | ボディサークルＭ赤 | Body Paint | ?? | [Click here](https://www.google.com/search?q=%22ボディサークルＭ赤%22+pso2&tbm=isch) |
+| Body Circle F: Red | Red Body Circle F | ボディサークルＦ赤 | Body Paint | ?? | [Click here](https://www.google.com/search?q=%22ボディサークルＦ赤%22+pso2&tbm=isch) |
 
 
 ## 3/27/2020
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-
-
+| Wide Eyes (S) | Horizontal Eyes S | 横長瞳小 | Eyes | ?? | [Click here](https://www.google.com/search?q=%22横長瞳小%22+pso2&tbm=isch) |
+| Thigh Daggers | Leg Knife | レッグナイフ | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-1446.html) |
+| Cheek Flame: Red | Cheek Fire Red | チークファイア赤 | Makeup | ?? | [Click here](https://www.google.com/search?q=%22チークファイア赤%22+pso2&tbm=isch) |
+| Black Star Barrette | Black Star Barrette | ブラックスターバレッタ | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-509.html) |
 
 ## 3/26/2020
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-
-
+| Shield Earrings: Gold | Gold Shield Earrings | シールドピアス　金 | Accessory | ?? | [Click here](https://www.google.com/search?q=%22シールドピアス金%22+pso2&tbm=isch) |
+| Military Leg Pouch: Black | Black Army Leg Belt | レッグアーミーベルト黒 | Accessory | ?? | [Click here](https://www.google.com/search?q=%22レッグアーミーベルト黒%22+pso2&tbm=isch) |
+| ARKS Trainee Uniform M | ARKS Trainee M | アークス研修生男制服 | Male Outfit (Not Dyeable) | ?? | [Click here](https://www.google.com/search?q=%22??%22+pso2&tbm=isch) |
 
 ## 3/25/2020
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
