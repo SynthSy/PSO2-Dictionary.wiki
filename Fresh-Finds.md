@@ -98,7 +98,6 @@ This purchase includes the following item(s):
 
 
 
-
 # Fresh Finds Cost Table
 
 | Type of Cosmetic | Price Range|
@@ -372,10 +371,10 @@ This purchase includes the following item(s):
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Bridal Dress | ブライダルドレス | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="ブライダルドレス"+pso2&tbm=isch) |
-| ?? | Bridal Makeup | ブライダルメイク | Makeup | 60 | [Click here](https://www.google.com/search?q="ブライダルメイク"+pso2&tbm=isch) |
-| ?? | White Side Twin Extensions | サイドツインエクステ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q="サイドツインエクステ　白"+pso2&tbm=isch) |
-| ?? | Brown Tail | ブラウンテイル | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-319.htmlddd) |
+| Bridal Dress | Bridal Dress | ブライダルドレス | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="ブライダルドレス"+pso2&tbm=isch) |
+| Bridal Makeup | Bridal Makeup | ブライダルメイク | Makeup | 60 | [Click here](https://www.google.com/search?q="ブライダルメイク"+pso2&tbm=isch) |
+| Side-Bang Extensions: White | White Side Twin Extensions | サイドツインエクステ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q="サイドツインエクステ　白"+pso2&tbm=isch) |
+| Tail: Brown | Brown Tail | ブラウンテイル | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-319.htmlddd) |
 
 ## 5/26/2020
 
@@ -439,7 +438,7 @@ This purchase includes the following item(s):
 | Ouka Ponytail | Ouka Pony | オウカポニー | Hair | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1748.html) |
 | Bright Blossom | Ouka Tenkou | オウカテンコウ | Female Outfit (Dyeable!) | 400 | [Click here](https://www.google.com/search?q="オウカテンコウ"+pso2&tbm=isch) |
 | Ouka Hair Ornament | Ouka Ornament | オウカカザリ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1761.html) |
-| Lorette Hairband: Purple | Purple Lorette Headband | ロレットカチューシャ　紫 | Accessory | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| Lorette Hairband: Purple | Purple Lorette Headband | ロレットカチューシャ　紫 | Accessory | 80 | [Click here](https://www.google.com/search?q="ロレットカチューシャ紫"+pso2&tbm=isch) |
 
 ## 5/23/2020
 
@@ -481,10 +480,10 @@ This purchase includes the following item(s):
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Lillipan Head | リリーパヘッド | Accessory | 160 | [Click here](https://www.google.com/search?q="リリーパヘッド"+pso2&tbm=isch) |
-| ?? | Mini Silk Hat | ミニシルクハット | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-911.html) |
-| ?? | Black Wrapped Ribbon Tights | 巻きリボン柄タイツ黒 | Body Paint | 60 | [Click here](https://www.google.com/search?q="巻きリボン柄タイツ黒"+pso2&tbm=isch) |
-| ?? | Ranks Box | ランクス箱 | Cast Set?  | 400 | [Click here](http://pso2cast.com/product/f5) (Only the first top part) |
+| Lillipan Head | Lillipan Head | リリーパヘッド | Accessory | 160 | [Click here](https://www.google.com/search?q="リリーパヘッド"+pso2&tbm=isch) |
+| Mini Silk Hat | Mini Silk Hat | ミニシルクハット | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-911.html) |
+| Ribbon Wrap Tights: Black | Black Wrapped Ribbon Tights | 巻きリボン柄タイツ黒 | Body Paint | 60 | [Click here](https://www.google.com/search?q="巻きリボン柄タイツ黒"+pso2&tbm=isch) |
+| Lanx Cast Set | Ranks Box | ランクス箱 | Cast Set | 400 | [Click here](http://pso2cast.com/product/f5) (Only the first top part) |
 
 ## 5/18/2020
 
@@ -571,7 +570,7 @@ This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Chinese Dress | China Dress | チャイナドレス | Costume | [Click here](https://www.google.com/search?q="チャイナドレス"+pso2&tbm=isch) |
-| ?? | China Chignon | チャイナシニヨン | Hair | [Click here](http://renge7777.blog.fc2.com/blog-entry-163.html) |
+| Chinese Bun | China Chignon | チャイナシニヨン | Hair | [Click here](http://renge7777.blog.fc2.com/blog-entry-163.html) |
 
 ## 5/11/2020
 
@@ -686,10 +685,10 @@ This purchase includes the following item(s):
 
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Lady Butler Coat | レディバトラーコート | 80 | [Click here](https://www.google.com/search?q="レディバトラーコート"+pso2&tbm=isch) |
-| ?? | Goron Pillars | ゴロンピラー | 80 | [Click here](https://www.google.com/search?q="ゴロンピラー"+pso2&tbm=isch) |
-| ?? | Pastry Cap A | パティシエキャップＡ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-523.html) |
-| ?? | Monochrome Mini Hat | モノクロミニハット | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-13.html) |
+| Female Butler Coat | Lady Butler Coat | レディバトラーコート | 80 | [Click here](https://www.google.com/search?q="レディバトラーコート"+pso2&tbm=isch) |
+| Goron Pillars | Goron Pillars | ゴロンピラー | 80 | [Click here](https://www.google.com/search?q="ゴロンピラー"+pso2&tbm=isch) |
+| Pastry Chef Cap A | Pastry Cap A | パティシエキャップＡ | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-523.html) |
+| Monochrome Mini Hat | Monochrome Mini Hat | モノクロミニハット | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-13.html) |
 
 ## 4/28/2020
 
@@ -722,7 +721,7 @@ This package includes the following items:
 | Official Translation  | Fan Translation | Japanese Name | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- |
 | Aureole Haori  | Gokou Baori | ゴコウバオリ | [Click here](https://www.google.com/search?q="ゴコウバオリ"+pso2&tbm=isch) |
-| ???  | Black Gemstone Necklace | 玉石ネックレス　黒 | [Click here](https://www.google.com/search?q="玉石ネックレス　黒"+pso2&tbm=isch) |
+| Stone Bead Necklace: Black | Black Gemstone Necklace | 玉石ネックレス　黒 | [Click here](https://www.google.com/search?q="玉石ネックレス　黒"+pso2&tbm=isch) |
 
 ### Dazzling Hakama (Women's Outfits) [400 SG]
 JP Name: ケンランバカマ
@@ -733,16 +732,16 @@ PLEASE NOTE: According to the JP in the game, this is the original Dazzling Haka
 | Official Translation  | Fan Translation | Japanese Name | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- |
 | Dazzling Hakama  | Kenran Bakama | ケンランバカマ | [Click here](https://www.google.com/search?q="ケンランバカマ"+pso2&tbm=isch) |
-| ???  | Outward Curls Long | 外ハネロング | [Click here](https://www.google.com/search?q="外ハネロング"+pso2&tbm=isch) |
+| Winged Long Hair | Outward Curls Long | 外ハネロング | [Click here](https://www.google.com/search?q="外ハネロング"+pso2&tbm=isch) |
 
 ## 4/27/2020
 
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Lantern Ghost | 提灯お化け | 100 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1633.html) |
-| ?? | Gokou Baori Shadow | ゴコウバオリ影 | 400 | [Click here](https://image.swiki.jp/img1/?host=pso2&page=%E3%82%B4%E3%82%B3%E3%82%A6%E3%83%90%E3%82%AA%E3%83%AA&src=%E3%82%B4%E3%82%B3%E3%82%A6%E3%83%90%E3%82%AA%E3%83%AA%E5%BD%B1.jpg) |
-| ?? | White Half Helmet | ハーフヘルメット　白 | 80 | [Click here](https://www.google.com/search?q="ハーフヘルメット"+pso2&tbm=isch) |
-| ?? | White Fur Earrings | ホワイトファーイヤリング | 80 | [Click here](https://www.google.com/search?q="ホワイトファーイヤリング"+pso2&tbm=isch) |
+| Demonic Lantern | Lantern Ghost | 提灯お化け | 100 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1633.html) |
+| Aureole Haori: Shadow | Gokou Baori Shadow | ゴコウバオリ影 | 400 | [Click here](https://image.swiki.jp/img1/?host=pso2&page=%E3%82%B4%E3%82%B3%E3%82%A6%E3%83%90%E3%82%AA%E3%83%AA&src=%E3%82%B4%E3%82%B3%E3%82%A6%E3%83%90%E3%82%AA%E3%83%AA%E5%BD%B1.jpg) |
+| Half Helmet: White | White Half Helmet | ハーフヘルメット　白 | 80 | [Click here](https://www.google.com/search?q="ハーフヘルメット"+pso2&tbm=isch) |
+| Fur Earrings: White | White Fur Earrings | ホワイトファーイヤリング | 80 | [Click here](https://www.google.com/search?q="ホワイトファーイヤリング"+pso2&tbm=isch) |
 
 ## 4/26/2020
 
@@ -881,7 +880,7 @@ This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Punkishly Cool | Cool Punkish | クールパンキッシュ | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q="クールパンキッシュ"+pso2&tbm=isch) |
-| ?? | Punkish Hair | パンキッシュヘアー | Hair | [Click here](https://www.google.com/search?q="パンキッシュヘアー"+pso2&tbm=isch) |
+| Punkish Hair | Punkish Hair | パンキッシュヘアー | Hair | [Click here](https://www.google.com/search?q="パンキッシュヘアー"+pso2&tbm=isch) |
 
 ### Slick Mechanic Set (Packages) [460 SG]
 JP Name: オールブリンクセット
@@ -891,8 +890,8 @@ Fan Name: Ol Blink Set
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | Ol Blink F | オールブリンク | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q="オールブリンク"+pso2&tbm=isch) |
-| ?? | Blink Visor | ブリンクバイザー | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-559.html) |
+| Slick Mechanic | Ol Blink F | オールブリンク | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q="オールブリンク"+pso2&tbm=isch) |
+| Blink Visor | Blink Visor | ブリンクバイザー | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-559.html) |
 
 
 ## 4/13/2020
@@ -973,8 +972,8 @@ Fan Name: ARKS Trainee F Steel Set
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | ARKS Trainee F Steel | アークス研修生女制服 鋼 | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q="アークス研修生女制服 鋼"+pso2&tbm=isch) |
-| ?? | ARKS Officer Cap B | アークス士官帽Ｂ | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-548.html) |
+| ARKS Trainee Uniform F: Steel | ARKS Trainee F Steel | アークス研修生女制服 鋼 | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q="アークス研修生女制服 鋼"+pso2&tbm=isch) |
+| ARKS Officer Hat D | ARKS Officer Cap B | アークス士官帽Ｂ | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-548.html) |
 
 ### ARKS Trainee Uniform F: Steel S (Packages) [460 SG]
 JP Name: アークス研修生男制服　茜Ｓ
