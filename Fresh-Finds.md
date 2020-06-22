@@ -41,10 +41,10 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Crafter's Cape B | Crafter's Cloak B | クラフターズマントＢ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-294.html) |
-| Ursula Earrings | Ursula Earrings | ウルスライヤリング | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-292.html) |
+| Crafter's Cape B | Crafter's Cloak B | クラフターズマントＢ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1389.html) |
+| Ursula Earrings | Ursula Earrings | ウルスライヤリング | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-384.html) |
 | Thick Frame Square Glasses: Red | Red Thick Square Glasses | 縁太スクエアメガネ　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22縁太スクエアメガネ赤%22+pso2&tbm=isch) |
-| Wrist Ribbon: Pink | Pink Wrist Ribbon | ピンクリストリボン | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-294.html) |
+| Wrist Ribbon: Pink | Pink Wrist Ribbon | ピンクリストリボン | Accessory | ?? | [Click here](https://www.google.com/search?q=%22ピンクリストリボン%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
