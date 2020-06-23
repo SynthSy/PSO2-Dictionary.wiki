@@ -91,7 +91,7 @@ This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Cursed Coat M | Cursed Coat M | カースドコートＭ | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22カースドコートＭ%22+pso2&tbm=isch) |
-| Cursed Hood | Cursed Hood | カースドフード | Accessory | [Click here](https://www.google.com/search?q=%22カースドフード%22+pso2&tbm=isch) |
+| Cursed Hood | Cursed Hood | カースドフード | Hair | [Click here](https://www.google.com/search?q=%22カースドフード%22+pso2&tbm=isch) |
 
 
 # Fresh Finds Cost Table
