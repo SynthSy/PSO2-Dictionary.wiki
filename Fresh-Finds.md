@@ -41,10 +41,10 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Crafter's Cape B | Crafter's Cloak B | クラフターズマントＢ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1389.html) |
-| Ursula Earrings | Ursula Earrings | ウルスライヤリング | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-384.html) |
-| Thick Frame Square Glasses: Red | Red Thick Square Glasses | 縁太スクエアメガネ　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22縁太スクエアメガネ赤%22+pso2&tbm=isch) |
-| Wrist Ribbon: Pink | Pink Wrist Ribbon | ピンクリストリボン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1186.html) |
+| Freed Piercing Gaze: Black Flame | Unsealed Eye of Truth Dark Flare | 解放されし真眼　黒炎 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22解放されし真眼黒炎%22+pso2&tbm=isch) |
+| Bat Wing Hairband: Black | Black Bat Headband | コウモリカチューシャ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22コウモリカチューシャ黒%22+pso2&tbm=isch) |
+| Spangly Bag C | Sequin Bag C | スパンコールバッグＣ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22スパンコールバッグＣ%22+pso2&tbm=isch) |
+| Gothic Claws: Black | Black Gothic Claws | ゴシッククロウ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシッククロウ黒%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -57,9 +57,58 @@ This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
-
-
 -->
+
+### Vasque Replica (Outfits) [400 SG]
+JP Name: バスク・レプカ
+
+Fan Name: Bask Repca
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Vasque Replica | Bask Repca | バスク・レプカ | Unisex (Not Dyeable)| [Click here](https://www.google.com/search?q=%22バスク・レプカ%22+pso2&tbm=isch) |
+
+
+### Cursed Coat F Set (??) [?? SG]
+JP Name: カースドコートＦセット
+
+Fan Name: Cursed Coat F Set
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Cursed Coat F | Cursed Coat F | カースドコートＦ | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22カースドコートＦ%22+pso2&tbm=isch) |
+| Cursed Layer | Cursed Layer | カースドレイヤー | Hair | [Click here](https://www.google.com/search?q=%22カースドレイヤー%22+pso2&tbm=isch) |
+
+
+### ?? (??) [?? SG]
+JP Name: ??
+
+Fan Name: ??
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+
+
+
+# Fresh Finds Cost Table
+
+| Type of Cosmetic | Price Range|
+| ------------- | ------------- |
+| Outfit | 400 |
+| Hair | 160 |
+| Emotes | 160 - 200 |
+| Accessories | 60 - 160 |
+| Eyes | 60 - 80 |
+| Makeup | 80 |
+
+# Previous Fresh Finds
+
+<details>
+  <summary>Click to view previous Fresh Finds</summary>
 
 ### Ursula Replica Set (Packages) [460 SG]
 JP Name: ウルスラ・レプカ箱
@@ -93,23 +142,14 @@ This purchase includes the following item(s):
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Kraz Replica | Kraz Repca | クラウチ・レプカ | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q="クラウチ・レプカ"+pso2&tbm=isch) |
 
+## 6/22/2020
 
-
-# Fresh Finds Cost Table
-
-| Type of Cosmetic | Price Range|
-| ------------- | ------------- |
-| Outfit | 400 |
-| Hair | 160 |
-| Emotes | 160 - 200 |
-| Accessories | 60 - 160 |
-| Eyes | 60 - 80 |
-| Makeup | 80 |
-
-# Previous Fresh Finds
-
-<details>
-  <summary>Click to view previous Fresh Finds</summary>
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Crafter's Cape B | Crafter's Cloak B | クラフターズマントＢ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1389.html) |
+| Ursula Earrings | Ursula Earrings | ウルスライヤリング | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-384.html) |
+| Thick Frame Square Glasses: Red | Red Thick Square Glasses | 縁太スクエアメガネ　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22縁太スクエアメガネ赤%22+pso2&tbm=isch) |
+| Wrist Ribbon: Pink | Pink Wrist Ribbon | ピンクリストリボン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1186.html) |
 
 ## 6/21/2020
 
