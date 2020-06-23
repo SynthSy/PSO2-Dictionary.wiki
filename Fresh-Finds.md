@@ -59,7 +59,7 @@ This purchase includes the following item(s):
 | ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
 -->
 
-### Vasque Replica (Outfits) [400 SG]
+### Vasque Replica (Men's Outfits) [400 SG]
 JP Name: バスク・レプカ
 
 Fan Name: Bask Repca
@@ -70,7 +70,7 @@ This purchase includes the following item(s):
 | Vasque Replica | Bask Repca | バスク・レプカ | Unisex (Not Dyeable)| [Click here](https://www.google.com/search?q=%22バスク・レプカ%22+pso2&tbm=isch) |
 
 
-### Cursed Coat F Set (??) [?? SG]
+### Cursed Coat F Set (Packages) [520 SG]
 JP Name: カースドコートＦセット
 
 Fan Name: Cursed Coat F Set
@@ -82,16 +82,16 @@ This purchase includes the following item(s):
 | Cursed Layer | Cursed Layer | カースドレイヤー | Hair | [Click here](https://www.google.com/search?q=%22カースドレイヤー%22+pso2&tbm=isch) |
 
 
-### ?? (??) [?? SG]
-JP Name: ??
+### Cursed Coat M Set B (Packages) [520 SG]
+JP Name: カースドコートＭセットＢ
 
-Fan Name: ??
+Fan Name: Cursed Coat M Set B
 
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
-
+| Cursed Coat M | Cursed Coat M | カースドコートＭ | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22カースドコートＭ%22+pso2&tbm=isch) |
+| Cursed Hood | Cursed Hood | カースドフード | Accessory | [Click here](https://www.google.com/search?q=%22カースドフード%22+pso2&tbm=isch) |
 
 
 # Fresh Finds Cost Table
