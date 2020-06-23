@@ -1131,58 +1131,80 @@ This purchase includes the following item(s):
 ## 3/25/2020
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-
+| Sieg Jaeger: Shadow | Chic Jaeger Shadow | シークイェーガー影 | Male Outfit (Dyeable!) | ?? | [Click here](https://www.google.com/search?q=%22シークイェーガー影%22+pso2&tbm=isch) |
+| Pop Singer: Ruby | Pop Score Crimson | ポップスコア紅 | Female Outfit (Not Dyeable) | ?? | [Click here](https://www.google.com/search?q=%22ポップスコア紅%22+pso2&tbm=isch) |
+| Frilly Garter: White | White Cat Garter | ホワイトキャットガーター | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-1400.html) |
+| Double Cowlick L | Double Ahoge Large | 二本アホ毛　大 | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-353.html) |
 
 
 ## 3/24/2020
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-
+| Ribbon Wrap Tights: Red | Red Wrapped Ribbon Tights | 巻きリボン柄タイツ赤 | Accessory | ?? | [Click here](https://www.google.com/search?q=%22巻きリボン柄タイツ赤%22+pso2&tbm=isch) |
+| Feather Broach: Red | Red Feather Brooch | フェザーブローチ　赤 | Accessory | ?? | [Click here](https://www.google.com/search?q=%22フェザーブローチ赤%22+pso2&tbm=isch) |
+| ARKS Trainee Uniform F | ARKS Trainee F | アークス研修生女制服 | Female Outfit (Not Dyeable) | ?? | [Click here](https://www.google.com/search?q=%22アークス研修生女制服%22+pso2&tbm=isch) |
 
 
 ## 3/23/2020
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-
-
+| Stone Bead Necklace: Black | Black Gemstone Necklace | 玉石ネックレス　黒 | Accessory | ?? | [Click here](https://www.google.com/search?q=%22玉石ネックレス黒%22+pso2&tbm=isch) |
+| Stone Bead Bracelet: Black | Black Gemstone Bracelet | 玉石ブレスレット　黒 | Accessory | ?? | [Click here](https://www.google.com/search?q=%22玉石ブレスレット黒%22+pso2&tbm=isch) |
+| Fylling Robe: Snow | Feeling Robe Snow | フィーリングローブ雪 | Female Outfit (Dyeable!) | ?? | [Click here](https://www.google.com/search?q=%22フィーリングローブ雪%22+pso2&tbm=isch) |
+| 12: Frustrated | 12 "Frustrated" | 12「地団駄」 | Emote | ?? | [Click here](https://www.google.com/search?q=%22??%22+pso2&tbm=isch) |
 
 ## 3/22/2020
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-
+| Laced Socks & Gloves: Black | Black Lace Socks & Gloves | レース付ソックス＆手袋黒 | Accessory | ?? | [Click here](https://www.google.com/search?q=%22??%22+pso2&tbm=isch) |
+| Half Helmet: Black | Black Half Helmet | ハーフヘルメット　黒 | Accessory | ?? | [Click here](https://www.google.com/search?q=%22ハーフヘルメット黒%22+pso2&tbm=isch) |
+| Freed Piercing Gaze: Wild Flame | Unsealed Eye of Truth Inferno | 解放されし真眼　烈火 | Accessory | ?? | [Click here](https://www.google.com/search?q=%22解放されし真眼烈火%22+pso2&tbm=isch) |
+| Double Braid Ribbons: Red | Ribbon Twin Braids Red | リボンツインおさげ　赤 | Accessory | ?? | [Click here](https://www.google.com/search?q=%22リボンツインおさげ赤%22+pso2&tbm=isch) |
 
 
 ## 3/21/2020
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-
-
+| Wide Eyes (L) | Horizontal Eyes L | 横長瞳大 | Eyes | ?? | [Click here](https://www.google.com/search?q=%22横長瞳大%22+pso2&tbm=isch) |
+| Prim Headphones | Prim Headphones | プリムヘッドフォン | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-514.html) |
+| Little Prim | Little Prim | リトルプリム | Female Outfit (Dyeable!) | ?? | [Click here](https://www.google.com/search?q=%22リトルプリム%22+pso2&tbm=isch) |
+| Cossack Hat | Cossack Hat | コサックハット | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-2000.html) |
 
 ## 3/20/2020
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-
+| Perched Hawk: Brown | Perched Brown Falcon | 肩乗り茶鷹 | Accessory | ?? | [Click here](https://www.google.com/search?q=%22肩乗り茶鷹%22+pso2&tbm=isch) |
+| Honey Jacket | Honey Jacket | ハニージャケット | Female Outfit (Dyeable!) | ?? | [Click here](https://www.google.com/search?q=%22ハニージャケット%22+pso2&tbm=isch) |
+| Hawk Tail | Hawk Tail | ホークテイル | Accessory | ?? | [Click here](https://www.google.com/search?q=%22ホークテイル%22+pso2&tbm=isch) |
+| Gothic Claws: Gold | Gold Gothic Claws | ゴシッククロウ　金 | Accessory | ?? | [Click here](https://www.google.com/search?q=%22ゴシッククロウ金%22+pso2&tbm=isch) |
 
 
 ## 3/19/2020
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-
+| Scrunchie: Pink | Pink Scrunchie | ピンクシュシュ | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-333.html) |
+| Rappy Tights | Rappy Tights | ラッピータイツ | Accessory | ?? | [Click here](https://www.google.com/search?q=%22ラッピータイツ%22+pso2&tbm=isch) |
+| Pop Singer: Shadow | Pop Score Shadow | ポップスコア影 | Female Outfit (Not Dyeable) | ?? | [Click here](https://www.google.com/search?q=%22ポップスコア影%22+pso2&tbm=isch) |
+| Horse Ears | Horse Ears | ウマ耳 | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-1076.html) |
 
 
 ## 3/18/2020
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-
-
+| Tail: White | White Tail | ホワイトテイル | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-321.html) |
+| Ribbon Barrette: Blue | Blue Ribboned Barrette | リボン付きバレッタ　青 | Accessory | ?? | [Click here](https://www.google.com/search?q=%22リボン付きバレッタ青%22+pso2&tbm=isch) |
+| Kitty Eyepatch: Black | Cat Eyepatch Black | ネコアイパッチ　黒 | Accessory | ?? | [Click here](https://www.google.com/search?q=%22ネコアイパッチ黒%22+pso2&tbm=isch) |
+| 20: Pose 3 | 20 "Pose 3" | 20「ポーズ３」 | Emote | ?? | [Click here](https://www.youtube.com/watch?v=pb45b90oDuU) |
 
 
 ## 3/17/2020
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-
-
-
+| Twin Thrusters | Twin Verniers | ツインバーニア | Accessory | ?? | [Click here](https://www.google.com/search?q=%22ツインバーニア%22+pso2&tbm=isch) |
+| Pop Singer | Pop Score | ポップスコア | Female Outfit (Not Dyeable) | ?? | [Click here](https://www.google.com/search?q=%22ポップスコア%22+pso2&tbm=isch) |
+| Panda Head-mount | Head-Riding Panda | 頭乗りパンダ | Accessory | ?? | [Click here](https://www.google.com/search?q=%22頭乗りパンダ%22+pso2&tbm=isch) |
+| Evolution Device: Kirizo | Evo. Device/Kirizo | 進化デバイス／キリゾー | Evolution Device | ?? | [Click here](https://www.google.com/search?q=%22??%22+pso2&tbm=isch) |
+| Belted Tome: Blue | Strapped Old Book Blue | 古書ストラップ　青 | Accessory | ?? | [Click here](https://www.google.com/search?q=%22古書ストラップ青%22+pso2&tbm=isch) |
 
 </details>
 
