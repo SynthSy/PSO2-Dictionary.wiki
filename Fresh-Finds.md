@@ -44,7 +44,7 @@ Default table:
 | Freed Piercing Gaze: Black Flame | Unsealed Eye of Truth Dark Flare | 解放されし真眼　黒炎 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22解放されし真眼黒炎%22+pso2&tbm=isch) |
 | Bat Wing Hairband: Black | Black Bat Headband | コウモリカチューシャ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22コウモリカチューシャ黒%22+pso2&tbm=isch) |
 | Spangly Bag C | Sequin Bag C | スパンコールバッグＣ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22スパンコールバッグＣ%22+pso2&tbm=isch) |
-| Gothic Claws: Black | Black Gothic Claws | ゴシッククロウ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシッククロウ黒%22+pso2&tbm=isch) |
+| Gothic Claws: Black | Black Gothic Claws | ゴシッククロウ　黒 | Accessory | 80 | [Click here](http://www.bumped.org/psublog/wp-content/uploads/2019/06/Black-Gothic-Claws.jpg) |
 
 <!---
 Default weekly:
