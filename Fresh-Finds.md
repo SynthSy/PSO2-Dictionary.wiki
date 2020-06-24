@@ -42,9 +42,9 @@ Default table:
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 23: Show off Back | 23 "Back Pride" | 23「背中自慢」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=bD8NzGXVHpM) |
-| Ankle Wings: White | White Foot Wing | ホワイトフットウィング | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-255.html) |
-| Pastry Apron: Orange | Orange Pastry Apron | オレンジパティシエプロン | Female Outfit (Not Dyeable) | ?? | [Click here](https://www.google.com/search?q=%22オレンジパティシエプロン%22+pso2&tbm=isch) |
-| Checkered Casquette Hat: Blue | Blue Checkered Casquette | チェックキャスケット　青 | Accessory | ?? | [Click here](https://www.google.com/search?q=%22チェックキャスケット青%22+pso2&tbm=isch) |
+| Ankle Wings: White | White Foot Wing | ホワイトフットウィング | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-255.html) |
+| Pastry Apron: Orange | Orange Pastry Apron | オレンジパティシエプロン | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22オレンジパティシエプロン%22+pso2&tbm=isch) |
+| Checkered Casquette Hat: Blue | Blue Checkered Casquette | チェックキャスケット　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22チェックキャスケット青%22+pso2&tbm=isch) |
 
 
 <!---
