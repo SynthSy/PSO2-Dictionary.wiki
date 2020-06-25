@@ -41,7 +41,7 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Aurora Long Hair | Aurora Long Hair | アウロラロングヘア | Hair | 160| [Click here](https://www.google.com/search?q=%22??%22+pso2&tbm=isch) |
+| Aurora Long Hair | Aurora Long Hair | アウロラロングヘア | Hair | 160| [Click here](https://www.google.com/search?q=%22アウロラロングヘア%22+pso2&tbm=isch) |
 | Granvina Dress | Granvina Dress | グランヴィナドレス | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22グランヴィナドレス%22+pso2&tbm=isch) |
 | Granvina Headgear | Granvina Headgear | グランヴィナヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22グランヴィナヘッドギア%22+pso2&tbm=isch) |
 | Ribbon Barrette: White | White Ribboned Barrette | リボン付きバレッタ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22リボン付きバレッタ白%22+pso2&tbm=isch) |
