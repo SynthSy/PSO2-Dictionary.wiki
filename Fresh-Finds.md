@@ -37,15 +37,14 @@ Default table:
 
 -->
 
-## 6/24/2020
+## 6/25/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 23: Show off Back | 23 "Back Pride" | 23「背中自慢」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=bD8NzGXVHpM) |
-| Ankle Wings: White | White Foot Wing | ホワイトフットウィング | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-255.html) |
-| Pastry Apron: Orange | Orange Pastry Apron | オレンジパティシエプロン | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22オレンジパティシエプロン%22+pso2&tbm=isch) |
-| Checkered Casquette Hat: Blue | Blue Checkered Casquette | チェックキャスケット　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22チェックキャスケット青%22+pso2&tbm=isch) |
-
+| Aurora Long Hair | Aurora Long Hair | アウロラロングヘア | Hair | 160| [Click here](https://www.google.com/search?q=%22??%22+pso2&tbm=isch) |
+| Granvina Dress | Granvina Dress | グランヴィナドレス | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22グランヴィナドレス%22+pso2&tbm=isch) |
+| Granvina Headgear | Granvina Headgear | グランヴィナヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22グランヴィナヘッドギア%22+pso2&tbm=isch) |
+| Ribbon Barrette: White | White Ribboned Barrette | リボン付きバレッタ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22リボン付きバレッタ白%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -111,6 +110,25 @@ This purchase includes the following item(s):
 <details>
   <summary>Click to view previous Fresh Finds</summary>
 
+## 6/24/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 23: Show off Back | 23 "Back Pride" | 23「背中自慢」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=bD8NzGXVHpM) |
+| Ankle Wings: White | White Foot Wing | ホワイトフットウィング | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-255.html) |
+| Pastry Apron: Orange | Orange Pastry Apron | オレンジパティシエプロン | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22オレンジパティシエプロン%22+pso2&tbm=isch) |
+| Checkered Casquette Hat: Blue | Blue Checkered Casquette | チェックキャスケット　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22チェックキャスケット青%22+pso2&tbm=isch) |
+
+## 6/23/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Freed Piercing Gaze: Black Flame | Unsealed Eye of Truth Dark Flare | 解放されし真眼　黒炎 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22解放されし真眼黒炎%22+pso2&tbm=isch) |
+| Bat Wing Hairband: Black | Black Bat Headband | コウモリカチューシャ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22コウモリカチューシャ黒%22+pso2&tbm=isch) |
+| Spangly Bag C | Sequin Bag C | スパンコールバッグＣ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22スパンコールバッグＣ%22+pso2&tbm=isch) |
+| Gothic Claws: Black | Black Gothic Claws | ゴシッククロウ　黒 | Accessory | 80 | [Click here](http://www.bumped.org/psublog/wp-content/uploads/2019/06/Black-Gothic-Claws.jpg) |
+
+
 ### Ursula Replica Set (Packages) [460 SG]
 JP Name: ウルスラ・レプカ箱
 
@@ -142,16 +160,6 @@ This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Kraz Replica | Kraz Repca | クラウチ・レプカ | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q="クラウチ・レプカ"+pso2&tbm=isch) |
-
-## 6/23/2020
-
-| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Freed Piercing Gaze: Black Flame | Unsealed Eye of Truth Dark Flare | 解放されし真眼　黒炎 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22解放されし真眼黒炎%22+pso2&tbm=isch) |
-| Bat Wing Hairband: Black | Black Bat Headband | コウモリカチューシャ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22コウモリカチューシャ黒%22+pso2&tbm=isch) |
-| Spangly Bag C | Sequin Bag C | スパンコールバッグＣ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22スパンコールバッグＣ%22+pso2&tbm=isch) |
-| Gothic Claws: Black | Black Gothic Claws | ゴシッククロウ　黒 | Accessory | 80 | [Click here](http://www.bumped.org/psublog/wp-content/uploads/2019/06/Black-Gothic-Claws.jpg) |
-
 
 ## 6/22/2020
 
