@@ -37,14 +37,14 @@ Default table:
 
 -->
 
-## 6/26/2020
+## 6/27/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Frog Hat | Frog Hat | カエルハット | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カエルハット%22+pso2&tbm=isch) |
-| Hydrangea Earrings: Purple | Purple Hydrangea Earrings | あじさいピアス　紫 | Accessory | 80 | [Click here](https://i.imgur.com/AWCgmYM.png) |
-| Raccoon Tail: Brown | Brown Raccoon Tail | アライグマのシッポ　茶 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22アライグマのシッポ茶%22+pso2&tbm=isch) |
-| Lillipan Head B | Lillipan Head B | リリーパヘッドＢ | Accessory | 160 | [Click here](https://www.google.com/search?q=リリーパヘッドＢ+pso2&tbm=isch) |
+| Antique Wings | Antique Wings | アンティークウィング | Accessory | 160 | [Click here](https://www.google.com/search?q=%22アンティークウィング%22+pso2&tbm=isch) |
+| Dual Antennas: Gold | Gold Double Antenna | ダブルアンテナ　金 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ダブルアンテナ金%22+pso2&tbm=isch) |
+| Cross Eyes: White (L) | White Cross Eye Large | ホワイトクロスアイ　大 | Eyes | 80 | [Click here](https://www.google.com/search?q=%22ホワイトクロスアイ大%22+pso2&tbm=isch) |
+| Scope Goggles: Silver | Silver Scope Gadget | スコープガジェット　銀 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22スコープガジェット銀%22+pso2&tbm=isch) |
 
 
 <!---
@@ -110,6 +110,16 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 6/26/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Frog Hat | Frog Hat | カエルハット | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カエルハット%22+pso2&tbm=isch) |
+| Hydrangea Earrings: Purple | Purple Hydrangea Earrings | あじさいピアス　紫 | Accessory | 80 | [Click here](https://i.imgur.com/AWCgmYM.png) |
+| Raccoon Tail: Brown | Brown Raccoon Tail | アライグマのシッポ　茶 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22アライグマのシッポ茶%22+pso2&tbm=isch) |
+| Lillipan Head B | Lillipan Head B | リリーパヘッドＢ | Accessory | 160 | [Click here](https://www.google.com/search?q=リリーパヘッドＢ+pso2&tbm=isch) |
+
 
 ## 6/25/2020
 
