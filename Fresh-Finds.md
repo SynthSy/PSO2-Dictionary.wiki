@@ -37,15 +37,14 @@ Default table:
 
 -->
 
-## 6/27/2020
+## 6/28/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Antique Wings | Antique Wings | アンティークウィング | Accessory | 160 | [Click here](https://www.google.com/search?q=%22アンティークウィング%22+pso2&tbm=isch) |
-| Dual Antennas: Gold | Gold Double Antenna | ダブルアンテナ　金 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ダブルアンテナ金%22+pso2&tbm=isch) |
-| Cross Eyes: White (L) | White Cross Eye Large | ホワイトクロスアイ　大 | Eyes | 80 | [Click here](https://www.google.com/search?q=%22ホワイトクロスアイ大%22+pso2&tbm=isch) |
-| Scope Goggles: Silver | Silver Scope Gadget | スコープガジェット　銀 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22スコープガジェット銀%22+pso2&tbm=isch) |
-
+| Restraint Mask | Restraint Mask | 拘束マスク | Accessory | 80 | [Click here](https://www.google.com/search?q=%22拘束マスク%22+pso2&tbm=isch) |
+| Blade Tail B | Tail Blade B | ブレードテイルＢ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1526.html) |
+| Youth Attire F: Ruby | Slight Little F Crimson | スライトリトルＦ紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22スライトリトルＦ紅%22+pso2&tbm=isch) |
+| School Tights F: Black | Black School Socks F | スクールソックスＦ　黒 | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22スクールソックスＦ黒%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -110,6 +109,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 6/27/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Antique Wings | Antique Wings | アンティークウィング | Accessory | 160 | [Click here](https://www.google.com/search?q=%22アンティークウィング%22+pso2&tbm=isch) |
+| Dual Antennas: Gold | Gold Double Antenna | ダブルアンテナ　金 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ダブルアンテナ金%22+pso2&tbm=isch) |
+| Cross Eyes: White (L) | White Cross Eye Large | ホワイトクロスアイ　大 | Eyes | 80 | [Click here](https://www.google.com/search?q=%22ホワイトクロスアイ大%22+pso2&tbm=isch) |
+| Scope Goggles: Silver | Silver Scope Gadget | スコープガジェット　銀 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22スコープガジェット銀%22+pso2&tbm=isch) |
 
 ## 6/26/2020
 
