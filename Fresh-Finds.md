@@ -37,14 +37,14 @@ Default table:
 
 -->
 
-## 6/28/2020
+## 6/29/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Restraint Mask | Restraint Mask | 拘束マスク | Accessory | 80 | [Click here](https://www.google.com/search?q=%22拘束マスク%22+pso2&tbm=isch) |
-| Blade Tail B | Tail Blade B | ブレードテイルＢ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1526.html) |
-| Youth Attire F: Ruby | Slight Little F Crimson | スライトリトルＦ紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22スライトリトルＦ紅%22+pso2&tbm=isch) |
-| School Tights F: Black | Black School Socks F | スクールソックスＦ　黒 | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22スクールソックスＦ黒%22+pso2&tbm=isch) |
+| Cursed Layer | Cursed Layer | カースドレイヤー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22カースドレイヤー%22+pso2&tbm=isch) |
+| Agnis Tattoo M | Aginis Tattoo M | アギニスタトゥーＭ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22アギニスタトゥーＭ%22+pso2&tbm=isch) |
+| Leg Devil Wings: Black | Black L Devil Wings | ブラックＬデビルウィング | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ブラックＬデビルウィング%22+pso2&tbm=isch) |
+| Fringe Boots: Brown | Brown Fringe Boots | フリンジブーツ　茶 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22フリンジブーツ茶%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -109,6 +109,16 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 6/28/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Restraint Mask | Restraint Mask | 拘束マスク | Accessory | 80 | [Click here](https://www.google.com/search?q=%22拘束マスク%22+pso2&tbm=isch) |
+| Blade Tail B | Tail Blade B | ブレードテイルＢ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1526.html) |
+| Youth Attire F: Ruby | Slight Little F Crimson | スライトリトルＦ紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22スライトリトルＦ紅%22+pso2&tbm=isch) |
+| School Tights F: Black | Black School Socks F | スクールソックスＦ　黒 | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22スクールソックスＦ黒%22+pso2&tbm=isch) |
+
 
 ## 6/27/2020
 
