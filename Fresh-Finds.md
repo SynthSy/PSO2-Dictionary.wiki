@@ -44,7 +44,7 @@ Default table:
 | Cursed Layer | Cursed Layer | カースドレイヤー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22カースドレイヤー%22+pso2&tbm=isch) |
 | Agnis Tattoo M | Aginis Tattoo M | アギニスタトゥーＭ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22アギニスタトゥーＭ%22+pso2&tbm=isch) |
 | Leg Devil Wings: Black | Black L Devil Wings | ブラックＬデビルウィング | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ブラックＬデビルウィング%22+pso2&tbm=isch) |
-| Fringe Boots: Brown | Brown Fringe Boots | フリンジブーツ　茶 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22フリンジブーツ茶%22+pso2&tbm=isch) |
+| Fringe Boots: Brown | Brown Fringe Boots | フリンジブーツ　茶 | Accessory | 80 | [Click here](https://www.google.com/search?q=フリンジブーツ茶+pso2&tbm=isch) |
 
 <!---
 Default weekly:
