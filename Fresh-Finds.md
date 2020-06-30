@@ -37,14 +37,14 @@ Default table:
 
 -->
 
-## 6/29/2020
+## 6/30/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Cursed Layer | Cursed Layer | カースドレイヤー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22カースドレイヤー%22+pso2&tbm=isch) |
-| Agnis Tattoo M | Aginis Tattoo M | アギニスタトゥーＭ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22アギニスタトゥーＭ%22+pso2&tbm=isch) |
-| Leg Devil Wings: Black | Black L Devil Wings | ブラックＬデビルウィング | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ブラックＬデビルウィング%22+pso2&tbm=isch) |
-| Fringe Boots: Brown | Brown Fringe Boots | フリンジブーツ　茶 | Accessory | 80 | [Click here](https://www.google.com/search?q=フリンジブーツ茶+pso2&tbm=isch) |
+| Mohawk | Mohawk | モヒカン | Hair | 160 | [Click here](https://www.google.com/search?q=%22モヒカン%22+pso2&tbm=isch) |
+| Vasque Replica: Shadow | Bask Repca Shadow | バスク・レプカ影 | Unisex Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22バスク・レプカ影%22+pso2&tbm=isch) |
+| Cursed Coat F: Shadow | Cursed Coat F Shadow | カースドコートＦ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カースドコートＦ影%22+pso2&tbm=isch) |
+| Rose Eyepatch B | Rose Eye Patch B | ローズアイパッチＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1973.html) |
 
 <!---
 Default weekly:
@@ -109,6 +109,16 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 6/29/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Cursed Layer | Cursed Layer | カースドレイヤー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22カースドレイヤー%22+pso2&tbm=isch) |
+| Agnis Tattoo M | Aginis Tattoo M | アギニスタトゥーＭ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22アギニスタトゥーＭ%22+pso2&tbm=isch) |
+| Leg Devil Wings: Black | Black L Devil Wings | ブラックＬデビルウィング | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ブラックＬデビルウィング%22+pso2&tbm=isch) |
+| Fringe Boots: Brown | Brown Fringe Boots | フリンジブーツ　茶 | Accessory | 80 | [Click here](https://www.google.com/search?q=フリンジブーツ茶+pso2&tbm=isch) |
+
 
 ## 6/28/2020
 
