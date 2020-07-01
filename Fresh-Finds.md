@@ -37,14 +37,15 @@ Default table:
 
 -->
 
-## 6/30/2020
+## 7/1/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Mohawk | Mohawk | モヒカン | Hair | 160 | [Click here](https://www.google.com/search?q=%22モヒカン%22+pso2&tbm=isch) |
-| Vasque Replica: Shadow | Bask Repca Shadow | バスク・レプカ影 | Unisex Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22バスク・レプカ影%22+pso2&tbm=isch) |
-| Cursed Coat F: Shadow | Cursed Coat F Shadow | カースドコートＦ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カースドコートＦ影%22+pso2&tbm=isch) |
-| Rose Eyepatch B | Rose Eye Patch B | ローズアイパッチＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1973.html) |
+| Sealed Piercing Gaze | Sealed Eye of Truth | 封印されし真眼 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-674.html) |
+| Metal Wings B | Metal Wings B | メタルウィングＢ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1905.html) |
+| Agnis Tattoo F | Aginis Tattoo F | アギニスタトゥーＦ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22アギニスタトゥーＦ%22+pso2&tbm=isch) |
+| Jewel Chain: Black | Jewel Chain Black | ジュエルチェーン　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ジュエルチェーン黒%22+pso2&tbm=isch) |
+
 
 <!---
 Default weekly:
@@ -109,6 +110,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 6/30/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Mohawk | Mohawk | モヒカン | Hair | 160 | [Click here](https://www.google.com/search?q=%22モヒカン%22+pso2&tbm=isch) |
+| Vasque Replica: Shadow | Bask Repca Shadow | バスク・レプカ影 | Unisex Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22バスク・レプカ影%22+pso2&tbm=isch) |
+| Cursed Coat F: Shadow | Cursed Coat F Shadow | カースドコートＦ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カースドコートＦ影%22+pso2&tbm=isch) |
+| Rose Eyepatch B | Rose Eye Patch B | ローズアイパッチＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1973.html) |
 
 ## 6/29/2020
 
