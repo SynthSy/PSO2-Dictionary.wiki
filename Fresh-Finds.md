@@ -41,11 +41,10 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Sealed Piercing Gaze | Sealed Eye of Truth | 封印されし真眼 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-674.html) |
-| Metal Wings B | Metal Wings B | メタルウィングＢ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1905.html) |
-| Agnis Tattoo F | Aginis Tattoo F | アギニスタトゥーＦ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22アギニスタトゥーＦ%22+pso2&tbm=isch) |
-| Jewel Chain: Black | Jewel Chain Black | ジュエルチェーン　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ジュエルチェーン黒%22+pso2&tbm=isch) |
-
+| Fluffy Cat Ears | Fluffy Cat Ears | もふもふネコ耳 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-679.html) |
+| Frog Corsage | Frog Corsage | カエルコサージュ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カエルコサージュ%22+pso2&tbm=isch) |
+| Dark Eyes (L) | Dark Eyes L | ダークアイ 大 | Eyes | 60 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1219.html) |
+| Cursed Hood B | Cursed Hood B | カースドフードＢ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22カースドフードＢ%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -110,6 +109,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 7/1/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Sealed Piercing Gaze | Sealed Eye of Truth | 封印されし真眼 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-674.html) |
+| Metal Wings B | Metal Wings B | メタルウィングＢ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1905.html) |
+| Agnis Tattoo F | Aginis Tattoo F | アギニスタトゥーＦ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22アギニスタトゥーＦ%22+pso2&tbm=isch) |
+| Jewel Chain: Black | Jewel Chain Black | ジュエルチェーン　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ジュエルチェーン黒%22+pso2&tbm=isch) |
 
 ## 6/30/2020
 
