@@ -37,14 +37,14 @@ Default table:
 
 -->
 
-## 7/3/2020
+## 7/4/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 117: Fireworks | 117 "Fireworks" | 117「花火」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=EGPi_dG_cwg) |
-| Blade Balloons B | Blade Balloons B | ブレードバルーンＢ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ブレードバルーンＢ%22+pso2&tbm=isch) |
-| Cursed Hood | Cursed Hood | カースドフード | Hair | 160 | [Click here](https://www.google.com/search?q=%22カースドフード%22+pso2&tbm=isch) |
-| Cross Eyes: White (S) | White Cross Eye Small | ホワイトクロスアイ　小 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22ホワイトクロスアイ小%22+pso2&tbm=isch) |
+| Double Cowlick S | Double Ahoge Small | 二本アホ毛　小 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-351.html) |
+| Fluffy Afro | Fluffy Afro | ふんわりアフロ | Hair | 160 | [Click here](https://www.google.com/search?q=%22ふんわりアフロ%22+pso2&tbm=isch) |
+| Dark Eyes (S) | Dark Eyes S | ダークアイ 小 | Eyes | 60 | [Click here](<https://www.google.com/search?q=%22ダークアイ 小"+pso2&tbm=isch>) |
+| Zoron Pillars | Zoron Pillars | ゾロンピラー | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ゾロンピラー%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -109,6 +109,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 7/3/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 117: Fireworks | 117 "Fireworks" | 117「花火」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=EGPi_dG_cwg) |
+| Blade Balloons B | Blade Balloons B | ブレードバルーンＢ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ブレードバルーンＢ%22+pso2&tbm=isch) |
+| Cursed Hood | Cursed Hood | カースドフード | Hair | 160 | [Click here](https://www.google.com/search?q=%22カースドフード%22+pso2&tbm=isch) |
+| Cross Eyes: White (S) | White Cross Eye Small | ホワイトクロスアイ　小 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22ホワイトクロスアイ小%22+pso2&tbm=isch) |
 
 
 ## 7/2/2020
