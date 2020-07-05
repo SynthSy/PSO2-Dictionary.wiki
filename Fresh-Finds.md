@@ -37,14 +37,14 @@ Default table:
 
 -->
 
-## 7/4/2020
+## 7/5/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Double Cowlick S | Double Ahoge Small | 二本アホ毛　小 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-351.html) |
-| Fluffy Afro | Fluffy Afro | ふんわりアフロ | Hair | 160 | [Click here](https://www.google.com/search?q=%22ふんわりアフロ%22+pso2&tbm=isch) |
-| Dark Eyes (S) | Dark Eyes S | ダークアイ 小 | Eyes | 60 | [Click here](<https://www.google.com/search?q=%22ダークアイ 小"+pso2&tbm=isch>) |
-| Zoron Pillars | Zoron Pillars | ゾロンピラー | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ゾロンピラー%22+pso2&tbm=isch) |
+| Cat Whiskers | Cat Whiskers | ネコのひげ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-676.html) |
+| Vertical Curl Extensions | Winding Rolls Extensions | 縦巻きロールエクステ | Accessory | 80 | [Click here](http://airial4.blog.fc2.com/blog-entry-272.html) |
+| Cursed Coat M: Shadow | Cursed Coat M Shadow | カースドコートＭ影 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カースドコートＭ影%22+pso2&tbm=isch) |
+| Scrunchie: Blue | Blue Scrunchie | ブルーシュシュ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-334.html) |
 
 <!---
 Default weekly:
@@ -109,6 +109,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 7/4/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Double Cowlick S | Double Ahoge Small | 二本アホ毛　小 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-351.html) |
+| Fluffy Afro | Fluffy Afro | ふんわりアフロ | Hair | 160 | [Click here](https://www.google.com/search?q=%22ふんわりアフロ%22+pso2&tbm=isch) |
+| Dark Eyes (S) | Dark Eyes S | ダークアイ 小 | Eyes | 60 | [Click here](<https://www.google.com/search?q=%22ダークアイ 小"+pso2&tbm=isch>) |
+| Zoron Pillars | Zoron Pillars | ゾロンピラー | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ゾロンピラー%22+pso2&tbm=isch) |
 
 ## 7/3/2020
 
