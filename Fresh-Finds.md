@@ -37,14 +37,16 @@ Default table:
 
 -->
 
-## 7/5/2020
+## 7/6/2020
+
+Sorry this one was late, I was too sick to get out of bed for a bit.
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Cat Whiskers | Cat Whiskers | ネコのひげ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-676.html) |
-| Vertical Curl Extensions | Winding Rolls Extensions | 縦巻きロールエクステ | Accessory | 80 | [Click here](http://airial4.blog.fc2.com/blog-entry-272.html) |
-| Cursed Coat M: Shadow | Cursed Coat M Shadow | カースドコートＭ影 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カースドコートＭ影%22+pso2&tbm=isch) |
-| Scrunchie: Blue | Blue Scrunchie | ブルーシュシュ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-334.html) |
+| 206: Dance 37 | 206 "Dance 37" | 206「ダンス３７」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=kThy5He4xtI) |
+| Black Wing Barrettes | Black Wing Barrette | ブラックウィングバレッタ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-659.html) |
+| Ribbon Braid L: White | White Ribbon Braid L | リボンおさげＬ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22リボンおさげＬ白%22+pso2&tbm=isch) |
+| Droplet Earrings: White | White Rain Earrings | レインイヤリング　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22レインイヤリング白%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -109,6 +111,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 7/5/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Cat Whiskers | Cat Whiskers | ネコのひげ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-676.html) |
+| Vertical Curl Extensions | Winding Rolls Extensions | 縦巻きロールエクステ | Accessory | 80 | [Click here](http://airial4.blog.fc2.com/blog-entry-272.html) |
+| Cursed Coat M: Shadow | Cursed Coat M Shadow | カースドコートＭ影 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カースドコートＭ影%22+pso2&tbm=isch) |
+| Scrunchie: Blue | Blue Scrunchie | ブルーシュシュ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-334.html) |
 
 ## 7/4/2020
 
