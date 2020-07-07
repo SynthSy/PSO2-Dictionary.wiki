@@ -69,25 +69,25 @@ This purchase includes the following item(s):
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Feather Yukata | Yukata Via | ユカタヴィア | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q="ユカタヴィア"+pso2&tbm=isch) |
 
-### ?? (??) [?? SG]
-JP Name: ??
+### Flowing Yukata (Women's Outfits) [400 SG]
+JP Name: ユカタリュウスイ
 
-Fan Name: ??
-
-This purchase includes the following item(s):
-| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
-
-### ?? (??) [?? SG]
-JP Name: ??
-
-Fan Name: ??
+Fan Name: Yukata Ryuusui
 
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| Flowing Yukata | Yukata Ryuusui | ユカタリュウスイ | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q="ユカタリュウスイ"+pso2&tbm=isch) |
+
+### Jinbebaoli (Men's Outfits) [400 SG]
+JP Name: ジンヴェバオリ
+
+Fan Name: Jinvebaori
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Jinbebaoli | Jinvebaori | ジンヴェバオリ | Male Outfit (Not Dyable) | [Click here](https://www.google.com/search?q="ジンヴェバオリ"+pso2&tbm=isch) |
 
 # Fresh Finds Cost Table
 
