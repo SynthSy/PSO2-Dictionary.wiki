@@ -37,16 +37,14 @@ Default table:
 
 -->
 
-## 7/6/2020
-
-Sorry this one was late, I was too sick to get out of bed for a bit.
+## 7/7/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 206: Dance 37 | 206 "Dance 37" | 206「ダンス３７」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=kThy5He4xtI) |
-| Black Wing Barrettes | Black Wing Barrette | ブラックウィングバレッタ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-659.html) |
-| Ribbon Braid L: White | White Ribbon Braid L | リボンおさげＬ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22リボンおさげＬ白%22+pso2&tbm=isch) |
-| Droplet Earrings: White | White Rain Earrings | レインイヤリング　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22レインイヤリング白%22+pso2&tbm=isch) |
+| Young Princess Extensions | Otohime Extensions | 乙姫エクステ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22乙姫エクステ%22+pso2&tbm=isch) |
+| Dragon Yukata F | Yukata Grythis F | ユカタグリシスＦ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユカタグリシスＦ%22+pso2&tbm=isch) |
+| Starry Sky Ribbon | Starry Sky Ribbon | 星空リボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22星空リボン%22+pso2&tbm=isch) |
+| Starry Sky Stole | Starry Sky Stole | 星空ストール | Accessory | 80 | [Click here](https://www.google.com/search?q=%22星空ストール%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -60,6 +58,23 @@ This purchase includes the following item(s):
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
 -->
+
+
+# Fresh Finds Cost Table
+
+| Type of Cosmetic | Price Range|
+| ------------- | ------------- |
+| Outfit | 400 |
+| Hair | 160 |
+| Emotes | 160 - 200 |
+| Accessories | 60 - 160 |
+| Eyes | 60 - 80 |
+| Makeup | 80 |
+
+# Previous Fresh Finds
+
+<details>
+  <summary>Click to view previous Fresh Finds</summary>
 
 ### Vasque Replica (Men's Outfits) [400 SG]
 JP Name: バスク・レプカ
@@ -96,21 +111,15 @@ This purchase includes the following item(s):
 | Cursed Hood | Cursed Hood | カースドフード | Hair | [Click here](https://www.google.com/search?q=%22カースドフード%22+pso2&tbm=isch) |
 
 
-# Fresh Finds Cost Table
+## 7/6/2020
 
-| Type of Cosmetic | Price Range|
-| ------------- | ------------- |
-| Outfit | 400 |
-| Hair | 160 |
-| Emotes | 160 - 200 |
-| Accessories | 60 - 160 |
-| Eyes | 60 - 80 |
-| Makeup | 80 |
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 206: Dance 37 | 206 "Dance 37" | 206「ダンス３７」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=kThy5He4xtI) |
+| Black Wing Barrettes | Black Wing Barrette | ブラックウィングバレッタ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-659.html) |
+| Ribbon Braid L: White | White Ribbon Braid L | リボンおさげＬ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22リボンおさげＬ白%22+pso2&tbm=isch) |
+| Droplet Earrings: White | White Rain Earrings | レインイヤリング　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22レインイヤリング白%22+pso2&tbm=isch) |
 
-# Previous Fresh Finds
-
-<details>
-  <summary>Click to view previous Fresh Finds</summary>
 
 ## 7/5/2020
 
