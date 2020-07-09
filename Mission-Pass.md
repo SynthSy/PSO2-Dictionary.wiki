@@ -121,7 +121,7 @@ Default Mission Pass Layout Table:
 | Tier | Normal Rewards | Gold Rewards |
 | ------------- | ------------- | ------------- | 
 | 01 | EXP Earned +100% x2 | Undereye Beauty Mark A, Undereye Beauty Mark B, Half Scape Doll x2, Izane Crystal x4 <br><b>or</b><br>Mission Badge x2, Triboost +100% x2, Half Scape Doll x2, Izane Crystal x4 |
-| 02 | Rising Weapons Badge x3 | Rising Weapons Badge x5 |
+| 02 | Rising Weapons Badge x10 | Rising Weapons Badge x15 |
 | 03 | Rare Drop Rate +150% x2 | Lambda Grinder, Grinder x5|
 | 04 | * Hoshi Ai | Triboost +50% x3 |
 | 05 | Rappy Platter | Nono Schwantz Female Cast Set, EX-Cube, Photon Sphere x3<br><b>or</b><br>Mission Badge x4, Triboost + 100% x2, EX-Cube, Photon Sphere x3 |
