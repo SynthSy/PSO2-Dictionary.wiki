@@ -292,7 +292,7 @@ Default Mission Pass Layout Table:
 | 02 | Rising Weapons Badge x3 | Rising Weapons Badge x5 |
 | 03 | None | Lambda Grinder, Grinder x5|
 | 04 | * Rose Saber | Triboost +50% x3 |
-| 05 | None | Belga Cast Set, 2 others<br><b>or</b><br>Photon Sphere x3, Triboost + 100% x2, EX-Cube, Other x1 |
+| 05 | None | Belga Cast Set, Photon Wings, Photon Wings B<br><b>or</b><br>Photon Sphere x3, Triboost + 100% x2, EX-Cube, Other x1 |
 | 06 | SG 5 Ticket x5 | Chin Beauty Mark A, Chin Beauty Mark B, SG 5 Ticket x5 <br><b>or</b><br>Mission Badge x2, Triboost +100% x2, SG 5 Ticket x5 |
 | 07 | None | Great Enhancement Aid +50% x2 |
 | 08 | Mission Badge x10 | Zamlord, Head Accessory, Mission Badge x10<br><b>or</b><br>Triboost +100% x2, Mission Badge x12  |
@@ -319,7 +319,7 @@ Default Mission Pass Layout Table:
 | 29 | None | Joker Cast Set, Augmentation Aid +10% x2<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
 | 30 | Mission Badge x10 | Lamia Cast Set<br><b>or</b><br>Mission Badge x4, Triboost +100% x2 |
 | 31 | EXP Earned +100% x3 | Tier 8 cosmetics, Mission Badge x(4 - number of cosmetics)<br><b>or</b><br>Tier 18 cosmetics, Mission Badge x(4 - number of cosmetics)<br><b>or</b><br>Tier 10 Cast Set<br><b>or</b><br>Tier 5 Cast Set |
-| 32 | SG 5 Ticket x5 | Tier 6 cosmetic (Choose one), SG 5 Ticket x5, Salon Free Pass |
+| 32 | SG 5 Ticket x5 | Tier 6 cosmetic (Choose one), SG 5 Ticket x5, Salon Free Pass <br><b>or</b><br> Tier 5 cosmetic (Choose one), SG 5 Ticket x5, Salon Free Pass |
 | 33 | Triboost +50% x3 | Affix Augment (Melee)<br><b>or</b><br>Affix Augment (Ranged)<br><b>or</b><br>Affix Augment (Technique) |
 | 34 | Mission Badge x10 | Tier 1 cosmetic (Choose one), Mission Badge x10, Color-Change Pass |
 | 35 | Rare Drop Rate +250% x3 | Tier 27 outfit, Mission Badge x3<br><b>or</b><br>Tier 28 outfit, Mission Badge x3<br><b>or</b><br>Tier 29 Cast Set<br><b>or</b><br>Tier 30 Cast Set |
