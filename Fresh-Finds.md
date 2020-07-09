@@ -41,10 +41,10 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Skirt Booster | Skirt Booster | スカートブースター | Accessory | 160 | [Click here](https://www.google.com/search?q=%22スカートブースター%22+pso2&tbm=isch) |
-| Dragon Yukata M | Yukata Grythis M | ユカタグリシスＭ | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユカタグリシスＭ%22+pso2&tbm=isch) |
-| White Star Barrette | White Star Barrette | ホワイトスターバレッタ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-510.html) |
-| Agnis Tattoo F B | Aginis Tattoo F B | アギニスタトゥーＦ　Ｂ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22アギニスタトゥーＦ　Ｂ%22+pso2&tbm=isch) |
+| Willow Yukata | Yukata Shidare | ユカタシダレ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユカタシダレ%22+pso2&tbm=isch) |
+| Cheek Flame: Purple | Cheek Fire Purple | チークファイア　紫 | Makeup | 60 | [Click here](https://www.google.com/search?q=%22チークファイア　紫%22+pso2&tbm=isch) |
+| Water Balloon | Water Balloon | 水風船 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-310.html) |
+| Cossack Hat: Black | Black Cossack Hat | ブラックコサックハット | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-572.html) |
 
 <!---
 Default weekly:
@@ -104,6 +104,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 7/8/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Skirt Booster | Skirt Booster | スカートブースター | Accessory | 160 | [Click here](https://www.google.com/search?q=%22スカートブースター%22+pso2&tbm=isch) |
+| Dragon Yukata M | Yukata Grythis M | ユカタグリシスＭ | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユカタグリシスＭ%22+pso2&tbm=isch) |
+| White Star Barrette | White Star Barrette | ホワイトスターバレッタ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-510.html) |
+| Agnis Tattoo F B | Aginis Tattoo F B | アギニスタトゥーＦ　Ｂ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22アギニスタトゥーＦ　Ｂ%22+pso2&tbm=isch) |
 
 ## 7/7/2020
 
