@@ -37,14 +37,14 @@ Default table:
 
 -->
 
-## 7/9/2020
+## 7/10/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Willow Yukata | Yukata Shidare | ユカタシダレ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユカタシダレ%22+pso2&tbm=isch) |
-| Cheek Flame: Purple | Cheek Fire Purple | チークファイア　紫 | Makeup | 60 | [Click here](https://www.google.com/search?q=%22チークファイア　紫%22+pso2&tbm=isch) |
-| Water Balloon | Water Balloon | 水風船 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-310.html) |
-| Cossack Hat: Black | Black Cossack Hat | ブラックコサックハット | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-572.html) |
+| Paw Gloves: White | White Paw Mittens | 肉球手袋　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22肉球手袋白%22+pso2&tbm=isch) |
+| Rappy Yukata | Yukata Ul | ユカタウル | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユカタウル%22+pso2&tbm=isch) |
+| Short Spats F: White | White Short Spats F | ショートスパッツＦ　白 | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22ショートスパッツＦ白%22+pso2&tbm=isch) |
+
 
 <!---
 Default weekly:
@@ -104,6 +104,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 7/9/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Willow Yukata | Yukata Shidare | ユカタシダレ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユカタシダレ%22+pso2&tbm=isch) |
+| Cheek Flame: Purple | Cheek Fire Purple | チークファイア　紫 | Makeup | 60 | [Click here](https://www.google.com/search?q=%22チークファイア　紫%22+pso2&tbm=isch) |
+| Water Balloon | Water Balloon | 水風船 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-310.html) |
+| Cossack Hat: Black | Black Cossack Hat | ブラックコサックハット | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-572.html) |
 
 ## 7/8/2020
 
