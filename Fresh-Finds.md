@@ -41,9 +41,10 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Paw Gloves: White | White Paw Mittens | 肉球手袋　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22肉球手袋白%22+pso2&tbm=isch) |
-| Rappy Yukata | Yukata Ul | ユカタウル | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユカタウル%22+pso2&tbm=isch) |
-| Short Spats F: White | White Short Spats F | ショートスパッツＦ　白 | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22ショートスパッツＦ白%22+pso2&tbm=isch) |
+| Cat Tail: White | White Cat's Tail | 白ネコのしっぽ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-678.html) |
+| Big Butterfly Wings B | Big Butterfly B | ビッグバタフライＢ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-2000.html) |
+| Virtuous Haori | Jintoku Baori | ジントクバオリ | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ジントクバオリ%22+pso2&tbm=isch) |
+| Pink Cherry Earring | Pink Cherry Earrings | ピンクチェリーピアス | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-390.html) |
 
 
 <!---
@@ -104,6 +105,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 7/10/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Paw Gloves: White | White Paw Mittens | 肉球手袋　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22肉球手袋白%22+pso2&tbm=isch) |
+| Rappy Yukata | Yukata Ul | ユカタウル | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユカタウル%22+pso2&tbm=isch) |
+| Short Spats F: White | White Short Spats F | ショートスパッツＦ　白 | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22ショートスパッツＦ白%22+pso2&tbm=isch) |
+
 
 ## 7/9/2020
 
