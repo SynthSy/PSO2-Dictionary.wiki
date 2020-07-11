@@ -42,7 +42,7 @@ Default table:
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Cat Tail: White | White Cat's Tail | 白ネコのしっぽ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-678.html) |
-| Big Butterfly Wings B | Big Butterfly B | ビッグバタフライＢ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-2000.html) |
+| Big Butterfly Wings B | Big Butterfly B | ビッグバタフライＢ | Accessory | 160 | [Click here](https://www.google.com/search?q="ビッグバタフライＢ"+pso2&tbm=isch) |
 | Virtuous Haori | Jintoku Baori | ジントクバオリ | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ジントクバオリ%22+pso2&tbm=isch) |
 | Pink Cherry Earring | Pink Cherry Earrings | ピンクチェリーピアス | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-390.html) |
 
