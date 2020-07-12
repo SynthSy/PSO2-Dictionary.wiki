@@ -37,15 +37,14 @@ Default table:
 
 -->
 
-## 7/10/2020
+## 7/12/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Cat Tail: White | White Cat's Tail | 白ネコのしっぽ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-678.html) |
-| Big Butterfly Wings B | Big Butterfly B | ビッグバタフライＢ | Accessory | 160 | [Click here](https://www.google.com/search?q="ビッグバタフライＢ"+pso2&tbm=isch) |
-| Virtuous Haori | Jintoku Baori | ジントクバオリ | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ジントクバオリ%22+pso2&tbm=isch) |
-| Pink Cherry Earring | Pink Cherry Earrings | ピンクチェリーピアス | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-390.html) |
-
+| 33: Pained | 33 "Painful" | 33「苦しい」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=x8feiw0Tt0o) |
+| Rappy Mask | Rappy Mask | ラッピーおめん | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-305.html) |
+| Flowing Yukata: Shadow | Yukata Ryuusui Shadow | ユカタリュウスイ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユカタリュウスイ影%22+pso2&tbm=isch) |
+| Ankle Wings: Black | Black Foot Wing | ブラックフットウィング | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-256.html) |
 
 <!---
 Default weekly:
@@ -105,6 +104,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 7/11/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Cat Tail: White | White Cat's Tail | 白ネコのしっぽ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-678.html) |
+| Big Butterfly Wings B | Big Butterfly B | ビッグバタフライＢ | Accessory | 160 | [Click here](https://www.google.com/search?q="ビッグバタフライＢ"+pso2&tbm=isch) |
+| Virtuous Haori | Jintoku Baori | ジントクバオリ | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ジントクバオリ%22+pso2&tbm=isch) |
+| Pink Cherry Earring | Pink Cherry Earrings | ピンクチェリーピアス | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-390.html) |
 
 ## 7/10/2020
 
