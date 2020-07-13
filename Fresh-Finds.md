@@ -37,14 +37,14 @@ Default table:
 
 -->
 
-## 7/12/2020
+## 7/13/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 33: Pained | 33 "Painful" | 33「苦しい」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=x8feiw0Tt0o) |
-| Rappy Mask | Rappy Mask | ラッピーおめん | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-305.html) |
-| Flowing Yukata: Shadow | Yukata Ryuusui Shadow | ユカタリュウスイ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユカタリュウスイ影%22+pso2&tbm=isch) |
-| Ankle Wings: Black | Black Foot Wing | ブラックフットウィング | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-256.html) |
+| Will-o'-Wisps: Blue | Blue Onibi | オニビ　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22オニビ青%22+pso2&tbm=isch) |
+| Wind Chime Earrings | Wind Chime Earrings | 風鈴イヤリング | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1631.html) |
+| Virtuous Haori: Snow | Jintoku Baori Snow | ジントクバオリ雪 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ジントクバオリ雪%22+pso2&tbm=isch) |
+| Frilly Garter: Black | Black Cat Garter | ブラックキャットガーター | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1399.html) |
 
 <!---
 Default weekly:
@@ -104,6 +104,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 7/12/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 33: Pained | 33 "Painful" | 33「苦しい」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=x8feiw0Tt0o) |
+| Rappy Mask | Rappy Mask | ラッピーおめん | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-305.html) |
+| Flowing Yukata: Shadow | Yukata Ryuusui Shadow | ユカタリュウスイ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユカタリュウスイ影%22+pso2&tbm=isch) |
+| Ankle Wings: Black | Black Foot Wing | ブラックフットウィング | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-256.html) |
 
 ## 7/11/2020
 
