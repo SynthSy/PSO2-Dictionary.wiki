@@ -37,14 +37,13 @@ Default table:
 
 -->
 
-## 7/14/2020
+## 7/15/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Fox Mask | Fox Mask | きつねのおめん | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-307.html) |
-| Feather Yukata: Snow | Yukata Via Snow | ユカタヴィア雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユカタヴィア雪%22+pso2&tbm=isch) |
-| Silver Star Earrings | Silver Star Piercings | シルバースターピアス | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-386.html) |
-| Handheld Fan B | Fan B | うちわＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22うちわＢ%22+pso2&tbm=isch) |
+| Goldfish Earrings: Red | Red Goldfish Earrings | 金魚イヤリング　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22金魚イヤリング赤%22+pso2&tbm=isch) |
+| Jinbebaoli: Hazel | Jinvebaori Chestnut | ジンヴェバオリ栗 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ジンヴェバオリ栗%22+pso2&tbm=isch) |
+| Silver Crown | Silver Crown | シルバークラウン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1236.html) |
 
 
 <!---
@@ -105,6 +104,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 7/14/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Fox Mask | Fox Mask | きつねのおめん | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-307.html) |
+| Feather Yukata: Snow | Yukata Via Snow | ユカタヴィア雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユカタヴィア雪%22+pso2&tbm=isch) |
+| Silver Star Earrings | Silver Star Piercings | シルバースターピアス | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-386.html) |
+| Handheld Fan B | Fan B | うちわＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22うちわＢ%22+pso2&tbm=isch) |
 
 ## 7/13/2020
 
