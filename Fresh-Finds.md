@@ -37,13 +37,14 @@ Default table:
 
 -->
 
-## 7/15/2020
+## 7/16/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Goldfish Earrings: Red | Red Goldfish Earrings | 金魚イヤリング　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22金魚イヤリング赤%22+pso2&tbm=isch) |
-| Jinbebaoli: Hazel | Jinvebaori Chestnut | ジンヴェバオリ栗 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ジンヴェバオリ栗%22+pso2&tbm=isch) |
-| Silver Crown | Silver Crown | シルバークラウン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1236.html) |
+| Leather Collar: Black | Black Leather Collar | ブラックレザーカラー | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブラックレザーカラー%22+pso2&tbm=isch) |
+| Feather Yukata: Ruby | Yukata Via Crimson | ユカタヴィア紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユカタヴィア紅%22+pso2&tbm=isch) |
+| High-Laced Sock Set: White | White Gloves and Laced Socks | 編み上げソックス＆手袋白 | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22編み上げソックス＆手袋白%22+pso2&tbm=isch) |
+| Arm Pack B | Hard Arm Pouch B | ハードアームポーチＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1349.html) |
 
 
 <!---
@@ -104,6 +105,14 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 7/15/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Goldfish Earrings: Red | Red Goldfish Earrings | 金魚イヤリング　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22金魚イヤリング赤%22+pso2&tbm=isch) |
+| Jinbebaoli: Hazel | Jinvebaori Chestnut | ジンヴェバオリ栗 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ジンヴェバオリ栗%22+pso2&tbm=isch) |
+| Silver Crown | Silver Crown | シルバークラウン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1236.html) |
 
 ## 7/14/2020
 
