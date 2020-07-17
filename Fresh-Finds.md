@@ -37,14 +37,15 @@ Default table:
 
 -->
 
-## 7/16/2020
+## 7/17/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Leather Collar: Black | Black Leather Collar | ブラックレザーカラー | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブラックレザーカラー%22+pso2&tbm=isch) |
-| Feather Yukata: Ruby | Yukata Via Crimson | ユカタヴィア紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユカタヴィア紅%22+pso2&tbm=isch) |
-| High-Laced Sock Set: White | White Gloves and Laced Socks | 編み上げソックス＆手袋白 | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22編み上げソックス＆手袋白%22+pso2&tbm=isch) |
-| Arm Pack B | Hard Arm Pouch B | ハードアームポーチＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1349.html) |
+| Cat Head-Mount: Calico | Head-Riding Calico Cat | 頭乗りミケネコ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22頭乗りミケネコ%22+pso2&tbm=isch) |
+| Drawstring Pouch | Pouch | 巾着袋 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1632.html) |
+| Willow Yukata: Sakura | Yukata Shidare Sakura | ユカタシダレ桜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユカタシダレ桜%22+pso2&tbm=isch) |
+| Spades Earrings | Spade Earrings | スペードイヤリング | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1233.html) |
+
 
 
 <!---
@@ -105,6 +106,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 7/16/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Leather Collar: Black | Black Leather Collar | ブラックレザーカラー | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブラックレザーカラー%22+pso2&tbm=isch) |
+| Feather Yukata: Ruby | Yukata Via Crimson | ユカタヴィア紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユカタヴィア紅%22+pso2&tbm=isch) |
+| High-Laced Sock Set: White | White Gloves and Laced Socks | 編み上げソックス＆手袋白 | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22編み上げソックス＆手袋白%22+pso2&tbm=isch) |
+| Arm Pack B | Hard Arm Pouch B | ハードアームポーチＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1349.html) |
 
 ## 7/15/2020
 
