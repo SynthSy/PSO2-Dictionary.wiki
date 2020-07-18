@@ -41,11 +41,10 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Cat Head-Mount: Calico | Head-Riding Calico Cat | 頭乗りミケネコ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22頭乗りミケネコ%22+pso2&tbm=isch) |
-| Drawstring Pouch | Pouch | 巾着袋 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1632.html) |
-| Willow Yukata: Sakura | Yukata Shidare Sakura | ユカタシダレ桜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユカタシダレ桜%22+pso2&tbm=isch) |
-| Spades Earrings | Spade Earrings | スペードイヤリング | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1233.html) |
-
+| 295: Spar | 295 "Freestyle Sparring" | 295「組手」 | Emote | 200 | [Click here](https://youtu.be/Reo3rlo5T4E?t=21) |
+| Jinbebaoli: Snow | Jinvebaori Snow | ジンヴェバオリ雪 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ジンヴェバオリ雪%22+pso2&tbm=isch) |
+| Za'udan Mask | Za Oodan Mask | ザウーダンおめん | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-303.html) |
+| Knotted Scarf: Red | Red Cross Scarf | レッドクロスマフラー | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1392.html) |
 
 
 <!---
@@ -106,6 +105,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 7/17/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Cat Head-Mount: Calico | Head-Riding Calico Cat | 頭乗りミケネコ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22頭乗りミケネコ%22+pso2&tbm=isch) |
+| Drawstring Pouch | Pouch | 巾着袋 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1632.html) |
+| Willow Yukata: Sakura | Yukata Shidare Sakura | ユカタシダレ桜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユカタシダレ桜%22+pso2&tbm=isch) |
+| Spades Earrings | Spade Earrings | スペードイヤリング | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1233.html) |
 
 ## 7/16/2020
 
