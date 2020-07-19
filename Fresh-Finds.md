@@ -37,15 +37,14 @@ Default table:
 
 -->
 
-## 7/17/2020
+## 7/19/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 295: Spar | 295 "Freestyle Sparring" | 295「組手」 | Emote | 200 | [Click here](https://youtu.be/Reo3rlo5T4E?t=21) |
-| Jinbebaoli: Snow | Jinvebaori Snow | ジンヴェバオリ雪 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ジンヴェバオリ雪%22+pso2&tbm=isch) |
-| Za'udan Mask | Za Oodan Mask | ザウーダンおめん | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-303.html) |
-| Knotted Scarf: Red | Red Cross Scarf | レッドクロスマフラー | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1392.html) |
-
+| Fox Mask B | Fox Mask B | きつねのおめんＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-308.html) |
+| Triple Scars | Triple Scar | 三本傷 | Face Paint | 60 | [Click here](https://www.google.com/search?q=%22三本傷%22+pso2&tbm=isch) |
+| Waist Ribbon B | Waist Ribbon B | ウェストリボンＢ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1598.html) |
+| Rappy Yukata: Sky | Yukata Ul Sky | ユカタウル空 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユカタウル空%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -105,6 +104,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 7/18/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 295: Spar | 295 "Freestyle Sparring" | 295「組手」 | Emote | 200 | [Click here](https://youtu.be/Reo3rlo5T4E?t=21) |
+| Jinbebaoli: Snow | Jinvebaori Snow | ジンヴェバオリ雪 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ジンヴェバオリ雪%22+pso2&tbm=isch) |
+| Za'udan Mask | Za Oodan Mask | ザウーダンおめん | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-303.html) |
+| Knotted Scarf: Red | Red Cross Scarf | レッドクロスマフラー | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1392.html) |
 
 ## 7/17/2020
 
