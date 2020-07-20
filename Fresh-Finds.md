@@ -37,14 +37,14 @@ Default table:
 
 -->
 
-## 7/19/2020
+## 7/20/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Fox Mask B | Fox Mask B | きつねのおめんＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-308.html) |
-| Triple Scars | Triple Scar | 三本傷 | Face Paint | 60 | [Click here](https://www.google.com/search?q=%22三本傷%22+pso2&tbm=isch) |
-| Waist Ribbon B | Waist Ribbon B | ウェストリボンＢ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1598.html) |
-| Rappy Yukata: Sky | Yukata Ul Sky | ユカタウル空 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユカタウル空%22+pso2&tbm=isch) |
+| Big Ribbon Bowtie | Big Ribbon Tie | ビッグリボンタイ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ビッグリボンタイ%22+pso2&tbm=isch) |
+| Goldfish Corsage | Goldfish Corsage | 金魚コサージュ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22金魚コサージュ%22+pso2&tbm=isch) |
+| Flowing Yukata: Snow | Yukata Ryuusui Snow | ユカタリュウスイ雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユカタリュウスイ雪%22+pso2&tbm=isch) |
+
 
 <!---
 Default weekly:
@@ -104,6 +104,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 7/19/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Fox Mask B | Fox Mask B | きつねのおめんＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-308.html) |
+| Triple Scars | Triple Scar | 三本傷 | Face Paint | 60 | [Click here](https://www.google.com/search?q=%22三本傷%22+pso2&tbm=isch) |
+| Waist Ribbon B | Waist Ribbon B | ウェストリボンＢ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1598.html) |
+| Rappy Yukata: Sky | Yukata Ul Sky | ユカタウル空 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユカタウル空%22+pso2&tbm=isch) |
 
 ## 7/18/2020
 
@@ -245,7 +254,6 @@ This purchase includes the following item(s):
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Cursed Coat M | Cursed Coat M | カースドコートＭ | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22カースドコートＭ%22+pso2&tbm=isch) |
 | Cursed Hood | Cursed Hood | カースドフード | Hair | [Click here](https://www.google.com/search?q=%22カースドフード%22+pso2&tbm=isch) |
-
 
 ## 7/6/2020
 
