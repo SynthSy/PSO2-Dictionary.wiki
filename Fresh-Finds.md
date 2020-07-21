@@ -37,14 +37,14 @@ Default table:
 
 -->
 
-## 7/20/2020
+## 7/21/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Big Ribbon Bowtie | Big Ribbon Tie | ビッグリボンタイ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ビッグリボンタイ%22+pso2&tbm=isch) |
-| Goldfish Corsage | Goldfish Corsage | 金魚コサージュ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22金魚コサージュ%22+pso2&tbm=isch) |
-| Flowing Yukata: Snow | Yukata Ryuusui Snow | ユカタリュウスイ雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユカタリュウスイ雪%22+pso2&tbm=isch) |
-
+| Active Camisole: Enigma/F | Active Camisole Mysterious / F | アクティブキャミ玄／Ｆ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アクティブキャミ玄／Ｆ%22+pso2&tbm=isch) |
+| White Ribbon | White Ribbon | ホワイトリボン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-377.html) |
+| Fur Bracelet & Ring: White | White Fur Bracelet | ホワイトファーブレス | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ホワイトファーブレス%22+pso2&tbm=isch) |
+| Waist Pack B | Hard Waist Pouch B | ハードウェストポーチＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1351.html) |
 
 <!---
 Default weekly:
@@ -58,6 +58,52 @@ This purchase includes the following item(s):
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
 -->
+
+### ?? (??) [?? SG]
+JP Name: ??
+
+Fan Name: ??
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+
+### ?? (??) [?? SG]
+JP Name: ??
+
+Fan Name: ??
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+
+### ?? (??) [?? SG]
+JP Name: ??
+
+Fan Name: ??
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+
+# Fresh Finds Cost Table
+
+| Type of Cosmetic | Price Range|
+| ------------- | ------------- |
+| Outfit | 400 |
+| Hair | 160 |
+| Emotes | 160 - 200 |
+| Accessories | 60 - 160 |
+| Eyes | 60 - 80 |
+| Makeup | 80 |
+
+# Previous Fresh Finds
+
+<details>
+  <summary>Click to view previous Fresh Finds</summary>
 
 ### Feather Yukata (Women's Outfits) [400 SG]
 JP Name: ユカタヴィア
@@ -89,21 +135,13 @@ This purchase includes the following item(s):
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Jinbebaoli | Jinvebaori | ジンヴェバオリ | Male Outfit (Not Dyable) | [Click here](https://www.google.com/search?q="ジンヴェバオリ"+pso2&tbm=isch) |
 
-# Fresh Finds Cost Table
+## 7/20/2020
 
-| Type of Cosmetic | Price Range|
-| ------------- | ------------- |
-| Outfit | 400 |
-| Hair | 160 |
-| Emotes | 160 - 200 |
-| Accessories | 60 - 160 |
-| Eyes | 60 - 80 |
-| Makeup | 80 |
-
-# Previous Fresh Finds
-
-<details>
-  <summary>Click to view previous Fresh Finds</summary>
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Big Ribbon Bowtie | Big Ribbon Tie | ビッグリボンタイ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ビッグリボンタイ%22+pso2&tbm=isch) |
+| Goldfish Corsage | Goldfish Corsage | 金魚コサージュ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22金魚コサージュ%22+pso2&tbm=isch) |
+| Flowing Yukata: Snow | Yukata Ryuusui Snow | ユカタリュウスイ雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユカタリュウスイ雪%22+pso2&tbm=isch) |
 
 ## 7/19/2020
 
