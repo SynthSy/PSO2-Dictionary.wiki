@@ -84,15 +84,16 @@ This purchase includes the following item(s):
 | Active Camisole | Active Camisole | アクティブキャミ | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22アクティブキャミ%22+pso2&tbm=isch) |
 | Active Cap A | Active Cap A | アクティブキャップＡ | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-1681.html) |
 
-### ?? (??) [?? SG]
-JP Name: ??
+### Agile Coat Set 1 (Packages) [445 SG]
+JP Name: アジャイルコートセット１
 
-Fan Name: ??
+Fan Name: Agile Coat Set 1
 
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| Agile Coat | Agile Coat | アジャイルコート | Male Outfit (Dyeable!) | [Click here](https://www.google.com/search?q=%22アジャイルコート%22+pso2&tbm=isch) |
+| Agile Tattoo | Agile Tattoo | アジャイルタトゥー | Body Paint | [Click here](https://www.google.com/search?q=%22アジャイルタトゥー%22+pso2&tbm=isch) |
 
 # Fresh Finds Cost Table
 
