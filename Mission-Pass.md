@@ -129,7 +129,7 @@ Default Mission Pass Layout Table:
 | 07 | Triboost +50% x2 | Belga Male Cast Set, Great Enhancement Aid +50% x2 <br><b>or</b></br> Nadine Female Cast Set, Great Enhancement Aid +50% x2 |
 | 08 | Mission Badge x10 | Judgement Coat, Mission Badge x10<br><b>or</b><br>Triboost +100% x2, Mission Badge x11  |
 | 09 | *Seven Lillipan | Augmentation Aid + 10% x2 |
-| 10 | Rising Weapons Badge x10 | Divaliese Frame Male Cast Set, Salon Free Pass, Rising Weapons Badge x5<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Salon Free Pass, Rising Weapons Badge x 5 |
+| 10 | Rising Weapons Badge x10 | Divaliese Frame Male Cast Set, Salon Free Pass, Rising Weapons Badge x15<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Salon Free Pass, Rising Weapons Badge x15 |
 | 11 | EXP Earned +100% x2 | Half Scape Doll x2, Izane Crystal x2 |
 | 12 | Festival Stall | Third Eye A, Third Eye B, Triboost +50% x3 <br><b>or</b></br> Mission Badge x2, Triboost 100% x2,  Triboost +50% x3|
 | 13 | Rare Drop Rate +150% x2 | Zamlord, Zamlord Guards, Mission Badge, Lambda Grinder, Grinder x5 <br><b>or</b></br> Zelsius, Zeldius Headgear, Rough Pigtails GV, Lambda Grinder, Grinder x5|
