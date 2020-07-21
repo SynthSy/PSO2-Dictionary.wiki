@@ -66,6 +66,12 @@ JP Name: ??
 Fan Name: Airy Summer Dress Snow Set C
 
 This purchase includes the following item(s):
+## Please note that, for some reason, the following items are tradeable on the player market:
+* Airy Summer Dress: Snow
+* Laced Leggings: Black
+* Seashell Earrings: Blue
+* Hibiscus
+
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Airy Summer Dress: Snow | Airy Summer Dress Snow | エアリーサマードレス雪 | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q="エアリーサマードレス雪"+pso2&tbm=isch) |
