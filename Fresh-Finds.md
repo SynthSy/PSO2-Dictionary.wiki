@@ -65,7 +65,7 @@ JP Name: ??
 
 Fan Name: Airy Summer Dress Snow Set C
 
-### Please note that, for some reason, the following items are confirmed tradeable on the player market:
+### Please note that the following items were confirmed tradeable on the player market:
 * Airy Summer Dress: Snow
 * Laced Leggings: Black
 * Seashell Earrings: Blue
@@ -88,7 +88,7 @@ JP Name: アクティブキャミセット
 
 Fan Name: Active Camisole Set
 
-### Please note that, for some reason, the following items are confirmed tradeable on the player market:
+### Please note that the following items were confirmed tradeable on the player market:
 * Active Camisole
 
 This purchase includes the following item(s):
