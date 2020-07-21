@@ -57,27 +57,32 @@ This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+
 -->
 
-### ?? (??) [?? SG]
+### Airy Summer Dress: Snow Set C (Packages) [805 SG]
 JP Name: ??
 
-Fan Name: ??
+Fan Name: Airy Summer Dress Snow Set C
 
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Airy Summer Dress: Snow | Airy Summer Dress Snow | エアリーサマードレス雪 | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q="エアリーサマードレス雪"+pso2&tbm=isch) |
+| ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
 | ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
 
-### ?? (??) [?? SG]
-JP Name: ??
 
-Fan Name: ??
+### Active Camisole Set (Packages) [460 SG]
+JP Name: アクティブキャミセット
+
+Fan Name: Active Camisole Set
 
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| Active Camisole | Active Camisole | アクティブキャミ | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22アクティブキャミ%22+pso2&tbm=isch) |
+| Active Cap A | Active Cap A | アクティブキャップＡ | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-1681.html) |
 
 ### ?? (??) [?? SG]
 JP Name: ??
