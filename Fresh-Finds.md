@@ -70,11 +70,11 @@ This purchase includes the following item(s):
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Airy Summer Dress: Snow | Airy Summer Dress Snow | エアリーサマードレス雪 | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q="エアリーサマードレス雪"+pso2&tbm=isch) |
 | Braided Half Updo | Braided Half Up | 編みこみハーフアップ | Hairstyle | [Click here](https://www.google.com/search?q=%22編みこみハーフアップ%22+pso2&tbm=isch) |
+| Laced Leggings: Black | Black Lace Leggings | レースレギンス黒 | Body Paint | [Click here](https://www.google.com/search?q=%22レースレギンス黒%22+pso2&tbm=isch) |
 | Seashell Earrings: Blue | Seashell Earrings | 貝殻ピアス　青 | Accessory | [Click here](https://www.google.com/search?q=%22貝殻ピアス青%22+pso2&tbm=isch) |
 | Hibiscus | Hibiscus | ハイビスカス | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-291.html) |
 | Airy Ribbon: White | White Airy Ribbon | ホワイトエアリーリボン | Accessory | [Click here](https://www.google.com/search?q=%22ホワイトエアリーリボン%22+pso2&tbm=isch) |
 | Double Cowlick S | Double Ahoge Small | 二本アホ毛　小 | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-351.html) |
-| Laced Leggings: Black | Black Lace Leggings | レースレギンス黒 | Body Paint | [Click here](https://www.google.com/search?q=%22レースレギンス黒%22+pso2&tbm=isch) |
 
 
 ### Active Camisole Set (Packages) [460 SG]
