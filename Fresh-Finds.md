@@ -88,6 +88,9 @@ JP Name: アクティブキャミセット
 
 Fan Name: Active Camisole Set
 
+### Please note that, for some reason, the following items are confirmed tradeable on the player market:
+* Active Camisole
+
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
