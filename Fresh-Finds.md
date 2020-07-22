@@ -37,14 +37,14 @@ Default table:
 
 -->
 
-## 7/21/2020
+## 7/22/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Active Camisole: Enigma/F | Active Camisole Mysterious / F | アクティブキャミ玄／Ｆ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アクティブキャミ玄／Ｆ%22+pso2&tbm=isch) |
-| White Ribbon | White Ribbon | ホワイトリボン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-377.html) |
-| Fur Bracelet & Ring: White | White Fur Bracelet | ホワイトファーブレス | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ホワイトファーブレス%22+pso2&tbm=isch) |
-| Waist Pack B | Hard Waist Pouch B | ハードウェストポーチＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1351.html) |
+| Airy Summer Dress | Airy Summer Dress | エアリーサマードレス | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エアリーサマードレス%22+pso2&tbm=isch) |
+| Hearts Earrings | Heart Earrings | ハートイヤリング | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1183.html) |
+| Celeb Hat: Black | Black Celebrity Hat | ブラックセレブハット | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1289.html) |
+
 
 <!---
 Default weekly:
@@ -123,6 +123,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 7/21/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Active Camisole: Enigma/F | Active Camisole Mysterious / F | アクティブキャミ玄／Ｆ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アクティブキャミ玄／Ｆ%22+pso2&tbm=isch) |
+| White Ribbon | White Ribbon | ホワイトリボン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-377.html) |
+| Fur Bracelet & Ring: White | White Fur Bracelet | ホワイトファーブレス | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ホワイトファーブレス%22+pso2&tbm=isch) |
+| Waist Pack B | Hard Waist Pouch B | ハードウェストポーチＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1351.html) |
 
 ### Feather Yukata (Women's Outfits) [400 SG]
 JP Name: ユカタヴィア
