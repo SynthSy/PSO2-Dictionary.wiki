@@ -44,7 +44,6 @@ Default table:
 | Fishnet Tights | Fishnet Stockings | 網タイツ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22網タイツ%22+pso2&tbm=isch) |
 | Agile Coat: Moon | Agile Coat Moon | アジャイルコート月 | Male Outfit (Dyeable!) | 400 | [Click here](https://www.google.com/search?q=%22アジャイルコート月%22+pso2&tbm=isch) |
 | Fur Earrings: Pink | Pink Fur Earrings | ピンクファーイヤリング | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ピンクファーイヤリング%22+pso2&tbm=isch) |
-Beginning repo search, please wait...
 | Airy Ribbon | Airy Ribbon | エアリーリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22エアリーリボン%22+pso2&tbm=isch) |
 
 
