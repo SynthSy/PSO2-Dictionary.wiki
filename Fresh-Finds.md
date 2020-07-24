@@ -1,5 +1,4 @@
 <!--
-
 # Current SG Sale Shop
 
 Please keep in mind the following when purchasing items from the SG Shop:
@@ -37,14 +36,14 @@ Default table:
 
 -->
 
-## 7/23/2020
+## 7/24/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Fishnet Tights | Fishnet Stockings | 網タイツ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22網タイツ%22+pso2&tbm=isch) |
-| Agile Coat: Moon | Agile Coat Moon | アジャイルコート月 | Male Outfit (Dyeable!) | 400 | [Click here](https://www.google.com/search?q=%22アジャイルコート月%22+pso2&tbm=isch) |
-| Fur Earrings: Pink | Pink Fur Earrings | ピンクファーイヤリング | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ピンクファーイヤリング%22+pso2&tbm=isch) |
-| Airy Ribbon | Airy Ribbon | エアリーリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22エアリーリボン%22+pso2&tbm=isch) |
+| Sporty Short Hair | Sporty Short Hair | スポーティショートヘア | Hair | 160 | [Click here](https://www.google.com/search?q=%22スポーティショートヘア%22+pso2&tbm=isch) |
+| Short Spats M: White | White Short Spats M | ショートスパッツＭ　白 | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22ショートスパッツＭ白%22+pso2&tbm=isch) |
+| Active Camisole: Shadow | Active Camisole Shadow | アクティブキャミ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アクティブキャミ影%22+pso2&tbm=isch) |
+| Soccer Ball | Soccer Ball | サッカーボール | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1904.html) |
 
 
 <!---
@@ -124,6 +123,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 7/23/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Fishnet Tights | Fishnet Stockings | 網タイツ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22網タイツ%22+pso2&tbm=isch) |
+| Agile Coat: Moon | Agile Coat Moon | アジャイルコート月 | Male Outfit (Dyeable!) | 400 | [Click here](https://www.google.com/search?q=%22アジャイルコート月%22+pso2&tbm=isch) |
+| Fur Earrings: Pink | Pink Fur Earrings | ピンクファーイヤリング | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ピンクファーイヤリング%22+pso2&tbm=isch) |
+| Airy Ribbon | Airy Ribbon | エアリーリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22エアリーリボン%22+pso2&tbm=isch) |
 
 ## 7/22/2020
 
