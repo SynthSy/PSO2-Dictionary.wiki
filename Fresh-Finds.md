@@ -40,11 +40,10 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Sporty Short Hair | Sporty Short Hair | スポーティショートヘア | Hair | 160 | [Click here](https://www.google.com/search?q=%22スポーティショートヘア%22+pso2&tbm=isch) |
-| Short Spats M: White | White Short Spats M | ショートスパッツＭ　白 | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22ショートスパッツＭ白%22+pso2&tbm=isch) |
-| Active Camisole: Shadow | Active Camisole Shadow | アクティブキャミ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アクティブキャミ影%22+pso2&tbm=isch) |
-| Soccer Ball | Soccer Ball | サッカーボール | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1904.html) |
-
+| 58: Bashful | 58 "Bashful" | 58「モジモジ」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=6XD10vxdpfQ) |
+| Kumadori A | Kumadori A | くまどりＡ | Face Paint | 60 | [Click here](https://www.google.com/search?q=%22くまどりＡ%22+pso2&tbm=isch) |
+| Ultion: Shadow | Ultion Shadow | ウルティオン影 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ウルティオン影%22+pso2&tbm=isch) |
+| Active Cap A | Active Cap A | アクティブキャップＡ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1681.html) |
 
 <!---
 Default weekly:
@@ -65,7 +64,7 @@ JP Name: ??
 
 Fan Name: Airy Summer Dress Snow Set C
 
-### Please note that the following items were confirmed tradeable on the player market:
+### Please note that the following items were confirmed tradeable on the player market (but later fixed):
 * Airy Summer Dress: Snow
 * Laced Leggings: Black
 * Seashell Earrings: Blue
@@ -88,7 +87,7 @@ JP Name: アクティブキャミセット
 
 Fan Name: Active Camisole Set
 
-### Please note that the following items were confirmed tradeable on the player market:
+### Please note that the following items were confirmed tradeable on the player market (but later fixed):
 * Active Camisole
 
 This purchase includes the following item(s):
@@ -123,6 +122,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 7/24/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Sporty Short Hair | Sporty Short Hair | スポーティショートヘア | Hair | 160 | [Click here](https://www.google.com/search?q=%22スポーティショートヘア%22+pso2&tbm=isch) |
+| Short Spats M: White | White Short Spats M | ショートスパッツＭ　白 | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22ショートスパッツＭ白%22+pso2&tbm=isch) |
+| Active Camisole: Shadow | Active Camisole Shadow | アクティブキャミ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アクティブキャミ影%22+pso2&tbm=isch) |
+| Soccer Ball | Soccer Ball | サッカーボール | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1904.html) |
 
 ## 7/23/2020
 
