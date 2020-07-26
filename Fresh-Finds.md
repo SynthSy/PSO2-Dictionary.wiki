@@ -36,14 +36,14 @@ Default table:
 
 -->
 
-## 7/24/2020
+## 7/26/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 58: Bashful | 58 "Bashful" | 58「モジモジ」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=6XD10vxdpfQ) |
-| Kumadori A | Kumadori A | くまどりＡ | Face Paint | 60 | [Click here](https://www.google.com/search?q=%22くまどりＡ%22+pso2&tbm=isch) |
-| Ultion: Shadow | Ultion Shadow | ウルティオン影 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ウルティオン影%22+pso2&tbm=isch) |
-| Active Cap A | Active Cap A | アクティブキャップＡ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1681.html) |
+| Wild Cape | Wild Cloak | ワイルドマント | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ワイルドマント%22+pso2&tbm=isch) |
+| Fishnet Rappy Tights | Fishnet Rappy Tights | 網ラッピータイツ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22網ラッピータイツ%22+pso2&tbm=isch) |
+| Airy Summer Dress: Enigma | Airy Summer Dress Mysterious | エアリーサマードレス玄 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エアリーサマードレス玄%22+pso2&tbm=isch) |
+| Agnis Tattoo M B | Aginis Tattoo M B | アギニスタトゥーＭ　Ｂ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22アギニスタトゥーＭＢ%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -122,6 +122,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 7/25/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 58: Bashful | 58 "Bashful" | 58「モジモジ」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=6XD10vxdpfQ) |
+| Kumadori A | Kumadori A | くまどりＡ | Face Paint | 60 | [Click here](https://www.google.com/search?q=%22くまどりＡ%22+pso2&tbm=isch) |
+| Ultion: Shadow | Ultion Shadow | ウルティオン影 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ウルティオン影%22+pso2&tbm=isch) |
+| Active Cap A | Active Cap A | アクティブキャップＡ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1681.html) |
 
 ## 7/24/2020
 
