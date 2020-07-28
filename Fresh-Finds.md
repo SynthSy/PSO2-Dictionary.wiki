@@ -36,14 +36,15 @@ Default table:
 
 -->
 
-## 7/27/2020
+## 7/28/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Black Airy Ribbon | Black Airy Ribbon | ブラックエアリーリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブラックエアリーリボン%22+pso2&tbm=isch) |
-| Ring Earrings | Ring Piercings | リングピアス | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-392.html) |
-| Gothic Claws: Silver | Silver Gothic Claws | ゴシッククロウ　銀 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシッククロウ銀%22+pso2&tbm=isch) |
-| Youth Attire F | Slight Little F | スライトリトルＦ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22スライトリトルＦ%22+pso2&tbm=isch) |
+| Braided Sidelocks | Braided Sidelock | 編みこみもみあげ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22編みこみもみあげ%22+pso2&tbm=isch) |
+| Agile Coat: Snow | Agile Coat Snow | アジャイルコート雪 | Male Outfit (Dyeable!) | 400 | [Click here](https://www.google.com/search?q=%22アジャイルコート雪%22+pso2&tbm=isch) |
+| Youth Attire M | Slight Little M | スライトリトルＭ | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22スライトリトルＭ%22+pso2&tbm=isch) |
+| Chiffon Ribbon: Sakura | Sakura Chiffon Ribbons | シフォンリボン　桜 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シフォンリボン桜%22+pso2&tbm=isch) |
+
 
 
 <!---
@@ -123,6 +124,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 7/27/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Black Airy Ribbon | Black Airy Ribbon | ブラックエアリーリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブラックエアリーリボン%22+pso2&tbm=isch) |
+| Ring Earrings | Ring Piercings | リングピアス | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-392.html) |
+| Gothic Claws: Silver | Silver Gothic Claws | ゴシッククロウ　銀 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシッククロウ銀%22+pso2&tbm=isch) |
+| Youth Attire F | Slight Little F | スライトリトルＦ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22スライトリトルＦ%22+pso2&tbm=isch) |
 
 ## 7/26/2020
 
