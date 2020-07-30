@@ -36,15 +36,13 @@ Default table:
 
 -->
 
-## 7/29/2020
+## 7/30/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Girly Ribbon | Girlish Ribbon | ガーリッシュリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ガーリッシュリボン%22+pso2&tbm=isch) |
-| Lower Wings: Black | Black Under Wings | アンダーウィング　黒 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22アンダーウィング黒%22+pso2&tbm=isch) |
-| Active Cap B | Active Cap B | アクティブキャップＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1682.html) |
-| Airy Summer Dress: Sea | Airy Summer Dress Sea | エアリーサマードレス海 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エアリーサマードレス海%22+pso2&tbm=isch) |
-
+| 65: Boxing | 65 "Boxing" | 65「ボクシング」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=p3ik_a9cPGU) |
+| Agile Coat: Hazel | Agile Coat Chestnut | アジャイルコート栗 | Male Outfit (Not Dyeable, Not for Casts) | 400 | [Click here](https://www.google.com/search?q=%22アジャイルコート栗%22+pso2&tbm=isch) |
+| Airy Ribbon: White | White Airy Ribbon | ホワイトエアリーリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ホワイトエアリーリボン%22+pso2&tbm=isch) |
 
 
 <!---
@@ -124,6 +122,16 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+
+## 7/29/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Girly Ribbon | Girlish Ribbon | ガーリッシュリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ガーリッシュリボン%22+pso2&tbm=isch) |
+| Lower Wings: Black | Black Under Wings | アンダーウィング　黒 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22アンダーウィング黒%22+pso2&tbm=isch) |
+| Active Cap B | Active Cap B | アクティブキャップＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1682.html) |
+| Airy Summer Dress: Sea | Airy Summer Dress Sea | エアリーサマードレス海 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エアリーサマードレス海%22+pso2&tbm=isch) |
 
 ## 7/28/2020
 
