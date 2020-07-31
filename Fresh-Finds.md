@@ -36,13 +36,14 @@ Default table:
 
 -->
 
-## 7/30/2020
+## 7/31/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 65: Boxing | 65 "Boxing" | 65「ボクシング」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=p3ik_a9cPGU) |
-| Agile Coat: Hazel | Agile Coat Chestnut | アジャイルコート栗 | Male Outfit (Not Dyeable, Not for Casts) | 400 | [Click here](https://www.google.com/search?q=%22アジャイルコート栗%22+pso2&tbm=isch) |
-| Airy Ribbon: White | White Airy Ribbon | ホワイトエアリーリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ホワイトエアリーリボン%22+pso2&tbm=isch) |
+| Flappy Butterflies: Blue | Blue Flapping Butterflies | 羽ばたき蝶々　青 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22羽ばたき蝶々青%22+pso2&tbm=isch) |
+| Seagulls Circling | Circling Seagulls | まわるカモメ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22まわるカモメ%22+pso2&tbm=isch) |
+| Active Camisole: Snow | Active Camisole Snow | アクティブキャミ雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アクティブキャミ雪%22+pso2&tbm=isch) |
+| Neck-Slung Straw Hat | Neck Straw Hat | 首かけ麦わら帽子 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22首かけ麦わら帽子%22+pso2&tbm=isch) |
 
 
 <!---
@@ -122,6 +123,14 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 7/30/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 65: Boxing | 65 "Boxing" | 65「ボクシング」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=p3ik_a9cPGU) |
+| Agile Coat: Hazel | Agile Coat Chestnut | アジャイルコート栗 | Male Outfit (Not Dyeable, Not for Casts) | 400 | [Click here](https://www.google.com/search?q=%22アジャイルコート栗%22+pso2&tbm=isch) |
+| Airy Ribbon: White | White Airy Ribbon | ホワイトエアリーリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ホワイトエアリーリボン%22+pso2&tbm=isch) |
 
 
 ## 7/29/2020
