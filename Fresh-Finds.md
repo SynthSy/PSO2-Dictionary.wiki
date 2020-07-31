@@ -357,7 +357,7 @@ This purchase includes the following item(s):
 | Young Princess Extensions | Otohime Extensions | 乙姫エクステ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22乙姫エクステ%22+pso2&tbm=isch) |
 | Dragon Yukata F | Yukata Grythis F | ユカタグリシスＦ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユカタグリシスＦ%22+pso2&tbm=isch) |
 | Starry Sky Ribbon | Starry Sky Ribbon | 星空リボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22星空リボン%22+pso2&tbm=isch) |
-| Starry Sky Stole | Starry Sky Stole | 星空ストール | Accessory | 80 | [Click here](https://www.google.com/search?q=%22星空ストール%22+pso2&tbm=isch) |
+| Starry Sky Stole | Starry Sky Stole | 星空ストール | Accessory | 160 | [Click here](https://www.google.com/search?q=%22星空ストール%22+pso2&tbm=isch) |
 
 ### Vasque Replica (Men's Outfits) [400 SG]
 JP Name: バスク・レプカ
