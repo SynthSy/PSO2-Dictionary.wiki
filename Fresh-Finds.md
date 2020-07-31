@@ -43,6 +43,7 @@ Default table:
 | 65: Boxing | 65 "Boxing" | 65「ボクシング」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=p3ik_a9cPGU) |
 | Agile Coat: Hazel | Agile Coat Chestnut | アジャイルコート栗 | Male Outfit (Not Dyeable, Not for Casts) | 400 | [Click here](https://www.google.com/search?q=%22アジャイルコート栗%22+pso2&tbm=isch) |
 | Airy Ribbon: White | White Airy Ribbon | ホワイトエアリーリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ホワイトエアリーリボン%22+pso2&tbm=isch) |
+<!-- | Hello Matoi | How are you? | 💯 | idk | 999 | [Click here](http://aida.moe) | -->
 
 
 <!---
