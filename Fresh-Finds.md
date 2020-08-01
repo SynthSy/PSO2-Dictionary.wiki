@@ -40,11 +40,9 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Flappy Butterflies: Blue | Blue Flapping Butterflies | 羽ばたき蝶々　青 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22羽ばたき蝶々青%22+pso2&tbm=isch) |
-| Seagulls Circling | Circling Seagulls | まわるカモメ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22まわるカモメ%22+pso2&tbm=isch) |
-| Active Camisole: Snow | Active Camisole Snow | アクティブキャミ雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アクティブキャミ雪%22+pso2&tbm=isch) |
-| Neck-Slung Straw Hat | Neck Straw Hat | 首かけ麦わら帽子 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22首かけ麦わら帽子%22+pso2&tbm=isch) |
-
+| Sealed Piercing Gaze B | Sealed Eye of Truth B | 封印されし真眼Ｂ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1910.html) |
+| Spiderweb Tights | Cobweb Tights | クモの巣タイツ | Body Paints | 60 | [Click here](https://www.google.com/search?q=%22クモの巣タイツ%22+pso2&tbm=isch) |
+| Airy Summer Dress: Shadow | Airy Summer Dress Shadow | エアリーサマードレス影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エアリーサマードレス影%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -123,6 +121,16 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 7/31/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Flappy Butterflies: Blue | Blue Flapping Butterflies | 羽ばたき蝶々　青 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22羽ばたき蝶々青%22+pso2&tbm=isch) |
+| Seagulls Circling | Circling Seagulls | まわるカモメ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22まわるカモメ%22+pso2&tbm=isch) |
+| Active Camisole: Snow | Active Camisole Snow | アクティブキャミ雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アクティブキャミ雪%22+pso2&tbm=isch) |
+| Neck-Slung Straw Hat | Neck Straw Hat | 首かけ麦わら帽子 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22首かけ麦わら帽子%22+pso2&tbm=isch) |
+
 
 ## 7/30/2020
 
