@@ -36,13 +36,14 @@ Default table:
 
 -->
 
-## 7/31/2020
+## 8/2/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Sealed Piercing Gaze B | Sealed Eye of Truth B | 封印されし真眼Ｂ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1910.html) |
-| Spiderweb Tights | Cobweb Tights | クモの巣タイツ | Body Paints | 60 | [Click here](https://www.google.com/search?q=%22クモの巣タイツ%22+pso2&tbm=isch) |
-| Airy Summer Dress: Shadow | Airy Summer Dress Shadow | エアリーサマードレス影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エアリーサマードレス影%22+pso2&tbm=isch) |
+| Rabbit Shoulder-mount: White | Shoulder Riding Rabbit White | 肩乗りうさぎ　白 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22肩乗りうさぎ白%22+pso2&tbm=isch) |
+| Dolphin Earrings | Dolphin Earrings | イルカイヤリング | Accessory | 80 | [Click here](https://www.google.com/search?q=%22イルカイヤリング%22+pso2&tbm=isch) |
+| Active Camisole: Winter/F | Active Camisole Winter / F | アクティブキャミ冬／Ｆ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アクティブキャミ冬／Ｆ%22+pso2&tbm=isch) |
+| Thick Frame Square Glasses: Blue | Blue Thick Square Glasses | 縁太スクエアメガネ　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22縁太スクエアメガネ青%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -121,6 +122,14 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 8/1/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Sealed Piercing Gaze B | Sealed Eye of Truth B | 封印されし真眼Ｂ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1910.html) |
+| Spiderweb Tights | Cobweb Tights | クモの巣タイツ | Body Paints | 60 | [Click here](https://www.google.com/search?q=%22クモの巣タイツ%22+pso2&tbm=isch) |
+| Airy Summer Dress: Shadow | Airy Summer Dress Shadow | エアリーサマードレス影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エアリーサマードレス影%22+pso2&tbm=isch) 
 
 ## 7/31/2020
 
