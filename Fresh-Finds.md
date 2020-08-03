@@ -36,14 +36,15 @@ Default table:
 
 -->
 
-## 8/2/2020
+## 8/3/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Rabbit Shoulder-mount: White | Shoulder Riding Rabbit White | 肩乗りうさぎ　白 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22肩乗りうさぎ白%22+pso2&tbm=isch) |
-| Dolphin Earrings | Dolphin Earrings | イルカイヤリング | Accessory | 80 | [Click here](https://www.google.com/search?q=%22イルカイヤリング%22+pso2&tbm=isch) |
-| Active Camisole: Winter/F | Active Camisole Winter / F | アクティブキャミ冬／Ｆ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アクティブキャミ冬／Ｆ%22+pso2&tbm=isch) |
-| Thick Frame Square Glasses: Blue | Blue Thick Square Glasses | 縁太スクエアメガネ　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22縁太スクエアメガネ青%22+pso2&tbm=isch) |
+| Long Sidelock Extensions | Long Sidelock Extensions | ロングもみあげエクステ | Accessory | ?? | [Click here](https://www.google.com/search?q=%22ロングもみあげエクステ%22+pso2&tbm=isch) |
+| Seagulls Following | Trailing Seagulls | したがうカモメ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22したがうカモメ%22+pso2&tbm=isch) |
+| Airy Summer Dress: Ruby | Airy Summer Dress Crimson | エアリーサマードレス紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エアリーサマードレス紅%22+pso2&tbm=isch) |
+| Agile Tattoo | Agile Tattoo | アジャイルタトゥー | Body Paint| 60 | [Click here](https://www.google.com/search?q=%22アジャイルタトゥー%22+pso2&tbm=isch) |
+
 
 <!---
 Default weekly:
@@ -122,6 +123,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 8/2/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Rabbit Shoulder-mount: White | Shoulder Riding Rabbit White | 肩乗りうさぎ　白 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22肩乗りうさぎ白%22+pso2&tbm=isch) |
+| Dolphin Earrings | Dolphin Earrings | イルカイヤリング | Accessory | 80 | [Click here](https://www.google.com/search?q=%22イルカイヤリング%22+pso2&tbm=isch) |
+| Active Camisole: Winter/F | Active Camisole Winter / F | アクティブキャミ冬／Ｆ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アクティブキャミ冬／Ｆ%22+pso2&tbm=isch) |
+| Thick Frame Square Glasses: Blue | Blue Thick Square Glasses | 縁太スクエアメガネ　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22縁太スクエアメガネ青%22+pso2&tbm=isch) |
 
 ## 8/1/2020
 
