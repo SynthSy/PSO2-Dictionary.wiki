@@ -40,10 +40,11 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Long Sidelock Extensions | Long Sidelock Extensions | ロングもみあげエクステ | Accessory | ?? | [Click here](https://www.google.com/search?q=%22ロングもみあげエクステ%22+pso2&tbm=isch) |
-| Seagulls Following | Trailing Seagulls | したがうカモメ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22したがうカモメ%22+pso2&tbm=isch) |
-| Airy Summer Dress: Ruby | Airy Summer Dress Crimson | エアリーサマードレス紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エアリーサマードレス紅%22+pso2&tbm=isch) |
-| Agile Tattoo | Agile Tattoo | アジャイルタトゥー | Body Paint| 60 | [Click here](https://www.google.com/search?q=%22アジャイルタトゥー%22+pso2&tbm=isch) |
+| Gas Mask B | Gas Mask B | ガスマスクＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1013.html) |
+| Kumadori B | Kumadori B | くまどりＢ | Face Paint| 60 | [Click here](https://www.google.com/search?q=%22くまどりＢ%22+pso2&tbm=isch) |
+| Active Camisole: Sun/F | Active Camisole Sun / F | アクティブキャミ陽／Ｆ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アクティブキャミ陽／Ｆ%22+pso2&tbm=isch) |
+| Laced Leggings: Brown | Brown Lace Leggings | レースレギンス茶 | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22レースレギンス茶%22+pso2&tbm=isch) |
+
 
 
 <!---
@@ -123,6 +124,17 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+
+## 8/3/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Long Sidelock Extensions | Long Sidelock Extensions | ロングもみあげエクステ | Accessory | ?? | [Click here](https://www.google.com/search?q=%22ロングもみあげエクステ%22+pso2&tbm=isch) |
+| Seagulls Following | Trailing Seagulls | したがうカモメ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22したがうカモメ%22+pso2&tbm=isch) |
+| Airy Summer Dress: Ruby | Airy Summer Dress Crimson | エアリーサマードレス紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エアリーサマードレス紅%22+pso2&tbm=isch) |
+| Agile Tattoo | Agile Tattoo | アジャイルタトゥー | Body Paint| 60 | [Click here](https://www.google.com/search?q=%22アジャイルタトゥー%22+pso2&tbm=isch) |
+
 
 ## 8/2/2020
 
