@@ -61,6 +61,54 @@ This purchase includes the following item(s):
 
 -->
 
+### Bikini (Outfit) [400 SG]
+JP Name: ビキニスイムウェア
+
+Fan Name: Bikini Swimwear
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Bikini | Bikini Swimwear | ビキニスイムウェア | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22ビキニスイムウェア%22+pso2&tbm=isch) |
+
+### One Piece Swimsuit (Outfits) [400 SG]
+JP Name: ワンピーススイムウェア
+
+Fan Name: One-Piece Swimwear
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| One Piece Swimsuit | One-Piece Swimwear | ワンピーススイムウェア | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22ワンピーススイムウェア%22+pso2&tbm=isch) |
+
+
+### Swim Trunks (Outfits) [400 SG]
+JP Name: パンツスイムウェア
+
+Fan Name: Trunks Swimwear
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Swim Trunks | Trunks Swimwear | パンツスイムウェア | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22パンツスイムウェア%22+pso2&tbm=isch) |
+
+
+# Fresh Finds Cost Table
+
+| Type of Cosmetic | Price Range|
+| ------------- | ------------- |
+| Outfit | 400 |
+| Hair | 160 |
+| Emotes | 160 - 200 |
+| Accessories | 60 - 160 |
+| Eyes | 60 - 80 |
+| Makeup | 80 |
+
+# Previous Fresh Finds
+
+<details>
+  <summary>Click to view previous Fresh Finds</summary>
+
 ### Airy Summer Dress: Snow Set C (Packages) [805 SG]
 JP Name: ??
 
@@ -109,21 +157,15 @@ This purchase includes the following item(s):
 | Agile Coat | Agile Coat | アジャイルコート | Male Outfit (Dyeable!)<br><b>Not equippable by casts!</b> | [Click here](https://www.google.com/search?q=%22アジャイルコート%22+pso2&tbm=isch) |
 | Agile Tattoo | Agile Tattoo | アジャイルタトゥー | Body Paint | [Click here](https://www.google.com/search?q=%22アジャイルタトゥー%22+pso2&tbm=isch) |
 
-# Fresh Finds Cost Table
 
-| Type of Cosmetic | Price Range|
-| ------------- | ------------- |
-| Outfit | 400 |
-| Hair | 160 |
-| Emotes | 160 - 200 |
-| Accessories | 60 - 160 |
-| Eyes | 60 - 80 |
-| Makeup | 80 |
+## 8/4/2020
 
-# Previous Fresh Finds
-
-<details>
-  <summary>Click to view previous Fresh Finds</summary>
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Gas Mask B | Gas Mask B | ガスマスクＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1013.html) |
+| Kumadori B | Kumadori B | くまどりＢ | Face Paint| 60 | [Click here](https://www.google.com/search?q=%22くまどりＢ%22+pso2&tbm=isch) |
+| Active Camisole: Sun/F | Active Camisole Sun / F | アクティブキャミ陽／Ｆ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アクティブキャミ陽／Ｆ%22+pso2&tbm=isch) |
+| Laced Leggings: Brown | Brown Lace Leggings | レースレギンス茶 | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22レースレギンス茶%22+pso2&tbm=isch) |
 
 
 ## 8/3/2020
