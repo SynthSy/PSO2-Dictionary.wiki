@@ -42,7 +42,7 @@ Fresh finds have been unavailable today, the ingame menu says they're disabled. 
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Sorry Matoi-chan | a | a | FF is down ingame - Aida | 99999 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1013.html) |
+| Sorry Matoi-chan | a | a | FF is down ingame - Aida | 99999 | [Click here](http://aida.moe) |
 
 <!---
 Default weekly:
