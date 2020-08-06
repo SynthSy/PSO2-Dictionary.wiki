@@ -42,7 +42,7 @@ Fresh finds have been unavailable today, the ingame menu says they're disabled. 
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-|Hello Matoi|<3|Fresh Finds are|disabled ingame today|Sorry||
+| Hello Matoi | <3 | Fresh finds are disabled | ingame today. Sorry! | 9999 | [Click here](https://www.google.com/) |
 
 
 
