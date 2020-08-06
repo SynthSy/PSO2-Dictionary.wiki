@@ -38,8 +38,6 @@ Default table:
 
 ## 8/6/2020
 
-Fresh finds have been unavailable today, the ingame menu says they're disabled. https://gfycat.com/astonishingclearcutcoati
-
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Gas Mask B | Gas Mask B | ガスマスクＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1013.html) |
