@@ -36,7 +36,7 @@ Default table:
 
 -->
 
-## 8/6/2020
+## 8/7/2020
 
 Fresh finds have been unavailable today, the ingame menu says they're disabled. https://gfycat.com/astonishingclearcutcoati
 
@@ -105,6 +105,10 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 8/6/2020
+
+Fresh finds have been unavailable today, the ingame menu says they're disabled. https://gfycat.com/astonishingclearcutcoati
 
 ### Airy Summer Dress: Snow Set C (Packages) [805 SG]
 JP Name: ??
