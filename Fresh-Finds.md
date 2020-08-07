@@ -38,11 +38,13 @@ Default table:
 
 ## 8/7/2020
 
-Fresh finds have been unavailable today, the ingame menu says they're disabled. https://gfycat.com/astonishingclearcutcoati
-
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Sorry Matoi-chan | a | a | FF is down ingame - Aida | 99999 | [Click here](http://aida.moe) |
+| Halter Top Shorts | Halter Top Shorts | ホルタートップパンツ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ホルタートップパンツ%22+pso2&tbm=isch) |
+| Seashell Earrings: White | White Seashell Earrings | 貝殻ピアス　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22貝殻ピアス白%22+pso2&tbm=isch) |
+| Skull Belt: Brown | Brown Skull Belt | ブラウンスカルベルト | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブラウンスカルベルト%22+pso2&tbm=isch) |
+| Striped Casquette Hat: Brown | Brown Border Casquette | ボーダーキャスケット　茶 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ボーダーキャスケット茶%22+pso2&tbm=isch) |
+
 
 <!---
 Default weekly:
