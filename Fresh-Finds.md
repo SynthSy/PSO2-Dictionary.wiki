@@ -36,14 +36,14 @@ Default table:
 
 -->
 
-## 8/7/2020
+## 8/8/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Halter Top Shorts | Halter Top Shorts | ホルタートップパンツ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ホルタートップパンツ%22+pso2&tbm=isch) |
-| Seashell Earrings: White | White Seashell Earrings | 貝殻ピアス　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22貝殻ピアス白%22+pso2&tbm=isch) |
-| Skull Belt: Brown | Brown Skull Belt | ブラウンスカルベルト | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブラウンスカルベルト%22+pso2&tbm=isch) |
-| Striped Casquette Hat: Brown | Brown Border Casquette | ボーダーキャスケット　茶 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ボーダーキャスケット茶%22+pso2&tbm=isch) |
+| 276: PR Pose | 276 "PR Pose" | 276「ＰＲポーズ」 | Lobby Action | 200 | [Click here](https://www.youtube.com/watch?v=yENoFJvsFek) |
+| Athletic Swimwear | Athlete Swimwear | アスリートスイムウェア | Men's Outfits | 400 | [Click here](https://www.google.com/search?q=%22アスリートスイムウェア%22+pso2&tbm=isch) |
+| Swim Goggles (Neck): Blue | Blue Neck Swim Goggles | 首かけスイムゴーグル　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22首かけスイムゴーグル青%22+pso2&tbm=isch) |
+| Short Spats F: Navy | Navy Short Spats F | ショートスパッツＦ　紺 | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22ショートスパッツＦ紺%22+pso2&tbm=isch) |
 
 
 <!---
@@ -107,6 +107,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 8/7/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Halter Top Shorts | Halter Top Shorts | ホルタートップパンツ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ホルタートップパンツ%22+pso2&tbm=isch) |
+| Seashell Earrings: White | White Seashell Earrings | 貝殻ピアス　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22貝殻ピアス白%22+pso2&tbm=isch) |
+| Skull Belt: Brown | Brown Skull Belt | ブラウンスカルベルト | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブラウンスカルベルト%22+pso2&tbm=isch) |
+| Striped Casquette Hat: Brown | Brown Border Casquette | ボーダーキャスケット　茶 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ボーダーキャスケット茶%22+pso2&tbm=isch) |
 
 ## 8/6/2020
 
