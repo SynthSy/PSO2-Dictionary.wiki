@@ -40,11 +40,10 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 276: PR Pose | 276 "PR Pose" | 276「ＰＲポーズ」 | Lobby Action | 200 | [Click here](https://www.youtube.com/watch?v=yENoFJvsFek) |
-| Athletic Swimwear | Athlete Swimwear | アスリートスイムウェア | Men's Outfits | 400 | [Click here](https://www.google.com/search?q=%22アスリートスイムウェア%22+pso2&tbm=isch) |
-| Swim Goggles (Neck): Blue | Blue Neck Swim Goggles | 首かけスイムゴーグル　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22首かけスイムゴーグル青%22+pso2&tbm=isch) |
-| Short Spats F: Navy | Navy Short Spats F | ショートスパッツＦ　紺 | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22ショートスパッツＦ紺%22+pso2&tbm=isch) |
-
+| Merperson Ears | Merman Ears | マーマンイヤー | Accessory | 80 | [Click here](https://www.google.com/search?q=%22マーマンイヤー%22+pso2&tbm=isch) |
+| Ladies Board Shorts | Lady Surf Pants | レディサーフパンツ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22レディサーフパンツ%22+pso2&tbm=isch) |
+| Innertube: Red | Red Innertube | 赤い浮き輪 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-313.html) |
+| Swim Goggles (Head): Black | Black Head Swim Goggles | ヘッドスイムゴーグル　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ヘッドスイムゴーグル黒%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -107,6 +106,16 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 8/8/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 276: PR Pose | 276 "PR Pose" | 276「ＰＲポーズ」 | Lobby Action | 200 | [Click here](https://www.youtube.com/watch?v=yENoFJvsFek) |
+| Athletic Swimwear | Athlete Swimwear | アスリートスイムウェア | Men's Outfits | 400 | [Click here](https://www.google.com/search?q=%22アスリートスイムウェア%22+pso2&tbm=isch) |
+| Swim Goggles (Neck): Blue | Blue Neck Swim Goggles | 首かけスイムゴーグル　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22首かけスイムゴーグル青%22+pso2&tbm=isch) |
+| Short Spats F: Navy | Navy Short Spats F | ショートスパッツＦ　紺 | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22ショートスパッツＦ紺%22+pso2&tbm=isch) |
+
 
 ## 8/7/2020
 
