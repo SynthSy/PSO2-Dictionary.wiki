@@ -44,6 +44,8 @@ Default table:
 | Ladies Board Shorts | Lady Surf Pants | レディサーフパンツ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22レディサーフパンツ%22+pso2&tbm=isch) |
 | Innertube: Red | Red Innertube | 赤い浮き輪 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-313.html) |
 | Swim Goggles (Head): Black | Black Head Swim Goggles | ヘッドスイムゴーグル　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ヘッドスイムゴーグル黒%22+pso2&tbm=isch) |
+| Active Camisole: Enigma/F | Active Camisole Mysterious / F | アクティブキャミ玄／Ｆ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アクティブキャミ玄／Ｆ%22+pso2&tbm=isch) |
+
 
 <!---
 Default weekly:
