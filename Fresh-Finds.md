@@ -36,16 +36,14 @@ Default table:
 
 -->
 
-## 8/8/2020
+## 8/10/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Merperson Ears | Merman Ears | マーマンイヤー | Accessory | 80 | [Click here](https://www.google.com/search?q=%22マーマンイヤー%22+pso2&tbm=isch) |
-| Ladies Board Shorts | Lady Surf Pants | レディサーフパンツ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22レディサーフパンツ%22+pso2&tbm=isch) |
-| Innertube: Red | Red Innertube | 赤い浮き輪 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-313.html) |
-| Swim Goggles (Head): Black | Black Head Swim Goggles | ヘッドスイムゴーグル　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ヘッドスイムゴーグル黒%22+pso2&tbm=isch) |
-| Active Camisole: Enigma/F | Active Camisole Mysterious / F | アクティブキャミ玄／Ｆ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アクティブキャミ玄／Ｆ%22+pso2&tbm=isch) |
-
+| Tropical Pareo | Tropical Pareo | トロピカルパレオ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1716.html) |
+| Bar Lodos Makeup | Bal Rodos Makeup | バル・ロドスメイク | Face Paint | 60 | [Click here](https://www.google.com/search?q=%22バル・ロドスメイク%22+pso2&tbm=isch) |
+| Bar Lodos Tattoo | Bal Rodos Tattoo | バル・ロドスタトゥー | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22バル・ロドスタトゥー%22+pso2&tbm=isch) |
+| Passionate Bikini | Passion Bikini | パッションビキニ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22パッションビキニ%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -108,6 +106,16 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 8/9/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Merperson Ears | Merman Ears | マーマンイヤー | Accessory | 80 | [Click here](https://www.google.com/search?q=%22マーマンイヤー%22+pso2&tbm=isch) |
+| Ladies Board Shorts | Lady Surf Pants | レディサーフパンツ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22レディサーフパンツ%22+pso2&tbm=isch) |
+| Innertube: Red | Red Innertube | 赤い浮き輪 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-313.html) |
+| Swim Goggles (Head): Black | Black Head Swim Goggles | ヘッドスイムゴーグル　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ヘッドスイムゴーグル黒%22+pso2&tbm=isch) |
+| Active Camisole: Enigma/F | Active Camisole Mysterious / F | アクティブキャミ玄／Ｆ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アクティブキャミ玄／Ｆ%22+pso2&tbm=isch) |
 
 ## 8/8/2020
 
