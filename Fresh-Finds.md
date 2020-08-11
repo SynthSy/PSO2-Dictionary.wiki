@@ -40,10 +40,10 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Tropical Pareo | Tropical Pareo | トロピカルパレオ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1716.html) |
-| Bar Lodos Makeup | Bal Rodos Makeup | バル・ロドスメイク | Face Paint | 60 | [Click here](https://www.google.com/search?q=%22バル・ロドスメイク%22+pso2&tbm=isch) |
-| Bar Lodos Tattoo | Bal Rodos Tattoo | バル・ロドスタトゥー | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22バル・ロドスタトゥー%22+pso2&tbm=isch) |
-| Passionate Bikini | Passion Bikini | パッションビキニ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22パッションビキニ%22+pso2&tbm=isch) |
+| Evolution Device: Chark | Evo. Device/Chark | 進化デバイス／チャーク | Evolution Device | 160 | [Click here](https://www.google.com/search?q=%22進化デバイス／チャーク%22+pso2&tbm=isch) |
+| Body Butterfly | Body Butterfly | ボディバタフライ | Body Paints | 60 | [Click here](https://www.google.com/search?q=%22ボディバタフライ%22+pso2&tbm=isch) |
+| One Piece Swimsuit: Shadow | One-Piece Swimwear Shadow | ワンピーススイムウェア影 | Female Outfit (Not Dyable) | 400 | [Click here](https://www.google.com/search?q=%22ワンピーススイムウェア影%22+pso2&tbm=isch) |
+| Swim Goggles (Neck): Black | Black Neck Swim Goggles | 首かけスイムゴーグル　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22首かけスイムゴーグル黒%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -106,6 +106,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 8/10/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Tropical Pareo | Tropical Pareo | トロピカルパレオ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1716.html) |
+| Bar Lodos Makeup | Bal Rodos Makeup | バル・ロドスメイク | Face Paint | 60 | [Click here](https://www.google.com/search?q=%22バル・ロドスメイク%22+pso2&tbm=isch) |
+| Bar Lodos Tattoo | Bal Rodos Tattoo | バル・ロドスタトゥー | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22バル・ロドスタトゥー%22+pso2&tbm=isch) |
+| Passionate Bikini | Passion Bikini | パッションビキニ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22パッションビキニ%22+pso2&tbm=isch) |
 
 ## 8/9/2020
 
