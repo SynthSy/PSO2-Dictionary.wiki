@@ -36,14 +36,16 @@ Default table:
 
 -->
 
-## 8/11/2020
+## 8/12/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Evolution Device: Chark | Evo. Device/Chark | 進化デバイス／チャーク | Evolution Device | 160 | [Click here](https://www.google.com/search?q=%22進化デバイス／チャーク%22+pso2&tbm=isch) |
-| Body Butterfly | Body Butterfly | ボディバタフライ | Body Paints | 60 | [Click here](https://www.google.com/search?q=%22ボディバタフライ%22+pso2&tbm=isch) |
-| One Piece Swimsuit: Shadow | One-Piece Swimwear Shadow | ワンピーススイムウェア影 | Female Outfit (Not Dyable) | 400 | [Click here](https://www.google.com/search?q=%22ワンピーススイムウェア影%22+pso2&tbm=isch) |
-| Swim Goggles (Neck): Black | Black Neck Swim Goggles | 首かけスイムゴーグル　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22首かけスイムゴーグル黒%22+pso2&tbm=isch) |
+| Tropical Bikini | Tropical Bikini Wear | トロピカルビキニウェア | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22トロピカルビキニウェア%22+pso2&tbm=isch) |
+| Tropical Pigtails | Melody Socks | メロディソックス | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22メロディソックス%22+pso2&tbm=isch) |
+| Tropical Pigtails 2 | Tropical Twin Tail 2 | トロピカルツインテール２ | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22トロピカルツインテール２%22+pso2&tbm=isch) |
+| Tropical Straw Hat | Tropical Straw Hat | トロピカル麦わら帽子 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1715.html) |
+
+
 
 <!---
 Default weekly:
@@ -106,6 +108,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 8/11/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Evolution Device: Chark | Evo. Device/Chark | 進化デバイス／チャーク | Evolution Device | 160 | [Click here](https://www.google.com/search?q=%22進化デバイス／チャーク%22+pso2&tbm=isch) |
+| Body Butterfly | Body Butterfly | ボディバタフライ | Body Paints | 60 | [Click here](https://www.google.com/search?q=%22ボディバタフライ%22+pso2&tbm=isch) |
+| One Piece Swimsuit: Shadow | One-Piece Swimwear Shadow | ワンピーススイムウェア影 | Female Outfit (Not Dyable) | 400 | [Click here](https://www.google.com/search?q=%22ワンピーススイムウェア影%22+pso2&tbm=isch) |
+| Swim Goggles (Neck): Black | Black Neck Swim Goggles | 首かけスイムゴーグル　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22首かけスイムゴーグル黒%22+pso2&tbm=isch) |
 
 ## 8/10/2020
 
