@@ -36,15 +36,14 @@ Default table:
 
 -->
 
-## 8/12/2020
+## 8/13/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Tropical Bikini | Tropical Bikini Wear | トロピカルビキニウェア | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22トロピカルビキニウェア%22+pso2&tbm=isch) |
-| Tropical Pigtails | Melody Socks | メロディソックス | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22メロディソックス%22+pso2&tbm=isch) |
-| Tropical Pigtails 2 | Tropical Twin Tail 2 | トロピカルツインテール２ | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22トロピカルツインテール２%22+pso2&tbm=isch) |
-| Tropical Straw Hat | Tropical Straw Hat | トロピカル麦わら帽子 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1715.html) |
-
+| *Leisure Shade | ＊Leisure Shade | ＊レジャーシェード | Camo (Rod) | 160 | [Click here](https://www.google.com/search?q=%22＊レジャーシェード%22+pso2&tbm=isch) |
+| Breast Butterfly: Blue | Blue Breast Butterfly | ブルーブレストバタフライ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22ブルーブレストバタフライ%22+pso2&tbm=isch) |
+| Tropical Innertube: Blue | Blue Tropical Inner Tube | トロピカル浮き輪　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22トロピカル浮き輪青%22+pso2&tbm=isch) |
+| Bikini: Shadow | Bikini Swimwear Shadow | ハーフアップルーズポニー | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ハーフアップルーズポニー%22+pso2&tbm=isch) |
 
 
 <!---
@@ -108,6 +107,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 8/12/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Tropical Bikini | Tropical Bikini Wear | トロピカルビキニウェア | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22トロピカルビキニウェア%22+pso2&tbm=isch) |
+| Tropical Pigtails | Melody Socks | メロディソックス | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22メロディソックス%22+pso2&tbm=isch) |
+| Tropical Pigtails 2 | Tropical Twin Tail 2 | トロピカルツインテール２ | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22トロピカルツインテール２%22+pso2&tbm=isch) |
+| Tropical Straw Hat | Tropical Straw Hat | トロピカル麦わら帽子 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1715.html) |
 
 ## 8/11/2020
 
