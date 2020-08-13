@@ -43,7 +43,7 @@ Default table:
 | *Leisure Shade | ＊Leisure Shade | ＊レジャーシェード | Camo (Rod) | 160 | [Click here](https://www.google.com/search?q=%22＊レジャーシェード%22+pso2&tbm=isch) |
 | Breast Butterfly: Blue | Blue Breast Butterfly | ブルーブレストバタフライ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22ブルーブレストバタフライ%22+pso2&tbm=isch) |
 | Tropical Innertube: Blue | Blue Tropical Inner Tube | トロピカル浮き輪　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22トロピカル浮き輪青%22+pso2&tbm=isch) |
-| Bikini: Shadow | Bikini Swimwear Shadow | ハーフアップルーズポニー | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ハーフアップルーズポニー%22+pso2&tbm=isch) |
+| Bikini: Shadow | Bikini Swimwear Shadow | ビキニスイムウェア影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ハーフアップルーズポニー%22+pso2&tbm=isch) |
 
 
 <!---
