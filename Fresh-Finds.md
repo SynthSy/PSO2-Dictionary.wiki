@@ -41,7 +41,7 @@ Default table:
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Halter Top Bikini | Halter Top Bikini | ホルタートップビキニ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ホルタートップビキニ%22+pso2&tbm=isch) |
-| Nape Butterfly: Blue | Blue Neck Butterfly | ブルーネックバタフライ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22??%22+pso2&tbm=isch) |
+| Nape Butterfly: Blue | Blue Neck Butterfly | ブルーネックバタフライ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22ブルーネックバタフライ%22+pso2&tbm=isch) |
 | Summer Rappy Earrings | Summer Rappy Earrings | サマーラッピーイヤリング | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-311.html) |
 | Innertube: Blue | Blue Innertube | 青い浮き輪 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-312.html) |
 
