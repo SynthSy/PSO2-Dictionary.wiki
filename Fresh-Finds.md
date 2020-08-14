@@ -36,15 +36,14 @@ Default table:
 
 -->
 
-## 8/13/2020
+## 8/14/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| *Leisure Shade | ＊Leisure Shade | ＊レジャーシェード | Camo (Rod) | 160 | [Click here](https://www.google.com/search?q=%22＊レジャーシェード%22+pso2&tbm=isch) |
-| Breast Butterfly: Blue | Blue Breast Butterfly | ブルーブレストバタフライ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22ブルーブレストバタフライ%22+pso2&tbm=isch) |
-| Tropical Innertube: Blue | Blue Tropical Inner Tube | トロピカル浮き輪　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22トロピカル浮き輪青%22+pso2&tbm=isch) |
-| Bikini: Shadow | Bikini Swimwear Shadow | ビキニスイムウェア影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ハーフアップルーズポニー%22+pso2&tbm=isch) |
-
+| Halter Top Bikini | Halter Top Bikini | ホルタートップビキニ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ホルタートップビキニ%22+pso2&tbm=isch) |
+| Nape Butterfly: Blue | Blue Neck Butterfly | ブルーネックバタフライ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22??%22+pso2&tbm=isch) |
+| Summer Rappy Earrings | Summer Rappy Earrings | サマーラッピーイヤリング | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-311.html) |
+| Innertube: Blue | Blue Innertube | 青い浮き輪 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-312.html) |
 
 <!---
 Default weekly:
@@ -107,6 +106,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 8/13/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| *Leisure Shade | ＊Leisure Shade | ＊レジャーシェード | Camo (Rod) | 160 | [Click here](https://www.google.com/search?q=%22＊レジャーシェード%22+pso2&tbm=isch) |
+| Breast Butterfly: Blue | Blue Breast Butterfly | ブルーブレストバタフライ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22ブルーブレストバタフライ%22+pso2&tbm=isch) |
+| Tropical Innertube: Blue | Blue Tropical Inner Tube | トロピカル浮き輪　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22トロピカル浮き輪青%22+pso2&tbm=isch) |
+| Bikini: Shadow | Bikini Swimwear Shadow | ビキニスイムウェア影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ハーフアップルーズポニー%22+pso2&tbm=isch) |
 
 ## 8/12/2020
 
