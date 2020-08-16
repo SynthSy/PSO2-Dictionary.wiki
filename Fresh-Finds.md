@@ -36,15 +36,14 @@ Default table:
 
 -->
 
-## 8/15/2020
+## 8/16/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Anchor Necklace: Silver | Silver Anchor Necklace | アンカーネックレス　銀 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22アンカーネックレス銀%22+pso2&tbm=isch) |
-| Pinwheel Hairpin: Red | Red Pinwheel Hairpin | 風車かんざし　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22風車かんざし赤%22+pso2&tbm=isch) |
-| Cat Tail: Black | Black Cat's Tail | 黒ネコのしっぽ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-677.html) |
-| Swim Trunks: Ruby | Trunks Swimwear Crimson | パンツスイムウェア紅 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22パンツスイムウェア紅%22+pso2&tbm=isch) |
-
+| Flight Binders | Flight Binders | フライトバインダー | Accessory | 160 | [Click here](https://www.google.com/search?q=%22フライトバインダー%22+pso2&tbm=isch) |
+| Hibiscus Crown | Hibiscus Crown | ハイビスカスクラウン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-287.html) |
+| One Piece Swimsuit: Ruby | One-Piece Swimwear Crimson | ワンピーススイムウェア紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ワンピーススイムウェア紅%22+pso2&tbm=isch) |
+| Seashell Earrings: Purple | Purple Seashell Earrings | 貝殻ピアス　紫 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22貝殻ピアス紫%22+pso2&tbm=isch) |
 
 
 <!---
@@ -109,6 +108,14 @@ This purchase includes the following item(s):
 <details>
   <summary>Click to view previous Fresh Finds</summary>
 
+## 8/15/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Anchor Necklace: Silver | Silver Anchor Necklace | アンカーネックレス　銀 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22アンカーネックレス銀%22+pso2&tbm=isch) |
+| Pinwheel Hairpin: Red | Red Pinwheel Hairpin | 風車かんざし　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22風車かんざし赤%22+pso2&tbm=isch) |
+| Cat Tail: Black | Black Cat's Tail | 黒ネコのしっぽ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-677.html) |
+| Swim Trunks: Ruby | Trunks Swimwear Crimson | パンツスイムウェア紅 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22パンツスイムウェア紅%22+pso2&tbm=isch) |
 
 ## 8/14/2020
 
