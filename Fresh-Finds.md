@@ -36,14 +36,18 @@ Default table:
 
 -->
 
-## 8/16/2020
+## 8/17/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Flight Binders | Flight Binders | フライトバインダー | Accessory | 160 | [Click here](https://www.google.com/search?q=%22フライトバインダー%22+pso2&tbm=isch) |
-| Hibiscus Crown | Hibiscus Crown | ハイビスカスクラウン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-287.html) |
-| One Piece Swimsuit: Ruby | One-Piece Swimwear Crimson | ワンピーススイムウェア紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ワンピーススイムウェア紅%22+pso2&tbm=isch) |
-| Seashell Earrings: Purple | Purple Seashell Earrings | 貝殻ピアス　紫 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22貝殻ピアス紫%22+pso2&tbm=isch) |
+| 68: Smack Silly | 68 "Hitting" | 68「乱打」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=BbfTMN_HRzM) |
+| Seashell Corsage | Seashell Corsage | 貝殻コサージュ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1717.html) |
+| Lower-Back Butterfly: Blue | Blue Waist Butterfly | ブルーウェストバタフライ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22ブルーウェストバタフライ%22+pso2&tbm=isch) |
+| Short Wetsuit | Short Wetsuit | ショートウェットスーツ | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ショートウェットスーツ%22+pso2&tbm=isch) |
+
+
+
+
 
 
 <!---
@@ -107,6 +111,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 8/16/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Flight Binders | Flight Binders | フライトバインダー | Accessory | 160 | [Click here](https://www.google.com/search?q=%22フライトバインダー%22+pso2&tbm=isch) |
+| Hibiscus Crown | Hibiscus Crown | ハイビスカスクラウン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-287.html) |
+| One Piece Swimsuit: Ruby | One-Piece Swimwear Crimson | ワンピーススイムウェア紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ワンピーススイムウェア紅%22+pso2&tbm=isch) |
+| Seashell Earrings: Purple | Purple Seashell Earrings | 貝殻ピアス　紫 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22貝殻ピアス紫%22+pso2&tbm=isch) |
 
 ## 8/15/2020
 
