@@ -36,17 +36,14 @@ Default table:
 
 -->
 
-## 8/17/2020
+## 8/18/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 68: Smack Silly | 68 "Hitting" | 68「乱打」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=BbfTMN_HRzM) |
-| Seashell Corsage | Seashell Corsage | 貝殻コサージュ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1717.html) |
-| Lower-Back Butterfly: Blue | Blue Waist Butterfly | ブルーウェストバタフライ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22ブルーウェストバタフライ%22+pso2&tbm=isch) |
-| Short Wetsuit | Short Wetsuit | ショートウェットスーツ | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ショートウェットスーツ%22+pso2&tbm=isch) |
-
-
-
+| Halter Top Shorts: Shadow | Halter Top Shorts Shadow | ホルタートップパンツ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ホルタートップパンツ影%22+pso2&tbm=isch) |
+| Teary Shoujo Manga Eyes (S) | Shojo-Style Teary Eyes S | 少女漫画風涙目　小 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22少女漫画風涙目小%22+pso2&tbm=isch) |
+| Long Satin Earrings: Black | Black Satin Long Earrings | サテンロングピアス　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22サテンロングピアス黒%22+pso2&tbm=isch) |
+| Waist Ribbon C | Waist Ribbon C | ウェストリボンＣ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ウェストリボンＣ%22+pso2&tbm=isch) |
 
 
 
@@ -111,6 +108,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 8/17/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 68: Smack Silly | 68 "Hitting" | 68「乱打」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=BbfTMN_HRzM) |
+| Seashell Corsage | Seashell Corsage | 貝殻コサージュ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1717.html) |
+| Lower-Back Butterfly: Blue | Blue Waist Butterfly | ブルーウェストバタフライ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22ブルーウェストバタフライ%22+pso2&tbm=isch) |
+| Short Wetsuit | Short Wetsuit | ショートウェットスーツ | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ショートウェットスーツ%22+pso2&tbm=isch) |
 
 ## 8/16/2020
 
