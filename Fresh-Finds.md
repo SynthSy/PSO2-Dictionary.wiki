@@ -36,16 +36,14 @@ Default table:
 
 -->
 
-## 8/18/2020
+# No Fresh Finds have been released since 8/18/2020 - It's been disabled, likely until they can get it working as intended. Sorry!
+
+
+## ?/??/20XX
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Halter Top Shorts: Shadow | Halter Top Shorts Shadow | ホルタートップパンツ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ホルタートップパンツ影%22+pso2&tbm=isch) |
-| Teary Shoujo Manga Eyes (S) | Shojo-Style Teary Eyes S | 少女漫画風涙目　小 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22少女漫画風涙目小%22+pso2&tbm=isch) |
-| Long Satin Earrings: Black | Black Satin Long Earrings | サテンロングピアス　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22サテンロングピアス黒%22+pso2&tbm=isch) |
-| Waist Ribbon C | Waist Ribbon C | ウェストリボンＣ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ウェストリボンＣ%22+pso2&tbm=isch) |
-
-
+| Sorry Matoi-chan | NA | NA | Fresh Finds is still dead :( | 0 | [Click here](https://www.aida.moe) |
 
 <!---
 Default weekly:
@@ -108,6 +106,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 8/18/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Halter Top Shorts: Shadow | Halter Top Shorts Shadow | ホルタートップパンツ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ホルタートップパンツ影%22+pso2&tbm=isch) |
+| Teary Shoujo Manga Eyes (S) | Shojo-Style Teary Eyes S | 少女漫画風涙目　小 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22少女漫画風涙目小%22+pso2&tbm=isch) |
+| Long Satin Earrings: Black | Black Satin Long Earrings | サテンロングピアス　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22サテンロングピアス黒%22+pso2&tbm=isch) |
+| Waist Ribbon C | Waist Ribbon C | ウェストリボンＣ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ウェストリボンＣ%22+pso2&tbm=isch) |
 
 ## 8/17/2020
 
