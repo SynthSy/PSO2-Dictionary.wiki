@@ -21,6 +21,7 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * Fresh Finds items can _typically_ only be bought once, so that means consumables will only apply to the character you use it on, _not_ all characters.
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
+
 <!---
 
 Random JP site: http://renge7777.blog.fc2.com/blog-entry-1633.html
@@ -36,14 +37,13 @@ Default table:
 
 -->
 
-# No Fresh Finds have been released since 8/18/2020 - It's been disabled, likely until they can get it working as intended. Sorry!
-
-
-## ?/??/20XX
+## 9/4/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Sorry Matoi-chan | NA | NA | Fresh Finds is still dead :( | 0 | [Click here](https://www.aida.moe) |
+
+
+
 
 <!---
 Default weekly:
@@ -58,6 +58,67 @@ This purchase includes the following item(s):
 | ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
 
 -->
+
+### ARKS Blazer F Set (Packages) [625 SG]
+JP Name: アークスブレザーＦセット
+
+Fan Name: ARKS Blazer F Set
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ARKS Blazer F | ARKS Blazer F | アークスブレザーＦ | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22アークスブレザーＦ%22+pso2&tbm=isch) |
+| School Short Cut | Knee Supporters F | ニーサポーターＦ | Hairstyle | [Click here](https://www.google.com/search?q=%22ニーサポーターＦ%22+pso2&tbm=isch) |
+| School Hairband | School Headband | スクールカチューシャ | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-1333.html) |
+| School Tights | School Tights | スクールタイツ | Body Paint| [Click here](https://www.google.com/search?q=%22スクールタイツ%22+pso2&tbm=isch) |
+
+
+### ARKS Blazer M (Men's Outfits) [400 SG]
+JP Name: アークスブレザーＭ
+
+Fan Name: ARKS Blazer M
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ARKS Blazer M | ARKS Blazer M | アークスブレザーＭ | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22アークスブレザーＭ%22+pso2&tbm=isch) |
+
+### ARKS Sweatshirt F (Women's Outfits) [400 SG]
+JP Name: アークスジャージーＦ
+
+Fan Name: ARKS Jersey F
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ARKS Sweatshirt F | ARKS Jersey F | アークスジャージーＦ | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22アークスジャージーＦ%22+pso2&tbm=isch) |
+
+# Fresh Finds Cost Table
+
+| Type of Cosmetic | Price Range|
+| ------------- | ------------- |
+| Outfit | 400 |
+| Hair | 160 |
+| Emotes | 160 - 200 |
+| Accessories | 60 - 160 |
+| Eyes | 60 - 80 |
+| Makeup | 80 |
+
+# Previous Fresh Finds
+
+<details>
+  <summary>Click to view previous Fresh Finds</summary>
+
+
+## 9/2/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Cheering Dress | Cheer Dress | チアドレス | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22チアドレス%22+pso2&tbm=isch) |
+
+
+
+
 
 ### Bikini (Outfit) [400 SG]
 JP Name: ビキニスイムウェア
@@ -89,23 +150,6 @@ This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Swim Trunks | Trunks Swimwear | パンツスイムウェア | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22パンツスイムウェア%22+pso2&tbm=isch) |
-
-
-# Fresh Finds Cost Table
-
-| Type of Cosmetic | Price Range|
-| ------------- | ------------- |
-| Outfit | 400 |
-| Hair | 160 |
-| Emotes | 160 - 200 |
-| Accessories | 60 - 160 |
-| Eyes | 60 - 80 |
-| Makeup | 80 |
-
-# Previous Fresh Finds
-
-<details>
-  <summary>Click to view previous Fresh Finds</summary>
 
 ## 8/18/2020
 
