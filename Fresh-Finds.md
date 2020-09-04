@@ -110,16 +110,25 @@ This purchase includes the following item(s):
 <details>
   <summary>Click to view previous Fresh Finds</summary>
 
+## 9/3/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Academy Blazer F | Academia Blazer F | アカデミアブレザーＦ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アカデミアブレザーＦ%22+pso2&tbm=isch) |
+| Simple Ribbon | Simple Ribbon | シンプルリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シンプルリボン%22+pso2&tbm=isch) |
+| Diamonds Earrings | Diamond Earrings | ダイヤイヤリング | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1182.html) |
+| Cherry Blossom Hairpin: Pink | Peach Cherry Blossom Hairpin | サクラヘアピン　桃 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22サクラヘアピン桃%22+pso2&tbm=isch) |
 
 ## 9/2/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Cheering Dress | Cheer Dress | チアドレス | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22チアドレス%22+pso2&tbm=isch) |
+| Cheering Headband | Cheer Dress Headband | チアドレスカチューシャ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1890.html) |
+| PomPoms: Red | Red Pompoms | レッドポンポン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1891.html) |
+| Sealed Piercing Gaze C | Sealed Eye of Truth C | 封印されし真眼Ｃ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22封印されし真眼Ｃ%22+pso2&tbm=isch) |
 
-
-
-
+#Fresh Finds are back! \ o /
 
 ### Bikini (Outfit) [400 SG]
 JP Name: ビキニスイムウェア
@@ -151,6 +160,8 @@ This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Swim Trunks | Trunks Swimwear | パンツスイムウェア | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22パンツスイムウェア%22+pso2&tbm=isch) |
+
+# Due to issues with Fresh Finds, they will be temporarily disabled.
 
 ## 8/18/2020
 
