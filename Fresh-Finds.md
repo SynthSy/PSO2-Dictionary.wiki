@@ -41,9 +41,10 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-
-
-
+| 80: Dance 17 | 80 "Dance 17" | 80「ダンス１７」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=ZKvaWf7pF38) |
+| Nostalgic Male Uniform | Student Uniform M | 郷愁学生男制服 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22郷愁学生男制服%22+pso2&tbm=isch) |
+| Pixie Cut | Close-Cropped Short Hair | 刈上げショートヘア | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22刈上げショートヘア%22+pso2&tbm=isch) |
+| Skull Bandana Mask B | Skull Bandana Mask B | スカルバンダナマスクＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1983.html) |
 
 <!---
 Default weekly:
