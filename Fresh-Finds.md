@@ -37,14 +37,14 @@ Default table:
 
 -->
 
-## 9/4/2020
+## 9/5/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 80: Dance 17 | 80 "Dance 17" | 80「ダンス１７」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=ZKvaWf7pF38) |
-| Nostalgic Male Uniform | Student Uniform M | 郷愁学生男制服 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22郷愁学生男制服%22+pso2&tbm=isch) |
-| Pixie Cut | Close-Cropped Short Hair | 刈上げショートヘア | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22刈上げショートヘア%22+pso2&tbm=isch) |
-| Skull Bandana Mask B | Skull Bandana Mask B | スカルバンダナマスクＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1983.html) |
+| School Swimwear | School Swimwear | スクールスイムウェア | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22スクールスイムウェア%22+pso2&tbm=isch) |
+| Young Student's Hat: Yellow | Yellow School Commute Cap | 黄色通学帽 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22黄色通学帽%22+pso2&tbm=isch) |
+| Rabbit Shoulder-mount: Brown | Shoulder Riding Rabbit Brown | 肩乗りうさぎ　茶 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22肩乗りうさぎ茶%22+pso2&tbm=isch) |
+| Tropical Pareo B | Tropical Pareo B | トロピカルパレオＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22トロピカルパレオＢ%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -109,6 +109,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 9/4/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 80: Dance 17 | 80 "Dance 17" | 80「ダンス１７」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=ZKvaWf7pF38) |
+| Nostalgic Male Uniform | Student Uniform M | 郷愁学生男制服 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22郷愁学生男制服%22+pso2&tbm=isch) |
+| Pixie Cut | Close-Cropped Short Hair | 刈上げショートヘア | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22刈上げショートヘア%22+pso2&tbm=isch) |
+| Skull Bandana Mask B | Skull Bandana Mask B | スカルバンダナマスクＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1983.html) |
 
 ## 9/3/2020
 
