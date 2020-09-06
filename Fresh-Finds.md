@@ -44,7 +44,7 @@ Default table:
 | ARKS Sweatshirt F: Shadow | ARKS Jersey F Shadow | アークスジャージーＦ影 | Female Outfit (Not Dyeable) | ?? | [Click here](https://www.google.com/search?q=%22アークスジャージーＦ影%22+pso2&tbm=isch) |
 | ARKS Sweatshirt M | ARKS Jersey M | アークスジャージーＭ | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークスジャージーＭ%22+pso2&tbm=isch) |
 | Sports Sunglasses B | Sports Sunglasses B | スポーツサングラスＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1903.html) |
-| Pompoms: Blue | Blue Pompoms | ブルーポンポン | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-1892.html) |
+| Pompoms: Blue | Blue Pompoms | ブルーポンポン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1892.html) |
 
 <!---
 Default weekly:
