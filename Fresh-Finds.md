@@ -37,14 +37,14 @@ Default table:
 
 -->
 
-## 9/5/2020
+## 9/6/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| School Swimwear | School Swimwear | スクールスイムウェア | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22スクールスイムウェア%22+pso2&tbm=isch) |
-| Young Student's Hat: Yellow | Yellow School Commute Cap | 黄色通学帽 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22黄色通学帽%22+pso2&tbm=isch) |
-| Rabbit Shoulder-mount: Brown | Shoulder Riding Rabbit Brown | 肩乗りうさぎ　茶 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22肩乗りうさぎ茶%22+pso2&tbm=isch) |
-| Tropical Pareo B | Tropical Pareo B | トロピカルパレオＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22トロピカルパレオＢ%22+pso2&tbm=isch) |
+| ARKS Sweatshirt F: Shadow | ARKS Jersey F Shadow | アークスジャージーＦ影 | Female Outfit (Not Dyeable) | ?? | [Click here](https://www.google.com/search?q=%22アークスジャージーＦ影%22+pso2&tbm=isch) |
+| ARKS Sweatshirt M | ARKS Jersey M | アークスジャージーＭ | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークスジャージーＭ%22+pso2&tbm=isch) |
+| Sports Sunglasses B | Sports Sunglasses B | スポーツサングラスＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1903.html) |
+| Pompoms: Blue | Blue Pompoms | ブルーポンポン | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-1892.html) |
 
 <!---
 Default weekly:
@@ -109,6 +109,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 9/5/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| School Swimwear | School Swimwear | スクールスイムウェア | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22スクールスイムウェア%22+pso2&tbm=isch) |
+| Young Student's Hat: Yellow | Yellow School Commute Cap | 黄色通学帽 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22黄色通学帽%22+pso2&tbm=isch) |
+| Rabbit Shoulder-mount: Brown | Shoulder Riding Rabbit Brown | 肩乗りうさぎ　茶 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22肩乗りうさぎ茶%22+pso2&tbm=isch) |
+| Tropical Pareo B | Tropical Pareo B | トロピカルパレオＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22トロピカルパレオＢ%22+pso2&tbm=isch) |
 
 ## 9/4/2020
 
