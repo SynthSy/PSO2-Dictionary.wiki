@@ -37,14 +37,15 @@ Default table:
 
 -->
 
-## 9/7/2020
+## 9/8/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Nostalgic Female Uniform | Student Uniform F | 郷愁学生女制服 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22郷愁学生女制服%22+pso2&tbm=isch) |
-| Half-Up Loose Ponytail | Half Up Loose Pony | ハーフアップルーズポニー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ハーフアップルーズポニー%22+pso2&tbm=isch) |
-| Cherry Blossom Earrings | Sakura Earrings | サクラピアス | Accessory | 80 | [Click here](https://www.google.com/search?q=%22サクラピアス%22+pso2&tbm=isch) |
-| Short Cape: White | White Short Cloak | ホワイトショートマント | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ホワイトショートマント%22+pso2&tbm=isch) |
+| Exercise Bloomers | Exercise Bloomers | エクササイズブルマ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エクササイズブルマ%22+pso2&tbm=isch) |
+| Swimwear w/Coat | Jersey S Swimwear | 羽織りＳスイムウェア | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22羽織りＳスイムウェア%22+pso2&tbm=isch) |
+| Sunflower Corsage | Sunflower Corsage | ひまわりコサージュ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ひまわりコサージュ%22+pso2&tbm=isch) |
+| Reading Eye: Green | Green Reading Eye | リーディングアイ　緑 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22リーディングアイ緑%22+pso2&tbm=isch) |
+
 
 <!---
 Default weekly:
@@ -109,6 +110,16 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 9/7/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Nostalgic Female Uniform | Student Uniform F | 郷愁学生女制服 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22郷愁学生女制服%22+pso2&tbm=isch) |
+| Half-Up Loose Ponytail | Half Up Loose Pony | ハーフアップルーズポニー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ハーフアップルーズポニー%22+pso2&tbm=isch) |
+| Cherry Blossom Earrings | Sakura Earrings | サクラピアス | Accessory | 80 | [Click here](https://www.google.com/search?q=%22サクラピアス%22+pso2&tbm=isch) |
+| Short Cape: White | White Short Cloak | ホワイトショートマント | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ホワイトショートマント%22+pso2&tbm=isch) |
+
 
 ## 9/6/2020
 
