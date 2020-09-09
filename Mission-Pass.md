@@ -115,6 +115,90 @@ Default Mission Pass Layout Table:
 
 -->
 
+## Season 7 (September 2nd, 2020 - September 30th, 2020)
+
+| Tier | Normal Rewards | Gold Rewards |
+| ------------- | ------------- | ------------- | 
+| 01 | None | Devil Horns: Red, Devil Horns: Black, Half Scape Doll x2, Izane Crystal x4 <br><b>or</b><br>Mission Badge x2, Triboost +100% x2, Half Scape Doll x2, Izane Crystal x4 |
+| 02 | Rising Weapons Badge x3 | Rising Weapons Badge x5 |
+| 03 | None | Lambda Grinder, Grinder x5|
+| 04 | * Apoptosis | Triboost +50% x3 |
+| 05 | None | Alice Reaper Female Cast Set, EX-Cube, Photon Sphere x3<br><b>or</b><br>Mission Badge x4, Triboost + 100% x2, EX-Cube, Photon Sphere x3 |
+| 06 | SG 5 Ticket x5 | Squid Hat, SG 5 Ticket x5 <br><b>or</b><br>Mission Badge x1, Triboost +100% x2, SG 5 Ticket x5 |
+| 07 | None | Great Enhancement Aid +50% x2 |
+| 08 | Mission Badge x10 | Punishment Jacket, Mission Badge x10<br><b>or</b><br>Triboost +100% x2, Mission Badge x11  |
+| 09 | None | Augmentation Aid + 10% x2 |
+| 10 | Rising Weapons Badge/2 x3 | Divine Kaiser Male Cast Set, Salon Free Pass, Rising Weapons Badge 2 x5<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Salon Free Pass, Rising Weapons Badge x 5 |
+| 11 | None | Half Scape Doll x2, Izane Crystal x2 |
+| 12 | Lillipan Lamp | Triboost +50% x3 |
+| 13 | None | Lambda Grinder, Grinder x5 |
+| 14 | SG 5 Ticket x5 | SG 5 Ticket x5 |
+| 15 | None | Affix Augment (Melee), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Ranged), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Technique), EX-Cube, Photon Sphere x3|
+| 16 | Mission Badge x 10 | Mission Badge x 10 |
+| 17 | None | Great Enhancement Aid +50% x2 |
+| 18 | Rising Weapons Badge x3 | Angel Perfume, Perfume Pigtails Updo, Perfume Headset, Angel Wings, Rising Weapons Badge x5,<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Rising Weapons Badge x5 |
+| 19 | None | Augmentation Aid +10% x2 |
+| 20 | Triboost +50% | * Siegmund, Color-Change Pass|
+| 21 | None | Half Scape Doll x2, Izane Crystal x2 |
+| 22 | SG 5 Ticket x5 | SG 5 Ticket x5 |
+| 23 | None | Lambda Grinder, Ginder x5 |
+| 24 | 332: Photo Op | Japanese Thigh-Highs, Mission Badge x10 |
+| 25 | None | EX-Cube, Photon Sphere x3 |
+| 26 | Rising Weapons Badge x3 | * Magical Cards, Rising Weapons Badge x5<br><b>or</b><br>Mission Badge, Triboost +100% x2, Rising Weapons Badge x5|
+| 27 | None | Street Smart Style, Dreadlocks, Great Enhancement Aid +50% x2<br><b>or</b><br>Mission Badge x2, Triboost +100% x2, Great Enhancement Aid +50% x2 |
+| 28 | Triboost +50% | Estirica, Estirica Hat, Triboost +50% x3<br><b>or</b><br>Mission Badge x2, Triboost +100% x2, Triboost +50% x3 |
+| 29 | None | Valiesse Male Cast Set, Augmentation Aid +10% x2<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
+| 30 | Mission Badge x10 | Sapphir Female Cast Set<br><b>or</b><br>Mission Badge x4, Triboost +100% x2 |
+| 31 | EXP Earned +100% x3 | Tier 8 cosmetics, Mission Badge x(4 - number of cosmetics)<br><b>or</b><br>Tier 18 cosmetics, Mission Badge x(4 - number of cosmetics)<br><b>or</b><br>Tier 10 Cast Set<br><b>or</b><br>Tier 5 Cast Set |
+| 32 | SG 5 Ticket x5 | Tier 6 cosmetic (Choose one), SG 5 Ticket x5, Salon Free Pass |
+| 33 | Triboost +50% x3 | Affix Augment (Melee)<br><b>or</b><br>Affix Augment (Ranged)<br><b>or</b><br>Affix Augment (Technique) |
+| 34 | Mission Badge x10 | Tier 1 cosmetic (Choose one), Mission Badge x10, Color-Change Pass |
+| 35 | Rare Drop Rate +250% x3 | Tier 27 outfit, Mission Badge x3<br><b>or</b><br>Tier 28 outfit, Mission Badge x3<br><b>or</b><br>Tier 29 Cast Set<br><b>or</b><br>Tier 30 Cast Set |
+
+# Previous Mission Passes
+
+<details>
+  <summary>Click to view previous mission passes</summary>
+
+## Season 6 (August 7th, 2020 - September 1st, 2020)
+
+| Tier | Normal Rewards | Gold Rewards |
+| ------------- | ------------- | ------------- | 
+| 01 | None | Cabracan Mask, Camelot Mask, Half Scape Doll x2, Izane Crystal x4 <br><b>or</b><br>Mission Badge x2, Triboost +100% x2, Half Scape Doll x2, Izane Crystal x4 |
+| 02 | Rising Weapons Badge x3 | Rising Weapons Badge x5 |
+| 03 | None | Lambda Grinder, Grinder x5|
+| 04 | * Lumi Vorgi | Triboost +50% x3 |
+| 05 | None | Luminous Princess Female Cast Set, EX-Cube, Photon Sphere x3<br><b>or</b><br>Mission Badge x6, Triboost + 100% x2, EX-Cube, Photon Sphere x3 |
+| 06 | SG 5 Ticket x5 | Cyber Goggles A, Cyber Goggles B, SG 5 Ticket x5 <br><b>or</b><br>Mission Badge x2, Triboost +100% x2, SG 5 Ticket x5 |
+| 07 | None | Great Enhancement Ahid +50% x2 |
+| 08 | Mission Badge x10 | Daybreak Defender, Daybreak Helmet, Daybreak Mask, Mission Badge x10<br><b>or</b><br>Triboost +100% x2, Mission Badge x3 |
+| 09 | None | Augmentation Aid + 10% x2 |
+| 10 | Rising Weapons Badge x3 | Ancient Plate Cast Set, Salon Free Pass, Rising Weapons Badge 2 x5<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Salon Free Pass, Rising Weapons Badge x 5 |
+| 11 | None | Half Scape Doll x2, Izane Crystal x2 |
+| 12 | Profound Darkness Doll | Triboost +50% x3 |
+| 13 | None | Lambda Grinder, Grinder x5 |
+| 14 | SG 5 Ticket x5 | SG 5 Ticket x5 |
+| 15 | None | Affix Augment (Melee), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Ranged), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Technique), EX-Cube, Photon Sphere x3|
+| 16 | Mission Badge x 10 | Mission Badge x 10 |
+| 17 | None | Great Enhancement Aid +50% x2 |
+| 18 | Rising Weapons Badge x3 | Daybreak Warrior, Daybreak Long Hair, Daybreak Hairband, Daybreak Eye Patch, Rising Weapons Badge x5,<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Rising Weapons Badge x5 |
+| 19 | None | Augmentation Aid +10% x2 |
+| 20 | Triboost +50% | * Toy Fighter, Color-Change Pass|
+| 21 | None | Half Scape Doll x2, Izane Crystal x2 |
+| 22 | SG 5 Ticket x5 | SG 5 Ticket x5 |
+| 23 | None | Lambda Grinder, Ginder x5 |
+| 24 | Photon Chair (Rappy) | Evolution Device: Luthy, Mission Badge x10 |
+| 25 | None | EX-Cube, Photon Sphere x3 |
+| 26 | Rising Weapons Badge x3 | * Fresh Candy, Rising Weapons Badge x5<br><b>or</b><br>Mission Badge, Triboost +100% x2, Rising Weapons Badge x5|
+| 27 | None | Enigmatic Rebellion, Off-Center Wild Mullet, Rebellion Mask, Great Enhancement Aid +50% x2<br><b>or</b><br>Mission Badge x3, Triboost +100% x2, Great Enhancement Aid +50% x2 |
+| 28 | Triboost +50% | Crazy Kitten, Triboost +50% x3<br><b>or</b><br>Mission Badge, Triboost +100% x2, Triboost +50% x3 |
+| 29 | None | Beybarrel Male Cast Set, Augmentation Aid +10% x2<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
+| 30 | Mission Badge x10 | Rejelan Female Cast Set<br><b>or</b><br>Mission Badge x4, Triboost +100% x2 |
+| 31 | EXP Earned +100% x3 | Tier 8 cosmetics, Mission Badge x(4 - number of cosmetics)<br><b>or</b><br>Tier 18 cosmetics, Mission Badge x(4 - number of cosmetics)<br><b>or</b><br>Tier 10 Cast Set<br><b>or</b><br>Tier 5 Cast Set |
+| 32 | SG 5 Ticket x5 | Tier 6 cosmetic (Choose one), SG 5 Ticket x5, Salon Free Pass |
+| 33 | Triboost +50% x3 | Affix Augment (Melee)<br><b>or</b><br>Affix Augment (Ranged)<br><b>or</b><br>Affix Augment (Technique) |
+| 34 | Mission Badge x10 | Tier 1 cosmetic (Choose one), Mission Badge x10, Color-Change Pass |
+| 35 | Rare Drop Rate +250% x3 | Tier 27 outfit, Mission Badge x3<br><b>or</b><br>Tier 28 outfit, Mission Badge x3<br><b>or</b><br>Tier 29 Cast Set<br><b>or</b><br>Tier 30 Cast Set |
 
 ## Season 5 (July 8th, 2020 - August 7th, 2020)
 
@@ -157,11 +241,6 @@ Default Mission Pass Layout Table:
 | 34 | Mission Badge x10 | Tier 1 cosmetic (Choose one), Mission Badge x10, Color-Change Pass |
 | 35 | Rare Drop Rate +250% x3 | Tier 27 outfit, Mission Badge x3<br><b>or</b><br>Tier 28 outfit, Mission Badge x3<br><b>or</b><br>Tier 29 Cast Set<br><b>or</b><br>Tier 30 Cast Set |-->
 
-
-# Previous Mission Passes
-
-<details>
-  <summary>Click to view previous mission passes</summary>
 
 ## Season 4 (June 9th, 2020 - July 7th, 2020)
 
