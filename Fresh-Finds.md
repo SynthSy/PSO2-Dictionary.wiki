@@ -37,14 +37,15 @@ Default table:
 
 -->
 
-## 9/8/2020
+## 9/9/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Exercise Bloomers | Exercise Bloomers | エクササイズブルマ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エクササイズブルマ%22+pso2&tbm=isch) |
-| Swimwear w/Coat | Jersey S Swimwear | 羽織りＳスイムウェア | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22羽織りＳスイムウェア%22+pso2&tbm=isch) |
-| Sunflower Corsage | Sunflower Corsage | ひまわりコサージュ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ひまわりコサージュ%22+pso2&tbm=isch) |
-| Reading Eye: Green | Green Reading Eye | リーディングアイ　緑 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22リーディングアイ緑%22+pso2&tbm=isch) |
+| Blaster Barrel | Blaster Barrels | ブラスターバレル | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ブラスターバレル%22+pso2&tbm=isch) |
+| Academy Blazer F: Shadow | Academia Blazer F Shadow | アカデミアブレザーＦ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アカデミアブレザーＦ影%22+pso2&tbm=isch) |
+| Jewel Chain: Blue | Blue Jewel Chain | ジュエルチェーン　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ジュエルチェーン青%22+pso2&tbm=isch) |
+| Short Spats M: Navy | Navy Short Spats M | ショートスパッツＭ　紺 | Accessory | 60 | [Click here](https://www.google.com/search?q=%22ショートスパッツＭ　紺%22+pso2&tbm=isch) |
+
 
 
 <!---
@@ -110,6 +111,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 9/8/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Exercise Bloomers | Exercise Bloomers | エクササイズブルマ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エクササイズブルマ%22+pso2&tbm=isch) |
+| Swimwear w/Coat | Jersey S Swimwear | 羽織りＳスイムウェア | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22羽織りＳスイムウェア%22+pso2&tbm=isch) |
+| Sunflower Corsage | Sunflower Corsage | ひまわりコサージュ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ひまわりコサージュ%22+pso2&tbm=isch) |
+| Reading Eye: Green | Green Reading Eye | リーディングアイ　緑 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22リーディングアイ緑%22+pso2&tbm=isch) |
 
 ## 9/7/2020
 
