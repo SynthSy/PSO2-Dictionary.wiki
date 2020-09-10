@@ -37,15 +37,14 @@ Default table:
 
 -->
 
-## 9/9/2020
+## 9/10/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Blaster Barrel | Blaster Barrels | ブラスターバレル | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ブラスターバレル%22+pso2&tbm=isch) |
-| Academy Blazer F: Shadow | Academia Blazer F Shadow | アカデミアブレザーＦ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アカデミアブレザーＦ影%22+pso2&tbm=isch) |
-| Jewel Chain: Blue | Blue Jewel Chain | ジュエルチェーン　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ジュエルチェーン青%22+pso2&tbm=isch) |
-| Short Spats M: Navy | Navy Short Spats M | ショートスパッツＭ　紺 | Accessory | 60 | [Click here](https://www.google.com/search?q=%22ショートスパッツＭ　紺%22+pso2&tbm=isch) |
-
+| ARKS Blazer F: Shadow | ARKS Blazer F Shadow | アークスブレザーＦ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークスブレザーＦ影%22+pso2&tbm=isch) |
+| Flower Headband B | Flower Headband B | フラワーカチューシャＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-630.html) |
+| ARKS Blazer M: Shadow | ARKS Blazer M Shadow | アークスブレザーＭ影 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークスブレザーＭ影%22+pso2&tbm=isch) |
+| Young Student's Hat: Navy | Blue School Commute Cap | 紺色通学帽 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22紺色通学帽%22+pso2&tbm=isch) |
 
 
 <!---
@@ -111,6 +110,16 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 9/9/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Blaster Barrel | Blaster Barrels | ブラスターバレル | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ブラスターバレル%22+pso2&tbm=isch) |
+| Academy Blazer F: Shadow | Academia Blazer F Shadow | アカデミアブレザーＦ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アカデミアブレザーＦ影%22+pso2&tbm=isch) |
+| Jewel Chain: Blue | Blue Jewel Chain | ジュエルチェーン　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ジュエルチェーン青%22+pso2&tbm=isch) |
+| Short Spats M: Navy | Navy Short Spats M | ショートスパッツＭ　紺 | Accessory | 60 | [Click here](https://www.google.com/search?q=%22ショートスパッツＭ　紺%22+pso2&tbm=isch) |
+
 
 ## 9/8/2020
 
