@@ -37,14 +37,14 @@ Default table:
 
 -->
 
-## 9/10/2020
+## 9/11/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ARKS Blazer F: Shadow | ARKS Blazer F Shadow | アークスブレザーＦ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークスブレザーＦ影%22+pso2&tbm=isch) |
-| Flower Headband B | Flower Headband B | フラワーカチューシャＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-630.html) |
-| ARKS Blazer M: Shadow | ARKS Blazer M Shadow | アークスブレザーＭ影 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークスブレザーＭ影%22+pso2&tbm=isch) |
-| Young Student's Hat: Navy | Blue School Commute Cap | 紺色通学帽 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22紺色通学帽%22+pso2&tbm=isch) |
+| Frilly Apron: White | White Frill Apron | フリルエプロン　白 | Accessory | 460 | [Click here](https://www.google.com/search?q=%22フリルエプロン白%22+pso2&tbm=isch) |
+| School Swimwear: Shadow | School Swimwear Shadow | スクールスイムウェア影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22スクールスイムウェア影%22+pso2&tbm=isch) |
+| Exercise Bloomers: Ruby | Exercise Bloomers Crimson | エクササイズブルマ紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エクササイズブルマ紅%22+pso2&tbm=isch) |
+| Will-o'-Wisps: Green | Green Onibi | オニビ　緑 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22オニビ緑%22+pso2&tbm=isch) |
 
 
 <!---
@@ -110,6 +110,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 9/10/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ARKS Blazer F: Shadow | ARKS Blazer F Shadow | アークスブレザーＦ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークスブレザーＦ影%22+pso2&tbm=isch) |
+| Flower Headband B | Flower Headband B | フラワーカチューシャＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-630.html) |
+| ARKS Blazer M: Shadow | ARKS Blazer M Shadow | アークスブレザーＭ影 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークスブレザーＭ影%22+pso2&tbm=isch) |
+| Young Student's Hat: Navy | Blue School Commute Cap | 紺色通学帽 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22紺色通学帽%22+pso2&tbm=isch) |
 
 ## 9/9/2020
 
