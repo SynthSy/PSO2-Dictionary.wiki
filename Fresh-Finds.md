@@ -37,15 +37,14 @@ Default table:
 
 -->
 
-## 9/11/2020
+## 9/12/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Frilly Apron: White | White Frill Apron | フリルエプロン　白 | Accessory | 460 | [Click here](https://www.google.com/search?q=%22フリルエプロン白%22+pso2&tbm=isch) |
-| School Swimwear: Shadow | School Swimwear Shadow | スクールスイムウェア影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22スクールスイムウェア影%22+pso2&tbm=isch) |
-| Exercise Bloomers: Ruby | Exercise Bloomers Crimson | エクササイズブルマ紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エクササイズブルマ紅%22+pso2&tbm=isch) |
-| Will-o'-Wisps: Green | Green Onibi | オニビ　緑 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22オニビ緑%22+pso2&tbm=isch) |
-
+| Nostalgic Female Uniform: Snow | Student Uniform F Snow | 郷愁学生女制服　雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22郷愁学生女制服雪%22+pso2&tbm=isch) |
+| Nostalgic Male Uniform: Night | Student Uniform M Night | 郷愁学生男制服　夜 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22郷愁学生男制服夜%22+pso2&tbm=isch) |
+| Big Ribbon Bowtie: Black | Black Big Ribbon Tie | ビッグリボンタイ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ビッグリボンタイ黒%22+pso2&tbm=isch) |
+| Chain Badge: Silver | Silver Chain Badge | チェーンバッヂ　銀 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22チェーンバッヂ銀%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -110,6 +109,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 9/11/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Frilly Apron: White | White Frill Apron | フリルエプロン　白 | Accessory | 460 | [Click here](https://www.google.com/search?q=%22フリルエプロン白%22+pso2&tbm=isch) |
+| School Swimwear: Shadow | School Swimwear Shadow | スクールスイムウェア影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22スクールスイムウェア影%22+pso2&tbm=isch) |
+| Exercise Bloomers: Ruby | Exercise Bloomers Crimson | エクササイズブルマ紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エクササイズブルマ紅%22+pso2&tbm=isch) |
+| Will-o'-Wisps: Green | Green Onibi | オニビ　緑 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22オニビ緑%22+pso2&tbm=isch) |
 
 ## 9/10/2020
 
