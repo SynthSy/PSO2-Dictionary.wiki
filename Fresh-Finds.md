@@ -37,14 +37,15 @@ Default table:
 
 -->
 
-## 9/12/2020
+## 9/13/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Nostalgic Female Uniform: Snow | Student Uniform F Snow | 郷愁学生女制服　雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22郷愁学生女制服雪%22+pso2&tbm=isch) |
-| Nostalgic Male Uniform: Night | Student Uniform M Night | 郷愁学生男制服　夜 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22郷愁学生男制服夜%22+pso2&tbm=isch) |
-| Big Ribbon Bowtie: Black | Black Big Ribbon Tie | ビッグリボンタイ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ビッグリボンタイ黒%22+pso2&tbm=isch) |
-| Chain Badge: Silver | Silver Chain Badge | チェーンバッヂ　銀 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22チェーンバッヂ銀%22+pso2&tbm=isch) |
+| ARKS Jersey F | ARKS Long Jersey F | アークス長ジャージーＦ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークス長ジャージーＦ%22+pso2&tbm=isch) |
+| ARKS Jersey M | ARKS Long Polo M | アークス長ジャージーＭ | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークス長ジャージーＭ%22+pso2&tbm=isch) |
+| Flappy Butterflies: Yellow | Yellow Flapping Butterflies | 羽ばたき蝶々　黄 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22羽ばたき蝶々黄%22+pso2&tbm=isch) |
+| Lower Wings | Under Wings | アンダーウィング | Accessory | 160 | [Click here](https://www.google.com/search?q=%22アンダーウィング%22+pso2&tbm=isch) |
+
 
 <!---
 Default weekly:
@@ -109,6 +110,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 9/12/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Nostalgic Female Uniform: Snow | Student Uniform F Snow | 郷愁学生女制服　雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22郷愁学生女制服雪%22+pso2&tbm=isch) |
+| Nostalgic Male Uniform: Night | Student Uniform M Night | 郷愁学生男制服　夜 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22郷愁学生男制服夜%22+pso2&tbm=isch) |
+| Big Ribbon Bowtie: Black | Black Big Ribbon Tie | ビッグリボンタイ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ビッグリボンタイ黒%22+pso2&tbm=isch) |
+| Chain Badge: Silver | Silver Chain Badge | チェーンバッヂ　銀 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22チェーンバッヂ銀%22+pso2&tbm=isch) |
 
 ## 9/11/2020
 
