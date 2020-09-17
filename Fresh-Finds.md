@@ -37,17 +37,14 @@ Default table:
 
 -->
 
-## 9/15/2020
+## 9/16/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Cat Head-Mount: Tabby | Head-Riding Tabby Cat | 頭乗りキジネコ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22頭乗りキジネコ%22+pso2&tbm=isch) |
-| Cheering Dress: Shadow | Cheer Dress Shadow | チアドレス影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22チアドレス影%22+pso2&tbm=isch) |
-| Simple Ribbon: White | White Simple Ribbon | シンプルリボン　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シンプルリボン白%22+pso2&tbm=isch) |
-| Frilly Apron: Pink | Peach Frill Apron | フリルエプロン　桃 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22フリルエプロン桃%22+pso2&tbm=isch) |
-
-
-
+| Cheering Dress | Cheer Dress | チアドレス | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22チアドレス%22+pso2&tbm=isch) |
+| Cheering Headband | Cheer Dress Headband | チアドレスカチューシャ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1890.html) |
+| Pompoms: Red | Red Pompoms | レッドポンポン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1891.html) |
+| Sealed Piercing Gaze C | Sealed Eye of Truth C | 封印されし真眼Ｃ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22封印されし真眼Ｃ%22+pso2&tbm=isch) |
 
 
 <!---
@@ -113,6 +110,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 9/15/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Cat Head-Mount: Tabby | Head-Riding Tabby Cat | 頭乗りキジネコ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22頭乗りキジネコ%22+pso2&tbm=isch) |
+| Cheering Dress: Shadow | Cheer Dress Shadow | チアドレス影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22チアドレス影%22+pso2&tbm=isch) |
+| Simple Ribbon: White | White Simple Ribbon | シンプルリボン　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シンプルリボン白%22+pso2&tbm=isch) |
+| Frilly Apron: Pink | Peach Frill Apron | フリルエプロン　桃 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22フリルエプロン桃%22+pso2&tbm=isch) |
 
 ## 9/14/2020
 
