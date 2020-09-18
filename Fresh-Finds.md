@@ -37,17 +37,14 @@ Default table:
 
 -->
 
-## 9/17/2020 (This seems to be a repeat of 9/3's Fresh Finds?)
+## 9/18/2020 (This seems to be a repeat of 9/4's Fresh Finds?)
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Academy Blazer F | Academia Blazer F | アカデミアブレザーＦ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アカデミアブレザーＦ%22+pso2&tbm=isch) |
-| Simple Ribbon | Simple Ribbon | シンプルリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シンプルリボン%22+pso2&tbm=isch) |
-| Diamonds Earrings | Diamond Earrings | ダイヤイヤリング | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1182.html) |
-| Cherry Blossom Hairpin: Pink | Peach Cherry Blossom Hairpin | サクラヘアピン　桃 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22サクラヘアピン桃%22+pso2&tbm=isch) |
-
-
-
+| 80: Dance 17 | 80 "Dance 17" | 80「ダンス１７」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=ZKvaWf7pF38) |
+| Nostalgic Male Uniform | Student Uniform M | 郷愁学生男制服 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22郷愁学生男制服%22+pso2&tbm=isch) |
+| Pixie Cut | Close-Cropped Short Hair | 刈上げショートヘア | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22刈上げショートヘア%22+pso2&tbm=isch) |
+| Skull Bandana Mask B | Skull Bandana Mask B | スカルバンダナマスクＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1983.html) |
 
 <!---
 Default weekly:
@@ -112,6 +109,16 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 9/17/2020 (This seems to be a repeat of 9/3's Fresh Finds?)
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Academy Blazer F | Academia Blazer F | アカデミアブレザーＦ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アカデミアブレザーＦ%22+pso2&tbm=isch) |
+| Simple Ribbon | Simple Ribbon | シンプルリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シンプルリボン%22+pso2&tbm=isch) |
+| Diamonds Earrings | Diamond Earrings | ダイヤイヤリング | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1182.html) |
+| Cherry Blossom Hairpin: Pink | Peach Cherry Blossom Hairpin | サクラヘアピン　桃 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22サクラヘアピン桃%22+pso2&tbm=isch) |
+
 
 ## 9/16/2020
 
