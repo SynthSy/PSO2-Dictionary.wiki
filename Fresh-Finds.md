@@ -37,14 +37,15 @@ Default table:
 
 -->
 
-## 9/20/2020 (This seems to be a repeat of 9/6's Fresh Finds?)
+## 9/21/2020 (This seems to be a repeat of 9/7's Fresh Finds?)
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ARKS Sweatshirt F: Shadow | ARKS Jersey F Shadow | アークスジャージーＦ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークスジャージーＦ影%22+pso2&tbm=isch) |
-| ARKS Sweatshirt M | ARKS Jersey M | アークスジャージーＭ | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークスジャージーＭ%22+pso2&tbm=isch) |
-| Sports Sunglasses B | Sports Sunglasses B | スポーツサングラスＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1903.html) |
-| Pompoms: Blue | Blue Pompoms | ブルーポンポン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1892.html) |
+| Nostalgic Female Uniform | Student Uniform F | 郷愁学生女制服 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22郷愁学生女制服%22+pso2&tbm=isch) |
+| Half-Up Loose Ponytail | Half Up Loose Pony | ハーフアップルーズポニー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ハーフアップルーズポニー%22+pso2&tbm=isch) |
+| Cherry Blossom Earrings | Sakura Earrings | サクラピアス | Accessory | 80 | [Click here](https://www.google.com/search?q=%22サクラピアス%22+pso2&tbm=isch) |
+| Short Cape: White | White Short Cloak | ホワイトショートマント | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ホワイトショートマント%22+pso2&tbm=isch) |
+
 
 <!---
 Default weekly:
@@ -109,6 +110,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 9/20/2020 (This seems to be a repeat of 9/6's Fresh Finds?)
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ARKS Sweatshirt F: Shadow | ARKS Jersey F Shadow | アークスジャージーＦ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークスジャージーＦ影%22+pso2&tbm=isch) |
+| ARKS Sweatshirt M | ARKS Jersey M | アークスジャージーＭ | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークスジャージーＭ%22+pso2&tbm=isch) |
+| Sports Sunglasses B | Sports Sunglasses B | スポーツサングラスＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1903.html) |
+| Pompoms: Blue | Blue Pompoms | ブルーポンポン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1892.html) |
 
 ## 9/19/2020 (This seems to be a repeat of 9/5's Fresh Finds?)
 
