@@ -70,7 +70,7 @@ This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ARKS Blazer F | ARKS Blazer F | アークスブレザーＦ | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22アークスブレザーＦ%22+pso2&tbm=isch) |
-| School Short Cut | Knee Supporters F | ニーサポーターＦ | Hairstyle | [Click here](https://www.google.com/search?q=%22ニーサポーターＦ%22+pso2&tbm=isch) |
+| School Short Cut | Knee Supporters F | ニーサポーターＦ | Body Paint? | [Click here](https://www.google.com/search?q=%22ニーサポーターＦ%22+pso2&tbm=isch) |
 | School Hairband | School Headband | スクールカチューシャ | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-1333.html) |
 | School Tights | School Tights | スクールタイツ | Body Paint| [Click here](https://www.google.com/search?q=%22スクールタイツ%22+pso2&tbm=isch) |
 
