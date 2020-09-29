@@ -37,14 +37,14 @@ Default table:
 
 -->
 
-## 9/28/2020 (This seems to be a repeat of 9/14's Fresh Finds?)
+## 9/29/2020 (This seems to be a repeat of 9/15's Fresh Finds?)
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Drone | Drone | ドローン | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ドローン%22+pso2&tbm=isch) |
-| Academy Blazer F: Ruby | Academia Blazer F Crimson | アカデミアブレザーＦ紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アカデミアブレザーＦ紅%22+pso2&tbm=isch) |
-| Academy Blazer M: Shadow | Academia Blazer M Shadow | アカデミアブレザーＭ影 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アカデミアブレザーＭ影%22+pso2&tbm=isch) |
-| Kitty Hairpin: White | White Cat Hairpin | ネコヘアピン　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ネコヘアピン白%22+pso2&tbm=isch) |
+| Cat Head-Mount: Tabby | Head-Riding Tabby Cat | 頭乗りキジネコ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22頭乗りキジネコ%22+pso2&tbm=isch) |
+| Cheering Dress: Shadow | Cheer Dress Shadow | チアドレス影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22チアドレス影%22+pso2&tbm=isch) |
+| Simple Ribbon: White | White Simple Ribbon | シンプルリボン　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シンプルリボン白%22+pso2&tbm=isch) |
+| Frilly Apron: Pink | Peach Frill Apron | フリルエプロン　桃 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22フリルエプロン桃%22+pso2&tbm=isch) |
 
 
 <!---
@@ -110,6 +110,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 9/28/2020 (This seems to be a repeat of 9/14's Fresh Finds?)
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Drone | Drone | ドローン | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ドローン%22+pso2&tbm=isch) |
+| Academy Blazer F: Ruby | Academia Blazer F Crimson | アカデミアブレザーＦ紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アカデミアブレザーＦ紅%22+pso2&tbm=isch) |
+| Academy Blazer M: Shadow | Academia Blazer M Shadow | アカデミアブレザーＭ影 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アカデミアブレザーＭ影%22+pso2&tbm=isch) |
+| Kitty Hairpin: White | White Cat Hairpin | ネコヘアピン　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ネコヘアピン白%22+pso2&tbm=isch) |
 
 ## 9/27/2020 (This seems to be a repeat of 9/13's Fresh Finds?)
 
