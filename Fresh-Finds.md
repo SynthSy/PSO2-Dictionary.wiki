@@ -41,10 +41,11 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Cat Head-Mount: Black | Head-Riding Black Cat | 頭乗りクロネコ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22頭乗りクロネコ%22+pso2&tbm=isch) |
-| Little Prim: Steel | Little Prim Steel | リトルプリム鋼 | Female Outfit (Dyeable!) | 400 | [Click here](https://www.google.com/search?q=%22リトルプリム鋼%22+pso2&tbm=isch) |
-| Star Chain: Gold | Gold Star Chain | スターチェーン　金 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22スターチェーン金%22+pso2&tbm=isch) |
-| Casual Knit Hat: Brown | Brown Casual Knit Cap | カジュアルニット帽　茶 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カジュアルニット帽茶%22+pso2&tbm=isch) |
+| Noble Athena: Ruby | Noble Athena Crimson | ノーブルアーティナ紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ノーブルアーティナ紅%22+pso2&tbm=isch) |
+| Skull Bandana Mask C | Skull Bandana Mask C | スカルバンダナマスクＣ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1984.html) |
+| Red Mini Crown | Red Mini Crown | レッドミニクラウン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-173.html) |
+| Belted Tome: White | Strapped Old Book White | 古書ストラップ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22古書ストラップ白%22+pso2&tbm=isch) |
+
 
 
 <!---
@@ -112,6 +113,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 10/1/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Cat Head-Mount: Black | Head-Riding Black Cat | 頭乗りクロネコ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22頭乗りクロネコ%22+pso2&tbm=isch) |
+| Little Prim: Steel | Little Prim Steel | リトルプリム鋼 | Female Outfit (Dyeable!) | 400 | [Click here](https://www.google.com/search?q=%22リトルプリム鋼%22+pso2&tbm=isch) |
+| Star Chain: Gold | Gold Star Chain | スターチェーン　金 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22スターチェーン金%22+pso2&tbm=isch) |
+| Casual Knit Hat: Brown | Brown Casual Knit Cap | カジュアルニット帽　茶 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カジュアルニット帽茶%22+pso2&tbm=isch) |
 
 ### ARKS Blazer F Set (Packages) [625 SG]
 JP Name: アークスブレザーＦセット
