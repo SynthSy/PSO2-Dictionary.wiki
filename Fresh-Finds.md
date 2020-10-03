@@ -42,9 +42,9 @@ Default table:
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Bald | Bald | スキンヘッド | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22スキンヘッド%22+pso2&tbm=isch) |
-| Knit Visor A | Knit Visor A | ニットバイザーＡ | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-1860.html) |
-| Sol Protector: Ruby | Sol Protector Crimson | ソルプロテクトル紅 | Male Outfit (Not Dyeable) | ?? | [Click here](https://www.google.com/search?q=%22ソルプロテクトル紅%22+pso2&tbm=isch) |
-| Blue Crown | Blue Crown | ブルークラウン | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-171.html) |
+| Knit Visor A | Knit Visor A | ニットバイザーＡ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1860.html) |
+| Sol Protector: Ruby | Sol Protector Crimson | ソルプロテクトル紅 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ソルプロテクトル紅%22+pso2&tbm=isch) |
+| Blue Crown | Blue Crown | ブルークラウン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-171.html) |
 
 <!---
 Default weekly:
