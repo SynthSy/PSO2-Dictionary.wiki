@@ -37,14 +37,15 @@ Default table:
 
 -->
 
-## 10/3/2020
+## 10/4/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Bald | Bald | スキンヘッド | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22スキンヘッド%22+pso2&tbm=isch) |
-| Knit Visor A | Knit Visor A | ニットバイザーＡ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1860.html) |
-| Sol Protector: Ruby | Sol Protector Crimson | ソルプロテクトル紅 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ソルプロテクトル紅%22+pso2&tbm=isch) |
-| Blue Crown | Blue Crown | ブルークラウン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-171.html) |
+| 75: Dance 15 | 75 "Dance 15" | 75「ダンス１５」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=Mp-16RYw5Hc) |
+| Honey Jacket: Snow | Honey Jacket Snow | ハニージャケット雪 | Female Outfit (Dyeable!) | 400 | [Click here](https://www.google.com/search?q=%22ハニージャケット雪%22+pso2&tbm=isch) |
+| Tri-star Earrings B | Three Star Earrings B | 三連星ピアスＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22三連星ピアスＢ%22+pso2&tbm=isch) |
+| Patterned Scarf: White | White Oriental Scarf | オリエンタルスカーフ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22オリエンタルスカーフ白%22+pso2&tbm=isch) |
+
 
 <!---
 Default weekly:
@@ -111,6 +112,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 10/3/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Bald | Bald | スキンヘッド | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22スキンヘッド%22+pso2&tbm=isch) |
+| Knit Visor A | Knit Visor A | ニットバイザーＡ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1860.html) |
+| Sol Protector: Ruby | Sol Protector Crimson | ソルプロテクトル紅 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ソルプロテクトル紅%22+pso2&tbm=isch) |
+| Blue Crown | Blue Crown | ブルークラウン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-171.html) |
 
 ## 10/2/2020
 
