@@ -41,7 +41,7 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Fishnet Lillipan Tights | Fishnet Lillipa Tights | 網リリーパタイツ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22??%22+pso2&tbm=isch) |
+| Fishnet Lillipan Tights | Fishnet Lillipa Tights | 網リリーパタイツ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22網リリーパタイツ%22+pso2&tbm=isch) |
 | Colored Contacts: Red (L) | Color Contacts Red L | カラーコンタクト赤　大 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22カラーコンタクト赤大%22+pso2&tbm=isch) |
 | Luna Prophecy: Snow | Luna Prophecy Snow | ルナプロフェシー雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ルナプロフェシー雪%22+pso2&tbm=isch) |
 | Spiked Earrings: Blue | Blue Spike Piercings | スパイクピアス　青 | Accessory |80 | [Click here](https://www.google.com/search?q=%22スパイクピアス青%22+pso2&tbm=isch) |
