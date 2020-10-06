@@ -37,14 +37,14 @@ Default table:
 
 -->
 
-## 10/5/2020
+## 10/6/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Fishnet Lillipan Tights | Fishnet Lillipa Tights | 網リリーパタイツ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22網リリーパタイツ%22+pso2&tbm=isch) |
-| Colored Contacts: Red (L) | Color Contacts Red L | カラーコンタクト赤　大 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22カラーコンタクト赤大%22+pso2&tbm=isch) |
-| Luna Prophecy: Snow | Luna Prophecy Snow | ルナプロフェシー雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ルナプロフェシー雪%22+pso2&tbm=isch) |
-| Spiked Earrings: Blue | Blue Spike Piercings | スパイクピアス　青 | Accessory |80 | [Click here](https://www.google.com/search?q=%22スパイクピアス青%22+pso2&tbm=isch) |
+| Wing Blades | Blade Wings | ブレードウィング | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ブレードウィング%22+pso2&tbm=isch) |
+| Noble Athena: Winter | Noble Athena Winter | ノーブルアーティナ冬 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ノーブルアーティナ冬%22+pso2&tbm=isch) |
+| Noble Tiara B | Noble Tiara B | ノーブルティアラＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ノーブルティアラＢ%22+pso2&tbm=isch) |
+| Star Chain: Silver | Silver Star Chain | スターチェーン　銀 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22スターチェーン銀%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -111,6 +111,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 10/5/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Fishnet Lillipan Tights | Fishnet Lillipa Tights | 網リリーパタイツ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22網リリーパタイツ%22+pso2&tbm=isch) |
+| Colored Contacts: Red (L) | Color Contacts Red L | カラーコンタクト赤　大 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22カラーコンタクト赤大%22+pso2&tbm=isch) |
+| Luna Prophecy: Snow | Luna Prophecy Snow | ルナプロフェシー雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ルナプロフェシー雪%22+pso2&tbm=isch) |
+| Spiked Earrings: Blue | Blue Spike Piercings | スパイクピアス　青 | Accessory |80 | [Click here](https://www.google.com/search?q=%22スパイクピアス青%22+pso2&tbm=isch) |
 
 ## 10/4/2020
 
