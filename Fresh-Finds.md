@@ -37,14 +37,15 @@ Default table:
 
 -->
 
-## 10/6/2020
+## 10/7/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Wing Blades | Blade Wings | ブレードウィング | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ブレードウィング%22+pso2&tbm=isch) |
-| Noble Athena: Winter | Noble Athena Winter | ノーブルアーティナ冬 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ノーブルアーティナ冬%22+pso2&tbm=isch) |
-| Noble Tiara B | Noble Tiara B | ノーブルティアラＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ノーブルティアラＢ%22+pso2&tbm=isch) |
-| Star Chain: Silver | Silver Star Chain | スターチェーン　銀 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22スターチェーン銀%22+pso2&tbm=isch) |
+| Hime Cut Long Hair | Princess Cut Long | 姫カットロング | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22姫カットロング%22+pso2&tbm=isch) |
+| Sol Protector: Shadow | Sol Protector Shadow | ソルプロテクトル影 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ソルプロテクトル影%22+pso2&tbm=isch) |
+| Droplet Earrings: Yellow | Yellow Rain Earrings | レインイヤリング　黄 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22レインイヤリング黄%22+pso2&tbm=isch) |
+| Bright Star Barrette | Bright Star Barrette | ブライトスターバレッタ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-508.html) |
+
 
 <!---
 Default weekly:
@@ -111,6 +112,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 10/6/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Wing Blades | Blade Wings | ブレードウィング | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ブレードウィング%22+pso2&tbm=isch) |
+| Noble Athena: Winter | Noble Athena Winter | ノーブルアーティナ冬 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ノーブルアーティナ冬%22+pso2&tbm=isch) |
+| Noble Tiara B | Noble Tiara B | ノーブルティアラＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ノーブルティアラＢ%22+pso2&tbm=isch) |
+| Star Chain: Silver | Silver Star Chain | スターチェーン　銀 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22スターチェーン銀%22+pso2&tbm=isch) |
 
 ## 10/5/2020
 
