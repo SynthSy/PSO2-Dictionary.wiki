@@ -37,14 +37,16 @@ Default table:
 
 -->
 
-## 10/11/2020
+## 10/12/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Hiking Boots: Brown | Brown Trekking Boots | トレッキングブーツ　茶 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22トレッキングブーツ茶%22+pso2&tbm=isch) |
-| King Crown | King Crown | キングクラウン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-170.html) |
-| Patterned Scarf: Pink | Peach Oriental Scarf | オリエンタルスカーフ　桃 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22オリエンタルスカーフ桃%22+pso2&tbm=isch) |
-| Sol Protector: Sea | Sol Protector Sea | ソルプロテクトル海 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ソルプロテクトル海%22+pso2&tbm=isch) |
+| Hooded Scarf A | Hood Scarf A | フードマフラーＡ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1864.html) |
+| Colored Contacts: Red (S) | Color Contacts Red S | カラーコンタクト赤　小 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22カラーコンタクト赤小%22+pso2&tbm=isch) |
+| Mini Eye Blossom | Eye Blossom | メニサクハナ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22メニサクハナ%22+pso2&tbm=isch) |
+| Sieg Jaeger: Steel | Chic Jaeger Steel | シークイェーガー鋼 | Male Outfit (Dyeable!) | 400 | [Click here](https://www.google.com/search?q=%22シークイェーガー鋼%22+pso2&tbm=isch) |
+
+
 
 <!---
 Default weekly:
@@ -111,6 +113,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 10/11/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Hiking Boots: Brown | Brown Trekking Boots | トレッキングブーツ　茶 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22トレッキングブーツ茶%22+pso2&tbm=isch) |
+| King Crown | King Crown | キングクラウン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-170.html) |
+| Patterned Scarf: Pink | Peach Oriental Scarf | オリエンタルスカーフ　桃 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22オリエンタルスカーフ桃%22+pso2&tbm=isch) |
+| Sol Protector: Sea | Sol Protector Sea | ソルプロテクトル海 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ソルプロテクトル海%22+pso2&tbm=isch) |
 
 ## 10/10/2020
 
