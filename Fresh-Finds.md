@@ -37,15 +37,14 @@ Default table:
 
 -->
 
-## 10/12/2020
+## 10/13/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Hooded Scarf A | Hood Scarf A | フードマフラーＡ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1864.html) |
-| Colored Contacts: Red (S) | Color Contacts Red S | カラーコンタクト赤　小 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22カラーコンタクト赤小%22+pso2&tbm=isch) |
-| Mini Eye Blossom | Eye Blossom | メニサクハナ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22メニサクハナ%22+pso2&tbm=isch) |
-| Sieg Jaeger: Steel | Chic Jaeger Steel | シークイェーガー鋼 | Male Outfit (Dyeable!) | 400 | [Click here](https://www.google.com/search?q=%22シークイェーガー鋼%22+pso2&tbm=isch) |
-
+| Wondrous Treat | Wonder Treat | ワンダートリート | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ワンダートリート%22+pso2&tbm=isch) |
+| Spooky Hat | Halloween Hat | ハロウィンハット | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-578.html) |
+| Halloween Rappy Earrings | Hallow Rappy Earrings | ハロラッピーイヤリング | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-395.html) |
+| Fur Bracelet & Ring: Blue | Blue Fur Bracelet | ブルーファーブレス | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブルーファーブレス%22+pso2&tbm=isch) |
 
 
 <!---
@@ -113,6 +112,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 10/12/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Hooded Scarf A | Hood Scarf A | フードマフラーＡ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1864.html) |
+| Colored Contacts: Red (S) | Color Contacts Red S | カラーコンタクト赤　小 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22カラーコンタクト赤小%22+pso2&tbm=isch) |
+| Mini Eye Blossom | Eye Blossom | メニサクハナ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22メニサクハナ%22+pso2&tbm=isch) |
+| Sieg Jaeger: Steel | Chic Jaeger Steel | シークイェーガー鋼 | Male Outfit (Dyeable!) | 400 | [Click here](https://www.google.com/search?q=%22シークイェーガー鋼%22+pso2&tbm=isch) |
 
 ## 10/11/2020
 
