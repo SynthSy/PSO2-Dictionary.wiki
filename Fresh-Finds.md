@@ -37,14 +37,14 @@ Default table:
 
 -->
 
-## 10/13/2020
+## 10/14/2020 (Repeat of 9/30 fresh finds)
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Wondrous Treat | Wonder Treat | ワンダートリート | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ワンダートリート%22+pso2&tbm=isch) |
-| Spooky Hat | Halloween Hat | ハロウィンハット | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-578.html) |
-| Halloween Rappy Earrings | Hallow Rappy Earrings | ハロラッピーイヤリング | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-395.html) |
-| Fur Bracelet & Ring: Blue | Blue Fur Bracelet | ブルーファーブレス | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブルーファーブレス%22+pso2&tbm=isch) |
+| Waist-Bound Apron: Red | Red Maedare | 赤前垂れ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22赤前垂れ%22+pso2&tbm=isch) |
+| Luna Prophecy: Ruby | Luna Prophecy Crimson | ルナプロフェシー紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ルナプロフェシー紅%22+pso2&tbm=isch) |
+| Leather Collar: White | White Leather Collar | ホワイトレザーカラー | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ホワイトレザーカラー%22+pso2&tbm=isch) |
+| Patterned Scarf: Black | Black Oriental Scarf | オリエンタルスカーフ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22オリエンタルスカーフ黒%22+pso2&tbm=isch) |
 
 
 <!---
@@ -112,6 +112,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 10/13/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Wondrous Treat | Wonder Treat | ワンダートリート | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ワンダートリート%22+pso2&tbm=isch) |
+| Spooky Hat | Halloween Hat | ハロウィンハット | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-578.html) |
+| Halloween Rappy Earrings | Hallow Rappy Earrings | ハロラッピーイヤリング | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-395.html) |
+| Fur Bracelet & Ring: Blue | Blue Fur Bracelet | ブルーファーブレス | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブルーファーブレス%22+pso2&tbm=isch) |
 
 ## 10/12/2020
 
