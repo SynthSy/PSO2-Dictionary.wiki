@@ -37,14 +37,14 @@ Default table:
 
 -->
 
-## 10/14/2020 (Repeat of 9/30 fresh finds)
+## 10/15/2020 (Repeat of 10/1 fresh finds)
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Waist-Bound Apron: Red | Red Maedare | 赤前垂れ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22赤前垂れ%22+pso2&tbm=isch) |
-| Luna Prophecy: Ruby | Luna Prophecy Crimson | ルナプロフェシー紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ルナプロフェシー紅%22+pso2&tbm=isch) |
-| Leather Collar: White | White Leather Collar | ホワイトレザーカラー | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ホワイトレザーカラー%22+pso2&tbm=isch) |
-| Patterned Scarf: Black | Black Oriental Scarf | オリエンタルスカーフ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22オリエンタルスカーフ黒%22+pso2&tbm=isch) |
+| Cat Head-Mount: Black | Head-Riding Black Cat | 頭乗りクロネコ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22頭乗りクロネコ%22+pso2&tbm=isch) |
+| Little Prim: Steel | Little Prim Steel | リトルプリム鋼 | Female Outfit (Dyeable!) | 400 | [Click here](https://www.google.com/search?q=%22リトルプリム鋼%22+pso2&tbm=isch) |
+| Star Chain: Gold | Gold Star Chain | スターチェーン　金 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22スターチェーン金%22+pso2&tbm=isch) |
+| Casual Knit Hat: Brown | Brown Casual Knit Cap | カジュアルニット帽　茶 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カジュアルニット帽茶%22+pso2&tbm=isch) |
 
 
 <!---
@@ -112,6 +112,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 10/14/2020 (Repeat of 9/30 fresh finds)
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Waist-Bound Apron: Red | Red Maedare | 赤前垂れ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22赤前垂れ%22+pso2&tbm=isch) |
+| Luna Prophecy: Ruby | Luna Prophecy Crimson | ルナプロフェシー紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ルナプロフェシー紅%22+pso2&tbm=isch) |
+| Leather Collar: White | White Leather Collar | ホワイトレザーカラー | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ホワイトレザーカラー%22+pso2&tbm=isch) |
+| Patterned Scarf: Black | Black Oriental Scarf | オリエンタルスカーフ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22オリエンタルスカーフ黒%22+pso2&tbm=isch) |
 
 ## 10/13/2020
 
