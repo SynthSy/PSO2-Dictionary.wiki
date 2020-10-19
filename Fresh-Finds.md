@@ -37,14 +37,14 @@ Default table:
 
 -->
 
-## 10/18/2020 (Repeat of 10/4 fresh finds)
+## 10/19/2020 (Repeat of 10/5 fresh finds)
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 75: Dance 15 | 75 "Dance 15" | 75「ダンス１５」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=Mp-16RYw5Hc) |
-| Honey Jacket: Snow | Honey Jacket Snow | ハニージャケット雪 | Female Outfit (Dyeable!) | 400 | [Click here](https://www.google.com/search?q=%22ハニージャケット雪%22+pso2&tbm=isch) |
-| Tri-star Earrings B | Three Star Earrings B | 三連星ピアスＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22三連星ピアスＢ%22+pso2&tbm=isch) |
-| Patterned Scarf: White | White Oriental Scarf | オリエンタルスカーフ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22オリエンタルスカーフ白%22+pso2&tbm=isch) |
+| Fishnet Lillipan Tights | Fishnet Lillipa Tights | 網リリーパタイツ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22網リリーパタイツ%22+pso2&tbm=isch) |
+| Colored Contacts: Red (L) | Color Contacts Red L | カラーコンタクト赤　大 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22カラーコンタクト赤大%22+pso2&tbm=isch) |
+| Luna Prophecy: Snow | Luna Prophecy Snow | ルナプロフェシー雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ルナプロフェシー雪%22+pso2&tbm=isch) |
+| Spiked Earrings: Blue | Blue Spike Piercings | スパイクピアス　青 | Accessory |80 | [Click here](https://www.google.com/search?q=%22スパイクピアス青%22+pso2&tbm=isch) |
 
 
 
@@ -113,6 +113,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 10/18/2020 (Repeat of 10/4 fresh finds)
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 75: Dance 15 | 75 "Dance 15" | 75「ダンス１５」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=Mp-16RYw5Hc) |
+| Honey Jacket: Snow | Honey Jacket Snow | ハニージャケット雪 | Female Outfit (Dyeable!) | 400 | [Click here](https://www.google.com/search?q=%22ハニージャケット雪%22+pso2&tbm=isch) |
+| Tri-star Earrings B | Three Star Earrings B | 三連星ピアスＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22三連星ピアスＢ%22+pso2&tbm=isch) |
+| Patterned Scarf: White | White Oriental Scarf | オリエンタルスカーフ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22オリエンタルスカーフ白%22+pso2&tbm=isch) |
 
 ## 10/17/2020 (Repeat of 10/3 fresh finds)
 
