@@ -37,14 +37,14 @@ Default table:
 
 -->
 
-## 10/21/2020 (Repeat of 10/7 fresh finds)
+## 10/22/2020 (Repeat of 10/8 fresh finds)
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Hime Cut Long Hair | Princess Cut Long | 姫カットロング | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22姫カットロング%22+pso2&tbm=isch) |
-| Sol Protector: Shadow | Sol Protector Shadow | ソルプロテクトル影 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ソルプロテクトル影%22+pso2&tbm=isch) |
-| Droplet Earrings: Yellow | Yellow Rain Earrings | レインイヤリング　黄 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22レインイヤリング黄%22+pso2&tbm=isch) |
-| Bright Star Barrette | Bright Star Barrette | ブライトスターバレッタ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-508.html) |
+| Luna Prophecy: Shadow | Luna Prophecy Shadow | ルナプロフェシー影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ルナプロフェシー影%22+pso2&tbm=isch) |
+| Lillipan Tights | Lillipa Tights | リリーパタイツ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22リリーパタイツ%22+pso2&tbm=isch) |
+| Knit Visor B | Knit Visor B | ニットバイザーＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1861.html) |
+| Fur Pompom Hat: Black | Black Pompom Fur Cap | ポンポン付きファー帽　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ポンポン付きファー帽黒%22+pso2&tbm=isch) |
 
 
 
@@ -113,6 +113,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 10/21/2020 (Repeat of 10/7 fresh finds)
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Hime Cut Long Hair | Princess Cut Long | 姫カットロング | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22姫カットロング%22+pso2&tbm=isch) |
+| Sol Protector: Shadow | Sol Protector Shadow | ソルプロテクトル影 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ソルプロテクトル影%22+pso2&tbm=isch) |
+| Droplet Earrings: Yellow | Yellow Rain Earrings | レインイヤリング　黄 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22レインイヤリング黄%22+pso2&tbm=isch) |
+| Bright Star Barrette | Bright Star Barrette | ブライトスターバレッタ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-508.html) |
 
 ## 10/20/2020 (Repeat of 10/6 fresh finds)
 
