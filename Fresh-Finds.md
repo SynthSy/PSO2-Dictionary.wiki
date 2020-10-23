@@ -37,14 +37,14 @@ Default table:
 
 -->
 
-## 10/22/2020 (Repeat of 10/8 fresh finds)
+## 10/23/2020 (Repeat of 10/9 fresh finds)
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Luna Prophecy: Shadow | Luna Prophecy Shadow | ルナプロフェシー影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ルナプロフェシー影%22+pso2&tbm=isch) |
-| Lillipan Tights | Lillipa Tights | リリーパタイツ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22リリーパタイツ%22+pso2&tbm=isch) |
-| Knit Visor B | Knit Visor B | ニットバイザーＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1861.html) |
-| Fur Pompom Hat: Black | Black Pompom Fur Cap | ポンポン付きファー帽　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ポンポン付きファー帽黒%22+pso2&tbm=isch) |
+| Noble Athena: Enigma | Noble Athena Mysterious | ノーブルアーティナ玄 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ノーブルアーティナ玄%22+pso2&tbm=isch) |
+| Waist Ribbon D | Waist Ribbon D | ウェストリボンＤ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ウェストリボンＤ%22+pso2&tbm=isch) |
+| Feather Ear Cuff L: White | White Feather Ear Cuff L | フェザーイヤーカフＬ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22フェザーイヤーカフＬ白%22+pso2&tbm=isch) |
+| Feather Ear Cuff R: White | White Feather Ear Cuff R | フェザーイヤーカフＲ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22フェザーイヤーカフＲ白%22+pso2&tbm=isch) |
 
 
 
@@ -113,6 +113,16 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 10/22/2020 (Repeat of 10/8 fresh finds)
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Luna Prophecy: Shadow | Luna Prophecy Shadow | ルナプロフェシー影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ルナプロフェシー影%22+pso2&tbm=isch) |
+| Lillipan Tights | Lillipa Tights | リリーパタイツ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22リリーパタイツ%22+pso2&tbm=isch) |
+| Knit Visor B | Knit Visor B | ニットバイザーＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1861.html) |
+| Fur Pompom Hat: Black | Black Pompom Fur Cap | ポンポン付きファー帽　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ポンポン付きファー帽黒%22+pso2&tbm=isch) |
+
 
 ## 10/21/2020 (Repeat of 10/7 fresh finds)
 
