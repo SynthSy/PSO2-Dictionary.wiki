@@ -37,14 +37,14 @@ Default table:
 
 -->
 
-## 10/23/2020 (Repeat of 10/9 fresh finds)
+## 10/24/2020 (Repeat of 10/10 fresh finds)
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Noble Athena: Enigma | Noble Athena Mysterious | ノーブルアーティナ玄 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ノーブルアーティナ玄%22+pso2&tbm=isch) |
-| Waist Ribbon D | Waist Ribbon D | ウェストリボンＤ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ウェストリボンＤ%22+pso2&tbm=isch) |
-| Feather Ear Cuff L: White | White Feather Ear Cuff L | フェザーイヤーカフＬ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22フェザーイヤーカフＬ白%22+pso2&tbm=isch) |
-| Feather Ear Cuff R: White | White Feather Ear Cuff R | フェザーイヤーカフＲ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22フェザーイヤーカフＲ白%22+pso2&tbm=isch) |
+| 103: Cartwheel | 103 "Cartwheel" | 103「側転」| Emote | 200 | [Click here](https://www.youtube.com/watch?v=HFA_iXWPyMk) |
+| Fylling Robe: Ruby | Feeling Robe Crimson | フィーリングローブ紅 | Female Outfit (Dyeable!) | ?? | [Click here](https://www.google.com/search?q=%22フィーリングローブ紅%22+pso2&tbm=isch) |
+| Lower EyeShadow: Purple | Purple Lower Eyeshadow | 下アイシャドウ紫 | Face Paint | 60 | [Click here](https://www.google.com/search?q=%22下アイシャドウ紫%22+pso2&tbm=isch) |
+| Fur Scarf: Brown | Brown Fur Scarf | ファーえり巻き　茶 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ファーえり巻き茶%22+pso2&tbm=isch) |
 
 
 
@@ -113,6 +113,16 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 10/23/2020 (Repeat of 10/9 fresh finds)
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Noble Athena: Enigma | Noble Athena Mysterious | ノーブルアーティナ玄 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ノーブルアーティナ玄%22+pso2&tbm=isch) |
+| Waist Ribbon D | Waist Ribbon D | ウェストリボンＤ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ウェストリボンＤ%22+pso2&tbm=isch) |
+| Feather Ear Cuff L: White | White Feather Ear Cuff L | フェザーイヤーカフＬ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22フェザーイヤーカフＬ白%22+pso2&tbm=isch) |
+| Feather Ear Cuff R: White | White Feather Ear Cuff R | フェザーイヤーカフＲ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22フェザーイヤーカフＲ白%22+pso2&tbm=isch) |
+
 
 ## 10/22/2020 (Repeat of 10/8 fresh finds)
 
