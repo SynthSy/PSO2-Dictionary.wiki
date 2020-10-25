@@ -37,14 +37,14 @@ Default table:
 
 -->
 
-## 10/24/2020 (Repeat of 10/10 fresh finds)
+## 10/25/2020 (Repeat of 10/11 fresh finds)
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 103: Cartwheel | 103 "Cartwheel" | 103「側転」| Emote | 200 | [Click here](https://www.youtube.com/watch?v=HFA_iXWPyMk) |
-| Fylling Robe: Ruby | Feeling Robe Crimson | フィーリングローブ紅 | Female Outfit (Dyeable!) | ?? | [Click here](https://www.google.com/search?q=%22フィーリングローブ紅%22+pso2&tbm=isch) |
-| Lower EyeShadow: Purple | Purple Lower Eyeshadow | 下アイシャドウ紫 | Face Paint | 60 | [Click here](https://www.google.com/search?q=%22下アイシャドウ紫%22+pso2&tbm=isch) |
-| Fur Scarf: Brown | Brown Fur Scarf | ファーえり巻き　茶 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ファーえり巻き茶%22+pso2&tbm=isch) |
+| Hiking Boots: Brown | Brown Trekking Boots | トレッキングブーツ　茶 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22トレッキングブーツ茶%22+pso2&tbm=isch) |
+| King Crown | King Crown | キングクラウン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-170.html) |
+| Patterned Scarf: Pink | Peach Oriental Scarf | オリエンタルスカーフ　桃 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22オリエンタルスカーフ桃%22+pso2&tbm=isch) |
+| Sol Protector: Sea | Sol Protector Sea | ソルプロテクトル海 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ソルプロテクトル海%22+pso2&tbm=isch) |
 
 
 
@@ -113,6 +113,15 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 10/24/2020 (Repeat of 10/10 fresh finds)
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 103: Cartwheel | 103 "Cartwheel" | 103「側転」| Emote | 200 | [Click here](https://www.youtube.com/watch?v=HFA_iXWPyMk) |
+| Fylling Robe: Ruby | Feeling Robe Crimson | フィーリングローブ紅 | Female Outfit (Dyeable!) | ?? | [Click here](https://www.google.com/search?q=%22フィーリングローブ紅%22+pso2&tbm=isch) |
+| Lower EyeShadow: Purple | Purple Lower Eyeshadow | 下アイシャドウ紫 | Face Paint | 60 | [Click here](https://www.google.com/search?q=%22下アイシャドウ紫%22+pso2&tbm=isch) |
+| Fur Scarf: Brown | Brown Fur Scarf | ファーえり巻き　茶 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ファーえり巻き茶%22+pso2&tbm=isch) |
 
 ## 10/23/2020 (Repeat of 10/9 fresh finds)
 
