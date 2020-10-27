@@ -97,6 +97,47 @@ This purchase includes the following item(s):
 | Protective Bandage | Protector Bandage | プロテクトルバンテージ | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-1897.html) |
 
 
+<!-- REMOVE AFTER MAINT
+
+### Gothic Maid Dress Box B (??) [?? SG]
+JP Name: ☆ゴシックメイドドレス箱Ｂ
+
+Fan Name: ☆Gothic Maid Dress Box B
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Gothic Maid Dress | Gothic Maid Dress | ゴシックメイドドレス | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22ゴシックメイドドレス%22+pso2&tbm=isch) |
+| Trimmed Long Hair | Evenly Cut Long Hair | 切り揃えロングヘアー | Hairstyle | [Click here](https://www.google.com/search?q=%22??%22+pso2&tbm=isch) |
+| Gothic Maid Tights | Gothic Maid Tights | ゴシックメイドタイツ | Body Paint|[Click here](https://www.google.com/search?q=%22??%22+pso2&tbm=isch) |
+| Gothic Maid Brim | Gothic Maid Brim | ゴシックメイドブリム | Accessory | [Click here](https://www.google.com/search?q=%22ゴシックメイドブリム%22+pso2&tbm=isch) |
+| Gothic Maid Ribbon | Gothic Maid Ribbon | ゴシックメイドリボン | Accessory | [Click here](https://www.google.com/search?q=%22ゴシックメイドリボン%22+pso2&tbm=isch) |
+
+
+### Tea House Uniform (Outfits) [400 SG]
+JP Name: 和風茶屋制服
+
+Fan Name: Tea House Uniform
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Tea House Uniform | Tea House Uniform | 和風茶屋制服 | Outfit | [Click here](https://www.google.com/search?q=%22??%22+pso2&tbm=isch) |
+
+
+### Officer's Coat Box (??) [?? SG]
+JP Name: オフィサーコートセット
+
+Fan Name: Officer Coat Set
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Officer's Coat | Officer Coat | オフィサーコート | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22??%22+pso2&tbm=isch) |
+| Officer's Specs | Officer Glasses | オフィサーグラス | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-1480.html) |
+
+-->
+
 # Fresh Finds Cost Table
 
 | Type of Cosmetic | Price Range|
@@ -112,6 +153,43 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+
+### Luna Prophecy Box (Packages) [505 SG]
+JP Name: ルナプロフェシーセット
+
+Fan Name: Luna Prophecy Set
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Luna Prophecy | Luna Prophecy | ルナプロフェシー | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22ルナプロフェシー%22+pso2&tbm=isch) |
+| Prophecy Eyepatch | Prophecy Eye Patch | プロフェシーアイパッチ | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-1902.html) |
+| Cheek Flame: Purple | Cheek Fire Purple | チークファイア紫 | Makeup | [Click here](https://www.google.com/search?q=%22チークファイア紫%22+pso2&tbm=isch) |
+
+### Noble Athena Set (Packages) [580 SG]
+JP Name: ノーブルアーティナセット
+
+Fan Name: Noble Athena Set
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Noble Athena | Noble Athena | ノーブルアーティナ | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22ノーブルアーティナ%22+pso2&tbm=isch) |
+| Noble Ponytail | Noble Pony | ノーブルポニー | Hairstyle | [Click here](https://www.google.com/search?q=%22ノーブルポニー%22+pso2&tbm=isch) |
+| Noble Tiara | Noble Tiara | ノーブルティアラ | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-1960.html) |
+
+### Sol Protector Set (Packages) [460 SG]
+JP Name: ソルプロテクトルセット
+
+Fan Name: Sol Protector Set
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Sol Protector | Sol Protector | ソルプロテクトル | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22ソルプロテクトル%22+pso2&tbm=isch) |
+| Protective Bandage | Protector Bandage | プロテクトルバンテージ | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-1897.html) |
+
 
 ## 10/26/2020 (Repeat of 10/12 fresh finds)
 
