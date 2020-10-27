@@ -96,7 +96,6 @@ This purchase includes the following item(s):
 | Sol Protector | Sol Protector | ソルプロテクトル | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22ソルプロテクトル%22+pso2&tbm=isch) |
 | Protective Bandage | Protector Bandage | プロテクトルバンテージ | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-1897.html) |
 
-
 <!-- REMOVE AFTER MAINT
 
 ### Gothic Maid Dress Box B (Packages) [?? SG]
