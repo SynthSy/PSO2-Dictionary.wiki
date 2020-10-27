@@ -99,7 +99,7 @@ This purchase includes the following item(s):
 
 <!-- REMOVE AFTER MAINT
 
-### Gothic Maid Dress Box B (??) [?? SG]
+### Gothic Maid Dress Box B (Packages) [?? SG]
 JP Name: ☆ゴシックメイドドレス箱Ｂ
 
 Fan Name: ☆Gothic Maid Dress Box B
@@ -108,8 +108,8 @@ This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Gothic Maid Dress | Gothic Maid Dress | ゴシックメイドドレス | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22ゴシックメイドドレス%22+pso2&tbm=isch) |
-| Trimmed Long Hair | Evenly Cut Long Hair | 切り揃えロングヘアー | Hairstyle | [Click here](https://www.google.com/search?q=%22??%22+pso2&tbm=isch) |
-| Gothic Maid Tights | Gothic Maid Tights | ゴシックメイドタイツ | Body Paint|[Click here](https://www.google.com/search?q=%22??%22+pso2&tbm=isch) |
+| Trimmed Long Hair | Evenly Cut Long Hair | 切り揃えロングヘアー | Hairstyle | [Click here](https://www.google.com/search?q=%22切り揃えロングヘアー%22+pso2&tbm=isch) |
+| Gothic Maid Tights | Gothic Maid Tights | ゴシックメイドタイツ | Body Paint|[Click here](https://www.google.com/search?q=%22ゴシックメイドタイツ%22+pso2&tbm=isch) |
 | Gothic Maid Brim | Gothic Maid Brim | ゴシックメイドブリム | Accessory | [Click here](https://www.google.com/search?q=%22ゴシックメイドブリム%22+pso2&tbm=isch) |
 | Gothic Maid Ribbon | Gothic Maid Ribbon | ゴシックメイドリボン | Accessory | [Click here](https://www.google.com/search?q=%22ゴシックメイドリボン%22+pso2&tbm=isch) |
 
@@ -122,10 +122,10 @@ Fan Name: Tea House Uniform
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Tea House Uniform | Tea House Uniform | 和風茶屋制服 | Outfit | [Click here](https://www.google.com/search?q=%22??%22+pso2&tbm=isch) |
+| Tea House Uniform | Tea House Uniform | 和風茶屋制服 | Outfit | [Click here](https://www.google.com/search?q=%22和風茶屋制服%22+pso2&tbm=isch) |
 
 
-### Officer's Coat Box (??) [?? SG]
+### Officer's Coat Box (Packages) [?? SG]
 JP Name: オフィサーコートセット
 
 Fan Name: Officer Coat Set
@@ -133,7 +133,7 @@ Fan Name: Officer Coat Set
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Officer's Coat | Officer Coat | オフィサーコート | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22??%22+pso2&tbm=isch) |
+| Officer's Coat | Officer Coat | オフィサーコート | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22オフィサーコート%22+pso2&tbm=isch) |
 | Officer's Specs | Officer Glasses | オフィサーグラス | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-1480.html) |
 
 -->
