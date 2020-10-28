@@ -18,7 +18,7 @@ Please keep in mind the following when purchasing items from the SG Shop:
 Please keep in mind the following when purchasing items from Fresh Finds:
 * Some accessories will change color depending on your outfit/cast settings
 * Fresh Finds items are not tradeable
-* Fresh Finds items can _typically_ only be bought once, so that means consumables will only apply to the character you use it on, _not_ all characters.
+* Fresh Finds items other than outfits can be bought twice and used twice to become available on all characters
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
 
@@ -39,7 +39,7 @@ Default table:
 
 ## 10/28/2020
 
-Please note that, beginning with this update, SG Shop items other than outfits can be bought twice and used twice to become available on all characters! Hooray!
+Please note that, beginning with this update, Fresh Finds items (other than outfits) can be bought twice and used twice to become available on all characters! Hooray!
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
