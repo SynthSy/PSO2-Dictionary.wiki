@@ -61,43 +61,6 @@ This purchase includes the following item(s):
 
 -->
 
-### Luna Prophecy Box (Packages) [505 SG]
-JP Name: ルナプロフェシーセット
-
-Fan Name: Luna Prophecy Set
-
-This purchase includes the following item(s):
-| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| Luna Prophecy | Luna Prophecy | ルナプロフェシー | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22ルナプロフェシー%22+pso2&tbm=isch) |
-| Prophecy Eyepatch | Prophecy Eye Patch | プロフェシーアイパッチ | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-1902.html) |
-| Cheek Flame: Purple | Cheek Fire Purple | チークファイア紫 | Makeup | [Click here](https://www.google.com/search?q=%22チークファイア紫%22+pso2&tbm=isch) |
-
-### Noble Athena Set (Packages) [580 SG]
-JP Name: ノーブルアーティナセット
-
-Fan Name: Noble Athena Set
-
-This purchase includes the following item(s):
-| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| Noble Athena | Noble Athena | ノーブルアーティナ | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22ノーブルアーティナ%22+pso2&tbm=isch) |
-| Noble Ponytail | Noble Pony | ノーブルポニー | Hairstyle | [Click here](https://www.google.com/search?q=%22ノーブルポニー%22+pso2&tbm=isch) |
-| Noble Tiara | Noble Tiara | ノーブルティアラ | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-1960.html) |
-
-### Sol Protector Set (Packages) [460 SG]
-JP Name: ソルプロテクトルセット
-
-Fan Name: Sol Protector Set
-
-This purchase includes the following item(s):
-| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| Sol Protector | Sol Protector | ソルプロテクトル | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22ソルプロテクトル%22+pso2&tbm=isch) |
-| Protective Bandage | Protector Bandage | プロテクトルバンテージ | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-1897.html) |
-
-<!-- REMOVE AFTER MAINT
-
 ### Gothic Maid Dress Box B (Packages) [?? SG]
 JP Name: ☆ゴシックメイドドレス箱Ｂ
 
@@ -134,8 +97,6 @@ This purchase includes the following item(s):
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Officer's Coat | Officer Coat | オフィサーコート | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22オフィサーコート%22+pso2&tbm=isch) |
 | Officer's Specs | Officer Glasses | オフィサーグラス | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-1480.html) |
-
--->
 
 # Fresh Finds Cost Table
 
