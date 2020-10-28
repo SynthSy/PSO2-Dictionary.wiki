@@ -4,7 +4,7 @@
 Please keep in mind the following when purchasing items from the SG Shop:
 * Some accessories will change color depending on your outfit/cast settings
 * SG Shop items are not tradeable
-* SG Shop items can _typically_ only be bought once, so that means consumables will only apply to the character you use it on, _not_ all characters.
+* SG Shop items other than outfits can be bought twice and used twice to become available on all characters
 
 ## ??? (Start Date - End Date) [??SG]
 | Official Name | Fan Name | JP Name | Type | Preview |
@@ -37,15 +37,19 @@ Default table:
 
 -->
 
-## 10/27/2020 (Repeat of 10/13 fresh finds)
+## 10/28/2020
+
+Please note that, beginning with this update, SG Shop items other than outfits can be bought twice and used twice to become available on all characters! Hooray!
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Wondrous Treat | Wonder Treat | ワンダートリート | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ワンダートリート%22+pso2&tbm=isch) |
-| Spooky Hat | Halloween Hat | ハロウィンハット | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-578.html) |
-| Halloween Rappy Earrings | Hallow Rappy Earrings | ハロラッピーイヤリング | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-395.html) |
-| Fur Bracelet & Ring: Blue | Blue Fur Bracelet | ブルーファーブレス | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブルーファーブレス%22+pso2&tbm=isch) |
-
+| Military Belt | Military Belt | ミリタリーベルト | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ミリタリーベルト%22+pso2&tbm=isch) |
+| Lower EyeShadow: Red | Red Lower Eyeshadow | 下アイシャドウ赤 | Face Paint | 60 | [Click here](https://www.google.com/search?q=%22下アイシャドウ赤%22+pso2&tbm=isch) |
+| Feather Broach: Blue | Blue Feather Brooch | フェザーブローチ　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22フェザーブローチ青%22+pso2&tbm=isch) |
+| Tea House Uniform: Ruby | Tea House Uniform Crimson | 和風茶屋制服　紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22和風茶屋制服紅%22+pso2&tbm=isch) |
+| Gothic Maid Tights | Gothic Maid Tights | ゴシックメイドタイツ | Body Paints | 60 | [Click here](https://www.google.com/search?q=%22ゴシックメイドタイツ%22+pso2&tbm=isch) |
+| Gothic Maid Brim | Gothic Maid Brim | ゴシックメイドブリム | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシックメイドブリム%22+pso2&tbm=isch) |
+| Gothic Maid Ribbon | Gothic Maid Ribbon | ゴシックメイドリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシックメイドリボン%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -114,6 +118,14 @@ This purchase includes the following item(s):
 <details>
   <summary>Click to view previous Fresh Finds</summary>
 
+## 10/27/2020 (Repeat of 10/13 fresh finds)
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Wondrous Treat | Wonder Treat | ワンダートリート | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ワンダートリート%22+pso2&tbm=isch) |
+| Spooky Hat | Halloween Hat | ハロウィンハット | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-578.html) |
+| Halloween Rappy Earrings | Hallow Rappy Earrings | ハロラッピーイヤリング | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-395.html) |
+| Fur Bracelet & Ring: Blue | Blue Fur Bracelet | ブルーファーブレス | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブルーファーブレス%22+pso2&tbm=isch) |
 
 ### Luna Prophecy Box (Packages) [505 SG]
 JP Name: ルナプロフェシーセット
