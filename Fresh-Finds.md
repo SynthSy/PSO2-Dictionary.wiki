@@ -65,7 +65,7 @@ This purchase includes the following item(s):
 
 -->
 
-### Gothic Maid Dress Box B (Packages) [?? SG]
+### Gothic Maid Dress Box B (Packages) [685 SG]
 JP Name: ☆ゴシックメイドドレス箱Ｂ
 
 Fan Name: ☆Gothic Maid Dress Box B
@@ -91,7 +91,7 @@ This purchase includes the following item(s):
 | Tea House Uniform | Tea House Uniform | 和風茶屋制服 | Outfit | [Click here](https://www.google.com/search?q=%22和風茶屋制服%22+pso2&tbm=isch) |
 
 
-### Officer's Coat Box (Packages) [?? SG]
+### Officer's Coat Box (Packages) [460 SG]
 JP Name: オフィサーコートセット
 
 Fan Name: Officer Coat Set
