@@ -37,19 +37,18 @@ Default table:
 
 -->
 
-## 10/28/2020
+## 10/21/2020
 
 Please note that, beginning with this update, Fresh Finds items (other than outfits) can be bought twice and used twice to become available on all characters! Hooray!
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Military Belt | Military Belt | ミリタリーベルト | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ミリタリーベルト%22+pso2&tbm=isch) |
-| Lower EyeShadow: Red | Red Lower Eyeshadow | 下アイシャドウ赤 | Face Paint | 60 | [Click here](https://www.google.com/search?q=%22下アイシャドウ赤%22+pso2&tbm=isch) |
-| Feather Broach: Blue | Blue Feather Brooch | フェザーブローチ　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22フェザーブローチ青%22+pso2&tbm=isch) |
-| Tea House Uniform: Ruby | Tea House Uniform Crimson | 和風茶屋制服　紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22和風茶屋制服紅%22+pso2&tbm=isch) |
-| Gothic Maid Tights | Gothic Maid Tights | ゴシックメイドタイツ | Body Paints | 60 | [Click here](https://www.google.com/search?q=%22ゴシックメイドタイツ%22+pso2&tbm=isch) |
-| Gothic Maid Brim | Gothic Maid Brim | ゴシックメイドブリム | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシックメイドブリム%22+pso2&tbm=isch) |
-| Gothic Maid Ribbon | Gothic Maid Ribbon | ゴシックメイドリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシックメイドリボン%22+pso2&tbm=isch) |
+| Tea House Uniform: Shadow | Tea House Uniform Shadow | 和風茶屋制服　影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22和風茶屋制服影%22+pso2&tbm=isch) |
+| Breast Wings F | Breast Wing F | ブレストウィングＦ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22ブレストウィングＦ%22+pso2&tbm=isch) |
+| Leather Collar: Red | Red Leather Collar | レッドレザーカラー | Accessory | 80 | [Click here](https://www.google.com/search?q=%22レッドレザーカラー%22+pso2&tbm=isch) |
+| Noble Scarf: Blue | Blue Noble Scarf | ブルーノーブルスカーフ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブルーノーブルスカーフ%22+pso2&tbm=isch) |
+| Trimmed Long Hair | イデアサイハイＢ | イデアサイハイＢ | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22イデアサイハイＢ%22+pso2&tbm=isch) |
+| Officer's Specs | Officer Glasses | オフィサーグラス | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1480.html) |
 
 <!---
 Default weekly:
@@ -117,6 +116,20 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 10/28/2020
+
+Please note that, beginning with this update, Fresh Finds items (other than outfits) can be bought twice and used twice to become available on all characters! Hooray!
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Military Belt | Military Belt | ミリタリーベルト | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ミリタリーベルト%22+pso2&tbm=isch) |
+| Lower EyeShadow: Red | Red Lower Eyeshadow | 下アイシャドウ赤 | Face Paint | 60 | [Click here](https://www.google.com/search?q=%22下アイシャドウ赤%22+pso2&tbm=isch) |
+| Feather Broach: Blue | Blue Feather Brooch | フェザーブローチ　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22フェザーブローチ青%22+pso2&tbm=isch) |
+| Tea House Uniform: Ruby | Tea House Uniform Crimson | 和風茶屋制服　紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22和風茶屋制服紅%22+pso2&tbm=isch) |
+| Gothic Maid Tights | Gothic Maid Tights | ゴシックメイドタイツ | Body Paints | 60 | [Click here](https://www.google.com/search?q=%22ゴシックメイドタイツ%22+pso2&tbm=isch) |
+| Gothic Maid Brim | Gothic Maid Brim | ゴシックメイドブリム | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシックメイドブリム%22+pso2&tbm=isch) |
+| Gothic Maid Ribbon | Gothic Maid Ribbon | ゴシックメイドリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシックメイドリボン%22+pso2&tbm=isch) |
 
 ## 10/27/2020 (Repeat of 10/13 fresh finds)
 
