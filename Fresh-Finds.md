@@ -39,8 +39,6 @@ Default table:
 
 ## 10/30/2020
 
-Please note that, beginning with this update, Fresh Finds items (other than outfits) can be bought twice and used twice to become available on all characters! Hooray!
-
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Gothic Maid Dress: Shadow | Gothic Maid Dress Shadow | ゴシックメイドドレス影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ゴシックメイドドレス影%22+pso2&tbm=isch) |
