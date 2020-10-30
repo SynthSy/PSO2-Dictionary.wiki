@@ -4,7 +4,7 @@
 Please keep in mind the following when purchasing items from the SG Shop:
 * Some accessories will change color depending on your outfit/cast settings
 * SG Shop items are not tradeable
-* SG Shop items other than outfits can be bought twice and used twice to become available on all characters
+* SG Shop items typically cannot be bought twice, and will therefore only work on one character.
 
 ## ??? (Start Date - End Date) [??SG]
 | Official Name | Fan Name | JP Name | Type | Preview |
@@ -47,10 +47,6 @@ Default table:
 | Grulf Mask | Gulf Mask | ガルフマスク | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-909.html) |
 | ARKS Trainee Uniform F: Steel | ARKS Trainee F Steel | アークス研修生女制服　鋼 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークス研修生女制服鋼%22+pso2&tbm=isch) |
 | ARKS Officer Hat B | ARKS Officer Cap B | アークス士官帽Ｂ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-548.html) |
-
-
-
-
 
 <!---
 Default weekly:
