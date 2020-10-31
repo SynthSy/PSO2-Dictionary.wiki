@@ -37,16 +37,17 @@ Default table:
 
 -->
 
-## 10/30/2020
+## 10/31/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Gothic Maid Dress: Shadow | Gothic Maid Dress Shadow | ゴシックメイドドレス影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ゴシックメイドドレス影%22+pso2&tbm=isch) |
-| Gothic Maid Brim B | Gothic Maid Brim B | ゴシックメイドブリムＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシックメイドブリムＢ%22+pso2&tbm=isch) |
-| Gothic Maid Ribbon B | Gothic Maid Ribbon B | ゴシックメイドリボンＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシックメイドリボンＢ%22+pso2&tbm=isch) |
-| Grulf Mask | Gulf Mask | ガルフマスク | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-909.html) |
-| ARKS Trainee Uniform F: Steel | ARKS Trainee F Steel | アークス研修生女制服　鋼 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークス研修生女制服鋼%22+pso2&tbm=isch) |
-| ARKS Officer Hat B | ARKS Officer Cap B | アークス士官帽Ｂ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-548.html) |
+| 69: Dance 13 | 69 "Dance 13" | 69「ダンス１３」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=GUwxRF0nnL4) |
+| Teary Shoujo Manga Eyes (L) | Shojo-Style Teary Eyes L | 少女漫画風涙目　大 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22少女漫画風涙目大%22+pso2&tbm=isch) |
+| Will-o'-Wisps: Red | Orange Onibi | オニビ　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22オニビ赤%22+pso2&tbm=isch) |
+| Tea House Uniform: Madder | Tea House Uniform Madder | 和風茶屋制服　茜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22和風茶屋制服茜%22+pso2&tbm=isch) |
+| Gothic Maid Tights | Gothic Maid Tights | ゴシックメイドタイツ | Body Paints | 60 | [Click here](https://www.google.com/search?q=%22ゴシックメイドタイツ%22+pso2&tbm=isch) |
+| Gothic Maid Brim | Gothic Maid Brim | ゴシックメイドブリム | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシックメイドブリム%22+pso2&tbm=isch) |
+| Gothic Maid Ribbon | Gothic Maid Ribbon | ゴシックメイドリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシックメイドリボン%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -114,6 +115,17 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 10/30/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Gothic Maid Dress: Shadow | Gothic Maid Dress Shadow | ゴシックメイドドレス影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ゴシックメイドドレス影%22+pso2&tbm=isch) |
+| Gothic Maid Brim B | Gothic Maid Brim B | ゴシックメイドブリムＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシックメイドブリムＢ%22+pso2&tbm=isch) |
+| Gothic Maid Ribbon B | Gothic Maid Ribbon B | ゴシックメイドリボンＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシックメイドリボンＢ%22+pso2&tbm=isch) |
+| Grulf Mask | Gulf Mask | ガルフマスク | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-909.html) |
+| ARKS Trainee Uniform F: Steel | ARKS Trainee F Steel | アークス研修生女制服　鋼 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークス研修生女制服鋼%22+pso2&tbm=isch) |
+| ARKS Officer Hat B | ARKS Officer Cap B | アークス士官帽Ｂ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-548.html) |
 
 ## 10/29/2020
 
