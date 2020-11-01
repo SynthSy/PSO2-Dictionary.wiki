@@ -37,17 +37,17 @@ Default table:
 
 -->
 
-## 10/31/2020
+## 11/1/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 69: Dance 13 | 69 "Dance 13" | 69「ダンス１３」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=GUwxRF0nnL4) |
-| Teary Shoujo Manga Eyes (L) | Shojo-Style Teary Eyes L | 少女漫画風涙目　大 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22少女漫画風涙目大%22+pso2&tbm=isch) |
-| Will-o'-Wisps: Red | Orange Onibi | オニビ　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22オニビ赤%22+pso2&tbm=isch) |
-| Tea House Uniform: Madder | Tea House Uniform Madder | 和風茶屋制服　茜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22和風茶屋制服茜%22+pso2&tbm=isch) |
-| Gothic Maid Tights | Gothic Maid Tights | ゴシックメイドタイツ | Body Paints | 60 | [Click here](https://www.google.com/search?q=%22ゴシックメイドタイツ%22+pso2&tbm=isch) |
-| Gothic Maid Brim | Gothic Maid Brim | ゴシックメイドブリム | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシックメイドブリム%22+pso2&tbm=isch) |
-| Gothic Maid Ribbon | Gothic Maid Ribbon | ゴシックメイドリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシックメイドリボン%22+pso2&tbm=isch) |
+| Gothic Maid Dress: Ruby | Gothic Maid Dress Crimson | ゴシックメイドドレス紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ゴシックメイドドレス紅%22+pso2&tbm=isch) |
+| Chain Badge: Gold | Gold Chain Badge | チェーンバッヂ　金 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22チェーンバッヂ金%22+pso2&tbm=isch) |
+| Wild Cape B | Wild Cloak B | ワイルドマントＢ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ワイルドマントＢ%22+pso2&tbm=isch) |
+| Trimmed Long Hair | イデアサイハイＢ | イデアサイハイＢ | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22イデアサイハイＢ%22+pso2&tbm=isch) |
+| Officer's Specs | Officer Glasses | オフィサーグラス | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1480.html) |
+| 18: Sexy | 18 "Sexy" | 18「セクシー」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=e6-xewuALOA) |
+
 
 <!---
 Default weekly:
@@ -115,6 +115,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 10/31/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 69: Dance 13 | 69 "Dance 13" | 69「ダンス１３」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=GUwxRF0nnL4) |
+| Teary Shoujo Manga Eyes (L) | Shojo-Style Teary Eyes L | 少女漫画風涙目　大 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22少女漫画風涙目大%22+pso2&tbm=isch) |
+| Will-o'-Wisps: Red | Orange Onibi | オニビ　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22オニビ赤%22+pso2&tbm=isch) |
+| Tea House Uniform: Madder | Tea House Uniform Madder | 和風茶屋制服　茜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22和風茶屋制服茜%22+pso2&tbm=isch) |
+| Gothic Maid Tights | Gothic Maid Tights | ゴシックメイドタイツ | Body Paints | 60 | [Click here](https://www.google.com/search?q=%22ゴシックメイドタイツ%22+pso2&tbm=isch) |
+| Gothic Maid Brim | Gothic Maid Brim | ゴシックメイドブリム | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシックメイドブリム%22+pso2&tbm=isch) |
+| Gothic Maid Ribbon | Gothic Maid Ribbon | ゴシックメイドリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシックメイドリボン%22+pso2&tbm=isch) |
 
 ## 10/30/2020
 
