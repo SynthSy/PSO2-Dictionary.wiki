@@ -37,16 +37,16 @@ Default table:
 
 -->
 
-## 11/1/2020
+## 11/2/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Gothic Maid Dress: Ruby | Gothic Maid Dress Crimson | ゴシックメイドドレス紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ゴシックメイドドレス紅%22+pso2&tbm=isch) |
-| Chain Badge: Gold | Gold Chain Badge | チェーンバッヂ　金 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22チェーンバッヂ金%22+pso2&tbm=isch) |
-| Wild Cape B | Wild Cloak B | ワイルドマントＢ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ワイルドマントＢ%22+pso2&tbm=isch) |
-| Trimmed Long Hair | Evenly Cut Long Hair | 切り揃えロングヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22切り揃えロングヘアー%22+pso2&tbm=isch) |
-| Officer's Specs | Officer Glasses | オフィサーグラス | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1480.html) |
-| 18: Sexy | 18 "Sexy" | 18「セクシー」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=e6-xewuALOA) |
+| Girly Ribbon: Black | Black Girlish Ribbon | ガーリッシュリボン　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ガーリッシュリボン黒%22+pso2&tbm=isch) |
+| Gothic Maid Dress: Sky | Gothic Maid Dress Sky | ゴシックメイドドレス空 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ゴシックメイドドレス空%22+pso2&tbm=isch) |
+| Big Ribbon Bowtie: White | White Big Ribbon Tie | ビッグリボンタイ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ビッグリボンタイ白%22+pso2&tbm=isch) |
+| Winged Boots | Ankle Wings | アンクルウィング | Accessory |80 | [Click here](https://www.google.com/search?q=%22アンクルウィング%22+pso2&tbm=isch) |
+| Iguana Shoulder-mount | Shoulder Iguana | 肩乗りイグアナ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22肩乗りイグアナ%22+pso2&tbm=isch) |
+| Warrior's Cape | Warrior Cloak | 武人マント | Accessory | 160 | [Click here](https://www.google.com/search?q=%22武人マント%22+pso2&tbm=isch) |
 
 
 <!---
@@ -115,6 +115,17 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 11/1/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Gothic Maid Dress: Ruby | Gothic Maid Dress Crimson | ゴシックメイドドレス紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ゴシックメイドドレス紅%22+pso2&tbm=isch) |
+| Chain Badge: Gold | Gold Chain Badge | チェーンバッヂ　金 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22チェーンバッヂ金%22+pso2&tbm=isch) |
+| Wild Cape B | Wild Cloak B | ワイルドマントＢ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ワイルドマントＢ%22+pso2&tbm=isch) |
+| Trimmed Long Hair | Evenly Cut Long Hair | 切り揃えロングヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22切り揃えロングヘアー%22+pso2&tbm=isch) |
+| Officer's Specs | Officer Glasses | オフィサーグラス | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1480.html) |
+| 18: Sexy | 18 "Sexy" | 18「セクシー」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=e6-xewuALOA) |
 
 ## 10/31/2020
 
