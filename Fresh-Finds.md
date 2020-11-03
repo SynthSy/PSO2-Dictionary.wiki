@@ -37,16 +37,17 @@ Default table:
 
 -->
 
-## 11/2/2020
+## 11/3/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Girly Ribbon: Black | Black Girlish Ribbon | ガーリッシュリボン　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ガーリッシュリボン黒%22+pso2&tbm=isch) |
-| Gothic Maid Dress: Sky | Gothic Maid Dress Sky | ゴシックメイドドレス空 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ゴシックメイドドレス空%22+pso2&tbm=isch) |
-| Big Ribbon Bowtie: White | White Big Ribbon Tie | ビッグリボンタイ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ビッグリボンタイ白%22+pso2&tbm=isch) |
-| Winged Boots | Ankle Wings | アンクルウィング | Accessory |80 | [Click here](https://www.google.com/search?q=%22アンクルウィング%22+pso2&tbm=isch) |
-| Iguana Shoulder-mount | Shoulder Iguana | 肩乗りイグアナ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22肩乗りイグアナ%22+pso2&tbm=isch) |
-| Warrior's Cape | Warrior Cloak | 武人マント | Accessory | 160 | [Click here](https://www.google.com/search?q=%22武人マント%22+pso2&tbm=isch) |
+| Eye Vail | Face Veil | フェイスベール | Accessory | 80 | [Click here](https://www.google.com/search?q=%22フェイスベール%22+pso2&tbm=isch) |
+| Flappy Butterflies: Red | Red Flapping Butterflies | 羽ばたき蝶々　赤 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22羽ばたき蝶々赤%22+pso2&tbm=isch) |
+| Tea House Uniform: Enigma | Tea House Uniform Mysterious | 和風茶屋制服　玄 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22和風茶屋制服玄%22+pso2&tbm=isch) |
+| Pinwheel Hairpin: White | White Pinwheel Hairpin | 風車かんざし　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22風車かんざし白%22+pso2&tbm=isch) |
+| Gothic Maid Tights | Gothic Maid Tights | ゴシックメイドタイツ | Body Paint|[Click here](https://www.google.com/search?q=%22ゴシックメイドタイツ%22+pso2&tbm=isch) |
+| Gothic Maid Brim | Gothic Maid Brim | ゴシックメイドブリム | Accessory | [Click here](https://www.google.com/search?q=%22ゴシックメイドブリム%22+pso2&tbm=isch) |
+| Gothic Maid Ribbon | Gothic Maid Ribbon | ゴシックメイドリボン | Accessory | [Click here](https://www.google.com/search?q=%22ゴシックメイドリボン%22+pso2&tbm=isch) |
 
 
 <!---
@@ -115,6 +116,17 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 11/2/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Girly Ribbon: Black | Black Girlish Ribbon | ガーリッシュリボン　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ガーリッシュリボン黒%22+pso2&tbm=isch) |
+| Gothic Maid Dress: Sky | Gothic Maid Dress Sky | ゴシックメイドドレス空 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ゴシックメイドドレス空%22+pso2&tbm=isch) |
+| Big Ribbon Bowtie: White | White Big Ribbon Tie | ビッグリボンタイ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ビッグリボンタイ白%22+pso2&tbm=isch) |
+| Winged Boots | Ankle Wings | アンクルウィング | Accessory |80 | [Click here](https://www.google.com/search?q=%22アンクルウィング%22+pso2&tbm=isch) |
+| Iguana Shoulder-mount | Shoulder Iguana | 肩乗りイグアナ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22肩乗りイグアナ%22+pso2&tbm=isch) |
+| Warrior's Cape | Warrior Cloak | 武人マント | Accessory | 160 | [Click here](https://www.google.com/search?q=%22武人マント%22+pso2&tbm=isch) |
 
 ## 11/1/2020
 
