@@ -45,9 +45,9 @@ Default table:
 | Lower-Back Wings F | Waist Wing F | ウェストウィングＦ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22ウェストウィングＦ%22+pso2&tbm=isch) |
 | Curly Neck Hairline Extension | Inward Nape Extensions | 内巻き襟足エクステ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22内巻き襟足エクステ%22+pso2&tbm=isch) |
 | Gothic Umbrella: Red | Red Gothic Umbrella | ゴシックアンブレラ　赤 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ゴシックアンブレラ赤%22+pso2&tbm=isch) |
-| Trimmed Long Hair | Evenly Cut Long Hair | 切り揃えロングヘアー | Hairstyle | [Click here](https://www.google.com/search?q=%22切り揃えロングヘアー%22+pso2&tbm=isch) |
+| Trimmed Long Hair | Evenly Cut Long Hair | 切り揃えロングヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22切り揃えロングヘアー%22+pso2&tbm=isch) |
 | Officer's Specs | Officer Glasses | オフィサーグラス | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1480.html) |
-| Big Butterfly Wings | Big Butterfly | ビッグバタフライ | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1015.html) |
+| Big Butterfly Wings | Big Butterfly | ビッグバタフライ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1015.html) |
 
 
 <!---
