@@ -37,17 +37,17 @@ Default table:
 
 -->
 
-## 11/3/2020
+## 11/4/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Eye Vail | Face Veil | フェイスベール | Accessory | 80 | [Click here](https://www.google.com/search?q=%22フェイスベール%22+pso2&tbm=isch) |
-| Flappy Butterflies: Red | Red Flapping Butterflies | 羽ばたき蝶々　赤 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22羽ばたき蝶々赤%22+pso2&tbm=isch) |
-| Tea House Uniform: Enigma | Tea House Uniform Mysterious | 和風茶屋制服　玄 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22和風茶屋制服玄%22+pso2&tbm=isch) |
-| Pinwheel Hairpin: White | White Pinwheel Hairpin | 風車かんざし　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22風車かんざし白%22+pso2&tbm=isch) |
-| Gothic Maid Tights | Gothic Maid Tights | ゴシックメイドタイツ | Body Paint|[Click here](https://www.google.com/search?q=%22ゴシックメイドタイツ%22+pso2&tbm=isch) |
-| Gothic Maid Brim | Gothic Maid Brim | ゴシックメイドブリム | Accessory | [Click here](https://www.google.com/search?q=%22ゴシックメイドブリム%22+pso2&tbm=isch) |
-| Gothic Maid Ribbon | Gothic Maid Ribbon | ゴシックメイドリボン | Accessory | [Click here](https://www.google.com/search?q=%22ゴシックメイドリボン%22+pso2&tbm=isch) |
+| Half-Up Pigtails | Two Side Up | ツーサイドアップ | Hair | 160 | [Click here](https://www.google.com/search?q=%22ツーサイドアップ%22+pso2&tbm=isch) |
+| Lower-Back Wings F | Waist Wing F | ウェストウィングＦ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22ウェストウィングＦ%22+pso2&tbm=isch) |
+| Curly Neck Hairline Extension | Inward Nape Extensions | 内巻き襟足エクステ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22内巻き襟足エクステ%22+pso2&tbm=isch) |
+| Gothic Umbrella: Red | Red Gothic Umbrella | ゴシックアンブレラ　赤 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ゴシックアンブレラ赤%22+pso2&tbm=isch) |
+| Trimmed Long Hair | Evenly Cut Long Hair | 切り揃えロングヘアー | Hairstyle | [Click here](https://www.google.com/search?q=%22切り揃えロングヘアー%22+pso2&tbm=isch) |
+| Officer's Specs | Officer Glasses | オフィサーグラス | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1480.html) |
+| Big Butterfly Wings | Big Butterfly | ビッグバタフライ | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1015.html) |
 
 
 <!---
@@ -116,6 +116,19 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 11/3/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Eye Vail | Face Veil | フェイスベール | Accessory | 80 | [Click here](https://www.google.com/search?q=%22フェイスベール%22+pso2&tbm=isch) |
+| Flappy Butterflies: Red | Red Flapping Butterflies | 羽ばたき蝶々　赤 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22羽ばたき蝶々赤%22+pso2&tbm=isch) |
+| Tea House Uniform: Enigma | Tea House Uniform Mysterious | 和風茶屋制服　玄 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22和風茶屋制服玄%22+pso2&tbm=isch) |
+| Pinwheel Hairpin: White | White Pinwheel Hairpin | 風車かんざし　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22風車かんざし白%22+pso2&tbm=isch) |
+| Gothic Maid Tights | Gothic Maid Tights | ゴシックメイドタイツ | Body Paint|[Click here](https://www.google.com/search?q=%22ゴシックメイドタイツ%22+pso2&tbm=isch) |
+| Gothic Maid Brim | Gothic Maid Brim | ゴシックメイドブリム | Accessory | [Click here](https://www.google.com/search?q=%22ゴシックメイドブリム%22+pso2&tbm=isch) |
+| Gothic Maid Ribbon | Gothic Maid Ribbon | ゴシックメイドリボン | Accessory | [Click here](https://www.google.com/search?q=%22ゴシックメイドリボン%22+pso2&tbm=isch) |
+
 
 ## 11/2/2020
 
