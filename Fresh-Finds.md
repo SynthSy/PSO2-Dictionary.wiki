@@ -41,14 +41,13 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Half-Up Pigtails | Two Side Up | ツーサイドアップ | Hair | 160 | [Click here](https://www.google.com/search?q=%22ツーサイドアップ%22+pso2&tbm=isch) |
-| Lower-Back Wings F | Waist Wing F | ウェストウィングＦ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22ウェストウィングＦ%22+pso2&tbm=isch) |
-| Curly Neck Hairline Extension | Inward Nape Extensions | 内巻き襟足エクステ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22内巻き襟足エクステ%22+pso2&tbm=isch) |
-| Gothic Umbrella: Red | Red Gothic Umbrella | ゴシックアンブレラ　赤 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ゴシックアンブレラ赤%22+pso2&tbm=isch) |
-| Trimmed Long Hair | Evenly Cut Long Hair | 切り揃えロングヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22切り揃えロングヘアー%22+pso2&tbm=isch) |
-| Officer's Specs | Officer Glasses | オフィサーグラス | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1480.html) |
-| Big Butterfly Wings | Big Butterfly | ビッグバタフライ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1015.html) |
-
+| Scabbard Belt | Sheath Belt | 帯刀ベルト | Accessory | 160 | [Click here](https://www.google.com/search?q=%22帯刀ベルト%22+pso2&tbm=isch) |
+| Paw Gloves: Black | Black Paw Mittens | 肉球手袋　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22肉球手袋黒%22+pso2&tbm=isch) |
+| Officer's Coat: Shadow | Officer Coat Shadow | オフィサーコート影 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22オフィサーコート影%22+pso2&tbm=isch) |
+| High-Laced Sock Set: Red | Lace Socks & Gloves Red | 編み上げソックス＆手袋赤 | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22編み上げソックス＆手袋赤%22+pso2&tbm=isch) |
+| Spiderweb Thigh-Highs | Cobweb Knee High Socks | クモの巣ニーソ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22クモの巣ニーソ%22+pso2&tbm=isch) |
+| ARKS Trainee Uniform M: Blaze | ARKS Trainee M Burning | アークス研修生男制服　燃 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークス研修生男制服燃%22+pso2&tbm=isch) |
+| ARKS Officer Hat A | ARKS Officer Cap A | アークス士官帽Ａ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-547.html) |
 
 <!---
 Default weekly:
@@ -116,6 +115,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 11/4/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Half-Up Pigtails | Two Side Up | ツーサイドアップ | Hair | 160 | [Click here](https://www.google.com/search?q=%22ツーサイドアップ%22+pso2&tbm=isch) |
+| Lower-Back Wings F | Waist Wing F | ウェストウィングＦ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22ウェストウィングＦ%22+pso2&tbm=isch) |
+| Curly Neck Hairline Extension | Inward Nape Extensions | 内巻き襟足エクステ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22内巻き襟足エクステ%22+pso2&tbm=isch) |
+| Gothic Umbrella: Red | Red Gothic Umbrella | ゴシックアンブレラ　赤 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ゴシックアンブレラ赤%22+pso2&tbm=isch) |
+| Trimmed Long Hair | Evenly Cut Long Hair | 切り揃えロングヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22切り揃えロングヘアー%22+pso2&tbm=isch) |
+| Officer's Specs | Officer Glasses | オフィサーグラス | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1480.html) |
+| Big Butterfly Wings | Big Butterfly | ビッグバタフライ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1015.html) |
 
 ## 11/3/2020
 
