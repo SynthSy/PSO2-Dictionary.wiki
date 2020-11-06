@@ -37,17 +37,17 @@ Default table:
 
 -->
 
-## 11/4/2020
+## 11/6/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Scabbard Belt | Sheath Belt | 帯刀ベルト | Accessory | 160 | [Click here](https://www.google.com/search?q=%22帯刀ベルト%22+pso2&tbm=isch) |
-| Paw Gloves: Black | Black Paw Mittens | 肉球手袋　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22肉球手袋黒%22+pso2&tbm=isch) |
-| Officer's Coat: Shadow | Officer Coat Shadow | オフィサーコート影 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22オフィサーコート影%22+pso2&tbm=isch) |
-| High-Laced Sock Set: Red | Lace Socks & Gloves Red | 編み上げソックス＆手袋赤 | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22編み上げソックス＆手袋赤%22+pso2&tbm=isch) |
-| Spiderweb Thigh-Highs | Cobweb Knee High Socks | クモの巣ニーソ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22クモの巣ニーソ%22+pso2&tbm=isch) |
-| ARKS Trainee Uniform M: Blaze | ARKS Trainee M Burning | アークス研修生男制服　燃 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークス研修生男制服燃%22+pso2&tbm=isch) |
-| ARKS Officer Hat A | ARKS Officer Cap A | アークス士官帽Ａ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-547.html) |
+| Bodyguard Belt | SP Belt | ＳＰベルト | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-2000.html) |
+| Gas Mask C | Gas Mask C | ガスマスクＣ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-2000.html) |
+| Gothic Maid Dress: Night | Gothic Maid Dress Night | ゴシックメイドドレス夜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ゴシックメイドドレス夜%22+pso2&tbm=isch) |
+| Fox Mask C | Fox Mask C | きつねのおめんＣ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1636.html) |
+| Gothic Maid Tights | Gothic Maid Tights | ゴシックメイドタイツ | Body Paints | 60 | [Click here](https://www.google.com/search?q=%22ゴシックメイドタイツ%22+pso2&tbm=isch) |
+| Gothic Maid Brim | Gothic Maid Brim | ゴシックメイドブリム | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシックメイドブリム%22+pso2&tbm=isch) |
+| Gothic Maid Ribbon | Gothic Maid Ribbon | ゴシックメイドリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシックメイドリボン%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -115,6 +115,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 11/5/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Scabbard Belt | Sheath Belt | 帯刀ベルト | Accessory | 160 | [Click here](https://www.google.com/search?q=%22帯刀ベルト%22+pso2&tbm=isch) |
+| Paw Gloves: Black | Black Paw Mittens | 肉球手袋　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22肉球手袋黒%22+pso2&tbm=isch) |
+| Officer's Coat: Shadow | Officer Coat Shadow | オフィサーコート影 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22オフィサーコート影%22+pso2&tbm=isch) |
+| High-Laced Sock Set: Red | Lace Socks & Gloves Red | 編み上げソックス＆手袋赤 | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22編み上げソックス＆手袋赤%22+pso2&tbm=isch) |
+| Spiderweb Thigh-Highs | Cobweb Knee High Socks | クモの巣ニーソ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22クモの巣ニーソ%22+pso2&tbm=isch) |
+| ARKS Trainee Uniform M: Blaze | ARKS Trainee M Burning | アークス研修生男制服　燃 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークス研修生男制服燃%22+pso2&tbm=isch) |
+| ARKS Officer Hat A | ARKS Officer Cap A | アークス士官帽Ａ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-547.html) |
 
 ## 11/4/2020
 
