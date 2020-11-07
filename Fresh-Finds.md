@@ -37,17 +37,16 @@ Default table:
 
 -->
 
-## 11/6/2020
+## 11/7/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Bodyguard Belt | SP Belt | ＳＰベルト | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-2000.html) |
-| Gas Mask C | Gas Mask C | ガスマスクＣ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-2000.html) |
-| Gothic Maid Dress: Night | Gothic Maid Dress Night | ゴシックメイドドレス夜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ゴシックメイドドレス夜%22+pso2&tbm=isch) |
-| Fox Mask C | Fox Mask C | きつねのおめんＣ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1636.html) |
-| Gothic Maid Tights | Gothic Maid Tights | ゴシックメイドタイツ | Body Paints | 60 | [Click here](https://www.google.com/search?q=%22ゴシックメイドタイツ%22+pso2&tbm=isch) |
-| Gothic Maid Brim | Gothic Maid Brim | ゴシックメイドブリム | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシックメイドブリム%22+pso2&tbm=isch) |
-| Gothic Maid Ribbon | Gothic Maid Ribbon | ゴシックメイドリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシックメイドリボン%22+pso2&tbm=isch) |
+| Bunny Ribbon: Black | Black Bunny Ribbon | バニーリボン　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22バニーリボン黒%22+pso2&tbm=isch) |
+| Frilly Apron | Frill Apron | フリルエプロン | Accessory | 160 | [Click here](https://www.google.com/search?q=%22フリルエプロン%22+pso2&tbm=isch) |
+| Party Makeup: Purple | Party Makeup Purple | パーティーメイク　紫 | Face Paint | 60 | [Click here](https://www.google.com/search?q=%22パーティーメイク紫%22+pso2&tbm=isch) |
+| Trimmed Long Hair | Evenly Cut Long Hair | 切り揃えロングヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22切り揃えロングヘアー%22+pso2&tbm=isch) |
+| Officer's Specs | Officer Glasses | オフィサーグラス | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1480.html) |
+| Side Bang Extensions: Black | Black Side Twin Extensions | サイドツインエクステ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22サイドツインエクステ黒%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -115,6 +114,20 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 11/6/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Bodyguard Belt | SP Belt | ＳＰベルト | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-2000.html) |
+| Gas Mask C | Gas Mask C | ガスマスクＣ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-2000.html) |
+| Gothic Maid Dress: Night | Gothic Maid Dress Night | ゴシックメイドドレス夜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ゴシックメイドドレス夜%22+pso2&tbm=isch) |
+| Fox Mask C | Fox Mask C | きつねのおめんＣ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1636.html) |
+| Gothic Maid Tights | Gothic Maid Tights | ゴシックメイドタイツ | Body Paints | 60 | [Click here](https://www.google.com/search?q=%22ゴシックメイドタイツ%22+pso2&tbm=isch) |
+| Gothic Maid Brim | Gothic Maid Brim | ゴシックメイドブリム | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシックメイドブリム%22+pso2&tbm=isch) |
+| Gothic Maid Ribbon | Gothic Maid Ribbon | ゴシックメイドリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシックメイドリボン%22+pso2&tbm=isch) |
+
+
 
 ## 11/5/2020
 
