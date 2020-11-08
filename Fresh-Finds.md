@@ -41,12 +41,12 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Bunny Ribbon: Black | Black Bunny Ribbon | バニーリボン　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22バニーリボン黒%22+pso2&tbm=isch) |
-| Frilly Apron | Frill Apron | フリルエプロン | Accessory | 160 | [Click here](https://www.google.com/search?q=%22フリルエプロン%22+pso2&tbm=isch) |
-| Party Makeup: Purple | Party Makeup Purple | パーティーメイク　紫 | Face Paint | 60 | [Click here](https://www.google.com/search?q=%22パーティーメイク紫%22+pso2&tbm=isch) |
-| Trimmed Long Hair | Evenly Cut Long Hair | 切り揃えロングヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22切り揃えロングヘアー%22+pso2&tbm=isch) |
-| Officer's Specs | Officer Glasses | オフィサーグラス | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1480.html) |
-| Side Bang Extensions: Black | Black Side Twin Extensions | サイドツインエクステ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22サイドツインエクステ黒%22+pso2&tbm=isch) |
+| Mechanical Cape | Mechanical Cloak | メカニカルマント | Accessory | 160 | [Click here](https://www.google.com/search?q=%22メカニカルマント%22+pso2&tbm=isch) |
+| Shoulder Wings F | Shoulder Wing F | ショルダーウィングＦ | Accesory | 60 | [Click here](https://www.google.com/search?q=%22ショルダーウィングＦ%22+pso2&tbm=isch) |
+| Officer's Coat: Ruby | Officer Coat Crimson | オフィサーコート紅 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22オフィサーコート紅%22+pso2&tbm=isch) |
+| Anchor Necklace: Gold | Gold Anchor Necklace | アンカーネックレス　金 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22アンカーネックレス金%22+pso2&tbm=isch) |
+| Bite-o'-Burger | Bitten Hamburger | くわえハンバーガー | Accessory | 80 | [Click here](https://www.google.com/search?q=%22くわえハンバーガー%22+pso2&tbm=isch) |
+| Punkishly Vivid | Vivid Punkish | ビビッドパンキッシュ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ビビッドパンキッシュ%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -114,6 +114,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 11/7/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Bunny Ribbon: Black | Black Bunny Ribbon | バニーリボン　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22バニーリボン黒%22+pso2&tbm=isch) |
+| Frilly Apron | Frill Apron | フリルエプロン | Accessory | 160 | [Click here](https://www.google.com/search?q=%22フリルエプロン%22+pso2&tbm=isch) |
+| Party Makeup: Purple | Party Makeup Purple | パーティーメイク　紫 | Face Paint | 60 | [Click here](https://www.google.com/search?q=%22パーティーメイク紫%22+pso2&tbm=isch) |
+| Trimmed Long Hair | Evenly Cut Long Hair | 切り揃えロングヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22切り揃えロングヘアー%22+pso2&tbm=isch) |
+| Officer's Specs | Officer Glasses | オフィサーグラス | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1480.html) |
+| Side Bang Extensions: Black | Black Side Twin Extensions | サイドツインエクステ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22サイドツインエクステ黒%22+pso2&tbm=isch) |
+
 
 ## 11/6/2020
 
