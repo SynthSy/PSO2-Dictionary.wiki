@@ -37,16 +37,19 @@ Default table:
 
 -->
 
-## 11/7/2020
+## 11/9/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Mechanical Cape | Mechanical Cloak | メカニカルマント | Accessory | 160 | [Click here](https://www.google.com/search?q=%22メカニカルマント%22+pso2&tbm=isch) |
-| Shoulder Wings F | Shoulder Wing F | ショルダーウィングＦ | Accesory | 60 | [Click here](https://www.google.com/search?q=%22ショルダーウィングＦ%22+pso2&tbm=isch) |
-| Officer's Coat: Ruby | Officer Coat Crimson | オフィサーコート紅 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22オフィサーコート紅%22+pso2&tbm=isch) |
-| Anchor Necklace: Gold | Gold Anchor Necklace | アンカーネックレス　金 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22アンカーネックレス金%22+pso2&tbm=isch) |
-| Bite-o'-Burger | Bitten Hamburger | くわえハンバーガー | Accessory | 80 | [Click here](https://www.google.com/search?q=%22くわえハンバーガー%22+pso2&tbm=isch) |
-| Punkishly Vivid | Vivid Punkish | ビビッドパンキッシュ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ビビッドパンキッシュ%22+pso2&tbm=isch) |
+| Handy Knife | Bitten Knife | くわえナイフ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22くわえナイフ%22+pso2&tbm=isch) |
+| Grenade Belt | Grenade Belt | グレネードベルト | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1536.html) |
+| Gothic Maid Dress: Snow | Gothic Maid Dress Snow | ゴシックメイドドレス雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ゴシックメイドドレス雪%22+pso2&tbm=isch) |
+| Gothic Maid Tights | Gothic Maid Tights | ゴシックメイドタイツ | Body Paints | 60 | [Click here](https://www.google.com/search?q=%22ゴシックメイドタイツ%22+pso2&tbm=isch) |
+| Gothic Maid Brim | Gothic Maid Brim | ゴシックメイドブリム | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシックメイドブリム%22+pso2&tbm=isch) |
+| Gothic Maid Ribbon | Gothic Maid Ribbon | ゴシックメイドリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシックメイドリボン%22+pso2&tbm=isch) |
+
+
+
 
 <!---
 Default weekly:
@@ -114,6 +117,17 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 11/8/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Mechanical Cape | Mechanical Cloak | メカニカルマント | Accessory | 160 | [Click here](https://www.google.com/search?q=%22メカニカルマント%22+pso2&tbm=isch) |
+| Shoulder Wings F | Shoulder Wing F | ショルダーウィングＦ | Accesory | 60 | [Click here](https://www.google.com/search?q=%22ショルダーウィングＦ%22+pso2&tbm=isch) |
+| Officer's Coat: Ruby | Officer Coat Crimson | オフィサーコート紅 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22オフィサーコート紅%22+pso2&tbm=isch) |
+| Anchor Necklace: Gold | Gold Anchor Necklace | アンカーネックレス　金 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22アンカーネックレス金%22+pso2&tbm=isch) |
+| Bite-o'-Burger | Bitten Hamburger | くわえハンバーガー | Accessory | 80 | [Click here](https://www.google.com/search?q=%22くわえハンバーガー%22+pso2&tbm=isch) |
+| Punkishly Vivid | Vivid Punkish | ビビッドパンキッシュ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ビビッドパンキッシュ%22+pso2&tbm=isch) |
 
 ## 11/7/2020
 
