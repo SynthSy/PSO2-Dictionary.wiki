@@ -37,18 +37,16 @@ Default table:
 
 -->
 
-## 11/9/2020
+## 11/10/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Handy Knife | Bitten Knife | くわえナイフ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22くわえナイフ%22+pso2&tbm=isch) |
-| Grenade Belt | Grenade Belt | グレネードベルト | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1536.html) |
-| Gothic Maid Dress: Snow | Gothic Maid Dress Snow | ゴシックメイドドレス雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ゴシックメイドドレス雪%22+pso2&tbm=isch) |
-| Gothic Maid Tights | Gothic Maid Tights | ゴシックメイドタイツ | Body Paints | 60 | [Click here](https://www.google.com/search?q=%22ゴシックメイドタイツ%22+pso2&tbm=isch) |
-| Gothic Maid Brim | Gothic Maid Brim | ゴシックメイドブリム | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシックメイドブリム%22+pso2&tbm=isch) |
-| Gothic Maid Ribbon | Gothic Maid Ribbon | ゴシックメイドリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシックメイドリボン%22+pso2&tbm=isch) |
-
-
+| Twin Pigtail Extensions | Twin Braid Extensions | ツインおさげエクステ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ツインおさげエクステ%22+pso2&tbm=isch) |
+| Armored T15 Tank Head-Mount | Head Armored Type-15 | 頭乗せアーマード１５式 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22頭乗せアーマード１５式%22+pso2&tbm=isch) |
+| Portable Armored T15 Tank | Back Armored Type-15 | 背負いアーマード１５式 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22背負いアーマード１５式%22+pso2&tbm=isch) |
+| Officer's Coat: Snow | Officer Coat Snow | オフィサーコート雪 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22オフィサーコート雪%22+pso2&tbm=isch) |
+| Trimmed Long Hair | Evenly Cut Long Hair | 切り揃えロングヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22切り揃えロングヘアー%22+pso2&tbm=isch) |
+| Officer's Specs | Officer Glasses | オフィサーグラス | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1480.html) |
 
 
 <!---
@@ -117,6 +115,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+
+## 11/9/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Handy Knife | Bitten Knife | くわえナイフ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22くわえナイフ%22+pso2&tbm=isch) |
+| Grenade Belt | Grenade Belt | グレネードベルト | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1536.html) |
+| Gothic Maid Dress: Snow | Gothic Maid Dress Snow | ゴシックメイドドレス雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ゴシックメイドドレス雪%22+pso2&tbm=isch) |
+| Gothic Maid Tights | Gothic Maid Tights | ゴシックメイドタイツ | Body Paints | 60 | [Click here](https://www.google.com/search?q=%22ゴシックメイドタイツ%22+pso2&tbm=isch) |
+| Gothic Maid Brim | Gothic Maid Brim | ゴシックメイドブリム | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシックメイドブリム%22+pso2&tbm=isch) |
+| Gothic Maid Ribbon | Gothic Maid Ribbon | ゴシックメイドリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシックメイドリボン%22+pso2&tbm=isch) |
 
 ## 11/8/2020
 
