@@ -63,7 +63,7 @@ This purchase includes the following item(s):
 
 -->
 
-### ?? (??) [?? SG]
+### Mikuna Set Box (Packages) [520 SG]
 JP Name: ??
 
 Fan Name: ??
@@ -71,9 +71,10 @@ Fan Name: ??
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| Mikuna Set | Mikuna's Set | ミクナスセット | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22ミクナスセット%22+pso2&tbm=isch) |
+| Mirei Hair | Mirei Hair | ミレイヘアー | Hairstyle | [Click here](https://www.google.com/search?q=%22ミレイヘアー%22+pso2&tbm=isch) |
 
-### ?? (??) [?? SG]
+### GUARDIANS F Replica Box (Packages) [580 SG]
 JP Name: ??
 
 Fan Name: ??
@@ -81,9 +82,11 @@ Fan Name: ??
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+| GUARDIANS F Replica | GUARDIANS F Repca | ガーディアンズＦレプカ | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22ガーディアンズＦレプカ%22+pso2&tbm=isch) |
+| Lumia Hair | Lumia Hair | ルミアヘアー | Hairstyle | [Click here](https://www.google.com/search?q=%22ルミアヘアー%22+pso2&tbm=isch) |
+| Cranial Nanotranser | Head Nano Transformer | ヘッドナノトランサー | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-607.html) |
 
-### ?? (??) [?? SG]
+### Ethan's Coat Replica Box B (Packages) [520 SG]
 JP Name: ??
 
 Fan Name: ??
@@ -91,8 +94,8 @@ Fan Name: ??
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
-
+| Ethan's Coat Replica | Ethan Coat Repca | イーサンコート・レプカ | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22イーサンコート・レプカ%22+pso2&tbm=isch) |
+| Ethan Hair | Ethan Hair | イーサンヘアー | Hairstyle | [Click here](https://www.google.com/search?q=%22イーサンヘアー%22+pso2&tbm=isch) |
 
 # Fresh Finds Cost Table
 
