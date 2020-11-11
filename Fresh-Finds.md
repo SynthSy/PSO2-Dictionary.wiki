@@ -41,13 +41,13 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Twin Pigtail Extensions | Twin Braid Extensions | ツインおさげエクステ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ツインおさげエクステ%22+pso2&tbm=isch) |
-| Armored T15 Tank Head-Mount | Head Armored Type-15 | 頭乗せアーマード１５式 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22頭乗せアーマード１５式%22+pso2&tbm=isch) |
-| Portable Armored T15 Tank | Back Armored Type-15 | 背負いアーマード１５式 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22背負いアーマード１５式%22+pso2&tbm=isch) |
-| Officer's Coat: Snow | Officer Coat Snow | オフィサーコート雪 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22オフィサーコート雪%22+pso2&tbm=isch) |
-| Trimmed Long Hair | Evenly Cut Long Hair | 切り揃えロングヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22切り揃えロングヘアー%22+pso2&tbm=isch) |
-| Officer's Specs | Officer Glasses | オフィサーグラス | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1480.html) |
-
+| Marywind | Marie Wind | マリーウィンド | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22マリーウィンド%22+pso2&tbm=isch) |
+| Mary Hairband | Marie Headband | マリーカチューシャ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-633.html) |
+| Tail: Yellow | Yellow Tail | イエローテイル | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-317.html) |
+| Autumn Leaf Studs: Silver | Silver Autumn Leaf Earrings | 紅葉ピアス　銀 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22紅葉ピアス銀%22+pso2&tbm=isch) |
+| Mirei Hair | Mirei Hair | ミレイヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ミレイヘアー%22+pso2&tbm=isch) |
+| Freed Piercing Gaze: Black Flame | Unsealed Eye of Truth Dark Flare | 解放されし真眼　黒炎 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22解放されし真眼黒炎%22+pso2&tbm=isch) |
+| Skull Bandana Mask A | Skull Bandana Mask A | スカルバンダナマスクＡ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1982.html) |
 
 <!---
 Default weekly:
@@ -62,6 +62,64 @@ This purchase includes the following item(s):
 | ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
 
 -->
+
+### ?? (??) [?? SG]
+JP Name: ??
+
+Fan Name: ??
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+
+### ?? (??) [?? SG]
+JP Name: ??
+
+Fan Name: ??
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+
+### ?? (??) [?? SG]
+JP Name: ??
+
+Fan Name: ??
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+
+
+# Fresh Finds Cost Table
+
+| Type of Cosmetic | Price Range|
+| ------------- | ------------- |
+| Outfit | 400 |
+| Hair | 160 |
+| Emotes | 160 - 200 |
+| Accessories | 60 - 160 |
+| Eyes | 60 - 80 |
+| Makeup | 80 |
+
+# Previous Fresh Finds
+
+<details>
+  <summary>Click to view previous Fresh Finds</summary>
+
+## 11/10/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Twin Pigtail Extensions | Twin Braid Extensions | ツインおさげエクステ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ツインおさげエクステ%22+pso2&tbm=isch) |
+| Armored T15 Tank Head-Mount | Head Armored Type-15 | 頭乗せアーマード１５式 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22頭乗せアーマード１５式%22+pso2&tbm=isch) |
+| Portable Armored T15 Tank | Back Armored Type-15 | 背負いアーマード１５式 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22背負いアーマード１５式%22+pso2&tbm=isch) |
+| Officer's Coat: Snow | Officer Coat Snow | オフィサーコート雪 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22オフィサーコート雪%22+pso2&tbm=isch) |
+| Trimmed Long Hair | Evenly Cut Long Hair | 切り揃えロングヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22切り揃えロングヘアー%22+pso2&tbm=isch) |
+| Officer's Specs | Officer Glasses | オフィサーグラス | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1480.html) |
 
 ### Gothic Maid Dress Box B (Packages) [685 SG]
 JP Name: ☆ゴシックメイドドレス箱Ｂ
@@ -99,23 +157,6 @@ This purchase includes the following item(s):
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Officer's Coat | Officer Coat | オフィサーコート | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22オフィサーコート%22+pso2&tbm=isch) |
 | Officer's Specs | Officer Glasses | オフィサーグラス | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-1480.html) |
-
-# Fresh Finds Cost Table
-
-| Type of Cosmetic | Price Range|
-| ------------- | ------------- |
-| Outfit | 400 |
-| Hair | 160 |
-| Emotes | 160 - 200 |
-| Accessories | 60 - 160 |
-| Eyes | 60 - 80 |
-| Makeup | 80 |
-
-# Previous Fresh Finds
-
-<details>
-  <summary>Click to view previous Fresh Finds</summary>
-
 
 ## 11/9/2020
 
