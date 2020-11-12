@@ -37,17 +37,17 @@ Default table:
 
 -->
 
-## 11/10/2020
+## 11/12/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Marywind | Marie Wind | マリーウィンド | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22マリーウィンド%22+pso2&tbm=isch) |
-| Mary Hairband | Marie Headband | マリーカチューシャ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-633.html) |
-| Tail: Yellow | Yellow Tail | イエローテイル | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-317.html) |
-| Autumn Leaf Studs: Silver | Silver Autumn Leaf Earrings | 紅葉ピアス　銀 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22紅葉ピアス銀%22+pso2&tbm=isch) |
-| Mirei Hair | Mirei Hair | ミレイヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ミレイヘアー%22+pso2&tbm=isch) |
-| Freed Piercing Gaze: Black Flame | Unsealed Eye of Truth Dark Flare | 解放されし真眼　黒炎 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22解放されし真眼黒炎%22+pso2&tbm=isch) |
-| Skull Bandana Mask A | Skull Bandana Mask A | スカルバンダナマスクＡ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1982.html) |
+| Karen Replica | Karen Repca | カレン・レプカ | Female Outfit (Not Dyable)| 400 | [Click here](https://www.google.com/search?q=%22カレン・レプカ%22+pso2&tbm=isch) |
+| Karen Hair | Karen Hair | カレンヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22カレンヘアー%22+pso2&tbm=isch) |
+| Leg Supporters F: Black | Black Leg Supporters F | レッグサポーターＦ黒 | Accessory | 60 | [Click here](https://www.google.com/search?q=%22レッグサポーターＦ黒%22+pso2&tbm=isch) |
+| Colored Contacts: Blue (S) | Color Contacts Aqua S | カラーコンタクト水　小 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22カラーコンタクト水小%22+pso2&tbm=isch) |
+| Lumia Hair | Lumia Hair | ルミアヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ルミアヘアー%22+pso2&tbm=isch) |
+| Cranial Nanotranser | Head Nano Transformer | ヘッドナノトランサー | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-607.html) |
+
 
 <!---
 Default weekly:
@@ -112,6 +112,19 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 11/11/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Marywind | Marie Wind | マリーウィンド | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22マリーウィンド%22+pso2&tbm=isch) |
+| Mary Hairband | Marie Headband | マリーカチューシャ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-633.html) |
+| Tail: Yellow | Yellow Tail | イエローテイル | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-317.html) |
+| Autumn Leaf Studs: Silver | Silver Autumn Leaf Earrings | 紅葉ピアス　銀 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22紅葉ピアス銀%22+pso2&tbm=isch) |
+| Mirei Hair | Mirei Hair | ミレイヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ミレイヘアー%22+pso2&tbm=isch) |
+| Freed Piercing Gaze: Black Flame | Unsealed Eye of Truth Dark Flare | 解放されし真眼　黒炎 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22解放されし真眼黒炎%22+pso2&tbm=isch) |
+| Skull Bandana Mask A | Skull Bandana Mask A | スカルバンダナマスクＡ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1982.html) |
+
 
 ## 11/10/2020
 
