@@ -46,7 +46,7 @@ Default table:
 | Beast Face F | Female Beast Face | 女性ビースト顔 | Face Variant | 160 | [Click here](https://www.google.com/search?q=%22女性ビースト顔%22+pso2&tbm=isch) |
 | Beast Face M | Male Beast Face | 男性ビースト顔 | Face Variant | 160 | [Click here](https://www.google.com/search?q=%22男性ビースト顔%22+pso2&tbm=isch) |
 | Ethan Hair | Ethan Hair | イーサンヘアー | Hair | 160 | [Click here](https://www.google.com/search?q=%22イーサンヘアー%22+pso2&tbm=isch) |
-| Crafter's Cape | Crafter's Cloak A | クラフターズマントＡ | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-1388.html) |
+| Crafter's Cape | Crafter's Cloak A | クラフターズマントＡ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1388.html) |
 
 <!---
 Default weekly:
