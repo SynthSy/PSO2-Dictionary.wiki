@@ -37,17 +37,16 @@ Default table:
 
 -->
 
-## 11/12/2020
+## 11/13/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Karen Replica | Karen Repca | カレン・レプカ | Female Outfit (Not Dyable)| 400 | [Click here](https://www.google.com/search?q=%22カレン・レプカ%22+pso2&tbm=isch) |
-| Karen Hair | Karen Hair | カレンヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22カレンヘアー%22+pso2&tbm=isch) |
-| Leg Supporters F: Black | Black Leg Supporters F | レッグサポーターＦ黒 | Accessory | 60 | [Click here](https://www.google.com/search?q=%22レッグサポーターＦ黒%22+pso2&tbm=isch) |
-| Colored Contacts: Blue (S) | Color Contacts Aqua S | カラーコンタクト水　小 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22カラーコンタクト水小%22+pso2&tbm=isch) |
-| Lumia Hair | Lumia Hair | ルミアヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ルミアヘアー%22+pso2&tbm=isch) |
-| Cranial Nanotranser | Head Nano Transformer | ヘッドナノトランサー | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-607.html) |
-
+| GUARDIANS Formal Wear | GUARDIANS Formal | ガーディアンズ儀礼服 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ガーディアンズ儀礼服%22+pso2&tbm=isch) |
+| Laia Hair | Laia Hair | ライアヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ライアヘアー%22+pso2&tbm=isch) |
+| Beast Face F | Female Beast Face | 女性ビースト顔 | Face Variant | 160 | [Click here](https://www.google.com/search?q=%22女性ビースト顔%22+pso2&tbm=isch) |
+| Beast Face M | Male Beast Face | 男性ビースト顔 | Face Variant | 160 | [Click here](https://www.google.com/search?q=%22男性ビースト顔%22+pso2&tbm=isch) |
+| Ethan Hair | Ethan Hair | イーサンヘアー | Hair | 160 | [Click here](https://www.google.com/search?q=%22イーサンヘアー%22+pso2&tbm=isch) |
+| Crafter's Cape | Crafter's Cloak A | クラフターズマントＡ | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-1388.html) |
 
 <!---
 Default weekly:
@@ -112,6 +111,17 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 11/12/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Karen Replica | Karen Repca | カレン・レプカ | Female Outfit (Not Dyable)| 400 | [Click here](https://www.google.com/search?q=%22カレン・レプカ%22+pso2&tbm=isch) |
+| Karen Hair | Karen Hair | カレンヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22カレンヘアー%22+pso2&tbm=isch) |
+| Leg Supporters F: Black | Black Leg Supporters F | レッグサポーターＦ黒 | Accessory | 60 | [Click here](https://www.google.com/search?q=%22レッグサポーターＦ黒%22+pso2&tbm=isch) |
+| Colored Contacts: Blue (S) | Color Contacts Aqua S | カラーコンタクト水　小 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22カラーコンタクト水小%22+pso2&tbm=isch) |
+| Lumia Hair | Lumia Hair | ルミアヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ルミアヘアー%22+pso2&tbm=isch) |
+| Cranial Nanotranser | Head Nano Transformer | ヘッドナノトランサー | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-607.html) |
 
 ## 11/11/2020
 
