@@ -37,16 +37,19 @@ Default table:
 
 -->
 
-## 11/13/2020
+## 11/14/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| GUARDIANS Formal Wear | GUARDIANS Formal | ガーディアンズ儀礼服 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ガーディアンズ儀礼服%22+pso2&tbm=isch) |
-| Laia Hair | Laia Hair | ライアヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ライアヘアー%22+pso2&tbm=isch) |
-| Beast Face F | Female Beast Face | 女性ビースト顔 | Face Variant | 160 | [Click here](https://www.google.com/search?q=%22女性ビースト顔%22+pso2&tbm=isch) |
-| Beast Face M | Male Beast Face | 男性ビースト顔 | Face Variant | 160 | [Click here](https://www.google.com/search?q=%22男性ビースト顔%22+pso2&tbm=isch) |
-| Ethan Hair | Ethan Hair | イーサンヘアー | Hair | 160 | [Click here](https://www.google.com/search?q=%22イーサンヘアー%22+pso2&tbm=isch) |
-| Crafter's Cape | Crafter's Cloak A | クラフターズマントＡ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1388.html) |
+| Half Side Updo | Half Side Up | ハーフサイドアップ | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ハーフサイドアップ%22+pso2&tbm=isch) |
+| Bite-o'-Riceball | Bitten Riceball | くわえおにぎり | Accessory | 80 | [Click here](https://www.google.com/search?q=%22くわえおにぎり%22+pso2&tbm=isch) |
+| GUARDIANS M Replica | GUARDIANS M Repca | クラシックオールバック | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22クラシックオールバック%22+pso2&tbm=isch) |
+| Loose Side Extension L | Fluffy Side Extension L | ふんわりサイドエクステＬ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ふんわりサイドエクステＬ%22+pso2&tbm=isch) |
+| Mirei Hair | Mirei Hair | ミレイヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ミレイヘアー%22+pso2&tbm=isch) |
+| 153: Dance 31 | 153 "Dance 31" | 153「ダンス３１」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=dMc9WdOKghU) |
+
+
+
 
 <!---
 Default weekly:
@@ -111,6 +114,17 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 11/13/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| GUARDIANS Formal Wear | GUARDIANS Formal | ガーディアンズ儀礼服 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ガーディアンズ儀礼服%22+pso2&tbm=isch) |
+| Laia Hair | Laia Hair | ライアヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ライアヘアー%22+pso2&tbm=isch) |
+| Beast Face F | Female Beast Face | 女性ビースト顔 | Face Variant | 160 | [Click here](https://www.google.com/search?q=%22女性ビースト顔%22+pso2&tbm=isch) |
+| Beast Face M | Male Beast Face | 男性ビースト顔 | Face Variant | 160 | [Click here](https://www.google.com/search?q=%22男性ビースト顔%22+pso2&tbm=isch) |
+| Ethan Hair | Ethan Hair | イーサンヘアー | Hair | 160 | [Click here](https://www.google.com/search?q=%22イーサンヘアー%22+pso2&tbm=isch) |
+| Crafter's Cape | Crafter's Cloak A | クラフターズマントＡ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1388.html) |
 
 ## 11/12/2020
 
