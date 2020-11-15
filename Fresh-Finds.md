@@ -37,19 +37,16 @@ Default table:
 
 -->
 
-## 11/14/2020
+## 11/15/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Half Side Updo | Half Side Up | ハーフサイドアップ | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ハーフサイドアップ%22+pso2&tbm=isch) |
-| Bite-o'-Riceball | Bitten Riceball | くわえおにぎり | Accessory | 80 | [Click here](https://www.google.com/search?q=%22くわえおにぎり%22+pso2&tbm=isch) |
-| GUARDIANS M Replica | GUARDIANS M Repca | クラシックオールバック | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22クラシックオールバック%22+pso2&tbm=isch) |
-| Loose Side Extension L | Fluffy Side Extension L | ふんわりサイドエクステＬ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ふんわりサイドエクステＬ%22+pso2&tbm=isch) |
-| Mirei Hair | Mirei Hair | ミレイヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ミレイヘアー%22+pso2&tbm=isch) |
-| 153: Dance 31 | 153 "Dance 31" | 153「ダンス３１」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=dMc9WdOKghU) |
-
-
-
+| 122: Dance 22 | 200 | 122「ダンス２２」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=6aO58GXQt74) |
+| Karen Replica: Shadow | Karen Repca Shadow | カレン・レプカ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カレン・レプカ影%22+pso2&tbm=isch) |
+| Nape Butterfly: Pink | Pink Neck Butterfly | ピンクネックバタフライ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22ピンクネックバタフライ%22+pso2&tbm=isch) |
+| Cuff Earrings: Gold | Gold Cuffed Earrings | カフス付きピアス　金 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カフス付きピアス金%22+pso2&tbm=isch) |
+| Lumia Hair | Lumia Hair | ルミアヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ルミアヘアー%22+pso2&tbm=isch) |
+| Cranial Nanotranser | Head Nano Transformer | ヘッドナノトランサー | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-607.html) |
 
 <!---
 Default weekly:
@@ -114,6 +111,17 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 11/14/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Half Side Updo | Half Side Up | ハーフサイドアップ | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ハーフサイドアップ%22+pso2&tbm=isch) |
+| Bite-o'-Riceball | Bitten Riceball | くわえおにぎり | Accessory | 80 | [Click here](https://www.google.com/search?q=%22くわえおにぎり%22+pso2&tbm=isch) |
+| GUARDIANS M Replica | GUARDIANS M Repca | クラシックオールバック | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22クラシックオールバック%22+pso2&tbm=isch) |
+| Loose Side Extension L | Fluffy Side Extension L | ふんわりサイドエクステＬ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ふんわりサイドエクステＬ%22+pso2&tbm=isch) |
+| Mirei Hair | Mirei Hair | ミレイヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ミレイヘアー%22+pso2&tbm=isch) |
+| 153: Dance 31 | 153 "Dance 31" | 153「ダンス３１」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=dMc9WdOKghU) |
 
 ## 11/13/2020
 
