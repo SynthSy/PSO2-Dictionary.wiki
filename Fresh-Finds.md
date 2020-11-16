@@ -41,7 +41,7 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| GUARDIANS M Replica: Shadow | GUARDIANS M Repca Shadow | チークファイア　紫 | Male Outfit (Not Dyeable)| 400 | [Click here](https://www.google.com/search?q=%22チークファイア紫%22+pso2&tbm=isch) |
+| GUARDIANS M Replica: Shadow | GUARDIANS M Repca Shadow | ガーディアンズＭレプカ影 | Male Outfit (Not Dyeable)| 400 | [Click here](https://www.google.com/search?q=%22ガーディアンズＭレプカ影%22+pso2&tbm=isch) |
 | Shawl: Brown | Brown Shawl | ブラウンショール | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブラウンショール%22+pso2&tbm=isch) |
 | Pink Cherry Barrette | Pink Cherry Barrette | ピンクチェリーバレッタ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-639.html) |
 | Bunny Ribbon: White | White Bunny Ribbon | バニーリボン　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22バニーリボン白%22+pso2&tbm=isch) |
