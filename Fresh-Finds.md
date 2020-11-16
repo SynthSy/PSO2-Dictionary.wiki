@@ -37,16 +37,18 @@ Default table:
 
 -->
 
-## 11/15/2020
+## 11/16/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 122: Dance 22 | 200 | 122「ダンス２２」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=6aO58GXQt74) |
-| Karen Replica: Shadow | Karen Repca Shadow | カレン・レプカ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カレン・レプカ影%22+pso2&tbm=isch) |
-| Nape Butterfly: Pink | Pink Neck Butterfly | ピンクネックバタフライ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22ピンクネックバタフライ%22+pso2&tbm=isch) |
-| Cuff Earrings: Gold | Gold Cuffed Earrings | カフス付きピアス　金 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カフス付きピアス金%22+pso2&tbm=isch) |
-| Lumia Hair | Lumia Hair | ルミアヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ルミアヘアー%22+pso2&tbm=isch) |
-| Cranial Nanotranser | Head Nano Transformer | ヘッドナノトランサー | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-607.html) |
+| GUARDIANS M Replica: Shadow | GUARDIANS M Repca Shadow | チークファイア　紫 | Male Outfit (Not Dyeable)| 400 | [Click here](https://www.google.com/search?q=%22チークファイアssss紫%22+pso2&tbm=isch) |
+| Shawl: Brown | Brown Shawl | ブラウンショール | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブラウンショール%22+pso2&tbm=isch) |
+| Pink Cherry Barrette | Pink Cherry Barrette | ピンクチェリーバレッタ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-639.html) |
+| Bunny Ribbon: White | White Bunny Ribbon | バニーリボン　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22バニーリボン白%22+pso2&tbm=isch) |
+| Ethan Hair | Ethan Hair | イーサンヘアー | Hair | 160 | [Click here](https://www.google.com/search?q=%22イーサンヘアー%22+pso2&tbm=isch) |
+| Metal Wings | Metal Wings | メタルウィング | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-874.html) |
+
+
 
 <!---
 Default weekly:
@@ -111,6 +113,17 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 11/15/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 122: Dance 22 | 200 | 122「ダンス２２」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=6aO58GXQt74) |
+| Karen Replica: Shadow | Karen Repca Shadow | カレン・レプカ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カレン・レプカ影%22+pso2&tbm=isch) |
+| Nape Butterfly: Pink | Pink Neck Butterfly | ピンクネックバタフライ | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22ピンクネックバタフライ%22+pso2&tbm=isch) |
+| Cuff Earrings: Gold | Gold Cuffed Earrings | カフス付きピアス　金 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カフス付きピアス金%22+pso2&tbm=isch) |
+| Lumia Hair | Lumia Hair | ルミアヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ルミアヘアー%22+pso2&tbm=isch) |
+| Cranial Nanotranser | Head Nano Transformer | ヘッドナノトランサー | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-607.html) |
 
 ## 11/14/2020
 
