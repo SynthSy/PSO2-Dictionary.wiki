@@ -37,16 +37,17 @@ Default table:
 
 -->
 
-## 11/16/2020
+## 11/17/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| GUARDIANS M Replica: Shadow | GUARDIANS M Repca Shadow | ガーディアンズＭレプカ影 | Male Outfit (Not Dyeable)| 400 | [Click here](https://www.google.com/search?q=%22ガーディアンズＭレプカ影%22+pso2&tbm=isch) |
-| Shawl: Brown | Brown Shawl | ブラウンショール | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブラウンショール%22+pso2&tbm=isch) |
-| Pink Cherry Barrette | Pink Cherry Barrette | ピンクチェリーバレッタ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-639.html) |
-| Bunny Ribbon: White | White Bunny Ribbon | バニーリボン　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22バニーリボン白%22+pso2&tbm=isch) |
-| Ethan Hair | Ethan Hair | イーサンヘアー | Hair | 160 | [Click here](https://www.google.com/search?q=%22イーサンヘアー%22+pso2&tbm=isch) |
-| Metal Wings | Metal Wings | メタルウィング | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-874.html) |
+| Lumia Swimwear | Lumia Swimwear | ルミアスイムウェア | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ルミアスイムウェア%22+pso2&tbm=isch) |
+| Swim Goggles (Head): Orange | Orange Head Swim Goggles | ヘッドスイムゴーグル　橙 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ヘッドスイムゴーグル橙%22+pso2&tbm=isch) |
+| Ethan Replica | Ethan Repca | イーサン・レプカ | Male Outfit (Not Dyeable) | 400 | [Click here](http://www.bumped.org/psublog/wp-content/uploads/2016/08/Ethan-Repca.jpg) |
+| Loose Side Extension R | Fluffy Side Extension R | ふんわりサイドエクステＲ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ふんわりサイドエクステＲ%22+pso2&tbm=isch) |
+| Mirei Hair | Mirei Hair | ミレイヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ミレイヘアー%22+pso2&tbm=isch) |
+| 25: Show off Legs | 25 "Leg Pride" | 25「脚自慢」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=6CFABma8-iI) |
+| Gas Mask A | Gas Mask A | ガスマスクＡ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1012.html) |
 
 
 
@@ -113,6 +114,17 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 11/16/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| GUARDIANS M Replica: Shadow | GUARDIANS M Repca Shadow | ガーディアンズＭレプカ影 | Male Outfit (Not Dyeable)| 400 | [Click here](https://www.google.com/search?q=%22ガーディアンズＭレプカ影%22+pso2&tbm=isch) |
+| Shawl: Brown | Brown Shawl | ブラウンショール | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブラウンショール%22+pso2&tbm=isch) |
+| Pink Cherry Barrette | Pink Cherry Barrette | ピンクチェリーバレッタ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-639.html) |
+| Bunny Ribbon: White | White Bunny Ribbon | バニーリボン　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22バニーリボン白%22+pso2&tbm=isch) |
+| Ethan Hair | Ethan Hair | イーサンヘアー | Hair | 160 | [Click here](https://www.google.com/search?q=%22イーサンヘアー%22+pso2&tbm=isch) |
+| Metal Wings | Metal Wings | メタルウィング | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-874.html) |
 
 ## 11/15/2020
 
