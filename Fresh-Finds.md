@@ -43,7 +43,7 @@ Default table:
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Lumia Swimwear | Lumia Swimwear | ルミアスイムウェア | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ルミアスイムウェア%22+pso2&tbm=isch) |
 | Swim Goggles (Head): Orange | Orange Head Swim Goggles | ヘッドスイムゴーグル　橙 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ヘッドスイムゴーグル橙%22+pso2&tbm=isch) |
-| Ethan Replica | Ethan Repca | イーサン・レプカ | Male Outfit (Not Dyeable) | 400 | [Click here](http://www.bumped.org/psublog/wp-content/uploads/2016/08/Ethan-Repca.jpg) |
+| Ethan Replica | Ethan Repca | イーサン・レプカ | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22イーサン・レプカ%22+pso2&tbm=isch) |
 | Loose Side Extension R | Fluffy Side Extension R | ふんわりサイドエクステＲ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ふんわりサイドエクステＲ%22+pso2&tbm=isch) |
 | Mirei Hair | Mirei Hair | ミレイヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ミレイヘアー%22+pso2&tbm=isch) |
 | 25: Show off Legs | 25 "Leg Pride" | 25「脚自慢」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=6CFABma8-iI) |
