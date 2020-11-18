@@ -37,19 +37,16 @@ Default table:
 
 -->
 
-## 11/17/2020
+## 11/18/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Lumia Swimwear | Lumia Swimwear | ルミアスイムウェア | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ルミアスイムウェア%22+pso2&tbm=isch) |
-| Swim Goggles (Head): Orange | Orange Head Swim Goggles | ヘッドスイムゴーグル　橙 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ヘッドスイムゴーグル橙%22+pso2&tbm=isch) |
-| Ethan Replica | Ethan Repca | イーサン・レプカ | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22イーサン・レプカ%22+pso2&tbm=isch) |
-| Loose Side Extension R | Fluffy Side Extension R | ふんわりサイドエクステＲ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ふんわりサイドエクステＲ%22+pso2&tbm=isch) |
-| Mirei Hair | Mirei Hair | ミレイヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ミレイヘアー%22+pso2&tbm=isch) |
-| 25: Show off Legs | 25 "Leg Pride" | 25「脚自慢」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=6CFABma8-iI) |
-| Gas Mask A | Gas Mask A | ガスマスクＡ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1012.html) |
-
-
+| Emilia Swimwear | Emilia Swimwear | エミリアスイムウェア | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エミリアスイムウェア%22+pso2&tbm=isch) |
+| Emilia Replica | Emilia Repca | エミリア・レプカ | Female Outfit (Not Dyeable) | 400| [Click here](https://www.google.com/search?q=%22エミリア・レプカ%22+pso2&tbm=isch) |
+| Half-Up Ponytail | Half Up Pony | ハーフアップポニー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ハーフアップポニー%22+pso2&tbm=isch) |
+| Swim Goggles (Neck): Orange | Orange Neck Swim Goggles | 首かけスイムゴーグル　橙 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22首かけスイムゴーグル橙%22+pso2&tbm=isch) |
+| Lumia Hair | Lumia Hair | ルミアヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ルミアヘアー%22+pso2&tbm=isch) |
+| Cranial Nanotranser | Head Nano Transformer | ヘッドナノトランサー | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-607.html) |
 
 <!---
 Default weekly:
@@ -114,6 +111,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 11/17/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Lumia Swimwear | Lumia Swimwear | ルミアスイムウェア | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ルミアスイムウェア%22+pso2&tbm=isch) |
+| Swim Goggles (Head): Orange | Orange Head Swim Goggles | ヘッドスイムゴーグル　橙 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ヘッドスイムゴーグル橙%22+pso2&tbm=isch) |
+| Ethan Replica | Ethan Repca | イーサン・レプカ | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22イーサン・レプカ%22+pso2&tbm=isch) |
+| Loose Side Extension R | Fluffy Side Extension R | ふんわりサイドエクステＲ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ふんわりサイドエクステＲ%22+pso2&tbm=isch) |
+| Mirei Hair | Mirei Hair | ミレイヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ミレイヘアー%22+pso2&tbm=isch) |
+| 25: Show off Legs | 25 "Leg Pride" | 25「脚自慢」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=6CFABma8-iI) |
+| Gas Mask A | Gas Mask A | ガスマスクＡ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1012.html) |
 
 ## 11/16/2020
 
