@@ -37,16 +37,18 @@ Default table:
 
 -->
 
-## 11/18/2020
+## 11/19/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Emilia Swimwear | Emilia Swimwear | エミリアスイムウェア | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エミリアスイムウェア%22+pso2&tbm=isch) |
-| Emilia Replica | Emilia Repca | エミリア・レプカ | Female Outfit (Not Dyeable) | 400| [Click here](https://www.google.com/search?q=%22エミリア・レプカ%22+pso2&tbm=isch) |
-| Half-Up Ponytail | Half Up Pony | ハーフアップポニー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ハーフアップポニー%22+pso2&tbm=isch) |
-| Swim Goggles (Neck): Orange | Orange Neck Swim Goggles | 首かけスイムゴーグル　橙 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22首かけスイムゴーグル橙%22+pso2&tbm=isch) |
-| Lumia Hair | Lumia Hair | ルミアヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ルミアヘアー%22+pso2&tbm=isch) |
-| Cranial Nanotranser | Head Nano Transformer | ヘッドナノトランサー | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-607.html) |
+| Lillipan Backpack B | Lillipan Backpack B | リリーパリュックＢ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22リリーパリュックＢ%22+pso2&tbm=isch) |
+| Bunny Ribbon: Pink | Peach Bunny Ribbon | バニーリボン　桃 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22バニーリボン桃%22+pso2&tbm=isch) |
+| GUARDIANS F Replica: Ruby | GUARDIANS F Repca Crimson | ガーディアンズＦレプカ紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ガーディアンズＦレプカ紅%22+pso2&tbm=isch) |
+| Laced Choker M: White | White Lace Choker M | レースチョーカーＭ　白 | Accessory | 60 | [Click here](https://www.google.com/search?q=%22レースチョーカーＭ白%22+pso2&tbm=isch) |
+| Ethan Hair | Ethan Hair | イーサンヘアー | Hair | 160 | [Click here](https://www.google.com/search?q=%22イーサンヘアー%22+pso2&tbm=isch) |
+| Dragonfly Wings | Dragonfly | ドラゴンフライ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-970.html) |
+
+
 
 <!---
 Default weekly:
@@ -111,6 +113,17 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 11/18/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Emilia Swimwear | Emilia Swimwear | エミリアスイムウェア | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エミリアスイムウェア%22+pso2&tbm=isch) |
+| Emilia Replica | Emilia Repca | エミリア・レプカ | Female Outfit (Not Dyeable) | 400| [Click here](https://www.google.com/search?q=%22エミリア・レプカ%22+pso2&tbm=isch) |
+| Half-Up Ponytail | Half Up Pony | ハーフアップポニー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ハーフアップポニー%22+pso2&tbm=isch) |
+| Swim Goggles (Neck): Orange | Orange Neck Swim Goggles | 首かけスイムゴーグル　橙 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22首かけスイムゴーグル橙%22+pso2&tbm=isch) |
+| Lumia Hair | Lumia Hair | ルミアヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ルミアヘアー%22+pso2&tbm=isch) |
+| Cranial Nanotranser | Head Nano Transformer | ヘッドナノトランサー | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-607.html) |
 
 ## 11/17/2020
 
