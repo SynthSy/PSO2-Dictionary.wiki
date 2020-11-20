@@ -37,17 +37,16 @@ Default table:
 
 -->
 
-## 11/19/2020
+## 11/20/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Lillipan Backpack B | Lillipan Backpack B | リリーパリュックＢ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22リリーパリュックＢ%22+pso2&tbm=isch) |
-| Bunny Ribbon: Pink | Peach Bunny Ribbon | バニーリボン　桃 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22バニーリボン桃%22+pso2&tbm=isch) |
-| GUARDIANS F Replica: Ruby | GUARDIANS F Repca Crimson | ガーディアンズＦレプカ紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ガーディアンズＦレプカ紅%22+pso2&tbm=isch) |
-| Laced Choker M: White | White Lace Choker M | レースチョーカーＭ　白 | Accessory | 60 | [Click here](https://www.google.com/search?q=%22レースチョーカーＭ白%22+pso2&tbm=isch) |
-| Ethan Hair | Ethan Hair | イーサンヘアー | Hair | 160 | [Click here](https://www.google.com/search?q=%22イーサンヘアー%22+pso2&tbm=isch) |
-| Dragonfly Wings | Dragonfly | ドラゴンフライ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-970.html) |
-
+| GUARDIANS F Replica: Shadow | GUARDIANS F Repca Shadow | ガーディアンズＦレプカ影 | Female Outfit (Not Dyable) | 400 | [Click here](https://www.google.com/search?q=%22ガーディアンズＦレプカ影%22+pso2&tbm=isch) |
+| T15 Tank Head-Mount | Head Type-15 Tank | 頭乗せ１５式戦車 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22頭乗せ１５式戦車%22+pso2&tbm=isch) |
+| Portable T15 Tank | Back Type-15 Tank | 背負い１５式戦車 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22背負い１５式戦車%22+pso2&tbm=isch) |
+| Leg Supporters F: White | White Leg Supporters F | レッグサポーターＦ白 | Body Paints | 60 | [Click here](https://www.google.com/search?q=%22レッグサポーターＦ白%22+pso2&tbm=isch) |
+| Mirei Hair | Mirei Hair | ミレイヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ミレイヘアー%22+pso2&tbm=isch) |
+| Slick Mechanic | Ol Blink F | オールブリンク | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="オールブリンク"+pso2&tbm=isch) |
 
 
 <!---
@@ -113,6 +112,17 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 11/19/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Lillipan Backpack B | Lillipan Backpack B | リリーパリュックＢ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22リリーパリュックＢ%22+pso2&tbm=isch) |
+| Bunny Ribbon: Pink | Peach Bunny Ribbon | バニーリボン　桃 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22バニーリボン桃%22+pso2&tbm=isch) |
+| GUARDIANS F Replica: Ruby | GUARDIANS F Repca Crimson | ガーディアンズＦレプカ紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ガーディアンズＦレプカ紅%22+pso2&tbm=isch) |
+| Laced Choker M: White | White Lace Choker M | レースチョーカーＭ　白 | Accessory | 60 | [Click here](https://www.google.com/search?q=%22レースチョーカーＭ白%22+pso2&tbm=isch) |
+| Ethan Hair | Ethan Hair | イーサンヘアー | Hair | 160 | [Click here](https://www.google.com/search?q=%22イーサンヘアー%22+pso2&tbm=isch) |
+| Dragonfly Wings | Dragonfly | ドラゴンフライ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-970.html) |
 
 ## 11/18/2020
 
