@@ -37,17 +37,17 @@ Default table:
 
 -->
 
-## 11/20/2020
+## 11/21/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| GUARDIANS F Replica: Shadow | GUARDIANS F Repca Shadow | ガーディアンズＦレプカ影 | Female Outfit (Not Dyable) | 400 | [Click here](https://www.google.com/search?q=%22ガーディアンズＦレプカ影%22+pso2&tbm=isch) |
-| T15 Tank Head-Mount | Head Type-15 Tank | 頭乗せ１５式戦車 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22頭乗せ１５式戦車%22+pso2&tbm=isch) |
-| Portable T15 Tank | Back Type-15 Tank | 背負い１５式戦車 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22背負い１５式戦車%22+pso2&tbm=isch) |
-| Leg Supporters F: White | White Leg Supporters F | レッグサポーターＦ白 | Body Paints | 60 | [Click here](https://www.google.com/search?q=%22レッグサポーターＦ白%22+pso2&tbm=isch) |
-| Mirei Hair | Mirei Hair | ミレイヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ミレイヘアー%22+pso2&tbm=isch) |
-| Slick Mechanic | Ol Blink F | オールブリンク | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="オールブリンク"+pso2&tbm=isch) |
-
+| Shoulder Gatling Gun L | Shoulder Gatling L | ショルダーガトリングＬ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ショルダーガトリングＬ%22+pso2&tbm=isch) |
+| Shoulder Gatling Gun R | Shoulder Gatling R | ショルダーガトリングＲ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ショルダーガトリングＲ%22+pso2&tbm=isch) |
+| Emilia Replica: Summer | Emilia Repca Summer | エミリア・レプカ夏 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エミリア・レプカ夏%22+pso2&tbm=isch) |
+| Tinted Visor: Black | Black Colored Visor | カラーバイザー　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カラーバイザー黒%22+pso2&tbm=isch) |
+| Lumia Hair | Lumia Hair | ルミアヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ルミアヘアー%22+pso2&tbm=isch) |
+| Cranial Nanotranser | Head Nano Transformer | ヘッドナノトランサー | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-607.html) |
+| 201: Dance 36 | 201 "Dance 36" | 201「ダンス３６」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=JjFfRPi3j4w) |
 
 <!---
 Default weekly:
@@ -112,6 +112,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 11/20/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| GUARDIANS F Replica: Shadow | GUARDIANS F Repca Shadow | ガーディアンズＦレプカ影 | Female Outfit (Not Dyable) | 400 | [Click here](https://www.google.com/search?q=%22ガーディアンズＦレプカ影%22+pso2&tbm=isch) |
+| T15 Tank Head-Mount | Head Type-15 Tank | 頭乗せ１５式戦車 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22頭乗せ１５式戦車%22+pso2&tbm=isch) |
+| Portable T15 Tank | Back Type-15 Tank | 背負い１５式戦車 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22背負い１５式戦車%22+pso2&tbm=isch) |
+| Leg Supporters F: White | White Leg Supporters F | レッグサポーターＦ白 | Body Paints | 60 | [Click here](https://www.google.com/search?q=%22レッグサポーターＦ白%22+pso2&tbm=isch) |
+| Mirei Hair | Mirei Hair | ミレイヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ミレイヘアー%22+pso2&tbm=isch) |
+| Slick Mechanic | Ol Blink F | オールブリンク | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q="オールブリンク"+pso2&tbm=isch) |
+
 
 ## 11/19/2020
 
