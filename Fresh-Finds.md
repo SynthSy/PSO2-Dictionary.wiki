@@ -37,17 +37,17 @@ Default table:
 
 -->
 
-## 11/21/2020
+## 11/22/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Shoulder Gatling Gun L | Shoulder Gatling L | ショルダーガトリングＬ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ショルダーガトリングＬ%22+pso2&tbm=isch) |
-| Shoulder Gatling Gun R | Shoulder Gatling R | ショルダーガトリングＲ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ショルダーガトリングＲ%22+pso2&tbm=isch) |
-| Emilia Replica: Summer | Emilia Repca Summer | エミリア・レプカ夏 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エミリア・レプカ夏%22+pso2&tbm=isch) |
-| Tinted Visor: Black | Black Colored Visor | カラーバイザー　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カラーバイザー黒%22+pso2&tbm=isch) |
-| Lumia Hair | Lumia Hair | ルミアヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ルミアヘアー%22+pso2&tbm=isch) |
-| Cranial Nanotranser | Head Nano Transformer | ヘッドナノトランサー | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-607.html) |
-| 201: Dance 36 | 201 "Dance 36" | 201「ダンス３６」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=JjFfRPi3j4w) |
+| Emilia Swimwear: Sea | Emilia Swimwear Sea | エミリアスイムウェア海 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エミリアスイムウェア海%22+pso2&tbm=isch) |
+| Swim Goggles (Neck): Green | Green Neck Swim Goggles | 首かけスイムゴーグル　緑 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22首かけスイムゴーグル緑%22+pso2&tbm=isch) |
+| Evolution Device: Pete | Evo. Device/Pete | 進化デバイス／ピート | Evolution Device | 160 | [Click here](https://www.google.com/search?q=%22進化デバイス／ピート%22+pso2&tbm=isch) |
+| Stylish Mustache | Stylish Beard | おしゃれヒゲ | Face Paint | 60 | [Click here](https://www.google.com/search?q=%22おしゃれヒゲ%22+pso2&tbm=isch) |
+| Ethan Hair | Ethan Hair | イーサンヘアー | Hair | 160 | [Click here](https://www.google.com/search?q=%22イーサンヘアー%22+pso2&tbm=isch) |
+| Blade Tail | Blade Tail | ブレードテイル | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-322.html) |
+
 
 <!---
 Default weekly:
@@ -112,6 +112,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 11/21/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Shoulder Gatling Gun L | Shoulder Gatling L | ショルダーガトリングＬ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ショルダーガトリングＬ%22+pso2&tbm=isch) |
+| Shoulder Gatling Gun R | Shoulder Gatling R | ショルダーガトリングＲ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ショルダーガトリングＲ%22+pso2&tbm=isch) |
+| Emilia Replica: Summer | Emilia Repca Summer | エミリア・レプカ夏 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エミリア・レプカ夏%22+pso2&tbm=isch) |
+| Tinted Visor: Black | Black Colored Visor | カラーバイザー　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カラーバイザー黒%22+pso2&tbm=isch) |
+| Lumia Hair | Lumia Hair | ルミアヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ルミアヘアー%22+pso2&tbm=isch) |
+| Cranial Nanotranser | Head Nano Transformer | ヘッドナノトランサー | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-607.html) |
+| 201: Dance 36 | 201 "Dance 36" | 201「ダンス３６」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=JjFfRPi3j4w) |
 
 ## 11/20/2020
 
