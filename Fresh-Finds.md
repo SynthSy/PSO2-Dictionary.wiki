@@ -37,16 +37,15 @@ Default table:
 
 -->
 
-## 11/22/2020
+## 11/23/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Emilia Swimwear: Sea | Emilia Swimwear Sea | エミリアスイムウェア海 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エミリアスイムウェア海%22+pso2&tbm=isch) |
-| Swim Goggles (Neck): Green | Green Neck Swim Goggles | 首かけスイムゴーグル　緑 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22首かけスイムゴーグル緑%22+pso2&tbm=isch) |
-| Evolution Device: Pete | Evo. Device/Pete | 進化デバイス／ピート | Evolution Device | 160 | [Click here](https://www.google.com/search?q=%22進化デバイス／ピート%22+pso2&tbm=isch) |
-| Stylish Mustache | Stylish Beard | おしゃれヒゲ | Face Paint | 60 | [Click here](https://www.google.com/search?q=%22おしゃれヒゲ%22+pso2&tbm=isch) |
-| Ethan Hair | Ethan Hair | イーサンヘアー | Hair | 160 | [Click here](https://www.google.com/search?q=%22イーサンヘアー%22+pso2&tbm=isch) |
-| Blade Tail | Blade Tail | ブレードテイル | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-322.html) |
+| 246: Airboard | 246 "Air Board" | 246「エアボード」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=mzRwtxHa7f8) |
+| GUARDIANS F Replica: Calm | GUARDIANS F Repca Tranquil | ガーディアンズＦレプカ静 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ガーディアンズＦレプカ静%22+pso2&tbm=isch) |
+| GUARDIANS M Replica: Calm | GUARDIANS M Repca Tranquil | ガーディアンズＭレプカ静 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ガーディアンズＭレプカ静%22+pso2&tbm=isch) |
+| Cuff Earrings: Silver | Silver Cuffed Earrings | カフス付きピアス　銀 | Accessory | ?? | [Click here](https://www.google.com/search?q=%22カフス付きピアス銀%22+pso2&tbm=isch) |
+| Mirei Hair | Mirei Hair | ミレイヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ミレイヘアー%22+pso2&tbm=isch) |
 
 
 <!---
@@ -112,6 +111,17 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 11/22/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Emilia Swimwear: Sea | Emilia Swimwear Sea | エミリアスイムウェア海 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エミリアスイムウェア海%22+pso2&tbm=isch) |
+| Swim Goggles (Neck): Green | Green Neck Swim Goggles | 首かけスイムゴーグル　緑 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22首かけスイムゴーグル緑%22+pso2&tbm=isch) |
+| Evolution Device: Pete | Evo. Device/Pete | 進化デバイス／ピート | Evolution Device | 160 | [Click here](https://www.google.com/search?q=%22進化デバイス／ピート%22+pso2&tbm=isch) |
+| Stylish Mustache | Stylish Beard | おしゃれヒゲ | Face Paint | 60 | [Click here](https://www.google.com/search?q=%22おしゃれヒゲ%22+pso2&tbm=isch) |
+| Ethan Hair | Ethan Hair | イーサンヘアー | Hair | 160 | [Click here](https://www.google.com/search?q=%22イーサンヘアー%22+pso2&tbm=isch) |
+| Blade Tail | Blade Tail | ブレードテイル | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-322.html) |
 
 ## 11/21/2020
 
