@@ -44,7 +44,7 @@ Default table:
 | 246: Airboard | 246 "Air Board" | 246「エアボード」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=mzRwtxHa7f8) |
 | GUARDIANS F Replica: Calm | GUARDIANS F Repca Tranquil | ガーディアンズＦレプカ静 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ガーディアンズＦレプカ静%22+pso2&tbm=isch) |
 | GUARDIANS M Replica: Calm | GUARDIANS M Repca Tranquil | ガーディアンズＭレプカ静 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ガーディアンズＭレプカ静%22+pso2&tbm=isch) |
-| Cuff Earrings: Silver | Silver Cuffed Earrings | カフス付きピアス　銀 | Accessory | ?? | [Click here](https://www.google.com/search?q=%22カフス付きピアス銀%22+pso2&tbm=isch) |
+| Cuff Earrings: Silver | Silver Cuffed Earrings | カフス付きピアス　銀 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カフス付きピアス銀%22+pso2&tbm=isch) |
 | Mirei Hair | Mirei Hair | ミレイヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ミレイヘアー%22+pso2&tbm=isch) |
 
 
