@@ -51,14 +51,38 @@ Default table:
 <!---
 Default weekly:
 ### ?? (??) [?? SG]
-JP Name: ??
-
-Fan Name: ??
 
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+
+
+### Clashing Calceolaria Box B (Packages) [?? SG]
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Clashing Calceolaria | Engage Calceolaria | Ｅ・カルセオラリア | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22Ｅ・カルセオラリア%22+pso2&tbm=isch) |
+| Calceolaria Tiara | Calceolaria Tiara | カルセオラリアティアラ | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-1129.html) |
+| Calceolaria Blades | Calceolaria Blade | カルセオラリアブレード | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-1131.html) |
+| Calceolaria Thrusters | Calceolaria Vernier | カルセオラリアバーニア | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-1130.html) |
+
+
+### Sunny Snowfall (Outfits) [?? SG]
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Sunny Snowfall | Hiyori Yukiame | ヒヨリユキアメ | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22ヒヨリユキアメ%22+pso2&tbm=isch) |
+
+
+### Sagacious Waistcoat (Outfits) [?? SG]
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Sagacious Waistcoat | Karakazura | カラカズラ | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22カラカズラ%22+pso2&tbm=isch) |
 
 -->
 
