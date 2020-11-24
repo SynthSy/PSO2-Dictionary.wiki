@@ -41,12 +41,12 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 246: Airboard | 246 "Air Board" | 246「エアボード」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=mzRwtxHa7f8) |
-| GUARDIANS F Replica: Calm | GUARDIANS F Repca Tranquil | ガーディアンズＦレプカ静 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ガーディアンズＦレプカ静%22+pso2&tbm=isch) |
-| GUARDIANS M Replica: Calm | GUARDIANS M Repca Tranquil | ガーディアンズＭレプカ静 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ガーディアンズＭレプカ静%22+pso2&tbm=isch) |
-| Cuff Earrings: Silver | Silver Cuffed Earrings | カフス付きピアス　銀 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カフス付きピアス銀%22+pso2&tbm=isch) |
-| Mirei Hair | Mirei Hair | ミレイヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ミレイヘアー%22+pso2&tbm=isch) |
-
+| Lumia Swimwear: Shadow | Lumia Swimwear Shadow | ルミアスイムウェア影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ルミアスイムウェア影%22+pso2&tbm=isch) |
+| Hiking Boots: Black | Black Trekking Boots | トレッキングブーツ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22トレッキングブーツ黒%22+pso2&tbm=isch) |
+| Seashell Earrings: Blue | Seashell Earrings | 貝殻ピアス　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22貝殻ピアス青%22+pso2&tbm=isch) |
+| Casual Backpack: Green | Green Casual Rucksack | カジュアルリュック　緑 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カジュアルリュック緑%22+pso2&tbm=isch) |
+| Lumia Hair | Lumia Hair | ルミアヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ルミアヘアー%22+pso2&tbm=isch) |
+| Cranial Nanotranser | Head Nano Transformer | ヘッドナノトランサー | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-607.html) |
 
 <!---
 Default weekly:
@@ -87,9 +87,6 @@ This purchase includes the following item(s):
 -->
 
 ### Mikuna Set Box (Packages) [520 SG]
-JP Name: ??
-
-Fan Name: ??
 
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
@@ -98,9 +95,6 @@ This purchase includes the following item(s):
 | Mirei Hair | Mirei Hair | ミレイヘアー | Hairstyle | [Click here](https://www.google.com/search?q=%22ミレイヘアー%22+pso2&tbm=isch) |
 
 ### GUARDIANS F Replica Box (Packages) [580 SG]
-JP Name: ??
-
-Fan Name: ??
 
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
@@ -110,9 +104,6 @@ This purchase includes the following item(s):
 | Cranial Nanotranser | Head Nano Transformer | ヘッドナノトランサー | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-607.html) |
 
 ### Ethan's Coat Replica Box B (Packages) [520 SG]
-JP Name: ??
-
-Fan Name: ??
 
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
@@ -135,6 +126,16 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 11/23/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 246: Airboard | 246 "Air Board" | 246「エアボード」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=mzRwtxHa7f8) |
+| GUARDIANS F Replica: Calm | GUARDIANS F Repca Tranquil | ガーディアンズＦレプカ静 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ガーディアンズＦレプカ静%22+pso2&tbm=isch) |
+| GUARDIANS M Replica: Calm | GUARDIANS M Repca Tranquil | ガーディアンズＭレプカ静 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ガーディアンズＭレプカ静%22+pso2&tbm=isch) |
+| Cuff Earrings: Silver | Silver Cuffed Earrings | カフス付きピアス　銀 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カフス付きピアス銀%22+pso2&tbm=isch) |
+| Mirei Hair | Mirei Hair | ミレイヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ミレイヘアー%22+pso2&tbm=isch) |
 
 ## 11/22/2020
 
