@@ -57,6 +57,7 @@ This purchase includes the following item(s):
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
 
+-->
 
 ### Clashing Calceolaria Box B (Packages) [?? SG]
 
@@ -84,7 +85,23 @@ This purchase includes the following item(s):
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Sagacious Waistcoat | Karakazura | カラカズラ | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22カラカズラ%22+pso2&tbm=isch) |
 
--->
+
+# Fresh Finds Cost Table
+
+| Type of Cosmetic | Price Range|
+| ------------- | ------------- |
+| Outfit | 400 |
+| Hair | 160 |
+| Emotes | 160 - 200 |
+| Accessories | 60 - 160 |
+| Eyes | 60 - 80 |
+| Makeup | 80 |
+
+# Previous Fresh Finds
+
+<details>
+  <summary>Click to view previous Fresh Finds</summary>
+
 
 ### Mikuna Set Box (Packages) [520 SG]
 
@@ -110,22 +127,6 @@ This purchase includes the following item(s):
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Ethan's Coat Replica | Ethan Coat Repca | イーサンコート・レプカ | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22イーサンコート・レプカ%22+pso2&tbm=isch) |
 | Ethan Hair | Ethan Hair | イーサンヘアー | Hairstyle | [Click here](https://www.google.com/search?q=%22イーサンヘアー%22+pso2&tbm=isch) |
-
-# Fresh Finds Cost Table
-
-| Type of Cosmetic | Price Range|
-| ------------- | ------------- |
-| Outfit | 400 |
-| Hair | 160 |
-| Emotes | 160 - 200 |
-| Accessories | 60 - 160 |
-| Eyes | 60 - 80 |
-| Makeup | 80 |
-
-# Previous Fresh Finds
-
-<details>
-  <summary>Click to view previous Fresh Finds</summary>
 
 ## 11/23/2020
 
