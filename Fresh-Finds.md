@@ -37,16 +37,17 @@ Default table:
 
 -->
 
-## 11/23/2020
+## 11/25/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Lumia Swimwear: Shadow | Lumia Swimwear Shadow | ルミアスイムウェア影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ルミアスイムウェア影%22+pso2&tbm=isch) |
-| Hiking Boots: Black | Black Trekking Boots | トレッキングブーツ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22トレッキングブーツ黒%22+pso2&tbm=isch) |
-| Seashell Earrings: Blue | Seashell Earrings | 貝殻ピアス　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22貝殻ピアス青%22+pso2&tbm=isch) |
-| Casual Backpack: Green | Green Casual Rucksack | カジュアルリュック　緑 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カジュアルリュック緑%22+pso2&tbm=isch) |
-| Lumia Hair | Lumia Hair | ルミアヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ルミアヘアー%22+pso2&tbm=isch) |
-| Cranial Nanotranser | Head Nano Transformer | ヘッドナノトランサー | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-607.html) |
+| Cucco Hat | Cocco Hat | コッコハット | Accessory | 80 | [Click here](https://www.google.com/search?q=%22コッコハット%22+pso2&tbm=isch) |
+| Clashing Calceolaria: Ruby | Engage Calceolaria Crimson | Ｅ・カルセオラリア紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22Ｅ・カルセオラリア紅%22+pso2&tbm=isch) |
+| Braided Long Straight Hair | Braided Long Straight | 編みこみロングストレート | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22編みこみロングストレート%22+pso2&tbm=isch) |
+| Frilly Apron: Water | Aqua Frill Apron | フリルエプロン　水 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22フリルエプロン水%22+pso2&tbm=isch) |
+| Calceolaria Tiara | Calceolaria Tiara | カルセオラリアティアラ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1129.html) |
+| Calceolaria Blades | Calceolaria Blade | カルセオラリアブレード | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1131.html) |
+| Calceolaria Thrusters | Calceolaria Vernier | カルセオラリアバーニア | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1130.html) |
 
 <!---
 Default weekly:
@@ -102,7 +103,6 @@ This purchase includes the following item(s):
 <details>
   <summary>Click to view previous Fresh Finds</summary>
 
-
 ### Mikuna Set Box (Packages) [520 SG]
 
 This purchase includes the following item(s):
@@ -127,6 +127,17 @@ This purchase includes the following item(s):
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Ethan's Coat Replica | Ethan Coat Repca | イーサンコート・レプカ | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22イーサンコート・レプカ%22+pso2&tbm=isch) |
 | Ethan Hair | Ethan Hair | イーサンヘアー | Hairstyle | [Click here](https://www.google.com/search?q=%22イーサンヘアー%22+pso2&tbm=isch) |
+
+## 11/24/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Lumia Swimwear: Shadow | Lumia Swimwear Shadow | ルミアスイムウェア影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ルミアスイムウェア影%22+pso2&tbm=isch) |
+| Hiking Boots: Black | Black Trekking Boots | トレッキングブーツ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22トレッキングブーツ黒%22+pso2&tbm=isch) |
+| Seashell Earrings: Blue | Seashell Earrings | 貝殻ピアス　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22貝殻ピアス青%22+pso2&tbm=isch) |
+| Casual Backpack: Green | Green Casual Rucksack | カジュアルリュック　緑 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カジュアルリュック緑%22+pso2&tbm=isch) |
+| Lumia Hair | Lumia Hair | ルミアヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ルミアヘアー%22+pso2&tbm=isch) |
+| Cranial Nanotranser | Head Nano Transformer | ヘッドナノトランサー | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-607.html) |
 
 ## 11/23/2020
 
