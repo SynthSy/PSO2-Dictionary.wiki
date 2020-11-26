@@ -37,17 +37,17 @@ Default table:
 
 -->
 
-## 11/25/2020
+## 11/26/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Cucco Hat | Cocco Hat | コッコハット | Accessory | 80 | [Click here](https://www.google.com/search?q=%22コッコハット%22+pso2&tbm=isch) |
-| Clashing Calceolaria: Ruby | Engage Calceolaria Crimson | Ｅ・カルセオラリア紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22Ｅ・カルセオラリア紅%22+pso2&tbm=isch) |
-| Braided Long Straight Hair | Braided Long Straight | 編みこみロングストレート | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22編みこみロングストレート%22+pso2&tbm=isch) |
-| Frilly Apron: Water | Aqua Frill Apron | フリルエプロン　水 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22フリルエプロン水%22+pso2&tbm=isch) |
-| Calceolaria Tiara | Calceolaria Tiara | カルセオラリアティアラ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1129.html) |
-| Calceolaria Blades | Calceolaria Blade | カルセオラリアブレード | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1131.html) |
-| Calceolaria Thrusters | Calceolaria Vernier | カルセオラリアバーニア | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1130.html) |
+| 63: Animal | 63 "Animal" | 63「アニマル」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=-vjY7QSPtpM) |
+| Sunny Snowfall Ribbon | Hiyori Yukiame Ribbon | ヒヨリユキアメリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ヒヨリユキアメリボン%22+pso2&tbm=isch) |
+| Sunny Snowfall: Sun | Hiyori Yukiame Sun | ヒヨリユキアメ陽 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ヒヨリユキアメ陽%22+pso2&tbm=isch) |
+| Sunny Snowfall Earrings | Hiyori Yukiame Earrings | ヒヨリユキアメピアス | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ヒヨリユキアメピアス%22+pso2&tbm=isch) |
+| Blindfold | Blindfold | 目隠し | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-25.html) |
+| Goron Pillars | Goron Pillars | ゴロンピラー | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ゴロンピラー%22+pso2&tbm=isch) |
+
 
 <!---
 Default weekly:
@@ -102,6 +102,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 11/25/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Cucco Hat | Cocco Hat | コッコハット | Accessory | 80 | [Click here](https://www.google.com/search?q=%22コッコハット%22+pso2&tbm=isch) |
+| Clashing Calceolaria: Ruby | Engage Calceolaria Crimson | Ｅ・カルセオラリア紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22Ｅ・カルセオラリア紅%22+pso2&tbm=isch) |
+| Braided Long Straight Hair | Braided Long Straight | 編みこみロングストレート | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22編みこみロングストレート%22+pso2&tbm=isch) |
+| Frilly Apron: Water | Aqua Frill Apron | フリルエプロン　水 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22フリルエプロン水%22+pso2&tbm=isch) |
+| Calceolaria Tiara | Calceolaria Tiara | カルセオラリアティアラ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1129.html) |
+| Calceolaria Blades | Calceolaria Blade | カルセオラリアブレード | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1131.html) |
+| Calceolaria Thrusters | Calceolaria Vernier | カルセオラリアバーニア | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1130.html) |
 
 ### Mikuna Set Box (Packages) [520 SG]
 
