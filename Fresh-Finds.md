@@ -41,12 +41,14 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Squirrel Head-mount | Head-Riding Squirrel | 頭乗りリス | Accessory | 160 | [Click here](https://www.google.com/search?q=%22頭乗りリス%22+pso2&tbm=isch) |
-| Cursed Coat F: Snow | Cursed Coat F Snow | カースドコートＦ雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カースドコートＦ雪%22+pso2&tbm=isch) |
-| Fur Scarf: Black | Black Fur Scarf | ファーえり巻き　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ファーえり巻き黒%22+pso2&tbm=isch) |
-| Casual Backpack: Black | Black Casual Rucksack | カジュアルリュック　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カジュアルリュック黒%22+pso2&tbm=isch) |
-| 187: Tidy Up | 187 "Sweeping" | 187「掃除」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=YNNGFHz0uGs) |
-| Golden Crown | Gold Crown | ゴールドクラウン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1234.html) |
+| Slick Mechanic: Dark | Dark Ol Blink | ダークオールブリンク | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ダークオールブリンク%22+pso2&tbm=isch) |
+| Blink Visor: Black | Black Blink Visor | ブラックブリンクバイザー | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブラックブリンクバイザー%22+pso2&tbm=isch) |
+| Fur Pompom Hat: White | White Pompom Fur Cap | ポンポン付きファー帽　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ポンポン付きファー帽白%22+pso2&tbm=isch) |
+| Side Bang Extensions: Yellow | Yellow Side Twin Extensions | サイドツインエクステ　黄 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22サイドツインエクステ黄%22+pso2&tbm=isch) |
+| Yoshino Tefura | Yoshino Tefura | ヨシノテフラ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ヨシノテフラ%22+pso2&tbm=isch) |
+| Yoshino Tefura Hair | Yoshino Tefura Hair | ヨシノテフラヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ヨシノテフラヘアー%22+pso2&tbm=isch) |
+
+
 
 
 
@@ -105,6 +107,17 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 11/29/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Squirrel Head-mount | Head-Riding Squirrel | 頭乗りリス | Accessory | 160 | [Click here](https://www.google.com/search?q=%22頭乗りリス%22+pso2&tbm=isch) |
+| Cursed Coat F: Snow | Cursed Coat F Snow | カースドコートＦ雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カースドコートＦ雪%22+pso2&tbm=isch) |
+| Fur Scarf: Black | Black Fur Scarf | ファーえり巻き　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ファーえり巻き黒%22+pso2&tbm=isch) |
+| Casual Backpack: Black | Black Casual Rucksack | カジュアルリュック　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カジュアルリュック黒%22+pso2&tbm=isch) |
+| 187: Tidy Up | 187 "Sweeping" | 187「掃除」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=YNNGFHz0uGs) |
+| Golden Crown | Gold Crown | ゴールドクラウン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1234.html) |
 
 ## 11/28/2020
 
