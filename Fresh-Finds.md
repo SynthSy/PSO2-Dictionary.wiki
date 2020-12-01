@@ -60,7 +60,7 @@ This purchase includes the following item(s):
 
 -->
 
-### Clashing Calceolaria Box B (Packages) [?? SG]
+### Clashing Calceolaria Box B (Packages) [700 SG]
 
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
@@ -71,7 +71,7 @@ This purchase includes the following item(s):
 | Calceolaria Thrusters | Calceolaria Vernier | カルセオラリアバーニア | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-1130.html) |
 
 
-### Sunny Snowfall (Outfits) [?? SG]
+### Sunny Snowfall (Outfits) [400 SG]
 
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
@@ -79,7 +79,7 @@ This purchase includes the following item(s):
 | Sunny Snowfall | Hiyori Yukiame | ヒヨリユキアメ | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22ヒヨリユキアメ%22+pso2&tbm=isch) |
 
 
-### Sagacious Waistcoat (Outfits) [?? SG]
+### Sagacious Waistcoat (Outfits) [400 SG]
 
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
