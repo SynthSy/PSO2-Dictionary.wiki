@@ -37,22 +37,17 @@ Default table:
 
 -->
 
-## 11/30/2020
+## 12/1/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Slick Mechanic: Dark | Dark Ol Blink | ダークオールブリンク | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ダークオールブリンク%22+pso2&tbm=isch) |
-| Blink Visor: Black | Black Blink Visor | ブラックブリンクバイザー | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブラックブリンクバイザー%22+pso2&tbm=isch) |
-| Fur Pompom Hat: White | White Pompom Fur Cap | ポンポン付きファー帽　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ポンポン付きファー帽白%22+pso2&tbm=isch) |
-| Side Bang Extensions: Yellow | Yellow Side Twin Extensions | サイドツインエクステ　黄 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22サイドツインエクステ黄%22+pso2&tbm=isch) |
-| Yoshino Tefura | Yoshino Tefura | ヨシノテフラ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ヨシノテフラ%22+pso2&tbm=isch) |
-| Yoshino Tefura Hair | Yoshino Tefura Hair | ヨシノテフラヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ヨシノテフラヘアー%22+pso2&tbm=isch) |
-
-
-
-
-
-
+| Blan-Ket Cape | Ofuton Mantle | オ・フトン・マント | Accessory | 160 | [Click here](https://www.google.com/search?q=%22オ・フトン・マント%22+pso2&tbm=isch) |
+| Sagacious Waistcoat: Enigma | Karakazura Mysterious | カラカズラ玄 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カラカズラ玄%22+pso2&tbm=isch) |
+| Sagacious Hair B | Karakazura Hair B | カラカズラヘアーＢ | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22カラカズラヘアーＢ%22+pso2&tbm=isch) |
+| Sagacious Earrings B | Karakazura Earrings B | カラカズライヤリングＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カラカズライヤリングＢ%22+pso2&tbm=isch) |
+| Calceolaria Tiara | Calceolaria Tiara | カルセオラリアティアラ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1129.html) |
+| Calceolaria Blades | Calceolaria Blade | カルセオラリアブレード | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1131.html) |
+| Calceolaria Thrusters | Calceolaria Vernier | カルセオラリアバーニア | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1130.html) |
 
 <!---
 Default weekly:
@@ -107,6 +102,17 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 11/30/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Slick Mechanic: Dark | Dark Ol Blink | ダークオールブリンク | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ダークオールブリンク%22+pso2&tbm=isch) |
+| Blink Visor: Black | Black Blink Visor | ブラックブリンクバイザー | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブラックブリンクバイザー%22+pso2&tbm=isch) |
+| Fur Pompom Hat: White | White Pompom Fur Cap | ポンポン付きファー帽　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ポンポン付きファー帽白%22+pso2&tbm=isch) |
+| Side Bang Extensions: Yellow | Yellow Side Twin Extensions | サイドツインエクステ　黄 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22サイドツインエクステ黄%22+pso2&tbm=isch) |
+| Yoshino Tefura | Yoshino Tefura | ヨシノテフラ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ヨシノテフラ%22+pso2&tbm=isch) |
+| Yoshino Tefura Hair | Yoshino Tefura Hair | ヨシノテフラヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ヨシノテフラヘアー%22+pso2&tbm=isch) |
 
 ## 11/29/2020
 
