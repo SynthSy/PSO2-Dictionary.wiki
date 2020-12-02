@@ -41,13 +41,13 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Blan-Ket Cape | Ofuton Mantle | オ・フトン・マント | Accessory | 160 | [Click here](https://www.google.com/search?q=%22オ・フトン・マント%22+pso2&tbm=isch) |
-| Sagacious Waistcoat: Enigma | Karakazura Mysterious | カラカズラ玄 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カラカズラ玄%22+pso2&tbm=isch) |
-| Sagacious Hair B | Karakazura Hair B | カラカズラヘアーＢ | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22カラカズラヘアーＢ%22+pso2&tbm=isch) |
-| Sagacious Earrings B | Karakazura Earrings B | カラカズライヤリングＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カラカズライヤリングＢ%22+pso2&tbm=isch) |
-| Calceolaria Tiara | Calceolaria Tiara | カルセオラリアティアラ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1129.html) |
-| Calceolaria Blades | Calceolaria Blade | カルセオラリアブレード | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1131.html) |
-| Calceolaria Thrusters | Calceolaria Vernier | カルセオラリアバーニア | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1130.html) |
+| Punkishly Vivid: Shadow /F | Vivid Punkish Shadow / F | ビビッドパンキッシュ影／Ｆ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ビビッドパンキッシュ影／Ｆ%22+pso2&tbm=isch) |
+| SP Belt B | SP Belt B | ＳＰベルトＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ＳＰベルトＢ%22+pso2&tbm=isch) |
+| Ribbon Braid R: White | White Ribbon Braid R | リボンおさげＲ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22リボンおさげＲ白%22+pso2&tbm=isch) |
+| Heroic Headband: Black | Black Hero Headband | ヒーローハチマキ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ヒーローハチマキ黒%22+pso2&tbm=isch) |
+| Dazzling Hakama | Kenran Bakama | ケンランバカマ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ケンランバカマ%22+pso2&tbm=isch) |
+| Fancy Long Ribbon | Gorgeous Long Ribbon | ケンランロングリボン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1288.html) |
+| Winged Long Hair | Outward Curls Long | 外ハネロング | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22外ハネロング%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -86,7 +86,6 @@ This purchase includes the following item(s):
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Sagacious Waistcoat | Karakazura | カラカズラ | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22カラカズラ%22+pso2&tbm=isch) |
 
-
 # Fresh Finds Cost Table
 
 | Type of Cosmetic | Price Range|
@@ -102,6 +101,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 12/1/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Blan-Ket Cape | Ofuton Mantle | オ・フトン・マント | Accessory | 160 | [Click here](https://www.google.com/search?q=%22オ・フトン・マント%22+pso2&tbm=isch) |
+| Sagacious Waistcoat: Enigma | Karakazura Mysterious | カラカズラ玄 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カラカズラ玄%22+pso2&tbm=isch) |
+| Sagacious Hair B | Karakazura Hair B | カラカズラヘアーＢ | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22カラカズラヘアーＢ%22+pso2&tbm=isch) |
+| Sagacious Earrings B | Karakazura Earrings B | カラカズライヤリングＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カラカズライヤリングＢ%22+pso2&tbm=isch) |
+| Calceolaria Tiara | Calceolaria Tiara | カルセオラリアティアラ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1129.html) |
+| Calceolaria Blades | Calceolaria Blade | カルセオラリアブレード | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1131.html) |
+| Calceolaria Thrusters | Calceolaria Vernier | カルセオラリアバーニア | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1130.html) |
 
 ## 11/30/2020
 
