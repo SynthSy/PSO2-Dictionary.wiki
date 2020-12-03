@@ -37,17 +37,18 @@ Default table:
 
 -->
 
-## 12/1/2020
+## 12/3/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Punkishly Vivid: Shadow /F | Vivid Punkish Shadow / F | ビビッドパンキッシュ影／Ｆ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ビビッドパンキッシュ影／Ｆ%22+pso2&tbm=isch) |
-| SP Belt B | SP Belt B | ＳＰベルトＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ＳＰベルトＢ%22+pso2&tbm=isch) |
-| Ribbon Braid R: White | White Ribbon Braid R | リボンおさげＲ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22リボンおさげＲ白%22+pso2&tbm=isch) |
-| Heroic Headband: Black | Black Hero Headband | ヒーローハチマキ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ヒーローハチマキ黒%22+pso2&tbm=isch) |
-| Dazzling Hakama | Kenran Bakama | ケンランバカマ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ケンランバカマ%22+pso2&tbm=isch) |
-| Fancy Long Ribbon | Gorgeous Long Ribbon | ケンランロングリボン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1288.html) |
-| Winged Long Hair | Outward Curls Long | 外ハネロング | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22外ハネロング%22+pso2&tbm=isch) |
+| Sunny Snowfall: Madder | Hiyori Yukiame Madder | ヒヨリユキアメ茜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ヒヨリユキアメ茜%22+pso2&tbm=isch) |
+| Sunny Snowfall Ribbon B | Hiyori Yukiame Ribbon B | ヒヨリユキアメリボンＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ヒヨリユキアメリボンＢ%22+pso2&tbm=isch) |
+| Sunny Snowfall Earrings B | Hiyori Yukiame Earrings B | ヒヨリユキアメピアスＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ヒヨリユキアメピアスＢ%22+pso2&tbm=isch) |
+| Hiking Boots: Grey | Gray Trekking Boots | トレッキングブーツ　灰 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22トレッキングブーツ灰%22+pso2&tbm=isch) |
+| Heavenly Raiment B | Celestial Robe B | 天女の羽衣Ｂ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1634.html) |
+| Lilli-Pal | Mr. Lillipan | リリーパさん | Accessory | 80 | [Click here](https://www.google.com/search?q=%22リリーパさん%22+pso2&tbm=isch) |
+
+
 
 <!---
 Default weekly:
@@ -101,6 +102,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 12/2/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Punkishly Vivid: Shadow /F | Vivid Punkish Shadow / F | ビビッドパンキッシュ影／Ｆ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ビビッドパンキッシュ影／Ｆ%22+pso2&tbm=isch) |
+| SP Belt B | SP Belt B | ＳＰベルトＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ＳＰベルトＢ%22+pso2&tbm=isch) |
+| Ribbon Braid R: White | White Ribbon Braid R | リボンおさげＲ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22リボンおさげＲ白%22+pso2&tbm=isch) |
+| Heroic Headband: Black | Black Hero Headband | ヒーローハチマキ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ヒーローハチマキ黒%22+pso2&tbm=isch) |
+| Dazzling Hakama | Kenran Bakama | ケンランバカマ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ケンランバカマ%22+pso2&tbm=isch) |
+| Fancy Long Ribbon | Gorgeous Long Ribbon | ケンランロングリボン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1288.html) |
+| Winged Long Hair | Outward Curls Long | 外ハネロング | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22外ハネロング%22+pso2&tbm=isch) |
 
 ## 12/1/2020
 
