@@ -37,16 +37,17 @@ Default table:
 
 -->
 
-## 12/3/2020
+## 12/4/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Sunny Snowfall: Madder | Hiyori Yukiame Madder | ヒヨリユキアメ茜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ヒヨリユキアメ茜%22+pso2&tbm=isch) |
-| Sunny Snowfall Ribbon B | Hiyori Yukiame Ribbon B | ヒヨリユキアメリボンＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ヒヨリユキアメリボンＢ%22+pso2&tbm=isch) |
-| Sunny Snowfall Earrings B | Hiyori Yukiame Earrings B | ヒヨリユキアメピアスＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ヒヨリユキアメピアスＢ%22+pso2&tbm=isch) |
-| Hiking Boots: Grey | Gray Trekking Boots | トレッキングブーツ　灰 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22トレッキングブーツ灰%22+pso2&tbm=isch) |
-| Heavenly Raiment B | Celestial Robe B | 天女の羽衣Ｂ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1634.html) |
-| Lilli-Pal | Mr. Lillipan | リリーパさん | Accessory | 80 | [Click here](https://www.google.com/search?q=%22リリーパさん%22+pso2&tbm=isch) |
+| Clashing Calceolaria: Day | Engage Calceolaria Day | Ｅ・カルセオラリア曜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22Ｅ・カルセオラリア曜%22+pso2&tbm=isch) |
+| Calceolaria Tiara C | Calceolaria Tiara C | カルセオラリアティアラＣ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カルセオラリアティアラＣ%22+pso2&tbm=isch) |
+| Calceolaria Blades C | Calceolaria Blade C | カルセオラリアブレードＣ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22カルセオラリアブレードＣ%22+pso2&tbm=isch) |
+| Calceolaria Thrusters C | Calceolaria Vernier C | カルセオラリアバーニアＣ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22カルセオラリアバーニアＣ%22+pso2&tbm=isch) |
+| Calceolaria Tiara | Calceolaria Tiara | カルセオラリアティアラ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1129.html) |
+| Calceolaria Blades | Calceolaria Blade | カルセオラリアブレード | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1131.html) |
+| Calceolaria Thrusters | Calceolaria Vernier | カルセオラリアバーニア | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1130.html) |
 
 
 
@@ -102,6 +103,17 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 12/3/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Sunny Snowfall: Madder | Hiyori Yukiame Madder | ヒヨリユキアメ茜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ヒヨリユキアメ茜%22+pso2&tbm=isch) |
+| Sunny Snowfall Ribbon B | Hiyori Yukiame Ribbon B | ヒヨリユキアメリボンＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ヒヨリユキアメリボンＢ%22+pso2&tbm=isch) |
+| Sunny Snowfall Earrings B | Hiyori Yukiame Earrings B | ヒヨリユキアメピアスＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ヒヨリユキアメピアスＢ%22+pso2&tbm=isch) |
+| Hiking Boots: Grey | Gray Trekking Boots | トレッキングブーツ　灰 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22トレッキングブーツ灰%22+pso2&tbm=isch) |
+| Heavenly Raiment B | Celestial Robe B | 天女の羽衣Ｂ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1634.html) |
+| Lilli-Pal | Mr. Lillipan | リリーパさん | Accessory | 80 | [Click here](https://www.google.com/search?q=%22リリーパさん%22+pso2&tbm=isch) |
 
 ## 12/2/2020
 
