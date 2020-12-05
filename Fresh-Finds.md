@@ -37,17 +37,17 @@ Default table:
 
 -->
 
-## 12/4/2020
+## 12/5/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Clashing Calceolaria: Day | Engage Calceolaria Day | Ｅ・カルセオラリア曜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22Ｅ・カルセオラリア曜%22+pso2&tbm=isch) |
-| Calceolaria Tiara C | Calceolaria Tiara C | カルセオラリアティアラＣ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カルセオラリアティアラＣ%22+pso2&tbm=isch) |
-| Calceolaria Blades C | Calceolaria Blade C | カルセオラリアブレードＣ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22カルセオラリアブレードＣ%22+pso2&tbm=isch) |
-| Calceolaria Thrusters C | Calceolaria Vernier C | カルセオラリアバーニアＣ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22カルセオラリアバーニアＣ%22+pso2&tbm=isch) |
-| Calceolaria Tiara | Calceolaria Tiara | カルセオラリアティアラ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1129.html) |
-| Calceolaria Blades | Calceolaria Blade | カルセオラリアブレード | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1131.html) |
-| Calceolaria Thrusters | Calceolaria Vernier | カルセオラリアバーニア | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1130.html) |
+| 164: Dance 33 | 164 "Dance 33" | 164「ダンス３３」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=eAu4EtSwLUA) |
+| Cursed Coat M: Snow | Cursed Coat M Snow | カースドコートＭ雪 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カースドコートＭ雪%22+pso2&tbm=isch) |
+| Colored Contacts: Blue (L) | Color Contacts Aqua L | カラーコンタクト水　大 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22カラーコンタクト水大%22+pso2&tbm=isch) |
+| Casual Backpack: Brown | Brown Casual Rucksack | カジュアルリュック　茶 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カジュアルリュック茶%22+pso2&tbm=isch) |
+| Burning Eyes (S) | Burning Eyes S | バーニングアイ　小 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22バーニングアイ　小%22+pso2&tbm=isch) |
+| Aureole Haori | Gokou Baori | ゴコウバオリ | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ゴコウバオリ%22+pso2&tbm=isch) |
+
 
 
 
@@ -103,6 +103,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 12/4/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Clashing Calceolaria: Day | Engage Calceolaria Day | Ｅ・カルセオラリア曜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22Ｅ・カルセオラリア曜%22+pso2&tbm=isch) |
+| Calceolaria Tiara C | Calceolaria Tiara C | カルセオラリアティアラＣ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カルセオラリアティアラＣ%22+pso2&tbm=isch) |
+| Calceolaria Blades C | Calceolaria Blade C | カルセオラリアブレードＣ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22カルセオラリアブレードＣ%22+pso2&tbm=isch) |
+| Calceolaria Thrusters C | Calceolaria Vernier C | カルセオラリアバーニアＣ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22カルセオラリアバーニアＣ%22+pso2&tbm=isch) |
+| Calceolaria Tiara | Calceolaria Tiara | カルセオラリアティアラ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1129.html) |
+| Calceolaria Blades | Calceolaria Blade | カルセオラリアブレード | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1131.html) |
+| Calceolaria Thrusters | Calceolaria Vernier | カルセオラリアバーニア | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1130.html) |
 
 ## 12/3/2020
 
