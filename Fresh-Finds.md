@@ -37,18 +37,16 @@ Default table:
 
 -->
 
-## 12/5/2020
+## 12/6/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 164: Dance 33 | 164 "Dance 33" | 164「ダンス３３」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=eAu4EtSwLUA) |
-| Cursed Coat M: Snow | Cursed Coat M Snow | カースドコートＭ雪 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カースドコートＭ雪%22+pso2&tbm=isch) |
-| Colored Contacts: Blue (L) | Color Contacts Aqua L | カラーコンタクト水　大 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22カラーコンタクト水大%22+pso2&tbm=isch) |
-| Casual Backpack: Brown | Brown Casual Rucksack | カジュアルリュック　茶 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カジュアルリュック茶%22+pso2&tbm=isch) |
-| Burning Eyes (S) | Burning Eyes S | バーニングアイ　小 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22バーニングアイ　小%22+pso2&tbm=isch) |
-| Aureole Haori | Gokou Baori | ゴコウバオリ | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ゴコウバオリ%22+pso2&tbm=isch) |
-
-
+| Lillipa Backpack B | Lillipan Sack B | リリーパザックＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1600.html) |
+| Punkishly Vivid: Madder | Vivid Punkish Madder | ビビッドパンキッシュ茜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ビビッドパンキッシュ茜%22+pso2&tbm=isch) |
+| Drone: White | Drone White | ドローン　白 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ドローン白%22+pso2&tbm=isch) |
+| Casual Backpack: White | White Casual Rucksack | カジュアルリュック　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カジュアルリュック白%22+pso2&tbm=isch) |
+| Rounded Conical Hat: Brown | Brown Sandogasa | 茶三度笠 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1482.html) |
+| Flapping Hawk: Brown | Flapping Brown Falcon | 羽ばたく茶鷹 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22羽ばたく茶鷹%22+pso2&tbm=isch) |
 
 
 <!---
@@ -103,6 +101,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 12/5/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 164: Dance 33 | 164 "Dance 33" | 164「ダンス３３」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=eAu4EtSwLUA) |
+| Cursed Coat M: Snow | Cursed Coat M Snow | カースドコートＭ雪 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カースドコートＭ雪%22+pso2&tbm=isch) |
+| Colored Contacts: Blue (L) | Color Contacts Aqua L | カラーコンタクト水　大 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22カラーコンタクト水大%22+pso2&tbm=isch) |
+| Casual Backpack: Brown | Brown Casual Rucksack | カジュアルリュック　茶 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カジュアルリュック茶%22+pso2&tbm=isch) |
+| Burning Eyes (S) | Burning Eyes S | バーニングアイ　小 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22バーニングアイ　小%22+pso2&tbm=isch) |
+| Aureole Haori | Gokou Baori | ゴコウバオリ | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ゴコウバオリ%22+pso2&tbm=isch) |
+
 
 ## 12/4/2020
 
