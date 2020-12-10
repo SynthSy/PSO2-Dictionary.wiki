@@ -37,16 +37,17 @@ Default table:
 
 -->
 
-## 12/8/2020
+## 12/9/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Hooded Scarf B | Hood Scarf B | フードマフラーＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1865.html) |
-| Cucumber Face Mask | Cucumber Face Pack | きゅうりパック | Face Paint | 60 | [Click here](https://www.google.com/search?q=%22きゅうりパック%22+pso2&tbm=isch) |
-| Punkishly Cool: Shadow | Cool Punkish Shadow | クールパンキッシュ影 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22クールパンキッシュ影%22+pso2&tbm=isch) |
-| Fur Pompom Hat: Brown | Brown Pompom Fur Cap | ポンポン付きファー帽　茶 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ポンポン付きファー帽茶%22+pso2&tbm=isch) |
-| Stuffed Hat | Stuffed Toy Hat | ぬいぐるみハット | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ぬいぐるみハット%22+pso2&tbm=isch) |
-| Rose Eyepatch | Rose Eyepatch | ローズアイパッチ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-125.html) |
+| Cucco Hat | Cocco Hat | コッコハット | Accessory | 80 | [Click here](https://www.google.com/search?q=%22コッコハット%22+pso2&tbm=isch) |
+| Clashing Calceolaria: Ruby | Engage Calceolaria Crimson | Ｅ・カルセオラリア紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22Ｅ・カルセオラリア紅%22+pso2&tbm=isch) |
+| Braided Long Straight Hair | Braided Long Straight | 編みこみロングストレート | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22編みこみロングストレート%22+pso2&tbm=isch) |
+| Frilly Apron: Water | Aqua Frill Apron | フリルエプロン　水 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22フリルエプロン水%22+pso2&tbm=isch) |
+| Calceolaria Tiara | Calceolaria Tiara | カルセオラリアティアラ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1129.html) |
+| Calceolaria Blades | Calceolaria Blade | カルセオラリアブレード | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1131.html) |
+| Calceolaria Thrusters | Calceolaria Vernier | カルセオラリアバーニア | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1130.html) |
 
 <!---
 Default weekly:
@@ -100,6 +101,17 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 12/8/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Hooded Scarf B | Hood Scarf B | フードマフラーＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1865.html) |
+| Cucumber Face Mask | Cucumber Face Pack | きゅうりパック | Face Paint | 60 | [Click here](https://www.google.com/search?q=%22きゅうりパック%22+pso2&tbm=isch) |
+| Punkishly Cool: Shadow | Cool Punkish Shadow | クールパンキッシュ影 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22クールパンキッシュ影%22+pso2&tbm=isch) |
+| Fur Pompom Hat: Brown | Brown Pompom Fur Cap | ポンポン付きファー帽　茶 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ポンポン付きファー帽茶%22+pso2&tbm=isch) |
+| Stuffed Hat | Stuffed Toy Hat | ぬいぐるみハット | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ぬいぐるみハット%22+pso2&tbm=isch) |
+| Rose Eyepatch | Rose Eyepatch | ローズアイパッチ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-125.html) |
 
 ## 12/7/2020
 
