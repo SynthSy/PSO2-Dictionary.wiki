@@ -41,12 +41,12 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 63: Animal | 63 "Animal" | 63「アニマル」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=-vjY7QSPtpM) |
-| Sunny Snowfall Ribbon | Hiyori Yukiame Ribbon | ヒヨリユキアメリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ヒヨリユキアメリボン%22+pso2&tbm=isch) |
-| Sunny Snowfall: Sun | Hiyori Yukiame Sun | ヒヨリユキアメ陽 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ヒヨリユキアメ陽%22+pso2&tbm=isch) |
-| Sunny Snowfall Earrings | Hiyori Yukiame Earrings | ヒヨリユキアメピアス | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ヒヨリユキアメピアス%22+pso2&tbm=isch) |
-| Blindfold | Blindfold | 目隠し | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-25.html) |
-| Goron Pillars | Goron Pillars | ゴロンピラー | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ゴロンピラー%22+pso2&tbm=isch) |
+| Bell Weave | Miori Suzu | 美織鈴 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22美織鈴%22+pso2&tbm=isch) |
+| Sagacious Hair | Karakazura Hair | カラカズラヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22カラカズラヘアー%22+pso2&tbm=isch) |
+| Sagacious Waistcoat: Night | Karakazura Night | カラカズラ夜 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カラカズラ夜%22+pso2&tbm=isch) |
+| Sagacious Earrings | Karakazura Earrings | カラカズライヤリング | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カラカズライヤリング%22+pso2&tbm=isch) |
+| 154: Dance 32 | 154 "Dance 32" | 154「ダンス３２」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=bHVGzGYWgIY) |
+| Ribbon Wrap Tights: Black | Black Wrapped Ribbon Tights | 巻きリボン柄タイツ黒 | Body Paints | 60 | [Click here](https://www.google.com/search?q=%22巻きリボン柄タイツ黒%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -100,6 +100,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 12/10/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 63: Animal | 63 "Animal" | 63「アニマル」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=-vjY7QSPtpM) |
+| Sunny Snowfall Ribbon | Hiyori Yukiame Ribbon | ヒヨリユキアメリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ヒヨリユキアメリボン%22+pso2&tbm=isch) |
+| Sunny Snowfall: Sun | Hiyori Yukiame Sun | ヒヨリユキアメ陽 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ヒヨリユキアメ陽%22+pso2&tbm=isch) |
+| Sunny Snowfall Earrings | Hiyori Yukiame Earrings | ヒヨリユキアメピアス | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ヒヨリユキアメピアス%22+pso2&tbm=isch) |
+| Blindfold | Blindfold | 目隠し | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-25.html) |
+| Goron Pillars | Goron Pillars | ゴロンピラー | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ゴロンピラー%22+pso2&tbm=isch) |
+
 
 ## 12/9/2020
 
