@@ -119,7 +119,7 @@ Default Mission Pass Layout Table:
 
 | Tier | Normal Rewards | Gold Rewards |
 | ------------- | ------------- | ------------- | 
-| 01 | EXP 500,000 Ticket | Long Scarf, Long Checkered Scarf, Half Scape Doll x2, Izane Crystal x4 <br><b>or</b><br>Mission Badge x(The amount of cosmetics in the other group), Triboost +100% x2, Half Scape Doll x2, Izane Crystal x4 |
+| 01 | EXP 500,000 Ticket | Long Scarf, Long Checkered Scarf, Half Scape Doll x2, Izane Crystal x4 <br><b>or</b><br>Mission Badge x2, Triboost +100% x2, Half Scape Doll x2, Izane Crystal x4 |
 | 02 | Rising Weapons Badge x3 | Rising Weapons Badge x5 |
 | 03 | None | Wallet Chain, Maid Hairband, Hunter EX-Cube x10, 1 other<br><b>or</b></br>Mission Badge x2, Triboost 100% x2, Hunter EX-Cube x10, 1 other|
 | 04 | * Liberation | Triboost +50% x3 |
