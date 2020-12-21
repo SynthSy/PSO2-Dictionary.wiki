@@ -37,16 +37,17 @@ Default table:
 
 -->
 
-## 12/20/2020
+## 12/21/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Lillipa Backpack B | Lillipan Sack B | リリーパザックＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1600.html) |
-| Punkishly Vivid: Madder | Vivid Punkish Madder | ビビッドパンキッシュ茜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ビビッドパンキッシュ茜%22+pso2&tbm=isch) |
-| Drone: White | Drone White | ドローン　白 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ドローン白%22+pso2&tbm=isch) |
-| Casual Backpack: White | White Casual Rucksack | カジュアルリュック　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カジュアルリュック白%22+pso2&tbm=isch) |
-| Rounded Conical Hat: Brown | Brown Sandogasa | 茶三度笠 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1482.html) |
-| Flapping Hawk: Brown | Flapping Brown Falcon | 羽ばたく茶鷹 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22羽ばたく茶鷹%22+pso2&tbm=isch) |
+| Cat-Eared Scarf | Cat-Ear Scarf | ネコ耳スカーフ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ネコ耳スカーフ%22+pso2&tbm=isch) |
+| Sunny Snowfall: Shadow | Hiyori Yukiame Shadow | ヒヨリユキアメ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ヒヨリユキアメ影%22+pso2&tbm=isch) |
+| Mini Eye Blossom: Red | Red Eye Blossom | メニサクハナ　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22メニサクハナ赤%22+pso2&tbm=isch) |
+| Tinted Visor: Orange | Orange Colored Visor | カラーバイザー　橙 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カラーバイザー橙%22+pso2&tbm=isch) |
+| Calceolaria Tiara | Calceolaria Tiara | カルセオラリアティアラ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1129.html) |
+| Calceolaria Blades | Calceolaria Blade | カルセオラリアブレード | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1131.html) |
+| Calceolaria Thrusters | Calceolaria Vernier | カルセオラリアバーニア | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1130.html) |
 
 
 <!---
@@ -101,6 +102,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 12/20/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Lillipa Backpack B | Lillipan Sack B | リリーパザックＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1600.html) |
+| Punkishly Vivid: Madder | Vivid Punkish Madder | ビビッドパンキッシュ茜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ビビッドパンキッシュ茜%22+pso2&tbm=isch) |
+| Drone: White | Drone White | ドローン　白 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ドローン白%22+pso2&tbm=isch) |
+| Casual Backpack: White | White Casual Rucksack | カジュアルリュック　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カジュアルリュック白%22+pso2&tbm=isch) |
+| Rounded Conical Hat: Brown | Brown Sandogasa | 茶三度笠 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1482.html) |
+| Flapping Hawk: Brown | Flapping Brown Falcon | 羽ばたく茶鷹 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22羽ばたく茶鷹%22+pso2&tbm=isch) |
+
 
 ## 12/19/2020
 
