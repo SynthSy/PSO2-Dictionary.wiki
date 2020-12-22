@@ -58,6 +58,31 @@ This purchase includes the following item(s):
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
 
+
+### Bunny Suit Box B (Packages) [?? SG]
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Bunny Suit | Bunny Suit | バニースーツ | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22バニースーツ%22+pso2&tbm=isch) |
+| Perky Bunny Band | Standing Bunny Ear Band | 立ちうさ耳バンド | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-455.html) |
+
+
+
+### Divine Dancer (Outfit) [400 SG]
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Divine Dancer | Kanagi Maihime | カナギマイヒメ | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22カナギマイヒメ%22+pso2&tbm=isch) |
+
+### Divine Priest (Outfit) [400 SG]
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Divine Priest | Kanagi Seikai | カナギセイカイ | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22カナギセイカイ%22+pso2&tbm=isch) |
+
 -->
 
 ### Clashing Calceolaria Box B (Packages) [700 SG]
