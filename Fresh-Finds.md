@@ -45,7 +45,7 @@ Default table:
 | * White Harvest | ＊White Harvest | ＊ホワイトハーベスト | Camo (Talis) | 160 | [Click here](https://www.google.com/search?q=%22＊ホワイトハーベスト%22+pso2&tbm=isch) |
 | Hexagon Eyes (L) | Hexagon Eyes L | 六角形瞳　大 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22六角形瞳大%22+pso2&tbm=isch) |
 | Ornamental Hairpin: Blue | Blue Hairpin | 青かんざし | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-11.html) |
-| Uncle Sam Suit: Shadow | Unknown, will be updated soon | Unknown, will be updated soon | Male Outfit (Dyeable unknown?) | 400 | [Click here](https://www.google.com/search?q=%22Uncle Sam Suit%22+pso2&tbm=isch) |
+| Uncle Sam Suit: Shadow | Unknown, will be updated soon | Unknown, will be updated soon | Male Outfit (Dyeable unknown?) | 400 | [Click here](https://www.google.com/search?q=%22Uncle%20Sam%20Suit%22+pso2&tbm=isch) |
 | Antique Wings | Antique Wings | アンティークウィング | Accessory | 160 | [Click here](https://www.google.com/search?q=%22アンティークウィング%22+pso2&tbm=isch) |
 | Restraint Mask | Restraint Mask | 拘束マスク | Accessory | 80 | [Click here](https://www.google.com/search?q=%22拘束マスク%22+pso2&tbm=isch) |
 
