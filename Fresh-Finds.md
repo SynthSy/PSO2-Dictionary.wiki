@@ -58,6 +58,7 @@ This purchase includes the following item(s):
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
 
+-->
 
 ### Bunny Suit Box B (Packages) [?? SG]
 
@@ -66,8 +67,6 @@ This purchase includes the following item(s):
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Bunny Suit | Bunny Suit | バニースーツ | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22バニースーツ%22+pso2&tbm=isch) |
 | Perky Bunny Band | Standing Bunny Ear Band | 立ちうさ耳バンド | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-455.html) |
-
-
 
 ### Divine Dancer (Outfit) [400 SG]
 
@@ -83,7 +82,21 @@ This purchase includes the following item(s):
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Divine Priest | Kanagi Seikai | カナギセイカイ | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22カナギセイカイ%22+pso2&tbm=isch) |
 
--->
+# Fresh Finds Cost Table
+
+| Type of Cosmetic | Price Range|
+| ------------- | ------------- |
+| Outfit | 400 |
+| Hair | 160 |
+| Emotes | 160 - 200 |
+| Accessories | 60 - 160 |
+| Eyes | 60 - 80 |
+| Makeup | 80 |
+
+# Previous Fresh Finds
+
+<details>
+  <summary>Click to view previous Fresh Finds</summary>
 
 ### Clashing Calceolaria Box B (Packages) [700 SG]
 
@@ -111,21 +124,16 @@ This purchase includes the following item(s):
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Sagacious Waistcoat | Karakazura | カラカズラ | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22カラカズラ%22+pso2&tbm=isch) |
 
-# Fresh Finds Cost Table
+## 12/22/2020
 
-| Type of Cosmetic | Price Range|
-| ------------- | ------------- |
-| Outfit | 400 |
-| Hair | 160 |
-| Emotes | 160 - 200 |
-| Accessories | 60 - 160 |
-| Eyes | 60 - 80 |
-| Makeup | 80 |
-
-# Previous Fresh Finds
-
-<details>
-  <summary>Click to view previous Fresh Finds</summary>
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Hooded Scarf B | Hood Scarf B | フードマフラーＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1865.html) |
+| Cucumber Face Mask | Cucumber Face Pack | きゅうりパック | Face Paint | 60 | [Click here](https://www.google.com/search?q=%22きゅうりパック%22+pso2&tbm=isch) |
+| Punkishly Cool: Shadow | Cool Punkish Shadow | クールパンキッシュ影 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22クールパンキッシュ影%22+pso2&tbm=isch) |
+| Fur Pompom Hat: Brown | Brown Pompom Fur Cap | ポンポン付きファー帽　茶 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ポンポン付きファー帽茶%22+pso2&tbm=isch) |
+| Stuffed Hat | Stuffed Toy Hat | ぬいぐるみハット | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ぬいぐるみハット%22+pso2&tbm=isch) |
+| Rose Eyepatch | Rose Eyepatch | ローズアイパッチ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-125.html) |
 
 ## 12/21/2020
 
