@@ -37,16 +37,11 @@ Default table:
 
 -->
 
-## 12/22/2020
+## 12/23/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Hooded Scarf B | Hood Scarf B | フードマフラーＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1865.html) |
-| Cucumber Face Mask | Cucumber Face Pack | きゅうりパック | Face Paint | 60 | [Click here](https://www.google.com/search?q=%22きゅうりパック%22+pso2&tbm=isch) |
-| Punkishly Cool: Shadow | Cool Punkish Shadow | クールパンキッシュ影 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22クールパンキッシュ影%22+pso2&tbm=isch) |
-| Fur Pompom Hat: Brown | Brown Pompom Fur Cap | ポンポン付きファー帽　茶 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ポンポン付きファー帽茶%22+pso2&tbm=isch) |
-| Stuffed Hat | Stuffed Toy Hat | ぬいぐるみハット | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ぬいぐるみハット%22+pso2&tbm=isch) |
-| Rose Eyepatch | Rose Eyepatch | ローズアイパッチ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-125.html) |
+
 
 
 <!---
