@@ -41,13 +41,13 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Worldly Maiden | Himenagi Seikai | ヒメナギセイカイ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ヒメナギセイカイ%22+pso2&tbm=isch) |
-| * White Harvest | ＊White Harvest | ＊ホワイトハーベスト | Camo (Talis) | 160 | [Click here](https://www.google.com/search?q=%22＊ホワイトハーベスト%22+pso2&tbm=isch) |
-| Hexagon Eyes (L) | Hexagon Eyes L | 六角形瞳　大 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22六角形瞳大%22+pso2&tbm=isch) |
-| Ornamental Hairpin: Blue | Blue Hairpin | 青かんざし | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-11.html) |
-| Uncle Sam Suit: Shadow | Uncle Sam Suit: Shadow | アンクル・サムスーツ影 | Male Outfit (Dyeable unknown?) | 400 | [Click here](https://www.google.com/search?q=%22アンクル・サムスーツ影%22+pso2&tbm=isch) |
-| Antique Wings | Antique Wings | アンティークウィング | Accessory | 160 | [Click here](https://www.google.com/search?q=%22アンティークウィング%22+pso2&tbm=isch) |
-| Restraint Mask | Restraint Mask | 拘束マスク | Accessory | 80 | [Click here](https://www.google.com/search?q=%22拘束マスク%22+pso2&tbm=isch) |
+| Sacred Exorcist | Kagura Shizume | カグラシズメ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カグラシズメ%22+pso2&tbm=isch) |
+| Shizume Mizura | Shizume Mizura | シズメミズラ | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22シズメミズラ%22+pso2&tbm=isch) |
+| Kagura Lacquer Cap | Kagura Eboshi | カグラエボシ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1765.html) |
+| Stuffed Hat: Brown | Brown Stuffed Toy Hat | ぬいぐるみハット　茶 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ぬいぐるみハット茶%22+pso2&tbm=isch) |
+| Gothic Claws: Black | Black Gothic Claws | ゴシッククロウ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシッククロウ黒%22+pso2&tbm=isch) |
+| Long Beast Ears | Long Beast Ears | ロング獣耳 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ロング獣耳%22+pso2&tbm=isch) |
+
 
 <!---
 Default weekly:
@@ -97,6 +97,19 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 12/23/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Worldly Maiden | Himenagi Seikai | ヒメナギセイカイ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ヒメナギセイカイ%22+pso2&tbm=isch) |
+| * White Harvest | ＊White Harvest | ＊ホワイトハーベスト | Camo (Talis) | 160 | [Click here](https://www.google.com/search?q=%22＊ホワイトハーベスト%22+pso2&tbm=isch) |
+| Hexagon Eyes (L) | Hexagon Eyes L | 六角形瞳　大 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22六角形瞳大%22+pso2&tbm=isch) |
+| Ornamental Hairpin: Blue | Blue Hairpin | 青かんざし | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-11.html) |
+| Uncle Sam Suit: Shadow | Uncle Sam Suit: Shadow | アンクル・サムスーツ影 | Male Outfit (Dyeable unknown?) | 400 | [Click here](https://www.google.com/search?q=%22アンクル・サムスーツ影%22+pso2&tbm=isch) |
+| Antique Wings | Antique Wings | アンティークウィング | Accessory | 160 | [Click here](https://www.google.com/search?q=%22アンティークウィング%22+pso2&tbm=isch) |
+| Restraint Mask | Restraint Mask | 拘束マスク | Accessory | 80 | [Click here](https://www.google.com/search?q=%22拘束マスク%22+pso2&tbm=isch) |
+
 
 ### Clashing Calceolaria Box B (Packages) [700 SG]
 
