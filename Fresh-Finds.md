@@ -37,16 +37,17 @@ Default table:
 
 -->
 
-## 12/23/2020
+## 12/25/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Sacred Exorcist | Kagura Shizume | カグラシズメ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カグラシズメ%22+pso2&tbm=isch) |
-| Shizume Mizura | Shizume Mizura | シズメミズラ | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22シズメミズラ%22+pso2&tbm=isch) |
-| Kagura Lacquer Cap | Kagura Eboshi | カグラエボシ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1765.html) |
-| Stuffed Hat: Brown | Brown Stuffed Toy Hat | ぬいぐるみハット　茶 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ぬいぐるみハット茶%22+pso2&tbm=isch) |
-| Gothic Claws: Black | Black Gothic Claws | ゴシッククロウ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシッククロウ黒%22+pso2&tbm=isch) |
-| Long Beast Ears | Long Beast Ears | ロング獣耳 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ロング獣耳%22+pso2&tbm=isch) |
+| Garter Fishnet Tights: Black | Black Garter and Fishnet Tights | ガーター付き網タイツ　黒 | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22ガーター付き網タイツ黒%22+pso2&tbm=isch) |
+| Venerable Exorcist | Omi Shizume | オミシズメ | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22オミシズメ%22+pso2&tbm=isch) |
+| Omi Lacquer Cap | Omi Eboshi | オミエボシ | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-1767.html) |
+| Girly Ribbon: Pink | Peach Girlish Ribbon | ガーリッシュリボン　桃 | Accessory | ?? | [Click here](https://www.google.com/search?q=%22ガーリッシュリボン桃%22+pso2&tbm=isch) |
+| Perky Bunny Band | Standing Bunny Ear Band | 立ちうさ耳バンド | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-455.html) |
+| Pilgrim Dress: Grace | Pilgrim Dress: Grace | ピルグリムドレス雅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ピルグリムドレス雅%22+pso2&tbm=isch) |
+| 211: Side Step | 211 "Sidestep Drill" | 211「反復横跳び」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=RjuoUmkh-Bo) |
 
 
 <!---
@@ -97,6 +98,17 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 12/24/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Sacred Exorcist | Kagura Shizume | カグラシズメ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カグラシズメ%22+pso2&tbm=isch) |
+| Shizume Mizura | Shizume Mizura | シズメミズラ | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22シズメミズラ%22+pso2&tbm=isch) |
+| Kagura Lacquer Cap | Kagura Eboshi | カグラエボシ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1765.html) |
+| Stuffed Hat: Brown | Brown Stuffed Toy Hat | ぬいぐるみハット　茶 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ぬいぐるみハット茶%22+pso2&tbm=isch) |
+| Gothic Claws: Black | Black Gothic Claws | ゴシッククロウ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシッククロウ黒%22+pso2&tbm=isch) |
+| Long Beast Ears | Long Beast Ears | ロング獣耳 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ロング獣耳%22+pso2&tbm=isch) |
 
 ## 12/23/2020
 
