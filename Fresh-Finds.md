@@ -37,16 +37,17 @@ Default table:
 
 -->
 
-## 12/25/2020
+## 12/27/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Weltraum | Weltraum | ヴェルトラム | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ヴェルトラム%22+pso2&tbm=isch) |
-| Weltraum Headgear | Weltraum Headgear | ヴェルトラムヘッドギア | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-458.html) |
-| Seagulls in Formation | Adjacent Seagulls | ならぶカモメ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ならぶカモメ%22+pso2&tbm=isch) |
-| Za'udan Mask B | Za Oodan Mask B | ザウーダンおめんＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-304.html) |
-| Short Cape | Short Cloak | ショートマント | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ショートマント%22+pso2&tbm=isch) |
-| Braided Half Updo | Braided Half Up | 編みこみハーフアップ | Hairstyle | 160 | [Click here](https://www.google.com/search?q="編みこみハーフアップ"+pso2&tbm=isch) |
+| Lopsided Bunny Band | Drooping Bunny Ear Band | 片たれうさ耳バンド | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-456.html) |
+| Bunny Suit: Snow | Bunny Suit Snow | バニースーツ雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22バニースーツ雪%22+pso2&tbm=isch) |
+| Pink Scarf | Pink Scarf | ピンクスカーフ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-647.html) |
+| Pastry Chef Cap C | Pastry Cap C | パティシエキャップＣ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-525.html) |
+| Roller Diner: Sun | Roller Diner: Sun | ローラーダイナー陽 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ローラーダイナー陽%22+pso2&tbm=isch) |
+| Cat-Eared Cap A | Cat Ear Cap A | ネコ耳キャップＡ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1593.html) |
+| Reading Eye: Blue | Blue Reading Eye | リーディングアイ　青 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22リーディングアイ青%22+pso2&tbm=isch) |
 
 
 <!---
@@ -97,6 +98,17 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 12/26/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Weltraum | Weltraum | ヴェルトラム | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ヴェルトラム%22+pso2&tbm=isch) |
+| Weltraum Headgear | Weltraum Headgear | ヴェルトラムヘッドギア | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-458.html) |
+| Seagulls in Formation | Adjacent Seagulls | ならぶカモメ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ならぶカモメ%22+pso2&tbm=isch) |
+| Za'udan Mask B | Za Oodan Mask B | ザウーダンおめんＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-304.html) |
+| Short Cape | Short Cloak | ショートマント | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ショートマント%22+pso2&tbm=isch) |
+| Braided Half Updo | Braided Half Up | 編みこみハーフアップ | Hairstyle | 160 | [Click here](https://www.google.com/search?q="編みこみハーフアップ"+pso2&tbm=isch) |
 
 ## 12/25/2020
 
