@@ -44,9 +44,9 @@ Default table:
 | 76: Dance 16 | 76 "Dance 16" | 76「ダンス１６」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=xkMav23Hjb8) |
 | Divine Dancer: Sky | Kanagi Maihime Sky | カナギマイヒメ空 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カナギマイヒメ空%22+pso2&tbm=isch) |
 | Rappy Mask B | Rappy Mask B | ラッピーおめんＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-306.html) |
-| Floral Ribbon: Lime | Lime Oriental Ribbon | ライムオリエンタルリボン | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-366.html) |
-| Leg Devil Wings | Leg Devil Wings | レッグデビルウィング | Accessory | ?? | [Click here](https://www.google.com/search?q=%22レッグデビルウィング%22+pso2&tbm=isch) |
-| Perky Bunny Band | Standing Bunny Ear Band | 立ちうさ耳バンド | Accessory | ?? | [Click here](http://renge7777.blog.fc2.com/blog-entry-455.html) |
+| Floral Ribbon: Lime | Lime Oriental Ribbon | ライムオリエンタルリボン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-366.html) |
+| Leg Devil Wings | Leg Devil Wings | レッグデビルウィング | Accessory | 160 | [Click here](https://www.google.com/search?q=%22レッグデビルウィング%22+pso2&tbm=isch) |
+| Perky Bunny Band | Standing Bunny Ear Band | 立ちうさ耳バンド | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-455.html) |
 | 23: Show off Back | 23 "Back Pride" | 23「背中自慢」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=bD8NzGXVHpM) |
 
 <!---
