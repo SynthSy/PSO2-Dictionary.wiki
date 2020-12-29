@@ -37,17 +37,19 @@ Default table:
 
 -->
 
-## 12/28/2020
+## 12/29/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 76: Dance 16 | 76 "Dance 16" | 76「ダンス１６」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=xkMav23Hjb8) |
-| Divine Dancer: Sky | Kanagi Maihime Sky | カナギマイヒメ空 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カナギマイヒメ空%22+pso2&tbm=isch) |
-| Rappy Mask B | Rappy Mask B | ラッピーおめんＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-306.html) |
-| Floral Ribbon: Lime | Lime Oriental Ribbon | ライムオリエンタルリボン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-366.html) |
-| Leg Devil Wings | Leg Devil Wings | レッグデビルウィング | Accessory | 160 | [Click here](https://www.google.com/search?q=%22レッグデビルウィング%22+pso2&tbm=isch) |
-| Perky Bunny Band | Standing Bunny Ear Band | 立ちうさ耳バンド | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-455.html) |
-| 23: Show off Back | 23 "Back Pride" | 23「背中自慢」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=bD8NzGXVHpM) |
+| Long Fishnet Tights: Black | Long Black Fishnet Stockings | ロング網タイツ黒 | Accessory | 60 | [Click here](https://www.google.com/search?q=%22ロング網タイツ黒%22+pso2&tbm=isch) |
+| Tinted Visor: Water | Aqua Colored Visor | カラーバイザー　水 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カラーバイザー水%22+pso2&tbm=isch) |
+| Girly Ribbon: White | White Girlish Ribbon | ガーリッシュリボン　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ガーリッシュリボン白%22+pso2&tbm=isch) |
+| Divine Priest: Sky | Kanagi Seikai Sky | ハニカムアイ小 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ハニカムアイ小%22+pso2&tbm=isch) |
+| Uncle Sam Suit: Snow | Uncle Sam Suit: Snow | アンクル・サムスーツ雪 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アンクル・サムスーツ雪%22+pso2&tbm=isch) |
+| Pure Maid Dress | Pure Maid Dress | ピュアメイドドレス | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22??%22+pso2&tbm=isch) |
+| Pure Maid Brim | Pure Maid Brim | ピュアメイドブリム | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-634.html) |
+
+
 
 <!---
 Default weekly:
@@ -97,6 +99,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 12/28/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 76: Dance 16 | 76 "Dance 16" | 76「ダンス１６」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=xkMav23Hjb8) |
+| Divine Dancer: Sky | Kanagi Maihime Sky | カナギマイヒメ空 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カナギマイヒメ空%22+pso2&tbm=isch) |
+| Rappy Mask B | Rappy Mask B | ラッピーおめんＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-306.html) |
+| Floral Ribbon: Lime | Lime Oriental Ribbon | ライムオリエンタルリボン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-366.html) |
+| Leg Devil Wings | Leg Devil Wings | レッグデビルウィング | Accessory | 160 | [Click here](https://www.google.com/search?q=%22レッグデビルウィング%22+pso2&tbm=isch) |
+| Perky Bunny Band | Standing Bunny Ear Band | 立ちうさ耳バンド | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-455.html) |
+| 23: Show off Back | 23 "Back Pride" | 23「背中自慢」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=bD8NzGXVHpM) |
 
 ## 12/27/2020
 
