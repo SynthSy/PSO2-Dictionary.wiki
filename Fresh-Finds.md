@@ -60,7 +60,7 @@ This purchase includes the following item(s):
 
 -->
 
-### Bunny Suit Box B (Packages) [?? SG]
+### Bunny Suit Box B (Packages) [460 SG]
 
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
