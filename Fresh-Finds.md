@@ -37,17 +37,18 @@ Default table:
 
 -->
 
-## 12/31/2020
+## 1/1/2020
+
+Happy new year!
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Blessed Dancer | Hafuri Maihime | ハフリマイヒメ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ハフリマイヒメ%22+pso2&tbm=isch) |
-| Hexagon Eyes (S) | Hexagon Eyes S | 六角形瞳　小 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22六角形瞳小%22+pso2&tbm=isch) |
-| White Side Ribbon | White Side Ribbon | ホワイトサイドリボン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-376.html) |
-| Striped Casquette Hat: Grey | Gray Border Casquette | ボーダーキャスケット　灰 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ボーダーキャスケット灰%22+pso2&tbm=isch) |
-| Roller Diner: Shadow | Roller Diner: Shadow | ローラーダイナー影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ローラーダイナー影%22+pso2&tbm=isch) |
-| Lower Wings: White | White Under Wings | アンダーウィング　白 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22アンダーウィング白%22+pso2&tbm=isch) |
-| Cross Eyes: Black (L) | Black Cross Eyes Large | ブラッククロスアイ　大 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22ブラッククロスアイ大%22+pso2&tbm=isch) |
+
+
+
+
+
+
 
 <!---
 Default weekly:
@@ -96,6 +97,7 @@ This purchase includes the following item(s):
 # Previous Fresh Finds
 
 [Click here to view 2020's previous Fresh Finds](https://github.com/SynthSy/PSO2-Dictionary/wiki/Fresh-Finds-Archive-(2020-Edition))
+[Click here to view 2020's previous SG Sale Packages](https://github.com/SynthSy/PSO2-Dictionary/wiki/Previous-SG-Sale-Packages-(2020-Edition))
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
