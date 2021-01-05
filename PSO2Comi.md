@@ -35,13 +35,13 @@ TODO
 | PSO2COMI Wall Sticker 2 | Puso ni Comi Wall Sticker 2 | ぷそ煮コミ壁シール２ | Room Decoration | No | [Middle](https://i.imgur.com/NscWYQx.png) |
 | PSO2COMI Wall Sticker 3 | Puso ni Comi Wall Sticker 3 | ぷそ煮コミ壁シール３| Room Decoration | No | [Right](https://i.imgur.com/NscWYQx.png) |
 | Hoodie Sticker | Jersey | ジャージー | Sticker | Yes! | [Click](https://i.imgur.com/pxasdTv.png) |
-| PSO2COMI Mitarashi Mat | na | jp | Room Decoration | No | [Click](debug) |
-| PSO2COMI Tetra Mat | na | jp | Room Decoration | No | [Click](debug) |
-| PSO2COMI Ichika Mat | na | jp | Room Decoration | No | [Click](debug) |
-| PSO2COMI Zect Mat | na | jp | Room Decoration | No | [Click](debug) |
-| PSO2COMI Makino Mat | na | jp | Room Decoration | No | [Click](debug) |
-| PSO2COMI Dolce Mat | na | jp | Room Decoration | No | [Click](debug) |
-| PSO2COMI Nekonomiya Mat | na | jp | Room Decoration| No | [Click](debug) |
-| PSO2COMI Swimsuit Mat | na | jp | Room Decoration | No | [Click](debug) |
-| PSO2COMI Visual Mat | na | jp | Room Decoration | Yes! | [Click](debug) |
-| PSO2☆CO-mmunication | na | jp | Type | Yes! | [Click](debug) |
+| PSO2COMI Mitarashi Mat | Puso ni Comi Mitarashi Mat | ぷそ煮コミみたらしマット | Room Decoration | No | [Click](https://i.imgur.com/VuAOQiE.png) |
+| PSO2COMI Tetra Mat | Puso ni Comi Tetra Mat | ぷそ煮コミテトラマット | Room Decoration | No | [Click](debug) |
+| PSO2COMI Ichika Mat | Puso ni Comi Ichika Mat | ぷそ煮コミイチカマット | Room Decoration | No | [Click](debug) |
+| PSO2COMI Zect Mat | Puso ni Comi Zect Mat | ぷそ煮コミゼクトマット | Room Decoration | No | [Click](debug) |
+| PSO2COMI Makino Mat | Puso ni Comi Makino Mat | ぷそ煮コミ牧野マット | Room Decoration | No | [Click](debug) |
+| PSO2COMI Dolce Mat | Puso ni Comi Dolce Mat | ぷそ煮コミドルチェマット | Room Decoration | No | [Click](debug) |
+| PSO2COMI Nekonomiya Mat | Puso ni Comi Nekonomiya Mat | ぷそ煮コミ猫ノ宮マット | Room Decoration| No | [Click](debug) |
+| PSO2COMI Swimsuit Mat | Puso ni Comi Swimsuit Mat | ぷそ煮コミ水着マット | Room Decoration | No | [Click](debug) |
+| PSO2COMI Visual Mat | ??? | ＣＤパッケージマット１４ | Room Decoration | Yes! | [Click](https://i.imgur.com/fhVaiVb.png) |
+| PSO2☆CO-mmunication | Nico☆mmunication | 煮コ☆ミュニケーション | Type | Yes! | [Click](https://www.youtube.com/watch?v=vV8fPcLhBSs) |
