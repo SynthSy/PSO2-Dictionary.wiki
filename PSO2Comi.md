@@ -11,6 +11,54 @@ TODO
 ## Trade in items
 
 | Official Name | Fan Name | JP Name | Type | Tradeable | Preview |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ARKS Sweatshirt M [Ba] | ARKS Jersey M [Ba] | アークスジャージーＭ[Ba] | Basewear | No | [Click here](https://www.google.com/search?q=%22アークスジャージーＭ[Ba]%22+pso2&tbm=isch) |
+| ARKS Sweatshirt F [Ba] | ARKS Jersey F [Ba] | アークスジャージーＦ[Ba] | Basewear | No | [Click here](https://www.google.com/search?q=%22アークスジャージーＦ[Ba]%22+pso2&tbm=isch) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
 | ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
