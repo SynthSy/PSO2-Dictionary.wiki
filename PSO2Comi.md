@@ -19,7 +19,7 @@ Originally, PSO2Comi was released as a web comic and then adapted into an anime 
 | Comic | Episode |
 | ------------- | ------------- |
 | [Comic 1](https://www.pso2.com/media/comic/episode-1) | [Episode 1 (Part 1)](https://www.youtube.com/watch?v=tsTOLczxfnA) |
-| [Comic 2](https://www.pso2.com/media/comic/episode-2) | [Episode 1 (Part 2)](https://www.youtube.com/watch?v=tsTOLczxfnA) |
+| [Comic 2](https://www.pso2.com/media/comic/episode-2) | [Episode 1 (Part 2)](https://youtu.be/tsTOLczxfnA?t=132) |
 
 ## Trade in items
 
