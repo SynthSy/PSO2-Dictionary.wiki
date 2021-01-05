@@ -29,19 +29,19 @@ TODO
 | Men's Makino Voice | All Male Makino Voice | 男性共通牧野ボイス | Voice | No | [Click](https://www.youtube.com/watch?v=VcA215A2ujg) |
 | Women's Dolce Voice | All Female Dolce Voice | 女性共通ドルチェボイス | Voice | No | [Click](https://www.youtube.com/watch?v=Qzi_4pqJh80) |
 | Women's Nekonomiya♪ Voice | All Female Nekonomiya♪ Voice | 女性共通猫ノ宮♪ボイス | Voice | No | [Click](https://www.youtube.com/watch?v=Xa1pWedh1zI) |
-| Mitarashi Poster | ?? | ?? | Type | Dunno | [Click](debug) |
-| Mitarashi & Zect Poster | ?? | ?? | Type | Dunno | [Click](debug) |
-| PSO2COMI Wall Sticker 1 | ?? | ?? | Type | Dunno | [Click](debug) |
-| PSO2COMI Wall Sticker 2 | ?? | ?? | Type | Dunno | [Click](debug) |
-| PSO2COMI Wall Sticker 3 | ?? | ?? | Type | Dunno | [Click](debug) |
+| Mitarashi Poster | ?? | ?? | Type | No | [Click](debug) |
+| Mitarashi & Zect Poster | ?? | ?? | Type | No | [Click](debug) |
+| PSO2COMI Wall Sticker 1 | ?? | ?? | Type | No | [Click](debug) |
+| PSO2COMI Wall Sticker 2 | ?? | ?? | Type | No | [Click](debug) |
+| PSO2COMI Wall Sticker 3 | ?? | ?? | Type | No | [Click](debug) |
 | Hoodie Sticker | ?? | ?? | Type | Yes | [Click](debug) |
-| PSO2COMI Mitarashi Mat | ?? | ?? | Type | Dunno | [Click](debug) |
-| PSO2COMI Tetra Mat | ?? | ?? | Type | Dunno | [Click](debug) |
-| PSO2COMI Ichika Mat | ?? | ?? | Type | Dunno | [Click](debug) |
-| PSO2COMI Zect Mat | ?? | ?? | Type | Dunno | [Click](debug) |
-| PSO2COMI Makino Mat | ?? | ?? | Type | Dunno | [Click](debug) |
-| PSO2COMI Dolce Mat | ?? | ?? | Type | Dunno | [Click](debug) |
-| PSO2COMI Nekonomiya Mat | ?? | ?? | Type | Dunno | [Click](debug) |
-| PSO2COMI Swimsuit Mat | ?? | ?? | Type | Dunno | [Click](debug) |
+| PSO2COMI Mitarashi Mat | ?? | ?? | Type | No | [Click](debug) |
+| PSO2COMI Tetra Mat | ?? | ?? | Type | No | [Click](debug) |
+| PSO2COMI Ichika Mat | ?? | ?? | Type | No | [Click](debug) |
+| PSO2COMI Zect Mat | ?? | ?? | Type | No | [Click](debug) |
+| PSO2COMI Makino Mat | ?? | ?? | Type | No | [Click](debug) |
+| PSO2COMI Dolce Mat | ?? | ?? | Type | No | [Click](debug) |
+| PSO2COMI Nekonomiya Mat | ?? | ?? | Type | No | [Click](debug) |
+| PSO2COMI Swimsuit Mat | ?? | ?? | Type | No | [Click](debug) |
 | PSO2COMI Visual Mat | ?? | ?? | Type | Yes | [Click](debug) |
 | PSO2☆CO-mmunication | ?? | ?? | Type | Yes | [Click](debug) |
