@@ -1,4 +1,4 @@
-## PSO2Comi (Puso Ni Comi) Memory Exchange Shop
+## PSO2Comi (Puso Ni Comi in JP) Memory Exchange
 
 You can exchange PSO2Comi badges in this shop. It's located on the second floor, talk to Nanon and select ``Exchange Memory`` -> ``Exchange PSO2Comi Memorys``. These are a **limited currency**, so choose wisely - We don't know how many of these badges we will get. 
 
@@ -10,7 +10,14 @@ You can currently only get these memories (for Global) by getting codes from the
 |1YLH Y5C9 G3VW 3LN3 | 1/4/2021 |
 
 ## Comics/Episodes
-TODO
+
+Originally, PSO2Comi was released as a web comic and then adapted into an anime series.
+We've listed the comics and corresponding episodes here.
+
+| Comic | Episode |
+| ------------- | ------------- |
+| [Comic 1](https://www.pso2.com/media/comic/episode-1) | [Episode 1 (Part 1)](https://www.youtube.com/watch?v=tsTOLczxfnA) |
+| [Comic 2](https://www.pso2.com/media/comic/episode-2) | [Episode 1 (Part 2)](https://www.youtube.com/watch?v=tsTOLczxfnA) |
 
 ## Trade in items
 
