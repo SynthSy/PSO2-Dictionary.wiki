@@ -37,17 +37,17 @@ Default table:
 
 -->
 
-## 1/4/2020
+## 1/5/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 189: Fan 1 | 189 "Fanning 1" | 189「扇ぐ１」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=rT_HPttAJxA) |
-| Perky Bunny Band: Black | Black Standing Bunny Ear Band | ブラック立ちうさ耳バンド | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1810.html) |
-| Worldly Maiden: Shadow | Himenagi Seikai Shadow | ヒメナギセイカイ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ヒメナギセイカイ影%22+pso2&tbm=isch) |
-| Paw Gloves: Brown | Brown Paw Mittens | 肉球手袋　茶 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22肉球手袋茶%22+pso2&tbm=isch) |
-| Uncle Sam Suit: Moon | Uncle Sam Suit: Moon | アンクル・サムスーツ月 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アンクル・サムスーツ月%22+pso2&tbm=isch) |
-| Tail: Black | Black Tail | ブラックテイル | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-320.html) |
-| Shield Wings | Shield Wings | シールドウィング | Accessory | 160 | [Click here](https://www.google.com/search?q=%22シールドウィング%22+pso2&tbm=isch) |
+| Skull Chestpiece | Breast Skull | ブレストスカル | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ブレストスカル%22+pso2&tbm=isch) |
+| Bunny Suit: Madder | Bunny Suit Madder | バニースーツ茜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22バニースーツ茜%22+pso2&tbm=isch) |
+| Garter Fishnet Tights: White | White Garter and Fishnet Tights | ガーター付き網タイツ　白 | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22ガーター付き網タイツ白%22+pso2&tbm=isch) |
+| Simple Ribbon: Red | Red Simple Ribbon | シンプルリボン　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シンプルリボン赤%22+pso2&tbm=isch) |
+| Perky Bunny Band | Standing Bunny Ear Band | 立ちうさ耳バンド | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-455.html) |
+| 27: Dance 4 | 27 "Dance 4" | 27「ダンス４」 | Type | 100 | [Click here](https://www.youtube.com/watch?v=gtLKgcpc6eg) |
+| Crafter's Cape B | Crafter's Cloak B | クラフターズマントＢ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1389.html) |
 
 
 <!---
@@ -102,6 +102,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 1/4/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 189: Fan 1 | 189 "Fanning 1" | 189「扇ぐ１」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=rT_HPttAJxA) |
+| Perky Bunny Band: Black | Black Standing Bunny Ear Band | ブラック立ちうさ耳バンド | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1810.html) |
+| Worldly Maiden: Shadow | Himenagi Seikai Shadow | ヒメナギセイカイ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ヒメナギセイカイ影%22+pso2&tbm=isch) |
+| Paw Gloves: Brown | Brown Paw Mittens | 肉球手袋　茶 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22肉球手袋茶%22+pso2&tbm=isch) |
+| Uncle Sam Suit: Moon | Uncle Sam Suit: Moon | アンクル・サムスーツ月 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アンクル・サムスーツ月%22+pso2&tbm=isch) |
+| Tail: Black | Black Tail | ブラックテイル | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-320.html) |
+| Shield Wings | Shield Wings | シールドウィング | Accessory | 160 | [Click here](https://www.google.com/search?q=%22シールドウィング%22+pso2&tbm=isch) |
 
 
 ## 1/3/2020
