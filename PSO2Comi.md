@@ -18,7 +18,7 @@ TODO
 | ARKS Sweatshirt F [Ou] | ARKS Jersey F [Ou] | アークスジャージーＦ[Ou] | Outerwear | Yes | [Click here](https://www.google.com/search?q=%22アークスジャージーＦ[Ou]%22+pso2&tbm=isch) |
 | Dolce Hair | Dolce Hair | ドルチェヘアー | Hairstyle | No | [Click here](https://www.google.com/search?q=%22ドルチェヘアー%22+pso2&tbm=isch) |
 | § Ichika § Hair | §Ichika§ Hair | §イチカ§ヘアー | Hairstyle | No | [Click here](https://www.google.com/search?q=%22§イチカ§ヘアー%22+pso2&tbm=isch) |
-| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| 487: Ichika & Tetra Pose | 487 "Ichika & Tetra Pose" | 487「イチカ＆テトラポーズ」 | Emote | No | [Click here](https://www.youtube.com/watch?v=HVyJDkZYJuw) |
 | ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
 | ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
 | ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
