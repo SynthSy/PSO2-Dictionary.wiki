@@ -22,13 +22,13 @@ TODO
 | 486: PSO2COMI Character Pose | 486 "Puso ni Character Pose" | 486「ぷそ煮キャラポーズ」 | Emote | Yes | [Click](https://www.youtube.com/watch?v=QHeEKMBcWLU) |
 | 544: PSO2COMI Signboard | 544 "Puso ni End Card" | 544「ぷそ煮エンドカード」 | Emote | Yes | [Click](https://youtu.be/EjbygaiLNOU?t=15) |
 | 608: Zect & Mitarashi | 608 "Zect & Mitarashi" | 608「ゼクト＆みたらし」 | Emote | Yes | [Click](https://www.youtube.com/watch?v=6_ZQ-qjOxyc) |
-| Woman's Mitarashi Voice | All Female Mitarashi Voice | 女性共通みたらしボイス | Voice Ticket | No | [Click](https://www.youtube.com/watch?v=QeOCHquFR34) |
-| ?? | ?? | ?? | Type | Dunno | [Click](debug) |
-| ?? | ?? | ?? | Type | Dunno | [Click](debug) |
-| ?? | ?? | ?? | Type | Dunno | [Click](debug) |
-| ?? | ?? | ?? | Type | Dunno | [Click](debug) |
-| ?? | ?? | ?? | Type | Dunno | [Click](debug) |
-| ?? | ?? | ?? | Type | Dunno | [Click](debug) |
+| Women's Mitarashi Voice | All Female Mitarashi Voice | 女性共通みたらしボイス | Voice | No | [Click](https://www.youtube.com/watch?v=QeOCHquFR34) |
+| Women's Tetra Voice | All Female Tetra Voice | 女性共通テトラボイス | Voice | No | [Click](https://www.youtube.com/watch?v=oGDSarI4fb4) |
+| Men's § Ichika § Voice | All Male §Ichika§ Voice | 男性共通§イチカ§ボイス | Voice | No | [Click](https://www.youtube.com/watch?v=sI73yIABjs4&t=3s) |
+| ?? | ?? | ?? | Voice | No | [Click](debug) |
+| ?? | ?? | ?? | Voice | No | [Click](debug) |
+| ?? | ?? | ?? | Voice | No | [Click](debug) |
+| ?? | ?? | ?? | Voice | No | [Click](debug) |
 | ?? | ?? | ?? | Type | Dunno | [Click](debug) |
 | ?? | ?? | ?? | Type | Dunno | [Click](debug) |
 | ?? | ?? | ?? | Type | Dunno | [Click](debug) |
