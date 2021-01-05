@@ -20,7 +20,7 @@ TODO
 | § Ichika § Hair | §Ichika§ Hair | §イチカ§ヘアー | Hairstyle | No | [Click here](https://www.google.com/search?q=%22§イチカ§ヘアー%22+pso2&tbm=isch) |
 | 487: Ichika & Tetra Pose | 487 "Ichika & Tetra Pose" | 487「イチカ＆テトラポーズ」 | Emote | No | [Click here](https://www.youtube.com/watch?v=HVyJDkZYJuw) |
 | 486: PSO2COMI Character Pose | 486 "Puso ni Character Pose" | 486「ぷそ煮キャラポーズ」 | Emote | Yes | [Click here](https://www.youtube.com/watch?v=QHeEKMBcWLU) |
-| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| 544: PSO2COMI Signboard | 544 "Puso ni End Card" | 544「ぷそ煮エンドカード」 | Emote | Yes | [Click here](https://youtu.be/EjbygaiLNOU?t=15) |
 | ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
 | ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
 | ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
