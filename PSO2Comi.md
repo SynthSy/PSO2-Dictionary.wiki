@@ -25,10 +25,10 @@ TODO
 | Women's Mitarashi Voice | All Female Mitarashi Voice | 女性共通みたらしボイス | Voice | No | [Click](https://www.youtube.com/watch?v=QeOCHquFR34) |
 | Women's Tetra Voice | All Female Tetra Voice | 女性共通テトラボイス | Voice | No | [Click](https://www.youtube.com/watch?v=oGDSarI4fb4) |
 | Men's § Ichika § Voice | All Male §Ichika§ Voice | 男性共通§イチカ§ボイス | Voice | No | [Click](https://www.youtube.com/watch?v=sI73yIABjs4&t=3s) |
-| ?? | ?? | ?? | Voice | No | [Click](debug) |
-| ?? | ?? | ?? | Voice | No | [Click](debug) |
-| ?? | ?? | ?? | Voice | No | [Click](debug) |
-| ?? | ?? | ?? | Voice | No | [Click](debug) |
+| Men's Zect Voice | All Male Zect Voice | 男性共通ゼクトボイス | Voice | No | [Click](https://www.youtube.com/watch?v=YkmYtyFDAyo) |
+| Men's Makino Voice | All Male Makino Voice | 男性共通牧野ボイス | Voice | No | [Click](https://www.youtube.com/watch?v=VcA215A2ujg) |
+| Women's Dolce Voice | All Female Dolce Voice | 女性共通ドルチェボイス | Voice | No | [Click](https://www.youtube.com/watch?v=Qzi_4pqJh80) |
+| Women's Nekonomiya♪ Voice | All Female Nekonomiya♪ Voice | 女性共通猫ノ宮♪ボイス | Voice | No | [Click](https://www.youtube.com/watch?v=Xa1pWedh1zI) |
 | ?? | ?? | ?? | Type | Dunno | [Click](debug) |
 | ?? | ?? | ?? | Type | Dunno | [Click](debug) |
 | ?? | ?? | ?? | Type | Dunno | [Click](debug) |
