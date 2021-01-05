@@ -16,8 +16,8 @@ TODO
 | ARKS Sweatshirt F [Ba] | ARKS Jersey F [Ba] | アークスジャージーＦ[Ba] | Basewear | No | [Click here](https://www.google.com/search?q=%22アークスジャージーＦ[Ba]%22+pso2&tbm=isch) |
 | ARKS Sweatshirt M [Ou] | ARKS Jersey M [Ou] | アークスジャージーＭ[Ou] | Outerwear | Yes | [Click here](https://www.google.com/search?q=%22アークスジャージーＭ[Ou]%22+pso2&tbm=isch) |
 | ARKS Sweatshirt F [Ou] | ARKS Jersey F [Ou] | アークスジャージーＦ[Ou] | Outerwear | Yes | [Click here](https://www.google.com/search?q=%22アークスジャージーＦ[Ou]%22+pso2&tbm=isch) |
-| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
-| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| Dolce Hair | Dolce Hair | ドルチェヘアー | Hairstyle | No | [Click here](https://www.google.com/search?q=%22ドルチェヘアー%22+pso2&tbm=isch) |
+| § Ichika § Hair | §Ichika§ Hair | §イチカ§ヘアー | Hairstyle | No | [Click here](https://www.google.com/search?q=%22§イチカ§ヘアー%22+pso2&tbm=isch) |
 | ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
 | ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
 | ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
