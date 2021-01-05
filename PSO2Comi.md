@@ -5,14 +5,16 @@ You can exchange PSO2Comi badges in this shop. It's located on the second floor,
 You can currently only get these memories (for Global) by getting codes from the [official website's comic page.](https://www.pso2.com/media/comic).
 
 ## Codes
+
+Enter these codes at the Visiphone under ``Item Codes``.
+
 | Code | Release Date |
 | ------------- | ------------- |
 |1YLH Y5C9 G3VW 3LN3 | 1/4/2021 |
 
 ## Comics/Episodes
 
-Originally, PSO2Comi was released as a web comic and then adapted into an anime series.
-We've listed the comics and corresponding episodes here.
+Originally, PSO2Comi was released as a web comic and then adapted into an anime series. We've listed the comics and corresponding episodes here.
 
 | Comic | Episode |
 | ------------- | ------------- |
