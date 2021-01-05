@@ -21,8 +21,8 @@ TODO
 | 487: Ichika & Tetra Pose | 487 "Ichika & Tetra Pose" | 487「イチカ＆テトラポーズ」 | Emote | No | [Click here](https://www.youtube.com/watch?v=HVyJDkZYJuw) |
 | 486: PSO2COMI Character Pose | 486 "Puso ni Character Pose" | 486「ぷそ煮キャラポーズ」 | Emote | Yes | [Click here](https://www.youtube.com/watch?v=QHeEKMBcWLU) |
 | 544: PSO2COMI Signboard | 544 "Puso ni End Card" | 544「ぷそ煮エンドカード」 | Emote | Yes | [Click here](https://youtu.be/EjbygaiLNOU?t=15) |
-| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
-| ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
+| 608: Zect & Mitarashi | 608 "Zect & Mitarashi" | 608「ゼクト＆みたらし」 | Emote | Yes | [Click here](https://www.youtube.com/watch?v=6_ZQ-qjOxyc) |
+| Woman's Mitarashi Voice | All Female Mitarashi Voice | 女性共通みたらしボイス | Voice Ticket | No | [Click here](https://www.youtube.com/watch?v=QeOCHquFR34) |
 | ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
 | ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
 | ?? | ?? | ?? | Type | Dunno | [Click here](debug) |
