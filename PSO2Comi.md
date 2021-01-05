@@ -57,4 +57,4 @@ Originally, PSO2Comi was released as a web comic and then adapted into an anime 
 | PSO2COMI Nekonomiya Mat | Puso ni Comi Nekonomiya Mat | ぷそ煮コミ猫ノ宮マット | Room Decoration| No | [Click](https://i.imgur.com/IFKIPpQ.png) |
 | PSO2COMI Swimsuit Mat | Puso ni Comi Swimsuit Mat | ぷそ煮コミ水着マット | Room Decoration | No | [Click](https://i.imgur.com/bglKPov.png) |
 | PSO2COMI Visual Mat | ??? | ＣＤパッケージマット１４ | Room Decoration | Yes! | [Click](https://i.imgur.com/fhVaiVb.png) |
-| PSO2☆CO-mmunication | Nico☆mmunication | 煮コ☆ミュニケーション | Type | Yes! | [Click](https://www.youtube.com/watch?v=vV8fPcLhBSs) |
+| PSO2☆CO-mmunication | Nico☆mmunication | 煮コ☆ミュニケーション | Type | Yes! | [Click](https://www.youtube.com/watch?v=-VaL6YE0Cxg) |
