@@ -3,6 +3,7 @@
 ## Codes
 | Code | Release Date |
 | ------------- | ------------- |
+|1YLH Y5C9 G3VW 3LN3 | 1/4/2021 |
 
 ## Comics/Episodes
 
