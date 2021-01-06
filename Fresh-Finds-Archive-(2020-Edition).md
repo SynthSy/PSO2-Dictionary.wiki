@@ -1583,12 +1583,6 @@ JP Name: ??
 
 Fan Name: Airy Summer Dress Snow Set C
 
-### Please note that the following items were confirmed tradeable on the player market (but later fixed):
-* Airy Summer Dress: Snow
-* Laced Leggings: Black
-* Seashell Earrings: Blue
-* Hibiscus
-
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -1605,9 +1599,6 @@ This purchase includes the following item(s):
 JP Name: アクティブキャミセット
 
 Fan Name: Active Camisole Set
-
-### Please note that the following items were confirmed tradeable on the player market (but later fixed):
-* Active Camisole
 
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
@@ -2758,7 +2749,6 @@ JP Name: ケンランバカマ
 
 Fan Name: Kenran Bakama
 
-PLEASE NOTE: According to the JP in the game, this is the original Dazzling Hakama set, which includes the Outward Curls Long hair. There is a second set that includes a different hairstyle, but this is specifically called the Dazzling Hakama B set. So again, according to what the game says, this package should include the following items:
 | Official Translation  | Fan Translation | Japanese Name | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- |
 | Dazzling Hakama  | Kenran Bakama | ケンランバカマ | [Click here](https://www.google.com/search?q="ケンランバカマ"+pso2&tbm=isch) |
@@ -2774,8 +2764,6 @@ PLEASE NOTE: According to the JP in the game, this is the original Dazzling Haka
 | Fur Earrings: White | White Fur Earrings | ホワイトファーイヤリング | 80 | [Click here](https://www.google.com/search?q="ホワイトファーイヤリング"+pso2&tbm=isch) |
 
 ## 4/26/2020
-
-**PLEASE NOTE: The Edel Zellen: Sun preview picture appears to be wrong - The Sun variant is black dyed by default, not white.**
 
 | Official Name | Fan Name | JP Name | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
