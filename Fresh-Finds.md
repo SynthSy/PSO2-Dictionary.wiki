@@ -37,17 +37,17 @@ Default table:
 
 -->
 
-## 1/5/2020
+## 1/6/2020
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Skull Chestpiece | Breast Skull | ブレストスカル | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ブレストスカル%22+pso2&tbm=isch) |
-| Bunny Suit: Madder | Bunny Suit Madder | バニースーツ茜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22バニースーツ茜%22+pso2&tbm=isch) |
-| Garter Fishnet Tights: White | White Garter and Fishnet Tights | ガーター付き網タイツ　白 | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22ガーター付き網タイツ白%22+pso2&tbm=isch) |
-| Simple Ribbon: Red | Red Simple Ribbon | シンプルリボン　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シンプルリボン赤%22+pso2&tbm=isch) |
-| Perky Bunny Band | Standing Bunny Ear Band | 立ちうさ耳バンド | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-455.html) |
-| 27: Dance 4 | 27 "Dance 4" | 27「ダンス４」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=gtLKgcpc6eg) |
-| Crafter's Cape B | Crafter's Cloak B | クラフターズマントＢ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1389.html) |
+| Worldly Maiden | Himenagi Seikai | ヒメナギセイカイ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ヒメナギセイカイ%22+pso2&tbm=isch) |
+| * White Harvest | ＊White Harvest| ＊ホワイトハーベスト| Camo| 160 | [Click here](https://www.google.com/search?q=%22＊ホワイトハーベスト%22+pso2&tbm=isch) |
+| Hexagon Eyes (L) | Hexagon Eyes L | 六角形瞳　大 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22六角形瞳大%22+pso2&tbm=isch) |
+| Ornamental Hairpin: Blue | Blue Hairpin | 青かんざし | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-11.html) |
+| Uncle Sam Suit: Shadow | Uncle Sam Suit: Shadow | アンクル・サムスーツ影 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アンクル・サムスーツ影%22+pso2&tbm=isch) |
+| Antique Wings | Antique Wings | アンティークウィング | Accessory | 160 | [Click here](https://www.google.com/search?q=%22アンティークウィング%22+pso2&tbm=isch) |
+| Restraint Mask | Restraint Mask | 拘束マスク | Accessory | 80 | [Click here](https://www.google.com/search?q=%22拘束マスク%22+pso2&tbm=isch) |
 
 
 <!---
@@ -102,6 +102,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 1/5/2020
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Skull Chestpiece | Breast Skull | ブレストスカル | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ブレストスカル%22+pso2&tbm=isch) |
+| Bunny Suit: Madder | Bunny Suit Madder | バニースーツ茜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22バニースーツ茜%22+pso2&tbm=isch) |
+| Garter Fishnet Tights: White | White Garter and Fishnet Tights | ガーター付き網タイツ　白 | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22ガーター付き網タイツ白%22+pso2&tbm=isch) |
+| Simple Ribbon: Red | Red Simple Ribbon | シンプルリボン　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シンプルリボン赤%22+pso2&tbm=isch) |
+| Perky Bunny Band | Standing Bunny Ear Band | 立ちうさ耳バンド | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-455.html) |
+| 27: Dance 4 | 27 "Dance 4" | 27「ダンス４」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=gtLKgcpc6eg) |
+| Crafter's Cape B | Crafter's Cloak B | クラフターズマントＢ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1389.html) |
 
 ## 1/4/2020
 
