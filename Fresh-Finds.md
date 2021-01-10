@@ -37,7 +37,7 @@ Default table:
 
 -->
 
-## 1/10/2020
+## 1/10/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -48,8 +48,6 @@ Default table:
 | Roller Diner: Sun | Roller Diner: Sun | ローラーダイナー陽 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ローラーダイナー陽%22+pso2&tbm=isch) |
 | Cat-Eared Cap A | Cat Ear Cap A | ネコ耳キャップＡ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1593.html) |
 | Reading Eye: Blue | Blue Reading Eye | リーディングアイ　青 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22リーディングアイ青%22+pso2&tbm=isch) |
-
-
 
 <!---
 Default weekly:
@@ -104,7 +102,7 @@ This purchase includes the following item(s):
 <details>
   <summary>Click to view previous Fresh Finds</summary>
 
-## 1/9/2020
+## 1/9/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -116,7 +114,7 @@ This purchase includes the following item(s):
 | Braided Half Updo | Braided Half Up | 編みこみハーフアップ | Hairstyle | 160 | [Click here](https://www.google.com/search?q="編みこみハーフアップ"+pso2&tbm=isch) |
 
 
-## 1/8/2020
+## 1/8/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -128,7 +126,7 @@ This purchase includes the following item(s):
 | Pilgrim Dress: Grace | Pilgrim Dress: Grace | ピルグリムドレス雅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ピルグリムドレス雅%22+pso2&tbm=isch) |
 | 211: Side Step | 211 "Sidestep Drill" | 211「反復横跳び」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=RjuoUmkh-Bo) |
 
-## 1/7/2020
+## 1/7/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -139,7 +137,7 @@ This purchase includes the following item(s):
 | Gothic Claws: Black | Black Gothic Claws | ゴシッククロウ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシッククロウ黒%22+pso2&tbm=isch) |
 | Long Beast Ears | Long Beast Ears | ロング獣耳 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ロング獣耳%22+pso2&tbm=isch) |
 
-## 1/6/2020
+## 1/6/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -151,7 +149,7 @@ This purchase includes the following item(s):
 | Antique Wings | Antique Wings | アンティークウィング | Accessory | 160 | [Click here](https://www.google.com/search?q=%22アンティークウィング%22+pso2&tbm=isch) |
 | Restraint Mask | Restraint Mask | 拘束マスク | Accessory | 80 | [Click here](https://www.google.com/search?q=%22拘束マスク%22+pso2&tbm=isch) |
 
-## 1/5/2020
+## 1/5/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -163,7 +161,7 @@ This purchase includes the following item(s):
 | 27: Dance 4 | 27 "Dance 4" | 27「ダンス４」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=gtLKgcpc6eg) |
 | Crafter's Cape B | Crafter's Cloak B | クラフターズマントＢ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1389.html) |
 
-## 1/4/2020
+## 1/4/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -176,7 +174,7 @@ This purchase includes the following item(s):
 | Shield Wings | Shield Wings | シールドウィング | Accessory | 160 | [Click here](https://www.google.com/search?q=%22シールドウィング%22+pso2&tbm=isch) |
 
 
-## 1/3/2020
+## 1/3/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -187,7 +185,7 @@ This purchase includes the following item(s):
 | Cat-Eared Cap B | Cat Ear Cap B | ネコ耳キャップＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1594.html) |
 | Waist Ribbon A | Waist Ribbon A | ウェストリボンＡ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1597.html) |
 
-## 1/2/2020
+## 1/2/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -200,7 +198,7 @@ This purchase includes the following item(s):
 | Chinese Dress | China Dress | チャイナドレス | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22チャイナドレス%22+pso2&tbm=isch) |
 | Chinese Bun | China Chignon | チャイナシニヨン | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22チャイナシニヨン%22+pso2&tbm=isch) |
 
-## 1/1/2020
+## 1/1/2021
 
 Happy new year!
 
