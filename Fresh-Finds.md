@@ -37,17 +37,17 @@ Default table:
 
 -->
 
-## 1/10/2021
+## 1/11/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Lopsided Bunny Band | Drooping Bunny Ear Band | 片たれうさ耳バンド | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-456.html) |
-| Bunny Suit: Snow | Bunny Suit Snow | バニースーツ雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22バニースーツ雪%22+pso2&tbm=isch) |
-| Pink Scarf | Pink Scarf | ピンクスカーフ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-647.html) |
-| Pastry Chef Cap C | Pastry Cap C | パティシエキャップＣ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-525.html) |
-| Roller Diner: Sun | Roller Diner: Sun | ローラーダイナー陽 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ローラーダイナー陽%22+pso2&tbm=isch) |
-| Cat-Eared Cap A | Cat Ear Cap A | ネコ耳キャップＡ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1593.html) |
-| Reading Eye: Blue | Blue Reading Eye | リーディングアイ　青 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22リーディングアイ青%22+pso2&tbm=isch) |
+| 76: Dance 16 | 76 "Dance 16" | 76「ダンス１６」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=xkMav23Hjb8) |
+| Divine Dancer: Sky | Kanagi Maihime Sky | カナギマイヒメ空 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カナギマイヒメ空%22+pso2&tbm=isch) |
+| Rappy Mask B | Rappy Mask B | ラッピーおめんＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-306.html) |
+| Floral Ribbon: Lime | Lime Oriental Ribbon | ライムオリエンタルリボン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-366.html) |
+| Leg Devil Wings | Leg Devil Wings | レッグデビルウィング | Accessory | 160 | [Click here](https://www.google.com/search?q=%22レッグデビルウィング%22+pso2&tbm=isch) |
+| Perky Bunny Band | Standing Bunny Ear Band | 立ちうさ耳バンド | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-455.html) |
+| 23: Show off Back | 23 "Back Pride" | 23「背中自慢」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=bD8NzGXVHpM) |
 
 <!---
 Default weekly:
@@ -101,6 +101,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 1/10/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Lopsided Bunny Band | Drooping Bunny Ear Band | 片たれうさ耳バンド | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-456.html) |
+| Bunny Suit: Snow | Bunny Suit Snow | バニースーツ雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22バニースーツ雪%22+pso2&tbm=isch) |
+| Pink Scarf | Pink Scarf | ピンクスカーフ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-647.html) |
+| Pastry Chef Cap C | Pastry Cap C | パティシエキャップＣ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-525.html) |
+| Roller Diner: Sun | Roller Diner: Sun | ローラーダイナー陽 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ローラーダイナー陽%22+pso2&tbm=isch) |
+| Cat-Eared Cap A | Cat Ear Cap A | ネコ耳キャップＡ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1593.html) |
+| Reading Eye: Blue | Blue Reading Eye | リーディングアイ　青 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22リーディングアイ青%22+pso2&tbm=isch) |
 
 ## 1/9/2021
 
