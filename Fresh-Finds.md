@@ -37,17 +37,17 @@ Default table:
 
 -->
 
-## 1/13/2021
+## 1/14/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Evolution Device: Lillipan | Evo. Device/Lillipan | 進化デバイス／リリーパ | Mag Evolution Device | 160 | [Click here](https://www.google.com/search?q=%22進化デバイス／リリーパ%22+pso2&tbm=isch) |
-| Lilli-Pal B | Mr. Lillipan B | リリーパさんＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22リリーパさんＢ%22+pso2&tbm=isch) |
-| Sacred Exorcist: Shadow | Kagura Shizume Shadow | カグラシズメ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カグラシズメ影%22+pso2&tbm=isch) |
-| Perky Bunny Ears: White | White Standing Bunny Ears | ホワイト立ちうさ耳 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-454.html) |
-| Perky Bunny Band | Standing Bunny Ear Band | 立ちうさ耳バンド | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-455.html) |
-| Lillipan Hood | Lillipan Hood | リリーパフード | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-534.html) |
-
+| Blessed Dancer | Hafuri Maihime | ハフリマイヒメ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ハフリマイヒメ%22+pso2&tbm=isch) |
+| Hexagon Eyes (S) | Hexagon Eyes S | 六角形瞳　小 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22六角形瞳小%22+pso2&tbm=isch) |
+| White Side Ribbon | White Side Ribbon | ホワイトサイドリボン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-376.html) |
+| Striped Casquette Hat: Grey | Gray Border Casquette | ボーダーキャスケット　灰 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ボーダーキャスケット灰%22+pso2&tbm=isch) |
+| Roller Diner: Shadow | Roller Diner: Shadow | ローラーダイナー影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ローラーダイナー影%22+pso2&tbm=isch) |
+| Lower Wings: White | White Under Wings | アンダーウィング　白 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22アンダーウィング白%22+pso2&tbm=isch) |
+| Cross Eyes: Black (L) | Black Cross Eyes Large | ブラッククロスアイ　大 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22ブラッククロスアイ大%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -101,6 +101,17 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 1/13/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Evolution Device: Lillipan | Evo. Device/Lillipan | 進化デバイス／リリーパ | Mag Evolution Device | 160 | [Click here](https://www.google.com/search?q=%22進化デバイス／リリーパ%22+pso2&tbm=isch) |
+| Lilli-Pal B | Mr. Lillipan B | リリーパさんＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22リリーパさんＢ%22+pso2&tbm=isch) |
+| Sacred Exorcist: Shadow | Kagura Shizume Shadow | カグラシズメ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カグラシズメ影%22+pso2&tbm=isch) |
+| Perky Bunny Ears: White | White Standing Bunny Ears | ホワイト立ちうさ耳 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-454.html) |
+| Perky Bunny Band | Standing Bunny Ear Band | 立ちうさ耳バンド | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-455.html) |
+| Lillipan Hood | Lillipan Hood | リリーパフード | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-534.html) |
 
 ## 1/12/2021
 
