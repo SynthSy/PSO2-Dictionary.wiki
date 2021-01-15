@@ -37,17 +37,16 @@ Default table:
 
 -->
 
-## 1/14/2021
+## 1/15/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Blessed Dancer | Hafuri Maihime | ハフリマイヒメ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ハフリマイヒメ%22+pso2&tbm=isch) |
-| Hexagon Eyes (S) | Hexagon Eyes S | 六角形瞳　小 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22六角形瞳小%22+pso2&tbm=isch) |
-| White Side Ribbon | White Side Ribbon | ホワイトサイドリボン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-376.html) |
-| Striped Casquette Hat: Grey | Gray Border Casquette | ボーダーキャスケット　灰 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ボーダーキャスケット灰%22+pso2&tbm=isch) |
-| Roller Diner: Shadow | Roller Diner: Shadow | ローラーダイナー影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ローラーダイナー影%22+pso2&tbm=isch) |
-| Lower Wings: White | White Under Wings | アンダーウィング　白 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22アンダーウィング白%22+pso2&tbm=isch) |
-| Cross Eyes: Black (L) | Black Cross Eyes Large | ブラッククロスアイ　大 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22ブラッククロスアイ大%22+pso2&tbm=isch) |
+| Wing Cloak: Red | Red Wing Cloak | レッドウィングマント | Accessory | 160 | [Click here](https://www.google.com/search?q=%22レッドウィングマント%22+pso2&tbm=isch) |
+| Key Earrings | Key Earrings | キーイヤリング | Accessory | 80 | [Click here](https://www.google.com/search?q=%22キーイヤリング%22+pso2&tbm=isch) |
+| Divine Dancer: Shadow | Kanagi Maihime Shadow | カナギマイヒメ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カナギマイヒメ影%22+pso2&tbm=isch) |
+| Stuffed Hat: Black | Black Stuffed Toy Hat | ぬいぐるみハット　黒 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ぬいぐるみハット黒%22+pso2&tbm=isch) |
+| Cursed Coat F | Cursed Coat F | カースドコートＦ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カースドコートＦ%22+pso2&tbm=isch) |
+| Cursed Layer | Cursed Layer | カースドレイヤー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22カースドレイヤー%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -101,6 +100,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 1/14/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Blessed Dancer | Hafuri Maihime | ハフリマイヒメ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ハフリマイヒメ%22+pso2&tbm=isch) |
+| Hexagon Eyes (S) | Hexagon Eyes S | 六角形瞳　小 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22六角形瞳小%22+pso2&tbm=isch) |
+| White Side Ribbon | White Side Ribbon | ホワイトサイドリボン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-376.html) |
+| Striped Casquette Hat: Grey | Gray Border Casquette | ボーダーキャスケット　灰 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ボーダーキャスケット灰%22+pso2&tbm=isch) |
+| Roller Diner: Shadow | Roller Diner: Shadow | ローラーダイナー影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ローラーダイナー影%22+pso2&tbm=isch) |
+| Lower Wings: White | White Under Wings | アンダーウィング　白 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22アンダーウィング白%22+pso2&tbm=isch) |
+| Cross Eyes: Black (L) | Black Cross Eyes Large | ブラッククロスアイ　大 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22ブラッククロスアイ大%22+pso2&tbm=isch) |
 
 ## 1/13/2021
 
