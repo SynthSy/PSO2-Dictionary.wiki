@@ -37,16 +37,16 @@ Default table:
 
 -->
 
-## 1/15/2021
+## 1/17/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Wing Cloak: Red | Red Wing Cloak | レッドウィングマント | Accessory | 160 | [Click here](https://www.google.com/search?q=%22レッドウィングマント%22+pso2&tbm=isch) |
-| Key Earrings | Key Earrings | キーイヤリング | Accessory | 80 | [Click here](https://www.google.com/search?q=%22キーイヤリング%22+pso2&tbm=isch) |
-| Divine Dancer: Shadow | Kanagi Maihime Shadow | カナギマイヒメ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カナギマイヒメ影%22+pso2&tbm=isch) |
-| Stuffed Hat: Black | Black Stuffed Toy Hat | ぬいぐるみハット　黒 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ぬいぐるみハット黒%22+pso2&tbm=isch) |
-| Cursed Coat F | Cursed Coat F | カースドコートＦ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カースドコートＦ%22+pso2&tbm=isch) |
-| Cursed Layer | Cursed Layer | カースドレイヤー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22カースドレイヤー%22+pso2&tbm=isch) |
+| Flame Wheel | Flame Wheel | 火炎輪 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22火炎輪%22+pso2&tbm=isch) |
+| Perched Horned Owl | Shoulder Horned Owl | 肩乗せミミズク | Accessory | 160 | [Click here](https://www.google.com/search?q=%22肩乗せミミズク%22+pso2&tbm=isch) |
+| Blessed Dancer: Shadow | Hafuri Maihime Shadow | ハフリマイヒメ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ハフリマイヒメ影%22+pso2&tbm=isch) |
+| Reading Eye: Purple | Purple Reading Eye | リーディングアイ　紫 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22リーディングアイ紫%22+pso2&tbm=isch) |
+| Cat-Eared Cap B | Cat Ear Cap B | ネコ耳キャップＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1594.html) |
+| Waist Ribbon A | Waist Ribbon A | ウェストリボンＡ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1597.html) |
 
 <!---
 Default weekly:
@@ -100,6 +100,31 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 1/16/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Puppy Head-Mount | Head-Riding Puppy | 頭乗り子犬 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22頭乗り子犬%22+pso2&tbm=isch) |
+| Heroic Headband: Red | Red Hero Headband | ヒーローハチマキ　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ヒーローハチマキ赤%22+pso2&tbm=isch) |
+| Worldly Maiden: Ruby | Himenagi Seikai Crimson | ヒメナギセイカイ紅 | Female Outfit (Not Dyeable)| 400 | [Click here](https://www.google.com/search?q=%22ヒメナギセイカイ紅%22+pso2&tbm=isch) |
+| Rose Ribbon Corsage: White | White Rose Ribbon Corsage | ローズリボンコサージュ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ローズリボンコサージュ白%22+pso2&tbm=isch) |
+| Perky Bunny Band | Standing Bunny Ear Band | 立ちうさ耳バンド | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-455.html) |
+| Pilgrim Dress: Sakura | Pilgrim Dress: Sakura | ピルグリムドレス桜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ピルグリムドレス桜%22+pso2&tbm=isch) |
+| Chinese Dress | China Dress | チャイナドレス | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22チャイナドレス%22+pso2&tbm=isch) |
+| Chinese Bun | China Chignon | チャイナシニヨン | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22チャイナシニヨン%22+pso2&tbm=isch) |
+
+## 1/15/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Wing Cloak: Red | Red Wing Cloak | レッドウィングマント | Accessory | 160 | [Click here](https://www.google.com/search?q=%22レッドウィングマント%22+pso2&tbm=isch) |
+| Key Earrings | Key Earrings | キーイヤリング | Accessory | 80 | [Click here](https://www.google.com/search?q=%22キーイヤリング%22+pso2&tbm=isch) |
+| Divine Dancer: Shadow | Kanagi Maihime Shadow | カナギマイヒメ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カナギマイヒメ影%22+pso2&tbm=isch) |
+| Stuffed Hat: Black | Black Stuffed Toy Hat | ぬいぐるみハット　黒 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ぬいぐるみハット黒%22+pso2&tbm=isch) |
+| Cursed Coat F | Cursed Coat F | カースドコートＦ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カースドコートＦ%22+pso2&tbm=isch) |
+| Cursed Layer | Cursed Layer | カースドレイヤー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22カースドレイヤー%22+pso2&tbm=isch) |
+
 
 ## 1/14/2021
 
