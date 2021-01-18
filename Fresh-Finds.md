@@ -37,16 +37,17 @@ Default table:
 
 -->
 
-## 1/17/2021
+## 1/18/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Flame Wheel | Flame Wheel | 火炎輪 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22火炎輪%22+pso2&tbm=isch) |
-| Perched Horned Owl | Shoulder Horned Owl | 肩乗せミミズク | Accessory | 160 | [Click here](https://www.google.com/search?q=%22肩乗せミミズク%22+pso2&tbm=isch) |
-| Blessed Dancer: Shadow | Hafuri Maihime Shadow | ハフリマイヒメ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ハフリマイヒメ影%22+pso2&tbm=isch) |
-| Reading Eye: Purple | Purple Reading Eye | リーディングアイ　紫 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22リーディングアイ紫%22+pso2&tbm=isch) |
-| Cat-Eared Cap B | Cat Ear Cap B | ネコ耳キャップＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1594.html) |
-| Waist Ribbon A | Waist Ribbon A | ウェストリボンＡ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1597.html) |
+| 189: Fan 1 | 189 "Fanning 1" | 189「扇ぐ１」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=rT_HPttAJxA) |
+| Perky Bunny Band: Black | Black Standing Bunny Ear Band | ブラック立ちうさ耳バンド | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1810.html) |
+| Worldly Maiden: Shadow | Himenagi Seikai Shadow | ヒメナギセイカイ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ヒメナギセイカイ影%22+pso2&tbm=isch) |
+| Paw Gloves: Brown | Brown Paw Mittens | 肉球手袋　茶 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22肉球手袋茶%22+pso2&tbm=isch) |
+| Uncle Sam Suit: Moon | Uncle Sam Suit: Moon | アンクル・サムスーツ月 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アンクル・サムスーツ月%22+pso2&tbm=isch) |
+| Tail: Black | Black Tail | ブラックテイル | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-320.html) |
+| Shield Wings | Shield Wings | シールドウィング | Accessory | 160 | [Click here](https://www.google.com/search?q=%22シールドウィング%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -100,6 +101,17 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 1/17/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Flame Wheel | Flame Wheel | 火炎輪 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22火炎輪%22+pso2&tbm=isch) |
+| Perched Horned Owl | Shoulder Horned Owl | 肩乗せミミズク | Accessory | 160 | [Click here](https://www.google.com/search?q=%22肩乗せミミズク%22+pso2&tbm=isch) |
+| Blessed Dancer: Shadow | Hafuri Maihime Shadow | ハフリマイヒメ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ハフリマイヒメ影%22+pso2&tbm=isch) |
+| Reading Eye: Purple | Purple Reading Eye | リーディングアイ　紫 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22リーディングアイ紫%22+pso2&tbm=isch) |
+| Cat-Eared Cap B | Cat Ear Cap B | ネコ耳キャップＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1594.html) |
+| Waist Ribbon A | Waist Ribbon A | ウェストリボンＡ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1597.html) |
 
 ## 1/16/2021
 
