@@ -58,6 +58,35 @@ This purchase includes the following item(s):
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
 
+
+### Dawnlight Regalia Box (??) [?? SG]
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Dawnlight Regalia | Dawnlight Colored Garments | 曙光彩衣 | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22曙光彩衣%22+pso2&tbm=isch) |
+| Dawnlight Hairclip | Dawnlight Hair Ornament | 曙光髪飾り | Accessory | [Click here](https://www.google.com/search?q=%22曙光髪飾り%22+pso2&tbm=isch) |
+| Center-Parted Bob | Middle-Parted Short Bob | 中分けショートボブ | Hairstyle | [Click here](https://www.google.com/search?q=%22中分けショートボブ%22+pso2&tbm=isch) |
+
+
+### Dawnlight Armor Set (??) [?? SG]
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Dawnlight Armor | Dawnlight Armor | 曙光具足 | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22曙光具足%22+pso2&tbm=isch) |
+| Dawnlight Hairstyle | Dawnlight Up-tied Hair | 曙光結い | Hairstyle | [Click here](https://www.google.com/search?q=%22曙光結い%22+pso2&tbm=isch) |
+
+
+### Fragrant Butterfly Set (??) [?? SG]
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Fragrant Butterfly | Kunkou Rakuka | クンコウラクカ | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22クンコウラクカ%22+pso2&tbm=isch) |
+| Date-Hyogo | Date-hyogo | 伊達兵庫 | Hairstyle | [Click here](https://www.google.com/search?q=%22伊達兵庫%22+pso2&tbm=isch) |
+| Rakuka Makeup | Rakuka Makeup | ラクカノベニ | Makeup | [Click here](https://www.google.com/search?q=%22ラクカノベニ%22+pso2&tbm=isch) |
+
 -->
 
 ### Bunny Suit Box B (Packages) [460 SG]
