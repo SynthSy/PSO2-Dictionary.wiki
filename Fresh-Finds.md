@@ -37,17 +37,17 @@ Default table:
 
 -->
 
-## 1/19/2021
+## 1/20/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Skull Chestpiece | Breast Skull | ブレストスカル | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ブレストスカル%22+pso2&tbm=isch) |
-| Bunny Suit: Madder | Bunny Suit Madder | バニースーツ茜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22バニースーツ茜%22+pso2&tbm=isch) |
-| Garter Fishnet Tights: White | White Garter and Fishnet Tights | ガーター付き網タイツ　白 | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22ガーター付き網タイツ白%22+pso2&tbm=isch) |
-| Simple Ribbon: Red | Red Simple Ribbon | シンプルリボン　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シンプルリボン赤%22+pso2&tbm=isch) |
-| Perky Bunny Band | Standing Bunny Ear Band | 立ちうさ耳バンド | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-455.html) |
-| 27: Dance 4 | 27 "Dance 4" | 27「ダンス４」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=gtLKgcpc6eg) |
-| Crafter's Cape B | Crafter's Cloak B | クラフターズマントＢ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1389.html) |
+| Wing Cloak: Black | Black Wing Cloak | ブラックウィングマント | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ブラックウィングマント%22+pso2&tbm=isch) |
+| Dawnlight Regalia: Ruby | Dawnlight Colored Garments Red | 曙光彩衣　紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22曙光彩衣紅%22+pso2&tbm=isch) |
+| Half Devil Mask: Red | Red Half Devil Face | 半鬼面　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22半鬼面赤%22+pso2&tbm=isch) |
+| Wild Headband: Red | Red Wild Headband | ワイルドハチマキ　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ワイルドハチマキ赤%22+pso2&tbm=isch) |
+| Roller Diner: Snow | Roller Diner: Snow | ローラーダイナー雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ローラーダイナー雪%22+pso2&tbm=isch) |
+| Dawnlight Hairclip | Dawnlight Hair Ornament | 曙光髪飾り | Accessory | 80 | [Click here](https://www.google.com/search?q=%22曙光髪飾り%22+pso2&tbm=isch) |
+| Center-Parted Bob | Middle-Parted Short Bob | 中分けショートボブ | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22中分けショートボブ%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
