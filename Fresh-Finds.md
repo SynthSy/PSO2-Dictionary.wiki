@@ -60,7 +60,7 @@ This purchase includes the following item(s):
 
 --> 
 
-### Dawnlight Regalia Box (??) [?? SG]
+### Dawnlight Regalia Box (Packages) [580 SG]
 
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
@@ -70,7 +70,7 @@ This purchase includes the following item(s):
 | Center-Parted Bob | Middle-Parted Short Bob | 中分けショートボブ | Hairstyle | [Click here](https://www.google.com/search?q=%22中分けショートボブ%22+pso2&tbm=isch) |
 
 
-### Dawnlight Armor Set (??) [?? SG]
+### Dawnlight Armor Set (Packages) [520 SG]
 
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
@@ -79,7 +79,7 @@ This purchase includes the following item(s):
 | Dawnlight Hairstyle | Dawnlight Up-tied Hair | 曙光結い | Hairstyle | [Click here](https://www.google.com/search?q=%22曙光結い%22+pso2&tbm=isch) |
 
 
-### Fragrant Butterfly Set (??) [?? SG]
+### Fragrant Butterfly Set (Packages) [565 SG]
 
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
