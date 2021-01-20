@@ -58,6 +58,7 @@ This purchase includes the following item(s):
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
 
+--> 
 
 ### Dawnlight Regalia Box (??) [?? SG]
 
@@ -87,7 +88,25 @@ This purchase includes the following item(s):
 | Date-Hyogo | Date-hyogo | 伊達兵庫 | Hairstyle | [Click here](https://www.google.com/search?q=%22伊達兵庫%22+pso2&tbm=isch) |
 | Rakuka Makeup | Rakuka Makeup | ラクカノベニ | Makeup | [Click here](https://www.google.com/search?q=%22ラクカノベニ%22+pso2&tbm=isch) |
 
--->
+# Fresh Finds Cost Table
+
+| Type of Cosmetic | Price Range|
+| ------------- | ------------- |
+| Outfit | 400 |
+| Hair | 160 |
+| Emotes | 160 - 200 |
+| Accessories | 60 - 160 |
+| Eyes | 60 - 80 |
+| Makeup | 80 |
+
+# Previous Fresh Finds
+
+[Click here to view 2020's previous Fresh Finds](https://github.com/SynthSy/PSO2-Dictionary/wiki/Fresh-Finds-Archive-(2020-Edition))
+
+[Click here to view 2020's previous SG Sale Packages](https://github.com/SynthSy/PSO2-Dictionary/wiki/Previous-SG-Sale-Packages-(2020-Edition))
+
+<details>
+  <summary>Click to view previous Fresh Finds</summary>
 
 ### Bunny Suit Box B (Packages) [460 SG]
 
@@ -111,25 +130,17 @@ This purchase includes the following item(s):
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Divine Priest | Kanagi Seikai | カナギセイカイ | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22カナギセイカイ%22+pso2&tbm=isch) |
 
-# Fresh Finds Cost Table
+## 1/19/2021
 
-| Type of Cosmetic | Price Range|
-| ------------- | ------------- |
-| Outfit | 400 |
-| Hair | 160 |
-| Emotes | 160 - 200 |
-| Accessories | 60 - 160 |
-| Eyes | 60 - 80 |
-| Makeup | 80 |
-
-# Previous Fresh Finds
-
-[Click here to view 2020's previous Fresh Finds](https://github.com/SynthSy/PSO2-Dictionary/wiki/Fresh-Finds-Archive-(2020-Edition))
-
-[Click here to view 2020's previous SG Sale Packages](https://github.com/SynthSy/PSO2-Dictionary/wiki/Previous-SG-Sale-Packages-(2020-Edition))
-
-<details>
-  <summary>Click to view previous Fresh Finds</summary>
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Skull Chestpiece | Breast Skull | ブレストスカル | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ブレストスカル%22+pso2&tbm=isch) |
+| Bunny Suit: Madder | Bunny Suit Madder | バニースーツ茜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22バニースーツ茜%22+pso2&tbm=isch) |
+| Garter Fishnet Tights: White | White Garter and Fishnet Tights | ガーター付き網タイツ　白 | Body Paint | 60 | [Click here](https://www.google.com/search?q=%22ガーター付き網タイツ白%22+pso2&tbm=isch) |
+| Simple Ribbon: Red | Red Simple Ribbon | シンプルリボン　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シンプルリボン赤%22+pso2&tbm=isch) |
+| Perky Bunny Band | Standing Bunny Ear Band | 立ちうさ耳バンド | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-455.html) |
+| 27: Dance 4 | 27 "Dance 4" | 27「ダンス４」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=gtLKgcpc6eg) |
+| Crafter's Cape B | Crafter's Cloak B | クラフターズマントＢ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1389.html) |
 
 ## 1/18/2021
 
