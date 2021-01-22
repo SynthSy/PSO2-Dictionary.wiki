@@ -37,16 +37,17 @@ Default table:
 
 -->
 
-## 1/21/2021
+## 1/22/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| M-Bangs Ponytail | Intake Pony | インテークポニー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22インテークポニー%22+pso2&tbm=isch) |
-| Dawnlight Armor: Ruby | Dawnlight Armor Crimson | 曙光具足　紅 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22曙光具足紅%22+pso2&tbm=isch) |
-| Stole: Purple | Purple Stole | パープルストール | Accessory | 80 | [Click here](https://www.google.com/search?q=%22パープルストール%22+pso2&tbm=isch) |
-| Side Bang Extensions: Blue | Blue Side Twin Extensions | サイドツインエクステ　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22サイドツインエクステ青%22+pso2&tbm=isch) |
-| Dawnlight Hairstyle | Dawnlight Up-tied Hair | 曙光結い | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22曙光結い%22+pso2&tbm=isch) |
-| Skull Belt: Black | Black Skull Belt | ブラックスカルベルト | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブラックスカルベルト%22+pso2&tbm=isch) |
+| Fragrant Butterfly: Night | Kunkou Rakuka Night | クンコウラクカ夜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22クンコウラクカ夜%22+pso2&tbm=isch) |
+| Autumn Leaf Hairpin: Blue | Blue Autumn Leaf Hairpin | 紅葉かんざし　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22紅葉かんざし青%22+pso2&tbm=isch) |
+| Autumn Leaf Studs: Gold | Gold Autumn Leaf Earrings | 紅葉ピアス　金 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22紅葉ピアス金%22+pso2&tbm=isch) |
+| Heart Necklace: Pink | Pink Heart Necklace | ピンクハートネックレス | Accessory | ?? | [Click here](https://www.google.com/search?q=%22ピンクハートネックレス%22+pso2&tbm=isch) |
+| Pilgrim Dress: Ruby | Pilgrim Dress: Ruby | ピルグリムドレス紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ピルグリムドレス紅%22+pso2&tbm=isch) |
+| Date-Hyogo | Date-hyogo | 伊達兵庫 | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22伊達兵庫%22+pso2&tbm=isch) |
+| Rakuka Makeup | Rakuka Makeup | ラクカノベニ | Face Paint | 60 | [Click here](https://www.google.com/search?q=%22ラクカノベニ%22+pso2&tbm=isch) |
 
 
 <!---
@@ -129,6 +130,17 @@ This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Divine Priest | Kanagi Seikai | カナギセイカイ | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22カナギセイカイ%22+pso2&tbm=isch) |
+
+## 1/21/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| M-Bangs Ponytail | Intake Pony | インテークポニー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22インテークポニー%22+pso2&tbm=isch) |
+| Dawnlight Armor: Ruby | Dawnlight Armor Crimson | 曙光具足　紅 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22曙光具足紅%22+pso2&tbm=isch) |
+| Stole: Purple | Purple Stole | パープルストール | Accessory | 80 | [Click here](https://www.google.com/search?q=%22パープルストール%22+pso2&tbm=isch) |
+| Side Bang Extensions: Blue | Blue Side Twin Extensions | サイドツインエクステ　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22サイドツインエクステ青%22+pso2&tbm=isch) |
+| Dawnlight Hairstyle | Dawnlight Up-tied Hair | 曙光結い | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22曙光結い%22+pso2&tbm=isch) |
+| Skull Belt: Black | Black Skull Belt | ブラックスカルベルト | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブラックスカルベルト%22+pso2&tbm=isch) |
 
 ## 1/20/2021
 
