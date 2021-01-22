@@ -44,7 +44,7 @@ Default table:
 | Fragrant Butterfly: Night | Kunkou Rakuka Night | クンコウラクカ夜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22クンコウラクカ夜%22+pso2&tbm=isch) |
 | Autumn Leaf Hairpin: Blue | Blue Autumn Leaf Hairpin | 紅葉かんざし　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22紅葉かんざし青%22+pso2&tbm=isch) |
 | Autumn Leaf Studs: Gold | Gold Autumn Leaf Earrings | 紅葉ピアス　金 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22紅葉ピアス金%22+pso2&tbm=isch) |
-| Heart Necklace: Pink | Pink Heart Necklace | ピンクハートネックレス | Accessory | ?? | [Click here](https://www.google.com/search?q=%22ピンクハートネックレス%22+pso2&tbm=isch) |
+| Heart Necklace: Pink | Pink Heart Necklace | ピンクハートネックレス | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ピンクハートネックレス%22+pso2&tbm=isch) |
 | Pilgrim Dress: Ruby | Pilgrim Dress: Ruby | ピルグリムドレス紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ピルグリムドレス紅%22+pso2&tbm=isch) |
 | Date-Hyogo | Date-hyogo | 伊達兵庫 | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22伊達兵庫%22+pso2&tbm=isch) |
 | Rakuka Makeup | Rakuka Makeup | ラクカノベニ | Face Paint | 60 | [Click here](https://www.google.com/search?q=%22ラクカノベニ%22+pso2&tbm=isch) |
