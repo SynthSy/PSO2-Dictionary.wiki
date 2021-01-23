@@ -37,17 +37,18 @@ Default table:
 
 -->
 
-## 1/22/2021
+## 1/23/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Fragrant Butterfly: Night | Kunkou Rakuka Night | クンコウラクカ夜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22クンコウラクカ夜%22+pso2&tbm=isch) |
-| Autumn Leaf Hairpin: Blue | Blue Autumn Leaf Hairpin | 紅葉かんざし　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22紅葉かんざし青%22+pso2&tbm=isch) |
-| Autumn Leaf Studs: Gold | Gold Autumn Leaf Earrings | 紅葉ピアス　金 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22紅葉ピアス金%22+pso2&tbm=isch) |
-| Heart Necklace: Pink | Pink Heart Necklace | ピンクハートネックレス | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ピンクハートネックレス%22+pso2&tbm=isch) |
-| Pilgrim Dress: Ruby | Pilgrim Dress: Ruby | ピルグリムドレス紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ピルグリムドレス紅%22+pso2&tbm=isch) |
-| Date-Hyogo | Date-hyogo | 伊達兵庫 | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22伊達兵庫%22+pso2&tbm=isch) |
-| Rakuka Makeup | Rakuka Makeup | ラクカノベニ | Face Paint | 60 | [Click here](https://www.google.com/search?q=%22ラクカノベニ%22+pso2&tbm=isch) |
+| 301: On All Fours | 301 "Move on All Fours" | 301「四足移動」 | Emotes | 200 | [Click here](https://www.google.com/search?q=%22301「四足移動」%22+pso2&tbm=isch) |
+| Dawnlight Regalia: Snow | Dawnlight Colored Garments Snow | 曙光彩衣　雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22曙光彩衣雪%22+pso2&tbm=isch) |
+| Dawnlight Hairclip B | Dawnlight Hair Ornament B | 曙光髪飾りＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22曙光髪飾りＢ%22+pso2&tbm=isch) |
+| Blue Scarf | Blue Scarf | ブルースカーフ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-648.html) |
+| Dawnlight Hairclip | Dawnlight Hair Ornament | 曙光髪飾り | Accessory | 80 | [Click here](https://www.google.com/search?q=%22曙光髪飾り%22+pso2&tbm=isch) |
+| Center-Parted Bob | Middle-Parted Short Bob | 中分けショートボブ | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22中分けショートボブ%22+pso2&tbm=isch) |
+
+
 
 
 <!---
@@ -109,27 +110,17 @@ This purchase includes the following item(s):
 <details>
   <summary>Click to view previous Fresh Finds</summary>
 
-### Bunny Suit Box B (Packages) [460 SG]
+## 1/22/2021
 
-This purchase includes the following item(s):
-| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| Bunny Suit | Bunny Suit | バニースーツ | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22バニースーツ%22+pso2&tbm=isch) |
-| Perky Bunny Band | Standing Bunny Ear Band | 立ちうさ耳バンド | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-455.html) |
-
-### Divine Dancer (Outfit) [400 SG]
-
-This purchase includes the following item(s):
-| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| Divine Dancer | Kanagi Maihime | カナギマイヒメ | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22カナギマイヒメ%22+pso2&tbm=isch) |
-
-### Divine Priest (Outfit) [400 SG]
-
-This purchase includes the following item(s):
-| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| Divine Priest | Kanagi Seikai | カナギセイカイ | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22カナギセイカイ%22+pso2&tbm=isch) |
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Fragrant Butterfly: Night | Kunkou Rakuka Night | クンコウラクカ夜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22クンコウラクカ夜%22+pso2&tbm=isch) |
+| Autumn Leaf Hairpin: Blue | Blue Autumn Leaf Hairpin | 紅葉かんざし　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22紅葉かんざし青%22+pso2&tbm=isch) |
+| Autumn Leaf Studs: Gold | Gold Autumn Leaf Earrings | 紅葉ピアス　金 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22紅葉ピアス金%22+pso2&tbm=isch) |
+| Heart Necklace: Pink | Pink Heart Necklace | ピンクハートネックレス | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ピンクハートネックレス%22+pso2&tbm=isch) |
+| Pilgrim Dress: Ruby | Pilgrim Dress: Ruby | ピルグリムドレス紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ピルグリムドレス紅%22+pso2&tbm=isch) |
+| Date-Hyogo | Date-hyogo | 伊達兵庫 | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22伊達兵庫%22+pso2&tbm=isch) |
+| Rakuka Makeup | Rakuka Makeup | ラクカノベニ | Face Paint | 60 | [Click here](https://www.google.com/search?q=%22ラクカノベニ%22+pso2&tbm=isch) |
 
 ## 1/21/2021
 
@@ -153,6 +144,28 @@ This purchase includes the following item(s):
 | Roller Diner: Snow | Roller Diner: Snow | ローラーダイナー雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ローラーダイナー雪%22+pso2&tbm=isch) |
 | Dawnlight Hairclip | Dawnlight Hair Ornament | 曙光髪飾り | Accessory | 80 | [Click here](https://www.google.com/search?q=%22曙光髪飾り%22+pso2&tbm=isch) |
 | Center-Parted Bob | Middle-Parted Short Bob | 中分けショートボブ | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22中分けショートボブ%22+pso2&tbm=isch) |
+
+### Bunny Suit Box B (Packages) [460 SG]
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Bunny Suit | Bunny Suit | バニースーツ | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22バニースーツ%22+pso2&tbm=isch) |
+| Perky Bunny Band | Standing Bunny Ear Band | 立ちうさ耳バンド | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-455.html) |
+
+### Divine Dancer (Outfit) [400 SG]
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Divine Dancer | Kanagi Maihime | カナギマイヒメ | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22カナギマイヒメ%22+pso2&tbm=isch) |
+
+### Divine Priest (Outfit) [400 SG]
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Divine Priest | Kanagi Seikai | カナギセイカイ | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22カナギセイカイ%22+pso2&tbm=isch) |
 
 ## 1/19/2021
 
