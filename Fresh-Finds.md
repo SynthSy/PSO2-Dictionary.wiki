@@ -37,17 +37,18 @@ Default table:
 
 -->
 
-## 1/24/2021
+## 1/26/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Dreamy Hakama: Shadow | Roman Bakama Shadow | ロマンバカマ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ロマンバカマ影%22+pso2&tbm=isch) |
-| Stitch Marks A | Stitched Scar A | 縫い傷Ａ | Face Paint | 60 | [Click here](https://www.google.com/search?q=%22縫い傷Ａ%22+pso2&tbm=isch) |
-| Polka Dot Bone Tights: Black | Black Polka Dot Skeleton Tights | 水玉スケルトンタイツ黒 | Body Paints | 60 | [Click here](https://www.google.com/search?q=%22水玉スケルトンタイツ黒%22+pso2&tbm=isch) |
-| Checkered Backpack: Water | Aqua Checkered Rucksack | チェック柄リュック　水 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22チェック柄リュック水%22+pso2&tbm=isch) |
-| Uncle Sam Suit: Ruby | Uncle Sam Suit: Ruby | アンクル・サムスーツ紅 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アンクル・サムスーツ紅%22+pso2&tbm=isch) |
-| Dawnlight Hairstyle | Dawnlight Up-tied Hair | 曙光結い | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22曙光結い%22+pso2&tbm=isch) |
-| Short Chinese Dress: Shadow | Sexy China Shadow | セクシーチャイナ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22セクシーチャイナ影%22+pso2&tbm=isch) |
+| Dazzling Hakama: Ruby | Kenran Bakama Crimson | ケンランバカマ紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ケンランバカマ紅%22+pso2&tbm=isch) |
+| Patterned Scarf: Blue | Blue Oriental Scarf | オリエンタルスカーフ　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22オリエンタルスカーフ青%22+pso2&tbm=isch) |
+| Heroic Headband: White | White Hero Headband | ヒーローハチマキ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ヒーローハチマキ白%22+pso2&tbm=isch) |
+| Bite-o'-Roasted-Sweet-Potato | Bitten Roasted Sweet Potato | くわえ焼き芋 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22くわえ焼き芋%22+pso2&tbm=isch) |
+| Roller Diner: Ruby | Roller Diner: Ruby | ローラーダイナー紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ローラーダイナー紅%22+pso2&tbm=isch) |
+| Dawnlight Hairclip | Dawnlight Hair Ornament | 曙光髪飾り | Accessory | 80 | [Click here](https://www.google.com/search?q=%22曙光髪飾り%22+pso2&tbm=isch) |
+| Center-Parted Bob | Middle-Parted Short Bob | 中分けショートボブ | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22中分けショートボブ%22+pso2&tbm=isch) |
+
 
 <!---
 Default weekly:
@@ -107,6 +108,22 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 1/25/2021
+
+I missed this one because I was sick the entire day :c Sorry! I'll replace it with the data when it loops later this month. - Aida
+
+## 1/24/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Dreamy Hakama: Shadow | Roman Bakama Shadow | ロマンバカマ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ロマンバカマ影%22+pso2&tbm=isch) |
+| Stitch Marks A | Stitched Scar A | 縫い傷Ａ | Face Paint | 60 | [Click here](https://www.google.com/search?q=%22縫い傷Ａ%22+pso2&tbm=isch) |
+| Polka Dot Bone Tights: Black | Black Polka Dot Skeleton Tights | 水玉スケルトンタイツ黒 | Body Paints | 60 | [Click here](https://www.google.com/search?q=%22水玉スケルトンタイツ黒%22+pso2&tbm=isch) |
+| Checkered Backpack: Water | Aqua Checkered Rucksack | チェック柄リュック　水 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22チェック柄リュック水%22+pso2&tbm=isch) |
+| Uncle Sam Suit: Ruby | Uncle Sam Suit: Ruby | アンクル・サムスーツ紅 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アンクル・サムスーツ紅%22+pso2&tbm=isch) |
+| Dawnlight Hairstyle | Dawnlight Up-tied Hair | 曙光結い | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22曙光結い%22+pso2&tbm=isch) |
+| Short Chinese Dress: Shadow | Sexy China Shadow | セクシーチャイナ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22セクシーチャイナ影%22+pso2&tbm=isch) |
 
 ## 1/23/2021
 
