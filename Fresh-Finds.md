@@ -41,14 +41,13 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Gas Mask D | Gas Mask D | ガスマスクＤ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-2000.html) |
-| Aureole Haori: Winter | Gokou Baori Winter | ゴコウバオリ冬 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ゴコウバオリ冬%22+pso2&tbm=isch) |
-| Heart Necklace: Gold | Gold Heart Necklace | ゴールドハートネックレス | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴールドハートネックレス%22+pso2&tbm=isch) |
-| Feather Ear Cuff L: Black | Black Feather Ear Cuff L | フェザーイヤーカフＬ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22フェザーイヤーカフＬ黒%22+pso2&tbm=isch) |
-| Dawnlight Hairstyle | Dawnlight Up-tied Hair | 曙光結い | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22曙光結い%22+pso2&tbm=isch) |
-| Pegasus Barrettes | Pegasus Barrette | ペガサスバレッタ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1048.html) |
-| Large Shield: Black | Black Large Shield | ラージシールド　黒 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ラージシールド黒%22+pso2&tbm=isch) |
-
+| Short Cape: Black | Black Short Cloak | ブラックショートマント | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブラックショートマント%22+pso2&tbm=isch) |
+| Half Devil Mask: Black | Black Half Devil Face | 半鬼面　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22半鬼面黒%22+pso2&tbm=isch) |
+| Dawnlight Regalia: Shadow | Dawnlight Colored Garments Black | 曙光彩衣　影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22曙光彩衣影%22+pso2&tbm=isch) |
+| Ribbon Barrette: Red | Red Ribboned Barrette | リボン付きバレッタ　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22リボン付きバレッタ赤%22+pso2&tbm=isch) |
+| Pilgrim Dress: Snow | Pilgrim Dress: Snow | ピルグリムドレス雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ピルグリムドレス雪%22+pso2&tbm=isch) |
+| Date-Hyogo | Date-hyogo | 伊達兵庫 | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22伊達兵庫%22+pso2&tbm=isch) |
+| Rakuka Makeup | Rakuka Makeup | ラクカノベニ | Face Paint | 60 | [Click here](https://www.google.com/search?q=%22ラクカノベニ%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -108,6 +107,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 1/27/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Gas Mask D | Gas Mask D | ガスマスクＤ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-2000.html) |
+| Aureole Haori: Winter | Gokou Baori Winter | ゴコウバオリ冬 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ゴコウバオリ冬%22+pso2&tbm=isch) |
+| Heart Necklace: Gold | Gold Heart Necklace | ゴールドハートネックレス | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴールドハートネックレス%22+pso2&tbm=isch) |
+| Feather Ear Cuff L: Black | Black Feather Ear Cuff L | フェザーイヤーカフＬ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22フェザーイヤーカフＬ黒%22+pso2&tbm=isch) |
+| Dawnlight Hairstyle | Dawnlight Up-tied Hair | 曙光結い | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22曙光結い%22+pso2&tbm=isch) |
+| Pegasus Barrettes | Pegasus Barrette | ペガサスバレッタ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1048.html) |
+| Large Shield: Black | Black Large Shield | ラージシールド　黒 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ラージシールド黒%22+pso2&tbm=isch) |
 
 ## 1/26/2021
 
