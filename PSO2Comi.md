@@ -16,14 +16,14 @@ Enter these codes at the Visiphone under ``Item Codes``.
 |1WD5 C5BW 9HHV 7TK9 | 1/27/2021|
 |1UYT A7BP QBLY 67DX | 2/1/2021 |
 
-## Comics/Episodes
+<!-- ## Comics/Episodes
 
 Originally, PSO2Comi was released as a web comic and then adapted into an anime series. We've listed the comics and corresponding episodes here. (Will be done once all comics are released)
 
 | Comic | Episode |
 | ------------- | ------------- |
 | [Comic 1](https://www.pso2.com/media/comic/episode-1) | [Episode 1 (Part 1)](https://www.youtube.com/watch?v=tsTOLczxfnA) |
-| [Comic 2](https://www.pso2.com/media/comic/episode-2) | [Episode 1 (Part 2)](https://youtu.be/tsTOLczxfnA?t=132) |
+| [Comic 2](https://www.pso2.com/media/comic/episode-2) | [Episode 1 (Part 2)](https://youtu.be/tsTOLczxfnA?t=132) | -->
 
 ## Trade in items
 
