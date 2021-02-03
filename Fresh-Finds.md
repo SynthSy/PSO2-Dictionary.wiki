@@ -37,17 +37,18 @@ Default table:
 
 -->
 
-## 2/1/2021
+## 2/3/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Fragrant Butterfly: Snow | Kunkou Rakuka Snow | クンコウラクカ雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22クンコウラクカ雪%22+pso2&tbm=isch) |
-| Checkered Backpack: Brown | Brown Checked Rucksack | チェック柄リュック　茶 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22チェック柄リュック茶%22+pso2&tbm=isch) |
-| Spiked Earrings: Red | Red Spike Piercings | スパイクピアス　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22スパイクピアス赤%22+pso2&tbm=isch) |
-| Wild Headband: Black | Black Wild Headband | ワイルドハチマキ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ワイルドハチマキ黒%22+pso2&tbm=isch) |
-| Pilgrim Dress: Night | Pilgrim Dress: Night | ピルグリムドレス夜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ピルグリムドレス夜%22+pso2&tbm=isch) |
-| Dawnlight Hairstyle | Dawnlight Up-tied Hair | 曙光結い | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22曙光結い%22+pso2&tbm=isch) |
-| Flapping Hawk: White | Flapping White Falcon | 羽ばたく白鷹 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22羽ばたく白鷹%22+pso2&tbm=isch) |
+| Wing Cloak: Black | Black Wing Cloak | ブラックウィングマント | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ブラックウィングマント%22+pso2&tbm=isch) |
+| Dawnlight Regalia: Ruby | Dawnlight Colored Garments Red | 曙光彩衣　紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22曙光彩衣紅%22+pso2&tbm=isch) |
+| Half Devil Mask: Red | Red Half Devil Face | 半鬼面　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22半鬼面赤%22+pso2&tbm=isch) |
+| Wild Headband: Red | Red Wild Headband | ワイルドハチマキ　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ワイルドハチマキ赤%22+pso2&tbm=isch) |
+| Roller Diner: Snow | Roller Diner: Snow | ローラーダイナー雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ローラーダイナー雪%22+pso2&tbm=isch) |
+| Dawnlight Hairclip | Dawnlight Hair Ornament | 曙光髪飾り | Accessory | 80 | [Click here](https://www.google.com/search?q=%22曙光髪飾り%22+pso2&tbm=isch) |
+| Center-Parted Bob | Middle-Parted Short Bob | 中分けショートボブ | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22中分けショートボブ%22+pso2&tbm=isch) |
+
 
 <!---
 Default weekly:
@@ -107,6 +108,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 2/2/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Fragrant Butterfly: Snow | Kunkou Rakuka Snow | クンコウラクカ雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22クンコウラクカ雪%22+pso2&tbm=isch) |
+| Checkered Backpack: Brown | Brown Checked Rucksack | チェック柄リュック　茶 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22チェック柄リュック茶%22+pso2&tbm=isch) |
+| Spiked Earrings: Red | Red Spike Piercings | スパイクピアス　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22スパイクピアス赤%22+pso2&tbm=isch) |
+| Wild Headband: Black | Black Wild Headband | ワイルドハチマキ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ワイルドハチマキ黒%22+pso2&tbm=isch) |
+| Pilgrim Dress: Night | Pilgrim Dress: Night | ピルグリムドレス夜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ピルグリムドレス夜%22+pso2&tbm=isch) |
+| Dawnlight Hairstyle | Dawnlight Up-tied Hair | 曙光結い | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22曙光結い%22+pso2&tbm=isch) |
+| Flapping Hawk: White | Flapping White Falcon | 羽ばたく白鷹 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22羽ばたく白鷹%22+pso2&tbm=isch) |
 
 ## 2/1/2021
 
