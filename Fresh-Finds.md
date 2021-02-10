@@ -41,13 +41,13 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Dazzling Hakama: Ruby | Kenran Bakama Crimson | ケンランバカマ紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ケンランバカマ紅%22+pso2&tbm=isch) |
-| Patterned Scarf: Blue | Blue Oriental Scarf | オリエンタルスカーフ　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22オリエンタルスカーフ青%22+pso2&tbm=isch) |
-| Heroic Headband: White | White Hero Headband | ヒーローハチマキ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ヒーローハチマキ白%22+pso2&tbm=isch) |
-| Bite-o'-Roasted-Sweet-Potato | Bitten Roasted Sweet Potato | くわえ焼き芋 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22くわえ焼き芋%22+pso2&tbm=isch) |
-| Roller Diner: Ruby | Roller Diner: Ruby | ローラーダイナー紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ローラーダイナー紅%22+pso2&tbm=isch) |
-| Dawnlight Hairclip | Dawnlight Hair Ornament | 曙光髪飾り | Accessory | 80 | [Click here](https://www.google.com/search?q=%22曙光髪飾り%22+pso2&tbm=isch) |
-| Center-Parted Bob | Middle-Parted Short Bob | 中分けショートボブ | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22中分けショートボブ%22+pso2&tbm=isch) |
+| Gas Mask D | Gas Mask D | ガスマスクＤ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-2000.html) |
+| Aureole Haori: Winter | Gokou Baori Winter | ゴコウバオリ冬 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ゴコウバオリ冬%22+pso2&tbm=isch) |
+| Heart Necklace: Gold | Gold Heart Necklace | ゴールドハートネックレス | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴールドハートネックレス%22+pso2&tbm=isch) |
+| Feather Ear Cuff L: Black | Black Feather Ear Cuff L | フェザーイヤーカフＬ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22フェザーイヤーカフＬ黒%22+pso2&tbm=isch) |
+| Dawnlight Hairstyle | Dawnlight Up-tied Hair | 曙光結い | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22曙光結い%22+pso2&tbm=isch) |
+| Pegasus Barrettes | Pegasus Barrette | ペガサスバレッタ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1048.html) |
+| Large Shield: Black | Black Large Shield | ラージシールド　黒 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ラージシールド黒%22+pso2&tbm=isch) |
 
 
 <!---
@@ -108,6 +108,20 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+
+
+## 2/9/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Dazzling Hakama: Ruby | Kenran Bakama Crimson | ケンランバカマ紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ケンランバカマ紅%22+pso2&tbm=isch) |
+| Patterned Scarf: Blue | Blue Oriental Scarf | オリエンタルスカーフ　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22オリエンタルスカーフ青%22+pso2&tbm=isch) |
+| Heroic Headband: White | White Hero Headband | ヒーローハチマキ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ヒーローハチマキ白%22+pso2&tbm=isch) |
+| Bite-o'-Roasted-Sweet-Potato | Bitten Roasted Sweet Potato | くわえ焼き芋 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22くわえ焼き芋%22+pso2&tbm=isch) |
+| Roller Diner: Ruby | Roller Diner: Ruby | ローラーダイナー紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ローラーダイナー紅%22+pso2&tbm=isch) |
+| Dawnlight Hairclip | Dawnlight Hair Ornament | 曙光髪飾り | Accessory | 80 | [Click here](https://www.google.com/search?q=%22曙光髪飾り%22+pso2&tbm=isch) |
+| Center-Parted Bob | Middle-Parted Short Bob | 中分けショートボブ | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22中分けショートボブ%22+pso2&tbm=isch) |
 
 ## 2/8/2021
 
