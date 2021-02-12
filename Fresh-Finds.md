@@ -37,17 +37,17 @@ Default table:
 
 -->
 
-## 2/11/2021
+## 2/12/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Short Cape: Black | Black Short Cloak | ブラックショートマント | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブラックショートマント%22+pso2&tbm=isch) |
-| Half Devil Mask: Black | Black Half Devil Face | 半鬼面　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22半鬼面黒%22+pso2&tbm=isch) |
-| Dawnlight Regalia: Shadow | Dawnlight Colored Garments Black | 曙光彩衣　影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22曙光彩衣影%22+pso2&tbm=isch) |
-| Ribbon Barrette: Red | Red Ribboned Barrette | リボン付きバレッタ　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22リボン付きバレッタ赤%22+pso2&tbm=isch) |
-| Pilgrim Dress: Snow | Pilgrim Dress: Snow | ピルグリムドレス雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ピルグリムドレス雪%22+pso2&tbm=isch) |
+| Yoshino Tefura: Sakura | Yoshino Tefura Sakura | ヨシノテフラ桜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ヨシノテフラ桜%22+pso2&tbm=isch) |
+| Stole: Beige | Beige Stole | ベージュストール | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ベージュストール%22+pso2&tbm=isch) |
+| Girly Ribbon: Yellow | Yellow Girlish Ribbon | ガーリッシュリボン　黄 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ガーリッシュリボン黄%22+pso2&tbm=isch) |
+| Stitch Marks B | Stitched Scar B | 縫い傷Ｂ | Face Paint | 60 | [Click here](https://www.google.com/search?q=%22縫い傷Ｂ%22+pso2&tbm=isch) |
 | Date-Hyogo | Date-hyogo | 伊達兵庫 | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22伊達兵庫%22+pso2&tbm=isch) |
 | Rakuka Makeup | Rakuka Makeup | ラクカノベニ | Face Paint | 60 | [Click here](https://www.google.com/search?q=%22ラクカノベニ%22+pso2&tbm=isch) |
+| 24: Show off Arms | 24 "Arm Pride" | 24「腕自慢」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=Sdffd6y5mKk) |
 
 
 <!---
@@ -108,6 +108,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 2/11/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Short Cape: Black | Black Short Cloak | ブラックショートマント | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブラックショートマント%22+pso2&tbm=isch) |
+| Half Devil Mask: Black | Black Half Devil Face | 半鬼面　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22半鬼面黒%22+pso2&tbm=isch) |
+| Dawnlight Regalia: Shadow | Dawnlight Colored Garments Black | 曙光彩衣　影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22曙光彩衣影%22+pso2&tbm=isch) |
+| Ribbon Barrette: Red | Red Ribboned Barrette | リボン付きバレッタ　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22リボン付きバレッタ赤%22+pso2&tbm=isch) |
+| Pilgrim Dress: Snow | Pilgrim Dress: Snow | ピルグリムドレス雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ピルグリムドレス雪%22+pso2&tbm=isch) |
+| Date-Hyogo | Date-hyogo | 伊達兵庫 | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22伊達兵庫%22+pso2&tbm=isch) |
+| Rakuka Makeup | Rakuka Makeup | ラクカノベニ | Face Paint | 60 | [Click here](https://www.google.com/search?q=%22ラクカノベニ%22+pso2&tbm=isch) |
 
 ## 2/10/2021
 
@@ -237,32 +249,15 @@ See below
 
 ## 1/29/2021
 
-It is a mystery (I forgot to do these due to the NGS beta, I'll backport them when they rerun in 2? weeks)
-     
-                       ████████████████                  
-                    ████░░░░░░░░░░░░░░████              
-                  ██░░░░              ░░░░██            
-                ██░░                      ░░██          
-              ██░░                          ░░██        
-            ██░░                              ░░██      
-            ██░░                              ░░██      
-          ██░░            ████          ████  ░░░░██    
-          ██░░            ████          ████    ░░██    
-          ██░░            ████          ████    ░░██    
-          ██░░        ░░░░                  ░░░░░░██    
-          ██░░        ░░░░        ████      ░░░░░░██    
-          ██░░                                  ░░████  
-          ██░░                                    ░░░░██
-          ██░░                                      ░░██
-  ██    ██░░                                    ░░░░░░██
-██░░████░░                                    ░░████████
-██░░░░░░                                    ░░██        
-██░░                                        ░░██        
-██░░░░                                    ░░██          
-  ████░░                                ░░██            
-      ██░░░░                        ░░░░██              
-        ████░░░░░░░░░░░░░░░░░░░░░░░░████                
-          ██████████████████████████                    
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Yoshino Tefura: Sakura | Yoshino Tefura Sakura | ヨシノテフラ桜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ヨシノテフラ桜%22+pso2&tbm=isch) |
+| Stole: Beige | Beige Stole | ベージュストール | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ベージュストール%22+pso2&tbm=isch) |
+| Girly Ribbon: Yellow | Yellow Girlish Ribbon | ガーリッシュリボン　黄 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ガーリッシュリボン黄%22+pso2&tbm=isch) |
+| Stitch Marks B | Stitched Scar B | 縫い傷Ｂ | Face Paint | 60 | [Click here](https://www.google.com/search?q=%22縫い傷Ｂ%22+pso2&tbm=isch) |
+| Date-Hyogo | Date-hyogo | 伊達兵庫 | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22伊達兵庫%22+pso2&tbm=isch) |
+| Rakuka Makeup | Rakuka Makeup | ラクカノベニ | Face Paint | 60 | [Click here](https://www.google.com/search?q=%22ラクカノベニ%22+pso2&tbm=isch) |
+| 24: Show off Arms | 24 "Arm Pride" | 24「腕自慢」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=Sdffd6y5mKk) |
 
 
 ## 1/28/2021
