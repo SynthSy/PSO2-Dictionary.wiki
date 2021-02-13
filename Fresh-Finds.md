@@ -41,10 +41,10 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Fragrant Butterfly: Grace | Kunkou Rakuka Elegant | クンコウラクカ雅 | Female Outfit (Not Dyeable) | ?? | [Click here](https://www.google.com/search?q=%22クンコウラクカ雅%22+pso2&tbm=isch) |
-| Pinwheel Hairpin: Blue | Blue Pinwheel Hairpin | 風車かんざし　青 | Accessory | ?? | [Click here](https://www.google.com/search?q=%22風車かんざし青%22+pso2&tbm=isch) |
-| Casual Knit Hat: Black | Black Casual Knit Cap | カジュアルニット帽　黒 | Accessory | ?? | [Click here](https://www.google.com/search?q=%22カジュアルニット帽黒%22+pso2&tbm=isch) |
-| Heart Necklace: Silver | Silver Heart Necklace | シルバーハートネックレス | Accessory | ?? | [Click here](https://www.google.com/search?q=%22シルバーハートネックレス%22+pso2&tbm=isch) |
+| Fragrant Butterfly: Grace | Kunkou Rakuka Elegant | クンコウラクカ雅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22クンコウラクカ雅%22+pso2&tbm=isch) |
+| Pinwheel Hairpin: Blue | Blue Pinwheel Hairpin | 風車かんざし　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22風車かんざし青%22+pso2&tbm=isch) |
+| Casual Knit Hat: Black | Black Casual Knit Cap | カジュアルニット帽　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カジュアルニット帽黒%22+pso2&tbm=isch) |
+| Heart Necklace: Silver | Silver Heart Necklace | シルバーハートネックレス | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シルバーハートネックレス%22+pso2&tbm=isch) |
 | Uncle Sam Suit: Grace | Uncle Sam Suit: Grace | アンクル・サムスーツ雅 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アンクル・サムスーツ雅%22+pso2&tbm=isch) |
 | Dawnlight Hairclip | Dawnlight Hair Ornament | 曙光髪飾り | Accessory | 80 | [Click here](https://www.google.com/search?q=%22曙光髪飾り%22+pso2&tbm=isch) |
 | Center-Parted Bob | Middle-Parted Short Bob | 中分けショートボブ | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22中分けショートボブ%22+pso2&tbm=isch) |
@@ -259,10 +259,10 @@ https://i.imgur.com/rtRWKpq.png
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Fragrant Butterfly: Grace | Kunkou Rakuka Elegant | クンコウラクカ雅 | Female Outfit (Not Dyeable) | ?? | [Click here](https://www.google.com/search?q=%22クンコウラクカ雅%22+pso2&tbm=isch) |
-| Pinwheel Hairpin: Blue | Blue Pinwheel Hairpin | 風車かんざし　青 | Accessory | ?? | [Click here](https://www.google.com/search?q=%22風車かんざし青%22+pso2&tbm=isch) |
-| Casual Knit Hat: Black | Black Casual Knit Cap | カジュアルニット帽　黒 | Accessory | ?? | [Click here](https://www.google.com/search?q=%22カジュアルニット帽黒%22+pso2&tbm=isch) |
-| Heart Necklace: Silver | Silver Heart Necklace | シルバーハートネックレス | Accessory | ?? | [Click here](https://www.google.com/search?q=%22シルバーハートネックレス%22+pso2&tbm=isch) |
+| Fragrant Butterfly: Grace | Kunkou Rakuka Elegant | クンコウラクカ雅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22クンコウラクカ雅%22+pso2&tbm=isch) |
+| Pinwheel Hairpin: Blue | Blue Pinwheel Hairpin | 風車かんざし　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22風車かんざし青%22+pso2&tbm=isch) |
+| Casual Knit Hat: Black | Black Casual Knit Cap | カジュアルニット帽　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カジュアルニット帽黒%22+pso2&tbm=isch) |
+| Heart Necklace: Silver | Silver Heart Necklace | シルバーハートネックレス | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シルバーハートネックレス%22+pso2&tbm=isch) |
 | Uncle Sam Suit: Grace | Uncle Sam Suit: Grace | アンクル・サムスーツ雅 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アンクル・サムスーツ雅%22+pso2&tbm=isch) |
 | Dawnlight Hairclip | Dawnlight Hair Ornament | 曙光髪飾り | Accessory | 80 | [Click here](https://www.google.com/search?q=%22曙光髪飾り%22+pso2&tbm=isch) |
 | Center-Parted Bob | Middle-Parted Short Bob | 中分けショートボブ | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22中分けショートボブ%22+pso2&tbm=isch) |
