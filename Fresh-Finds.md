@@ -37,17 +37,17 @@ Default table:
 
 -->
 
-## 2/12/2021
+## 2/14/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Fragrant Butterfly: Grace | Kunkou Rakuka Elegant | クンコウラクカ雅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22クンコウラクカ雅%22+pso2&tbm=isch) |
-| Pinwheel Hairpin: Blue | Blue Pinwheel Hairpin | 風車かんざし　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22風車かんざし青%22+pso2&tbm=isch) |
-| Casual Knit Hat: Black | Black Casual Knit Cap | カジュアルニット帽　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カジュアルニット帽黒%22+pso2&tbm=isch) |
-| Heart Necklace: Silver | Silver Heart Necklace | シルバーハートネックレス | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シルバーハートネックレス%22+pso2&tbm=isch) |
-| Uncle Sam Suit: Grace | Uncle Sam Suit: Grace | アンクル・サムスーツ雅 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アンクル・サムスーツ雅%22+pso2&tbm=isch) |
-| Dawnlight Hairclip | Dawnlight Hair Ornament | 曙光髪飾り | Accessory | 80 | [Click here](https://www.google.com/search?q=%22曙光髪飾り%22+pso2&tbm=isch) |
-| Center-Parted Bob | Middle-Parted Short Bob | 中分けショートボブ | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22中分けショートボブ%22+pso2&tbm=isch) |
+| 111: Dance 21 | 111 "Dance 21" | 111「ダンス２１」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=t-0piJVS3Bc) |
+| Dreamy Hakama: Winter | Roman Bakama Winter | ロマンバカマ冬 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ロマンバカマ冬%22+pso2&tbm=isch) |
+| Wild Headband: White | White Wild Headband | ワイルドハチマキ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ワイルドハチマキ白%22+pso2&tbm=isch) |
+| Knit Visor D | Knit Visor D | ニットバイザーＤ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1863.html) |
+| Roller Diner: Sakura | Roller Diner: Sakura | ローラーダイナー桜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ローラーダイナー桜%22+pso2&tbm=isch) |
+| Date-Hyogo | Date-hyogo | 伊達兵庫 | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22伊達兵庫%22+pso2&tbm=isch) |
+| Rakuka Makeup | Rakuka Makeup | ラクカノベニ | Face Paint | 60 | [Click here](https://www.google.com/search?q=%22ラクカノベニ%22+pso2&tbm=isch) |
 
 
 <!---
@@ -108,6 +108,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 2/13/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Fragrant Butterfly: Grace | Kunkou Rakuka Elegant | クンコウラクカ雅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22クンコウラクカ雅%22+pso2&tbm=isch) |
+| Pinwheel Hairpin: Blue | Blue Pinwheel Hairpin | 風車かんざし　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22風車かんざし青%22+pso2&tbm=isch) |
+| Casual Knit Hat: Black | Black Casual Knit Cap | カジュアルニット帽　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カジュアルニット帽黒%22+pso2&tbm=isch) |
+| Heart Necklace: Silver | Silver Heart Necklace | シルバーハートネックレス | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シルバーハートネックレス%22+pso2&tbm=isch) |
+| Uncle Sam Suit: Grace | Uncle Sam Suit: Grace | アンクル・サムスーツ雅 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アンクル・サムスーツ雅%22+pso2&tbm=isch) |
+| Dawnlight Hairclip | Dawnlight Hair Ornament | 曙光髪飾り | Accessory | 80 | [Click here](https://www.google.com/search?q=%22曙光髪飾り%22+pso2&tbm=isch) |
+| Center-Parted Bob | Middle-Parted Short Bob | 中分けショートボブ | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22中分けショートボブ%22+pso2&tbm=isch) |
 
 ## 2/12/2021
 
