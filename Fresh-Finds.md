@@ -37,17 +37,17 @@ Default table:
 
 -->
 
-## 2/15/2021
+## 2/16/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| M-Bangs Short | Intake Short | インテークショート | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22インテークショート%22+pso2&tbm=isch) |
-| Dawnlight Armor: Night | Dawnlight Armor Night | 曙光具足　夜 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22曙光具足夜%22+pso2&tbm=isch) |
-| Half Devil Mask: White | White Half Devil Face | 半鬼面　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22半鬼面白%22+pso2&tbm=isch) |
-| Side Bang Extensions: Red | Red Side Twin Extensions | サイドツインエクステ　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22サイドツインエクステ赤%22+pso2&tbm=isch) |
-| Dawnlight Hairclip | Dawnlight Hair Ornament | 曙光髪飾り | Accessory | 80 | [Click here](https://www.google.com/search?q=%22曙光髪飾り%22+pso2&tbm=isch) |
-| Center-Parted Bob | Middle-Parted Short Bob | 中分けショートボブ | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22中分けショートボブ%22+pso2&tbm=isch) |
-| Evolution Device: Humpty | Evo. Device/Humpty |進化デバイス／ハンプティ | Evolution Device | 160 | [Click here](https://www.google.com/search?q=%22進化デバイス／ハンプティ%22+pso2&tbm=isch) |
+| Fragrant Butterfly: Snow | Kunkou Rakuka Snow | クンコウラクカ雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22クンコウラクカ雪%22+pso2&tbm=isch) |
+| Checkered Backpack: Brown | Brown Checked Rucksack | チェック柄リュック　茶 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22チェック柄リュック茶%22+pso2&tbm=isch) |
+| Spiked Earrings: Red | Red Spike Piercings | スパイクピアス　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22スパイクピアス赤%22+pso2&tbm=isch) |
+| Wild Headband: Black | Black Wild Headband | ワイルドハチマキ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ワイルドハチマキ黒%22+pso2&tbm=isch) |
+| Pilgrim Dress: Night | Pilgrim Dress: Night | ピルグリムドレス夜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ピルグリムドレス夜%22+pso2&tbm=isch) |
+| Dawnlight Hairstyle | Dawnlight Up-tied Hair | 曙光結い | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22曙光結い%22+pso2&tbm=isch) |
+| Flapping Hawk: White | Flapping White Falcon | 羽ばたく白鷹 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22羽ばたく白鷹%22+pso2&tbm=isch) |
 
 
 <!---
@@ -108,6 +108,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 2/15/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| M-Bangs Short | Intake Short | インテークショート | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22インテークショート%22+pso2&tbm=isch) |
+| Dawnlight Armor: Night | Dawnlight Armor Night | 曙光具足　夜 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22曙光具足夜%22+pso2&tbm=isch) |
+| Half Devil Mask: White | White Half Devil Face | 半鬼面　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22半鬼面白%22+pso2&tbm=isch) |
+| Side Bang Extensions: Red | Red Side Twin Extensions | サイドツインエクステ　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22サイドツインエクステ赤%22+pso2&tbm=isch) |
+| Dawnlight Hairclip | Dawnlight Hair Ornament | 曙光髪飾り | Accessory | 80 | [Click here](https://www.google.com/search?q=%22曙光髪飾り%22+pso2&tbm=isch) |
+| Center-Parted Bob | Middle-Parted Short Bob | 中分けショートボブ | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22中分けショートボブ%22+pso2&tbm=isch) |
+| Evolution Device: Humpty | Evo. Device/Humpty |進化デバイス／ハンプティ | Evolution Device | 160 | [Click here](https://www.google.com/search?q=%22進化デバイス／ハンプティ%22+pso2&tbm=isch) |
 
 ## 2/14/2021
 
