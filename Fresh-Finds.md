@@ -37,18 +37,17 @@ Default table:
 
 -->
 
-## 2/16/2021
+## 2/17/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Fragrant Butterfly: Snow | Kunkou Rakuka Snow | クンコウラクカ雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22クンコウラクカ雪%22+pso2&tbm=isch) |
-| Checkered Backpack: Brown | Brown Checked Rucksack | チェック柄リュック　茶 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22チェック柄リュック茶%22+pso2&tbm=isch) |
-| Spiked Earrings: Red | Red Spike Piercings | スパイクピアス　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22スパイクピアス赤%22+pso2&tbm=isch) |
-| Wild Headband: Black | Black Wild Headband | ワイルドハチマキ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ワイルドハチマキ黒%22+pso2&tbm=isch) |
-| Pilgrim Dress: Night | Pilgrim Dress: Night | ピルグリムドレス夜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ピルグリムドレス夜%22+pso2&tbm=isch) |
-| Dawnlight Hairstyle | Dawnlight Up-tied Hair | 曙光結い | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22曙光結い%22+pso2&tbm=isch) |
-| Flapping Hawk: White | Flapping White Falcon | 羽ばたく白鷹 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22羽ばたく白鷹%22+pso2&tbm=isch) |
-
+| Noble Long Coat: Snow | Noble Long Coat Snow | ノーブルロングコート雪 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ノーブルロングコート雪%22+pso2&tbm=isch) |
+| Noble Long Coat F: Snow | Noble Long Coat F Snow | ノーブルロングコートＦ雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ノーブルロングコートＦ雪%22+pso2&tbm=isch) |
+| Fur Gloves: Black | Black Fur Gloves | ブラックファーグローブ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブラックファーグローブ%22+pso2&tbm=isch) |
+| Chiffon Corsage | Chiffon Corsage | シフォンコサージュ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シフォンコサージュ%22+pso2&tbm=isch) |
+| 295: Spar | 295 "Freestyle Sparring" | 295「組手」 | Emote | 200 | [Click here](https://www.google.com/search?q=%22295「組手」%22+pso2&tbm=isch) |
+| Will-o'-Wisps: Blue | Blue Onibi | オニビ　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22オニビ青%22+pso2&tbm=isch) |
+| Blade Balloons B | Blade Balloons B | ブレードバルーンＢ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ブレードバルーンＢ%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -60,6 +59,48 @@ This purchase includes the following item(s):
 | ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
 
 --> 
+
+### Classic Maid Dress Set (Packages) [460 SG]
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Classic Maid Dress | Classic Maid Dress | クラシックメイドドレス | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22クラシックメイドドレス%22+pso2&tbm=isch) |
+| Classic Maid Cap | Classic Maid Cap | クラシックメイドキャップ | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-1985.html) |
+
+### Noble Long Coat (Men's Outfits) [400 SG]
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Noble Long Coat | Noble Long Coat | ノーブルロングコート | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22ノーブルロングコート%22+pso2&tbm=isch) |
+
+### ARKS Duffel Coat F (Women's Outfits) [400 SG]
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ARKS Duffel Coat F | ARKS Duffle F | アークスダッフルＦ | Female Outfits (Not Dyeable) | [Click here](https://www.google.com/search?q=%22アークスダッフルＦ%22+pso2&tbm=isch) |
+
+# Fresh Finds Cost Table
+
+| Type of Cosmetic | Price Range|
+| ------------- | ------------- |
+| Outfit | 400 |
+| Hair | 160 |
+| Emotes | 160 - 200 |
+| Accessories | 60 - 160 |
+| Eyes | 60 - 80 |
+| Makeup | 80 |
+
+# Previous Fresh Finds
+
+[Click here to view 2020's previous Fresh Finds](https://github.com/SynthSy/PSO2-Dictionary/wiki/Fresh-Finds-Archive-(2020-Edition))
+
+[Click here to view 2020's previous SG Sale Packages](https://github.com/SynthSy/PSO2-Dictionary/wiki/Previous-SG-Sale-Packages-(2020-Edition))
+
+<details>
+  <summary>Click to view previous Fresh Finds</summary>
 
 ### Dawnlight Regalia Box (Packages) [580 SG]
 
@@ -89,25 +130,17 @@ This purchase includes the following item(s):
 | Date-Hyogo | Date-hyogo | 伊達兵庫 | Hairstyle | [Click here](https://www.google.com/search?q=%22伊達兵庫%22+pso2&tbm=isch) |
 | Rakuka Makeup | Rakuka Makeup | ラクカノベニ | Makeup | [Click here](https://www.google.com/search?q=%22ラクカノベニ%22+pso2&tbm=isch) |
 
-# Fresh Finds Cost Table
+## 2/16/2021
 
-| Type of Cosmetic | Price Range|
-| ------------- | ------------- |
-| Outfit | 400 |
-| Hair | 160 |
-| Emotes | 160 - 200 |
-| Accessories | 60 - 160 |
-| Eyes | 60 - 80 |
-| Makeup | 80 |
-
-# Previous Fresh Finds
-
-[Click here to view 2020's previous Fresh Finds](https://github.com/SynthSy/PSO2-Dictionary/wiki/Fresh-Finds-Archive-(2020-Edition))
-
-[Click here to view 2020's previous SG Sale Packages](https://github.com/SynthSy/PSO2-Dictionary/wiki/Previous-SG-Sale-Packages-(2020-Edition))
-
-<details>
-  <summary>Click to view previous Fresh Finds</summary>
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Fragrant Butterfly: Snow | Kunkou Rakuka Snow | クンコウラクカ雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22クンコウラクカ雪%22+pso2&tbm=isch) |
+| Checkered Backpack: Brown | Brown Checked Rucksack | チェック柄リュック　茶 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22チェック柄リュック茶%22+pso2&tbm=isch) |
+| Spiked Earrings: Red | Red Spike Piercings | スパイクピアス　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22スパイクピアス赤%22+pso2&tbm=isch) |
+| Wild Headband: Black | Black Wild Headband | ワイルドハチマキ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ワイルドハチマキ黒%22+pso2&tbm=isch) |
+| Pilgrim Dress: Night | Pilgrim Dress: Night | ピルグリムドレス夜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ピルグリムドレス夜%22+pso2&tbm=isch) |
+| Dawnlight Hairstyle | Dawnlight Up-tied Hair | 曙光結い | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22曙光結い%22+pso2&tbm=isch) |
+| Flapping Hawk: White | Flapping White Falcon | 羽ばたく白鷹 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22羽ばたく白鷹%22+pso2&tbm=isch) |
 
 ## 2/15/2021
 
