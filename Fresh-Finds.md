@@ -41,12 +41,12 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Pop Singer: Madder | Pop Score Madder | ポップスコア茜 | [GENDER] Outfit ([DYEABLE?]) | 400 | [Click here](https://www.google.com/search?q=%22ポップスコア茜%22+pso2&tbm=isch) |
+| Pop Singer: Madder | Pop Score Madder | ポップスコア茜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ポップスコア茜%22+pso2&tbm=isch) |
 | Gift-Wrap Ribbon | Wrapping Ribbon | ラッピングリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ラッピングリボン%22+pso2&tbm=isch) |
 | Noble Scarf: Red | Red Noble Scarf | レッドノーブルスカーフ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22レッドノーブルスカーフ%22+pso2&tbm=isch) |
 | Boss Scarf: White | White Boss Scarf | 首領マフラー　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22首領マフラー白%22+pso2&tbm=isch) |
 | Classic Maid Cap | Classic Maid Cap | クラシックメイドキャップ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1985.html) |
-| 58: Bashful | 58 "Bashful" | 58「モジモジ」 | Emote | 100 | [Click here](https://www.google.com/search?q=%2258「モジモジ」%22+pso2&tbm=isch) |
+| 58: Bashful | 58 "Bashful" | 58「モジモジ」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=1WQjY5233E8) |
 | Fishnet Tights | Fishnet Stockings | 網タイツ | Body Paint | 60| [Click here](https://www.google.com/search?q=%22網タイツ%22+pso2&tbm=isch) |
 
 
