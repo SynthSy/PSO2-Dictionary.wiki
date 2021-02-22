@@ -41,13 +41,13 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ARKS Duffel Coat F: Winter | ARKS Duffle F Winter | アークスダッフルＦ冬 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークスダッフルＦ冬%22+pso2&tbm=isch) |
-| ARKS Duffel Coat M: Winter | ARKS Duffle M Winter | アークスダッフルＭ冬 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークスダッフルＭ冬%22+pso2&tbm=isch) |
-| Fur Gloves: White | White Fur Gloves | ホワイトファーグローブ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ホワイトファーグローブ%22+pso2&tbm=isch) |
-| Chiffon Corsage: White | White Chiffon Corsage | シフォンコサージュ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シフォンコサージュ白%22+pso2&tbm=isch) |
-| Fluffy Afro | Fluffy Afro | ふんわりアフロ | Hairstyles | 160 | [Click here](https://www.google.com/search?q=%22ふんわりアフロ%22+pso2&tbm=isch) |
-| Jewel Chain: Black | Jewel Chain Black | ジュエルチェーン　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ジュエルチェーン黒%22+pso2&tbm=isch) |
-| Girly Ribbon | Girlish Ribbon | ガーリッシュリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ガーリッシュリボン%22+pso2&tbm=isch) |
+| Pop Singer: Madder | Pop Score Madder | ポップスコア茜 | [GENDER] Outfit ([DYEABLE?]) | 400 | [Click here](https://www.google.com/search?q=%22ポップスコア茜%22+pso2&tbm=isch) |
+| Gift-Wrap Ribbon | Wrapping Ribbon | ラッピングリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ラッピングリボン%22+pso2&tbm=isch) |
+| Noble Scarf: Red | Red Noble Scarf | レッドノーブルスカーフ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22レッドノーブルスカーフ%22+pso2&tbm=isch) |
+| Boss Scarf: White | White Boss Scarf | 首領マフラー　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22首領マフラー白%22+pso2&tbm=isch) |
+| Classic Maid Cap | Classic Maid Cap | クラシックメイドキャップ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1985.html) |
+| 58: Bashful | 58 "Bashful" | 58「モジモジ」 | Emote | 100 | [Click here](https://www.google.com/search?q=%2258「モジモジ」%22+pso2&tbm=isch) |
+| Fishnet Tights | Fishnet Stockings | 網タイツ | Body Paint | 60| [Click here](https://www.google.com/search?q=%22網タイツ%22+pso2&tbm=isch) |
 
 
 <!---
@@ -102,6 +102,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 2/21/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ARKS Duffel Coat F: Winter | ARKS Duffle F Winter | アークスダッフルＦ冬 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークスダッフルＦ冬%22+pso2&tbm=isch) |
+| ARKS Duffel Coat M: Winter | ARKS Duffle M Winter | アークスダッフルＭ冬 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークスダッフルＭ冬%22+pso2&tbm=isch) |
+| Fur Gloves: White | White Fur Gloves | ホワイトファーグローブ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ホワイトファーグローブ%22+pso2&tbm=isch) |
+| Chiffon Corsage: White | White Chiffon Corsage | シフォンコサージュ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シフォンコサージュ白%22+pso2&tbm=isch) |
+| Fluffy Afro | Fluffy Afro | ふんわりアフロ | Hairstyles | 160 | [Click here](https://www.google.com/search?q=%22ふんわりアフロ%22+pso2&tbm=isch) |
+| Jewel Chain: Black | Jewel Chain Black | ジュエルチェーン　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ジュエルチェーン黒%22+pso2&tbm=isch) |
+| Girly Ribbon | Girlish Ribbon | ガーリッシュリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ガーリッシュリボン%22+pso2&tbm=isch) |
 
 ## 2/20/2021
 
