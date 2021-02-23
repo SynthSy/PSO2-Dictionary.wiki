@@ -37,17 +37,16 @@ Default table:
 
 -->
 
-## 2/21/2021
+## 2/23/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Pop Singer: Madder | Pop Score Madder | ポップスコア茜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ポップスコア茜%22+pso2&tbm=isch) |
-| Gift-Wrap Ribbon | Wrapping Ribbon | ラッピングリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ラッピングリボン%22+pso2&tbm=isch) |
-| Noble Scarf: Red | Red Noble Scarf | レッドノーブルスカーフ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22レッドノーブルスカーフ%22+pso2&tbm=isch) |
-| Boss Scarf: White | White Boss Scarf | 首領マフラー　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22首領マフラー白%22+pso2&tbm=isch) |
-| Classic Maid Cap | Classic Maid Cap | クラシックメイドキャップ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1985.html) |
-| 58: Bashful | 58 "Bashful" | 58「モジモジ」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=1WQjY5233E8) |
-| Fishnet Tights | Fishnet Stockings | 網タイツ | Body Paint | 60| [Click here](https://www.google.com/search?q=%22網タイツ%22+pso2&tbm=isch) |
+| Noble Long Coat: Night | Noble Long Coat Night | ノーブルロングコート夜 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ノーブルロングコート夜%22+pso2&tbm=isch) |
+| Noble Long Coat F | Noble Long Coat F | ノーブルロングコートＦ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ノーブルロングコートＦ%22+pso2&tbm=isch) |
+| Shawl: Brown | Brown Shawl | ブラウンショール | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブラウンショール%22+pso2&tbm=isch) |
+| Pompom-Ear Hat: Black | Black Pom-Pom Ears Beanie | 耳付きポンポン帽　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22耳付きポンポン帽黒%22+pso2&tbm=isch) |
+| Gas Mask B | Gas Mask B | ガスマスクＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1013.html) |
+| Wild Cape | Wild Cloak | ワイルドマント | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ワイルドマント%22+pso2&tbm=isch) |
 
 
 <!---
@@ -102,6 +101,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 2/22/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Pop Singer: Madder | Pop Score Madder | ポップスコア茜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ポップスコア茜%22+pso2&tbm=isch) |
+| Gift-Wrap Ribbon | Wrapping Ribbon | ラッピングリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ラッピングリボン%22+pso2&tbm=isch) |
+| Noble Scarf: Red | Red Noble Scarf | レッドノーブルスカーフ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22レッドノーブルスカーフ%22+pso2&tbm=isch) |
+| Boss Scarf: White | White Boss Scarf | 首領マフラー　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22首領マフラー白%22+pso2&tbm=isch) |
+| Classic Maid Cap | Classic Maid Cap | クラシックメイドキャップ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1985.html) |
+| 58: Bashful | 58 "Bashful" | 58「モジモジ」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=1WQjY5233E8) |
+| Fishnet Tights | Fishnet Stockings | 網タイツ | Body Paint | 60| [Click here](https://www.google.com/search?q=%22網タイツ%22+pso2&tbm=isch) |
 
 ## 2/21/2021
 
