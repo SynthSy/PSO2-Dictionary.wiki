@@ -37,17 +37,17 @@ Default table:
 
 -->
 
-## 2/24/2021
+## 2/25/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ARKS Duffel Coat F: Enigma | ARKS Duffle F Mysterious | アークスダッフルＦ玄 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークスダッフルＦ玄%22+pso2&tbm=isch) |
-| ARKS Duffel Coat M: Enigma | ARKS Duffle M Mysterious | アークスダッフルＭ玄 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークスダッフルＭ玄%22+pso2&tbm=isch) |
-| Paper Lamp Earrings: White | White Paper Lantern Earrings | 白ぼんぼりイヤリング | Accessory | 80 | [Click here](https://www.google.com/search?q=%22白ぼんぼりイヤリング%22+pso2&tbm=isch) |
-| Reading Eye: Blue | Blue Reading Eye | リーディングアイ　青 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22リーディングアイ青%22+pso2&tbm=isch) |
-| Fluffy Cat Ears | Fluffy Cat Ears | もふもふネコ耳 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-679.html) |
-| Fox Mask | Fox Mask | きつねのおめん | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-307.html) |
-| Skull Bandana Mask B | Skull Bandana Mask B | スカルバンダナマスクＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1983.html) |
+| Classic Maid Dress: Winter | Classic Maid Dress Winter | クラシックメイドドレス冬 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22クラシックメイドドレス冬%22+pso2&tbm=isch) |
+| Yoshino Tefura: Winter | Yoshino Tefura Winter | ヨシノテフラ冬 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ヨシノテフラ冬%22+pso2&tbm=isch) |
+| Fur Gloves: Red | Red Fur Gloves | レッドファーグローブ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22レッドファーグローブ%22+pso2&tbm=isch) |
+| Cursed Earrings: Red | Red Curse Earrings | カースイヤリング　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カースイヤリング赤%22+pso2&tbm=isch) |
+| Classic Maid Cap | Classic Maid Cap | クラシックメイドキャップ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1985.html) |
+| Cat Tail: Black | Black Cat's Tail | 黒ネコのしっぽ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-677.html) |
+| Cat Whiskers | Cat Whiskers | ネコのひげ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-676.html) |
 
 
 <!---
@@ -102,6 +102,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 2/24/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ARKS Duffel Coat F: Enigma | ARKS Duffle F Mysterious | アークスダッフルＦ玄 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークスダッフルＦ玄%22+pso2&tbm=isch) |
+| ARKS Duffel Coat M: Enigma | ARKS Duffle M Mysterious | アークスダッフルＭ玄 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークスダッフルＭ玄%22+pso2&tbm=isch) |
+| Paper Lamp Earrings: White | White Paper Lantern Earrings | 白ぼんぼりイヤリング | Accessory | 80 | [Click here](https://www.google.com/search?q=%22白ぼんぼりイヤリング%22+pso2&tbm=isch) |
+| Reading Eye: Blue | Blue Reading Eye | リーディングアイ　青 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22リーディングアイ青%22+pso2&tbm=isch) |
+| Fluffy Cat Ears | Fluffy Cat Ears | もふもふネコ耳 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-679.html) |
+| Fox Mask | Fox Mask | きつねのおめん | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-307.html) |
+| Skull Bandana Mask B | Skull Bandana Mask B | スカルバンダナマスクＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1983.html) |
 
 ## 2/23/2021
 
