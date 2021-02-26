@@ -41,14 +41,13 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Classic Maid Dress: Winter | Classic Maid Dress Winter | クラシックメイドドレス冬 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22クラシックメイドドレス冬%22+pso2&tbm=isch) |
-| Yoshino Tefura: Winter | Yoshino Tefura Winter | ヨシノテフラ冬 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ヨシノテフラ冬%22+pso2&tbm=isch) |
-| Fur Gloves: Red | Red Fur Gloves | レッドファーグローブ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22レッドファーグローブ%22+pso2&tbm=isch) |
-| Cursed Earrings: Red | Red Curse Earrings | カースイヤリング　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カースイヤリング赤%22+pso2&tbm=isch) |
-| Classic Maid Cap | Classic Maid Cap | クラシックメイドキャップ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1985.html) |
-| Cat Tail: Black | Black Cat's Tail | 黒ネコのしっぽ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-677.html) |
-| Cat Whiskers | Cat Whiskers | ネコのひげ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-676.html) |
-
+| Noble Long Coat: Winter | Noble Long Coat Winter | ノーブルロングコート冬 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ノーブルロングコート冬%22+pso2&tbm=isch) |
+| Noble Long Coat F: Night | Noble Long Coat F Night | ノーブルロングコートＦ夜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ノーブルロングコートＦ夜%22+pso2&tbm=isch) |
+| Mini Eye Blossom: White | White Eye Blossom | メニサクハナ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22メニサクハナ白%22+pso2&tbm=isch) |
+| Chiffon Corsage: Black | Black Chiffon Corsage | シフォンコサージュ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シフォンコサージュ黒%22+pso2&tbm=isch) |
+| Starry Sky Stole | Starry Sky Stole | 星空ストール | Accessory | 80 | [Click here](https://www.google.com/search?q=%22星空ストール%22+pso2&tbm=isch) |
+| Starry Sky Ribbon | Starry Sky Ribbon | 星空リボン | Accessory | 160 | [Click here](https://www.google.com/search?q=%22星空リボン%22+pso2&tbm=isch) |
+| Will-o'-Wisps: Green | Green Onibi | オニビ　緑 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22オニビ緑%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -102,6 +101,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 2/25/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Classic Maid Dress: Winter | Classic Maid Dress Winter | クラシックメイドドレス冬 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22クラシックメイドドレス冬%22+pso2&tbm=isch) |
+| Yoshino Tefura: Winter | Yoshino Tefura Winter | ヨシノテフラ冬 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ヨシノテフラ冬%22+pso2&tbm=isch) |
+| Fur Gloves: Red | Red Fur Gloves | レッドファーグローブ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22レッドファーグローブ%22+pso2&tbm=isch) |
+| Cursed Earrings: Red | Red Curse Earrings | カースイヤリング　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カースイヤリング赤%22+pso2&tbm=isch) |
+| Classic Maid Cap | Classic Maid Cap | クラシックメイドキャップ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1985.html) |
+| Cat Tail: Black | Black Cat's Tail | 黒ネコのしっぽ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-677.html) |
+| Cat Whiskers | Cat Whiskers | ネコのひげ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-676.html) |
 
 ## 2/24/2021
 
