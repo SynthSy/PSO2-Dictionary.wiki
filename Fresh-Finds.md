@@ -1,4 +1,5 @@
 <!--
+
 # Current SG Sale Shop
 
 Please keep in mind the following when purchasing items from the SG Shop:
@@ -14,6 +15,8 @@ Please keep in mind the following when purchasing items from the SG Shop:
 -->
 
 # Current Fresh Finds
+
+Please note: Although this repo was created initially in SynthSy's name, it is updated only by Aida Enna#0001. Please DM her (me!) on discord with any questions/comments/corrections/etc. Thanks!
 
 Please keep in mind the following when purchasing items from Fresh Finds:
 * Some accessories will change color depending on your outfit/cast settings
@@ -37,17 +40,17 @@ Default table:
 
 -->
 
-## 2/26/2021
+## 2/27/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Noble Long Coat: Winter | Noble Long Coat Winter | ノーブルロングコート冬 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ノーブルロングコート冬%22+pso2&tbm=isch) |
-| Noble Long Coat F: Night | Noble Long Coat F Night | ノーブルロングコートＦ夜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ノーブルロングコートＦ夜%22+pso2&tbm=isch) |
-| Mini Eye Blossom: White | White Eye Blossom | メニサクハナ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22メニサクハナ白%22+pso2&tbm=isch) |
-| Chiffon Corsage: Black | Black Chiffon Corsage | シフォンコサージュ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シフォンコサージュ黒%22+pso2&tbm=isch) |
-| Starry Sky Stole | Starry Sky Stole | 星空ストール | Accessory | 80 | [Click here](https://www.google.com/search?q=%22星空ストール%22+pso2&tbm=isch) |
-| Starry Sky Ribbon | Starry Sky Ribbon | 星空リボン | Accessory | 160 | [Click here](https://www.google.com/search?q=%22星空リボン%22+pso2&tbm=isch) |
-| Will-o'-Wisps: Green | Green Onibi | オニビ　緑 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22オニビ緑%22+pso2&tbm=isch) |
+| ARKS Duffel Coat F: Sea | ARKS Duffle F Sea | アークスダッフルＦ海 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークスダッフルＦ海%22+pso2&tbm=isch) |
+| ARKS Duffel Coat M | ARKS Duffle M | アークスダッフルＭ | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークスダッフルＭ%22+pso2&tbm=isch) |
+| Gift-Wrap Ribbon: White | White Wrapping Ribbon | ホワイトラッピングリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ホワイトラッピングリボン%22+pso2&tbm=isch) |
+| Reading Eye: Red | Red Reading Eye | リーディングアイ　赤 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22リーディングアイ赤%22+pso2&tbm=isch) |
+| 206: Dance 37 | 206 "Dance 37" | 206「ダンス３７」 | Type | 200 | [Click here](https://www.youtube.com/watch?v=kcPsC8aLj1g) |
+| Patterned Scarf: Black | Black Oriental Scarf | オリエンタルスカーフ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22オリエンタルスカーフ黒%22+pso2&tbm=isch) |
+| Flappy Butterflies: Blue | Blue Flapping Butterflies | 羽ばたき蝶々　青 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22羽ばたき蝶々青%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -101,6 +104,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 2/26/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Noble Long Coat: Winter | Noble Long Coat Winter | ノーブルロングコート冬 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ノーブルロングコート冬%22+pso2&tbm=isch) |
+| Noble Long Coat F: Night | Noble Long Coat F Night | ノーブルロングコートＦ夜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ノーブルロングコートＦ夜%22+pso2&tbm=isch) |
+| Mini Eye Blossom: White | White Eye Blossom | メニサクハナ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22メニサクハナ白%22+pso2&tbm=isch) |
+| Chiffon Corsage: Black | Black Chiffon Corsage | シフォンコサージュ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シフォンコサージュ黒%22+pso2&tbm=isch) |
+| Starry Sky Stole | Starry Sky Stole | 星空ストール | Accessory | 80 | [Click here](https://www.google.com/search?q=%22星空ストール%22+pso2&tbm=isch) |
+| Starry Sky Ribbon | Starry Sky Ribbon | 星空リボン | Accessory | 160 | [Click here](https://www.google.com/search?q=%22星空リボン%22+pso2&tbm=isch) |
+| Will-o'-Wisps: Green | Green Onibi | オニビ　緑 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22オニビ緑%22+pso2&tbm=isch) |
 
 ## 2/25/2021
 
