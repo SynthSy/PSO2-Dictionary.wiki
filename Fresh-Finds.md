@@ -40,17 +40,17 @@ Default table:
 
 -->
 
-## 2/27/2021
+## 2/28/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ARKS Duffel Coat F: Sea | ARKS Duffle F Sea | アークスダッフルＦ海 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークスダッフルＦ海%22+pso2&tbm=isch) |
-| ARKS Duffel Coat M | ARKS Duffle M | アークスダッフルＭ | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークスダッフルＭ%22+pso2&tbm=isch) |
-| Gift-Wrap Ribbon: White | White Wrapping Ribbon | ホワイトラッピングリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ホワイトラッピングリボン%22+pso2&tbm=isch) |
-| Reading Eye: Red | Red Reading Eye | リーディングアイ　赤 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22リーディングアイ赤%22+pso2&tbm=isch) |
-| 206: Dance 37 | 206 "Dance 37" | 206「ダンス３７」 | Type | 200 | [Click here](https://www.youtube.com/watch?v=kcPsC8aLj1g) |
-| Patterned Scarf: Black | Black Oriental Scarf | オリエンタルスカーフ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22オリエンタルスカーフ黒%22+pso2&tbm=isch) |
-| Flappy Butterflies: Blue | Blue Flapping Butterflies | 羽ばたき蝶々　青 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22羽ばたき蝶々青%22+pso2&tbm=isch) |
+| Classic Maid Dress: Shadow | Classic Maid Dress Shadow | クラシックメイドドレス影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22クラシックメイドドレス影%22+pso2&tbm=isch) |
+| Boss Scarf | Boss Scarf | 首領マフラー | Accessory | 80 | [Click here](https://www.google.com/search?q=%22首領マフラー%22+pso2&tbm=isch) |
+| Fur Gloves: Brown | Brown Fur Gloves | ブラウンファーグローブ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブラウンファーグローブ%22+pso2&tbm=isch) |
+| Pompom-Ear Hat: Brown | Brown Pom-Pom Ears Beanie | 耳付きポンポン帽　茶 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22耳付きポンポン帽茶%22+pso2&tbm=isch) |
+| Classic Maid Cap | Classic Maid Cap | クラシックメイドキャップ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1985.html) |
+| Spiderweb Tights | Cobweb Tights | クモの巣タイツ | Body Paints | 60| [Click here](https://www.google.com/search?q=%22クモの巣タイツ%22+pso2&tbm=isch) |
+| Zoron Pillars | Zoron Pillars | ゾロンピラー | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ゾロンピラー%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -104,6 +104,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 2/27/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ARKS Duffel Coat F: Sea | ARKS Duffle F Sea | アークスダッフルＦ海 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークスダッフルＦ海%22+pso2&tbm=isch) |
+| ARKS Duffel Coat M | ARKS Duffle M | アークスダッフルＭ | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークスダッフルＭ%22+pso2&tbm=isch) |
+| Gift-Wrap Ribbon: White | White Wrapping Ribbon | ホワイトラッピングリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ホワイトラッピングリボン%22+pso2&tbm=isch) |
+| Reading Eye: Red | Red Reading Eye | リーディングアイ　赤 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22リーディングアイ赤%22+pso2&tbm=isch) |
+| 206: Dance 37 | 206 "Dance 37" | 206「ダンス３７」 | Type | 200 | [Click here](https://www.youtube.com/watch?v=kcPsC8aLj1g) |
+| Patterned Scarf: Black | Black Oriental Scarf | オリエンタルスカーフ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22オリエンタルスカーフ黒%22+pso2&tbm=isch) |
+| Flappy Butterflies: Blue | Blue Flapping Butterflies | 羽ばたき蝶々　青 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22羽ばたき蝶々青%22+pso2&tbm=isch) |
 
 ## 2/26/2021
 
