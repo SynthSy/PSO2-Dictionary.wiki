@@ -40,16 +40,16 @@ Default table:
 
 -->
 
-## 3/1/2021
+## 3/2/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Noble Long Coat: Madder | Noble Long Coat Madder | ノーブルロングコート茜 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ノーブルロングコート茜%22+pso2&tbm=isch) |
-| Yoshino Tefura: Night | Yoshino Tefura Night | ヨシノテフラ夜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ヨシノテフラ夜%22+pso2&tbm=isch) |
-| Shawl: Pink | Pink Shawl | ピンクショール | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ピンクショール%22+pso2&tbm=isch) |
-| Chiffon Corsage: Water | Aqua Chiffon Corsage | シフォンコサージュ　水 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シフォンコサージュ水%22+pso2&tbm=isch) |
-| Lower Wings: Black | Black Under Wings | アンダーウィング　黒 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22アンダーウィング黒%22+pso2&tbm=isch) |
-| Dark Eyes (S) | Dark Eyes S | ダークアイ 小 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22ダークアイ小%22+pso2&tbm=isch) |
+| Classic Maid Dress: Ruby | Classic Maid Dress Crimson | クラシックメイドドレス紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22クラシックメイドドレス紅%22+pso2&tbm=isch) |
+| Boss Scarf: Black | Black Boss Scarf | 首領マフラー　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22首領マフラー黒%22+pso2&tbm=isch) |
+| Gift-Wrap Ribbon: Pink | Pink Wrapping Ribbon | ピンクラッピングリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ピンクラッピングリボン%22+pso2&tbm=isch) |
+| Pompom-Ear Hat: Gray | Gray Pom-Pom Ears Beanie | 耳付きポンポン帽　灰 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22耳付きポンポン帽灰%22+pso2&tbm=isch) |
+| Half-Up Loose Ponytail | Half Up Loose Pony | ハーフアップルーズポニー | Type | 160| [Click here](https://www.google.com/search?q=%22ハーフアップルーズポニー%22+pso2&tbm=isch) |
+| 80: Dance 17 | 80 "Dance 17" | 80「ダンス１７」 | Emote | 200| [Click here](https://www.youtube.com/watch?v=btTPUGtqy5Y) |
 
 <!---
 Default weekly:
@@ -103,6 +103,17 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 3/1/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Noble Long Coat: Madder | Noble Long Coat Madder | ノーブルロングコート茜 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ノーブルロングコート茜%22+pso2&tbm=isch) |
+| Yoshino Tefura: Night | Yoshino Tefura Night | ヨシノテフラ夜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ヨシノテフラ夜%22+pso2&tbm=isch) |
+| Shawl: Pink | Pink Shawl | ピンクショール | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ピンクショール%22+pso2&tbm=isch) |
+| Chiffon Corsage: Water | Aqua Chiffon Corsage | シフォンコサージュ　水 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シフォンコサージュ水%22+pso2&tbm=isch) |
+| Lower Wings: Black | Black Under Wings | アンダーウィング　黒 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22アンダーウィング黒%22+pso2&tbm=isch) |
+| Dark Eyes (S) | Dark Eyes S | ダークアイ 小 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22ダークアイ小%22+pso2&tbm=isch) |
 
 ## 2/28/2021
 
