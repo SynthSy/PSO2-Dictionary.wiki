@@ -72,6 +72,49 @@ Tier 18 should be something female (set or outfit) + 1 other, or Mission Badge x
 
 Default Mission Pass Layout Table:
 
+## Season 13 (February 3rd - March 2nd)
+
+| Tier | Normal Rewards | Gold Rewards |
+| ------------- | ------------- | ------------- | 
+| 01 | None | Lock and Key Necklace: Gold, Lock and Key Necklace: Silver, Half Scape Doll x2, Izane Crystal x4 <br><b>or</b><br>Mission Badge x2, Triboost +100% x2, Half Scape Doll x2, Izane Crystal x4 |
+| 02 | Rising Weapons Badge x3 | Rising Weapons Badge x5 |
+| 03 | Cyber Goggles A, Cyber Goggles B, Ranger EX-Cube x10, Fighter EX-Cube x10 | Mission Badge x3, Lambda Grinder, Grinder x5|
+| 04 | * Kingblade Lahar | Triboost +50% x3 |
+| 05 | Darkstone Deimos x20 | Female Bylarin Cast Set, EX-Cube, Photon Sphere x3<br><b>or</b><br>Mission Badge x4, Triboost + 100% x2, EX-Cube, Photon Sphere x3 |
+| 06 | SG 5 Ticket x5 | Aurora Petal, Elephant Head, SG 5 Ticket x5 <br><b>or</b><br>Mission Badge x2, Triboost +100% x2, SG 5 Ticket x5 |
+| 07 | EX-Cube x25 | EX-Cube x25, Great Enhancement Aid +50% x2 |
+| 08 | Mission Badge x10 | Surge Picaro, Surge Headgear, Mission Badge x10<br><b>or</b><br>Triboost +100% x2, Mission Badge x(10 + The amount of cosmetics in the other group)  |
+| 09 | 332: Photo Op, Euclyta Short | Augmentation Aid + 10% x2 |
+| 10 | Rising Weapons Badge/2 x3 | Male Guardie Cast Set, Salon Free Pass, Rising Weapnos Badge 2 x5<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Salon Free Pass, Rising Weapons Badge x 5 |
+| 11 | None | Half Scape Doll x2, Izane Crystal x2 |
+| 12 | Safe | Triboost +50% x3 |
+| 13 | None | Lambda Grinder, Grinder x5 |
+| 14 | SG 5 Ticket x5 | SG 5 Ticket x5 |
+| 15 | None | Affix Augment (Melee), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Ranged), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Technique), EX-Cube, Photon Sphere x3|
+| 16 | Mission Badge x 10 | Mission Badge x 10 |
+| 17 | None | Great Enhancement Aid +50% x2 |
+| 18 | Rising Weapons Badge x3 | Luchter Orbit, Luchter Pigtails, Luchter Mask, Rising Weapons Badge x5,<br><b>or</b><br>Mission Badge x3, Triboost +100% x2, Rising Weapons Badge x5 |
+| 19 | None | Augmentation Aid +10% x2 |
+| 20 | Triboost +50% | * Punk Shaker, Color-Change Pass, Triboost +50% x3 |
+| 21 | None | Half Scape Doll x2, Izane Crystal x2 |
+| 22 | SG 5 Ticket x5 | SG 5 Ticket x5 |
+| 23 | Victory Floor Lamp | Lambda Grinder, Ginder x5 |
+| 24 | 507: Diagonal Lean | Evolution Device: Ocha, Mission Badge x10 |
+| 25 | None | EX-Cube, Photon Sphere x3 |
+| 26 | * Frostcrypt Essence, Rising Weapons Badge x40<br><b>or</b><br>Mission Badge, Triboost +100% x2, Rising Weapons Badge x40|
+| 27 | None | Ornate Officer, Ornate Hat, Ornate Earrings, and 1 other, Great Enhancement Aid +50% x2<br><b>or</b><br>Mission Badge, Triboost +100% x2, Great Enhancement Aid +50% x2 |
+| 28 | Triboost +50% | Norno Rosette, Rosette Cap, Triboost +150% x3<br><b>or</b><br>Mission Badge, Triboost +100% x2, Triboost +50% x3 |
+| 29 | None | Male Untold Divinity Cast Set, Augmentation Aid +10% x2<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
+| 30 | Mission Badge x10 | Female Xiangfu Cast Set<br><b>or</b><br>Mission Badge x4, Triboost +100% x2 |
+| 31 | EXP Earned +100% x3 | Tier 8 cosmetics, Mission Badge x(4 - number of cosmetics)<br><b>or</b><br>Tier 18 cosmetics, Mission Badge x(4 - number of cosmetics)<br><b>or</b><br>Tier 10 Cast Set<br><b>or</b><br>Tier 5 Cast Set |
+| 32 | SG 5 Ticket x5 | Tier 6 cosmetic (Choose one), SG 5 Ticket x5, Salon Free Pass |
+| 33 | Triboost +50% x3 | Affix Augment (Melee)<br><b>or</b><br>Affix Augment (Ranged)<br><b>or</b><br>Affix Augment (Technique) |
+| 34 | Mission Badge x10 | Tier 1 cosmetic (Choose one), Mission Badge x10, Color-Change Pass |
+| 35 | Rare Drop Rate +250% x3 | Tier 27 outfit, Mission Badge x3<br><b>or</b><br>Tier 28 outfit, Mission Badge x3<br><b>or</b><br>Tier 29 Cast Set<br><b>or</b><br>Tier 30 Cast Set |
+
+-->
+# Current Mission Pass
+
 ## Season XX (Start Date - End Date)
 
 | Tier | Normal Rewards | Gold Rewards |
@@ -111,11 +154,6 @@ Default Mission Pass Layout Table:
 | 33 | Triboost +50% x3 | Affix Augment (Melee)<br><b>or</b><br>Affix Augment (Ranged)<br><b>or</b><br>Affix Augment (Technique) |
 | 34 | Mission Badge x10 | Tier 1 cosmetic (Choose one), Mission Badge x10, Color-Change Pass |
 | 35 | Rare Drop Rate +250% x3 | Tier 27 outfit, Mission Badge x3<br><b>or</b><br>Tier 28 outfit, Mission Badge x3<br><b>or</b><br>Tier 29 Cast Set<br><b>or</b><br>Tier 30 Cast Set |
-
--->
-# Current Mission Pass
-
-
 
 
 # Previous Mission Passes
