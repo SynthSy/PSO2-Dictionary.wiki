@@ -40,17 +40,16 @@ Default table:
 
 -->
 
-## 3/3/2021
+## 3/4/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Noble Long Coat: Snow | Noble Long Coat Snow | ノーブルロングコート雪 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ノーブルロングコート雪%22+pso2&tbm=isch) |
-| Noble Long Coat F: Snow | Noble Long Coat F Snow | ノーブルロングコートＦ雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ノーブルロングコートＦ雪%22+pso2&tbm=isch) |
-| Fur Gloves: Black | Black Fur Gloves | ブラックファーグローブ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブラックファーグローブ%22+pso2&tbm=isch) |
-| Chiffon Corsage | Chiffon Corsage | シフォンコサージュ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シフォンコサージュ%22+pso2&tbm=isch) |
-| 295: Spar | 295 "Freestyle Sparring" | 295「組手」 | Emote | 200 | [Click here](https://www.google.com/search?q=%22295「組手」%22+pso2&tbm=isch) |
-| Will-o'-Wisps: Blue | Blue Onibi | オニビ　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22オニビ青%22+pso2&tbm=isch) |
-| Blade Balloons B | Blade Balloons B | ブレードバルーンＢ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ブレードバルーンＢ%22+pso2&tbm=isch) |
+| ARKS Duffel Coat F: Ruby | ARKS Duffle F Crimson | アークスダッフルＦ紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークスダッフルＦ紅%22+pso2&tbm=isch) |
+| ARKS Duffel Coat M: Night | ARKS Duffle M Night | アークスダッフルＭ夜 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークスダッフルＭ夜%22+pso2&tbm=isch) |
+| Chain Earrings | Chain Earrings | チェーンイヤリング | Accessory | 80 | [Click here](https://www.google.com/search?q=%22チェーンイヤリング%22+pso2&tbm=isch) |
+| Bite-o'-Mackerel | Bitten Horse Mackerel | くわえアジ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22くわえアジ%22+pso2&tbm=isch) |
+| Luna Prophecy: Ruby | Luna Prophecy Crimson | ルナプロフェシー紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ルナプロフェシー紅%22+pso2&tbm=isch) |
+| Fishnet Rappy Tights | Fishnet Rappy Tights | 網ラッピータイツ | Body Paints | 60 | [Click here](https://www.google.com/search?q=%22網ラッピータイツ%22+pso2&tbm=isch) |
 
 
 
@@ -106,6 +105,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 3/3/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Noble Long Coat: Snow | Noble Long Coat Snow | ノーブルロングコート雪 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ノーブルロングコート雪%22+pso2&tbm=isch) |
+| Noble Long Coat F: Snow | Noble Long Coat F Snow | ノーブルロングコートＦ雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ノーブルロングコートＦ雪%22+pso2&tbm=isch) |
+| Fur Gloves: Black | Black Fur Gloves | ブラックファーグローブ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブラックファーグローブ%22+pso2&tbm=isch) |
+| Chiffon Corsage | Chiffon Corsage | シフォンコサージュ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シフォンコサージュ%22+pso2&tbm=isch) |
+| 295: Spar | 295 "Freestyle Sparring" | 295「組手」 | Emote | 200 | [Click here](https://www.google.com/search?q=%22295「組手」%22+pso2&tbm=isch) |
+| Will-o'-Wisps: Blue | Blue Onibi | オニビ　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22オニビ青%22+pso2&tbm=isch) |
+| Blade Balloons B | Blade Balloons B | ブレードバルーンＢ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ブレードバルーンＢ%22+pso2&tbm=isch) |
 
 ## 3/2/2021
 
