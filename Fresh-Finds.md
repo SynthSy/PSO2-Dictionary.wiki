@@ -44,12 +44,15 @@ Default table:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Classic Maid Dress: Ruby | Classic Maid Dress Crimson | クラシックメイドドレス紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22クラシックメイドドレス紅%22+pso2&tbm=isch) |
-| Boss Scarf: Black | Black Boss Scarf | 首領マフラー　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22首領マフラー黒%22+pso2&tbm=isch) |
-| Gift-Wrap Ribbon: Pink | Pink Wrapping Ribbon | ピンクラッピングリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ピンクラッピングリボン%22+pso2&tbm=isch) |
-| Pompom-Ear Hat: Gray | Gray Pom-Pom Ears Beanie | 耳付きポンポン帽　灰 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22耳付きポンポン帽灰%22+pso2&tbm=isch) |
-| Half-Up Loose Ponytail | Half Up Loose Pony | ハーフアップルーズポニー | Type | 160| [Click here](https://www.google.com/search?q=%22ハーフアップルーズポニー%22+pso2&tbm=isch) |
-| 80: Dance 17 | 80 "Dance 17" | 80「ダンス１７」 | Emote | 200| [Click here](https://www.youtube.com/watch?v=btTPUGtqy5Y) |
+| Noble Long Coat: Snow | Noble Long Coat Snow | ノーブルロングコート雪 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ノーブルロングコート雪%22+pso2&tbm=isch) |
+| Noble Long Coat F: Snow | Noble Long Coat F Snow | ノーブルロングコートＦ雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ノーブルロングコートＦ雪%22+pso2&tbm=isch) |
+| Fur Gloves: Black | Black Fur Gloves | ブラックファーグローブ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブラックファーグローブ%22+pso2&tbm=isch) |
+| Chiffon Corsage | Chiffon Corsage | シフォンコサージュ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シフォンコサージュ%22+pso2&tbm=isch) |
+| 295: Spar | 295 "Freestyle Sparring" | 295「組手」 | Emote | 200 | [Click here](https://www.google.com/search?q=%22295「組手」%22+pso2&tbm=isch) |
+| Will-o'-Wisps: Blue | Blue Onibi | オニビ　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22オニビ青%22+pso2&tbm=isch) |
+| Blade Balloons B | Blade Balloons B | ブレードバルーンＢ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ブレードバルーンＢ%22+pso2&tbm=isch) |
+
+
 
 <!---
 Default weekly:
@@ -103,6 +106,17 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 3/2/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Classic Maid Dress: Ruby | Classic Maid Dress Crimson | クラシックメイドドレス紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22クラシックメイドドレス紅%22+pso2&tbm=isch) |
+| Boss Scarf: Black | Black Boss Scarf | 首領マフラー　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22首領マフラー黒%22+pso2&tbm=isch) |
+| Gift-Wrap Ribbon: Pink | Pink Wrapping Ribbon | ピンクラッピングリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ピンクラッピングリボン%22+pso2&tbm=isch) |
+| Pompom-Ear Hat: Gray | Gray Pom-Pom Ears Beanie | 耳付きポンポン帽　灰 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22耳付きポンポン帽灰%22+pso2&tbm=isch) |
+| Half-Up Loose Ponytail | Half Up Loose Pony | ハーフアップルーズポニー | Type | 160| [Click here](https://www.google.com/search?q=%22ハーフアップルーズポニー%22+pso2&tbm=isch) |
+| 80: Dance 17 | 80 "Dance 17" | 80「ダンス１７」 | Emote | 200| [Click here](https://www.youtube.com/watch?v=btTPUGtqy5Y) |
 
 ## 3/1/2021
 
