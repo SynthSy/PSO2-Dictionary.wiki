@@ -40,17 +40,17 @@ Default table:
 
 -->
 
-## 3/4/2021
+## 3/6/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ARKS Duffel Coat F: Ruby | ARKS Duffle F Crimson | アークスダッフルＦ紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークスダッフルＦ紅%22+pso2&tbm=isch) |
-| ARKS Duffel Coat M: Night | ARKS Duffle M Night | アークスダッフルＭ夜 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークスダッフルＭ夜%22+pso2&tbm=isch) |
-| Chain Earrings | Chain Earrings | チェーンイヤリング | Accessory | 80 | [Click here](https://www.google.com/search?q=%22チェーンイヤリング%22+pso2&tbm=isch) |
-| Bite-o'-Mackerel | Bitten Horse Mackerel | くわえアジ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22くわえアジ%22+pso2&tbm=isch) |
-| Luna Prophecy: Ruby | Luna Prophecy Crimson | ルナプロフェシー紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ルナプロフェシー紅%22+pso2&tbm=isch) |
-| Fishnet Rappy Tights | Fishnet Rappy Tights | 網ラッピータイツ | Body Paints | 60 | [Click here](https://www.google.com/search?q=%22網ラッピータイツ%22+pso2&tbm=isch) |
-
+| Noble Long Coat: Shadow | Noble Long Coat Shadow | ノーブルロングコート影 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ノーブルロングコート影%22+pso2&tbm=isch) |
+| Yoshino Tefura: Enigma | Yoshino Tefura Mysterious | ヨシノテフラ玄 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ヨシノテフラ玄%22+pso2&tbm=isch) |
+| Paper Lamp Earrings: Red | Red Paper Lantern Earrings | 赤ぼんぼりイヤリング | Accessory | 80 | [Click here](https://www.google.com/search?q=%22赤ぼんぼりイヤリング%22+pso2&tbm=isch) |
+| Pompom-Ear Hat: Red | Red Pom-Pom Ears Beanie | 耳付きポンポン帽　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22耳付きポンポン帽赤%22+pso2&tbm=isch) |
+| Dark Eyes (L) | Dark Eyes L | ダークアイ 大 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22ダークアイ大%22+pso2&tbm=isch) |
+| Cat Head-Mount: Tabby | Head-Riding Tabby Cat | 頭乗りキジネコ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22頭乗りキジネコ%22+pso2&tbm=isch) |
+| Gothic Claws: Silver | Silver Gothic Claws | ゴシッククロウ　銀 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシッククロウ銀%22+pso2&tbm=isch) |
 
 
 <!---
@@ -105,6 +105,17 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 3/4/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ARKS Duffel Coat F: Ruby | ARKS Duffle F Crimson | アークスダッフルＦ紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークスダッフルＦ紅%22+pso2&tbm=isch) |
+| ARKS Duffel Coat M: Night | ARKS Duffle M Night | アークスダッフルＭ夜 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークスダッフルＭ夜%22+pso2&tbm=isch) |
+| Chain Earrings | Chain Earrings | チェーンイヤリング | Accessory | 80 | [Click here](https://www.google.com/search?q=%22チェーンイヤリング%22+pso2&tbm=isch) |
+| Bite-o'-Mackerel | Bitten Horse Mackerel | くわえアジ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22くわえアジ%22+pso2&tbm=isch) |
+| Luna Prophecy: Ruby | Luna Prophecy Crimson | ルナプロフェシー紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ルナプロフェシー紅%22+pso2&tbm=isch) |
+| Fishnet Rappy Tights | Fishnet Rappy Tights | 網ラッピータイツ | Body Paints | 60 | [Click here](https://www.google.com/search?q=%22網ラッピータイツ%22+pso2&tbm=isch) |
 
 ## 3/3/2021
 
