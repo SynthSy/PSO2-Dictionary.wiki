@@ -109,7 +109,13 @@ This purchase includes the following item(s):
 
 ## 3/5/2021
 
-idk
+| Classic Maid Dress: Night | Long Maid Dress Night | ロングメイドドレス夜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ロングメイドドレス夜%22+pso2&tbm=isch) |
+| Punkishly Cool: Snow | Cool Punkish Snow | クールパンキッシュ雪 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22クールパンキッシュ雪%22+pso2&tbm=isch) |
+| Shawl: White | White Shawl | ホワイトショール | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ホワイトショール%22+pso2&tbm=isch) |
+| Cursed Earrings: Blue | Blue Curse Earrings | カースイヤリング　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カースイヤリング青%22+pso2&tbm=isch) |
+| Metal Wings B | Metal Wings B | メタルウィングＢ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1905.html) |
+| Gothic Claws: Silver | Silver Gothic Claws | ゴシッククロウ　銀 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシッククロウ銀%22+pso2&tbm=isch) |
+| Blade Balloons B | Blade Balloons B | ブレードバルーンＢ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ブレードバルーンＢ%22+pso2&tbm=isch) |
 
 ## 3/4/2021
 
@@ -266,7 +272,13 @@ idk
 
 ## 2/19/2021
 
-idk
+| Classic Maid Dress: Night | Long Maid Dress Night | ロングメイドドレス夜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ロングメイドドレス夜%22+pso2&tbm=isch) |
+| Punkishly Cool: Snow | Cool Punkish Snow | クールパンキッシュ雪 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22クールパンキッシュ雪%22+pso2&tbm=isch) |
+| Shawl: White | White Shawl | ホワイトショール | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ホワイトショール%22+pso2&tbm=isch) |
+| Cursed Earrings: Blue | Blue Curse Earrings | カースイヤリング　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カースイヤリング青%22+pso2&tbm=isch) |
+| Metal Wings B | Metal Wings B | メタルウィングＢ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1905.html) |
+| Gothic Claws: Silver | Silver Gothic Claws | ゴシッククロウ　銀 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシッククロウ銀%22+pso2&tbm=isch) |
+| Blade Balloons B | Blade Balloons B | ブレードバルーンＢ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ブレードバルーンＢ%22+pso2&tbm=isch) |
 
 ## 2/18/2021
 
