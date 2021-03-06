@@ -48,6 +48,7 @@ Default table:
 | Yoshino Tefura: Enigma | Yoshino Tefura Mysterious | ヨシノテフラ玄 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ヨシノテフラ玄%22+pso2&tbm=isch) |
 | Paper Lamp Earrings: Red | Red Paper Lantern Earrings | 赤ぼんぼりイヤリング | Accessory | 80 | [Click here](https://www.google.com/search?q=%22赤ぼんぼりイヤリング%22+pso2&tbm=isch) |
 | Pompom-Ear Hat: Red | Red Pom-Pom Ears Beanie | 耳付きポンポン帽　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22耳付きポンポン帽赤%22+pso2&tbm=isch) |
+| Classic Maid Cap | Classic Maid Cap | クラシックメイドキャップ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1985.html) |
 | Dark Eyes (L) | Dark Eyes L | ダークアイ 大 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22ダークアイ大%22+pso2&tbm=isch) |
 | Cat Head-Mount: Tabby | Head-Riding Tabby Cat | 頭乗りキジネコ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22頭乗りキジネコ%22+pso2&tbm=isch) |
 | Gothic Claws: Silver | Silver Gothic Claws | ゴシッククロウ　銀 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシッククロウ銀%22+pso2&tbm=isch) |
@@ -258,6 +259,7 @@ idk
 | Yoshino Tefura: Enigma | Yoshino Tefura Mysterious | ヨシノテフラ玄 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ヨシノテフラ玄%22+pso2&tbm=isch) |
 | Paper Lamp Earrings: Red | Red Paper Lantern Earrings | 赤ぼんぼりイヤリング | Accessory | 80 | [Click here](https://www.google.com/search?q=%22赤ぼんぼりイヤリング%22+pso2&tbm=isch) |
 | Pompom-Ear Hat: Red | Red Pom-Pom Ears Beanie | 耳付きポンポン帽　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22耳付きポンポン帽赤%22+pso2&tbm=isch) |
+| Classic Maid Cap | Classic Maid Cap | クラシックメイドキャップ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1985.html) |
 | Dark Eyes (L) | Dark Eyes L | ダークアイ 大 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22ダークアイ大%22+pso2&tbm=isch) |
 | Cat Head-Mount: Tabby | Head-Riding Tabby Cat | 頭乗りキジネコ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22頭乗りキジネコ%22+pso2&tbm=isch) |
 | Gothic Claws: Silver | Silver Gothic Claws | ゴシッククロウ　銀 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ゴシッククロウ銀%22+pso2&tbm=isch) |
