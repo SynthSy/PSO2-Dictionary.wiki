@@ -106,6 +106,10 @@ This purchase includes the following item(s):
 <details>
   <summary>Click to view previous Fresh Finds</summary>
 
+## 3/5/2021
+
+idk
+
 ## 3/4/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
