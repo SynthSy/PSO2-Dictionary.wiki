@@ -1,19 +1,3 @@
-<!--
-
-# Current SG Sale Shop
-
-Please keep in mind the following when purchasing items from the SG Shop:
-* Some accessories will change color depending on your outfit/cast settings
-* SG Shop items are not tradeable
-* SG Shop items typically cannot be bought twice, and will therefore only work on one character.
-
-## ??? (Start Date - End Date) [??SG]
-| Official Name | Fan Name | JP Name | Type | Preview |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
-| ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
--->
-
 # Current Fresh Finds
 
 Please note: Although this repo was created initially in SynthSy's name, it is updated only by Aida Enna#0001. Please DM her (me!) on discord with any questions/comments/corrections/etc. Thanks!
@@ -25,32 +9,16 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
 
-<!---
-
-Random JP site: http://renge7777.blog.fc2.com/blog-entry-1633.html
-Google: https://www.google.com/search?q="ハーフヘルメット"+pso2&tbm=isch
-
-Default table:
-| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ?? | ?? | ?? | Type | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
-| ?? | ?? | ?? | Type | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
-| ?? | ?? | ?? | Type | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
-| ?? | ?? | ?? | Type | 80 | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
-
--->
-
 ## 3/8/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Pop Singer: Madder | Pop Score Madder | ポップスコア茜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ポップスコア茜%22+pso2&tbm=isch) |
-| Gift-Wrap Ribbon | Wrapping Ribbon | ラッピングリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ラッピングリボン%22+pso2&tbm=isch) |
-| Noble Scarf: Red | Red Noble Scarf | レッドノーブルスカーフ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22レッドノーブルスカーフ%22+pso2&tbm=isch) |
-| Boss Scarf: White | White Boss Scarf | 首領マフラー　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22首領マフラー白%22+pso2&tbm=isch) |
-| Classic Maid Cap | Classic Maid Cap | クラシックメイドキャップ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1985.html) |
-| 58: Bashful | 58 "Bashful" | 58「モジモジ」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=1WQjY5233E8) |
-| Fishnet Tights | Fishnet Stockings | 網タイツ | Body Paint | 60| [Click here](https://www.google.com/search?q=%22網タイツ%22+pso2&tbm=isch) |
+| Noble Long Coat: Night | Noble Long Coat Night | ノーブルロングコート夜 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ノーブルロングコート夜%22+pso2&tbm=isch) |
+| Noble Long Coat F | Noble Long Coat F | ノーブルロングコートＦ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ノーブルロングコートＦ%22+pso2&tbm=isch) |
+| Shawl: Brown | Brown Shawl | ブラウンショール | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブラウンショール%22+pso2&tbm=isch) |
+| Pompom-Ear Hat: Black | Black Pom-Pom Ears Beanie | 耳付きポンポン帽　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22耳付きポンポン帽黒%22+pso2&tbm=isch) |
+| Gas Mask B | Gas Mask B | ガスマスクＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1013.html) |
+| Wild Cape | Wild Cloak | ワイルドマント | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ワイルドマント%22+pso2&tbm=isch) |
 
 
 <!---
@@ -105,6 +73,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 3/8/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Pop Singer: Madder | Pop Score Madder | ポップスコア茜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ポップスコア茜%22+pso2&tbm=isch) |
+| Gift-Wrap Ribbon | Wrapping Ribbon | ラッピングリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ラッピングリボン%22+pso2&tbm=isch) |
+| Noble Scarf: Red | Red Noble Scarf | レッドノーブルスカーフ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22レッドノーブルスカーフ%22+pso2&tbm=isch) |
+| Boss Scarf: White | White Boss Scarf | 首領マフラー　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22首領マフラー白%22+pso2&tbm=isch) |
+| Classic Maid Cap | Classic Maid Cap | クラシックメイドキャップ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1985.html) |
+| 58: Bashful | 58 "Bashful" | 58「モジモジ」 | Emote | 100 | [Click here](https://www.youtube.com/watch?v=1WQjY5233E8) |
+| Fishnet Tights | Fishnet Stockings | 網タイツ | Body Paint | 60| [Click here](https://www.google.com/search?q=%22網タイツ%22+pso2&tbm=isch) |
 
 ## 3/7/2021
 
