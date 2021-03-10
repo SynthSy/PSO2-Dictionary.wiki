@@ -9,16 +9,17 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
 
-## 3/8/2021
+## 3/10/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Noble Long Coat: Night | Noble Long Coat Night | ノーブルロングコート夜 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ノーブルロングコート夜%22+pso2&tbm=isch) |
-| Noble Long Coat F | Noble Long Coat F | ノーブルロングコートＦ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ノーブルロングコートＦ%22+pso2&tbm=isch) |
-| Shawl: Brown | Brown Shawl | ブラウンショール | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブラウンショール%22+pso2&tbm=isch) |
-| Pompom-Ear Hat: Black | Black Pom-Pom Ears Beanie | 耳付きポンポン帽　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22耳付きポンポン帽黒%22+pso2&tbm=isch) |
-| Gas Mask B | Gas Mask B | ガスマスクＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1013.html) |
-| Wild Cape | Wild Cloak | ワイルドマント | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ワイルドマント%22+pso2&tbm=isch) |
+| ARKS Duffel Coat F: Enigma | ARKS Duffle F Mysterious | アークスダッフルＦ玄 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークスダッフルＦ玄%22+pso2&tbm=isch) |
+| ARKS Duffel Coat M: Enigma | ARKS Duffle M Mysterious | アークスダッフルＭ玄 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アークスダッフルＭ玄%22+pso2&tbm=isch) |
+| Paper Lamp Earrings: White | White Paper Lantern Earrings | 白ぼんぼりイヤリング | Accessory | 80 | [Click here](https://www.google.com/search?q=%22白ぼんぼりイヤリング%22+pso2&tbm=isch) |
+| Reading Eye: Blue | Blue Reading Eye | リーディングアイ　青 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22リーディングアイ青%22+pso2&tbm=isch) |
+| Fluffy Cat Ears | Fluffy Cat Ears | もふもふネコ耳 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-679.html) |
+| Fox Mask | Fox Mask | きつねのおめん | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-307.html) |
+| Skull Bandana Mask B | Skull Bandana Mask B | スカルバンダナマスクＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1983.html) |
 
 
 <!---
@@ -73,6 +74,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 3/9/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Noble Long Coat: Night | Noble Long Coat Night | ノーブルロングコート夜 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ノーブルロングコート夜%22+pso2&tbm=isch) |
+| Noble Long Coat F | Noble Long Coat F | ノーブルロングコートＦ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ノーブルロングコートＦ%22+pso2&tbm=isch) |
+| Shawl: Brown | Brown Shawl | ブラウンショール | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブラウンショール%22+pso2&tbm=isch) |
+| Pompom-Ear Hat: Black | Black Pom-Pom Ears Beanie | 耳付きポンポン帽　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22耳付きポンポン帽黒%22+pso2&tbm=isch) |
+| Gas Mask B | Gas Mask B | ガスマスクＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1013.html) |
+| Wild Cape | Wild Cloak | ワイルドマント | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ワイルドマント%22+pso2&tbm=isch) |
+
 
 ## 3/8/2021
 
