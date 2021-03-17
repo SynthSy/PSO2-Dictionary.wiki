@@ -31,6 +31,56 @@ This purchase includes the following item(s):
 
 --> 
 
+### Kizika Set (Packages) [640 SG]
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Qilin Kizika | Kirin Kizika | キリンキジカ | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22キリンキジカル%22+pso2&tbm=isch) |
+| Kizika Hair | Kizika Hair | キジカヘアー | Hairstyle | [Click here](https://www.google.com/search?q=%22キジカヘアー%22+pso2&tbm=isch) |
+| Kizika Headgear | Kizika Headgear | キジカヘッドギア | Accessory | [Click here](https://www.google.com/search?q=%22キジカヘッドギア%22+pso2&tbm=isch) |
+| Kizika Glasses | Kizika Glasses | キジカメガネ | Accessory | [Click here](https://www.google.com/search?q=%22キジカメガネ%22+pso2&tbm=isch) |
+
+### Eri Set (??) [?? SG]
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Eri Silence | Elysilance | エリシランス | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22エリシランス%22+pso2&tbm=isch) |
+| Eri Hair | Ely Hair | エリヘアー | Hairstyle | [Click here](https://www.google.com/search?q=%22エリヘアー%22+pso2&tbm=isch) |
+| Eri Headgear | Ely Headgear | エリヘッドギア | Accessory | [Click here](https://www.google.com/search?q=%22エリヘッドギア%22+pso2&tbm=isch) |
+| Eri Tail | Ely Tails | エリテール | Accessory | [Click here](https://www.google.com/search?q=%22エリテール%22+pso2&tbm=isch) |
+
+### Nix Set (??) [?? SG]
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Nix Halden | Nix Harten | ニクスハルデン | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22ニクスハルデン%22+pso2&tbm=isch) |
+| Nix Hair | Nix Hair | ニクスヘアー | Hairstyle | [Click here](https://www.google.com/search?q=%22ニクスヘアー%22+pso2&tbm=isch) |
+| Nix Headgear | Nix Headgear | ニクスヘッドギア | Accessory | [Click here](https://www.google.com/search?q=%22ニクスヘッドギア%22+pso2&tbm=isch) |
+| Nix Eyepatch | Nix Eye Patch | ニクスアイパッチ | Accessory | [Click here](https://www.google.com/search?q=%22ニクスアイパッチ%22+pso2&tbm=isch) |
+
+# Fresh Finds Cost Table
+
+| Type of Cosmetic | Price Range|
+| ------------- | ------------- |
+| Outfit | 400 |
+| Hair | 160 |
+| Emotes | 160 - 200 |
+| Accessories | 60 - 160 |
+| Eyes | 60 - 80 |
+| Makeup | 80 |
+
+# Previous Fresh Finds
+
+[Click here to view 2020's previous Fresh Finds](https://github.com/SynthSy/PSO2-Dictionary/wiki/Fresh-Finds-Archive-(2020-Edition))
+
+[Click here to view 2020's previous SG Sale Packages](https://github.com/SynthSy/PSO2-Dictionary/wiki/Previous-SG-Sale-Packages-(2020-Edition))
+
+<details>
+  <summary>Click to view previous Fresh Finds</summary>
+
 ### Classic Maid Dress Set (Packages) [460 SG]
 
 This purchase includes the following item(s):
@@ -53,26 +103,16 @@ This purchase includes the following item(s):
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ARKS Duffel Coat F | ARKS Duffle F | アークスダッフルＦ | Female Outfits (Not Dyeable) | [Click here](https://www.google.com/search?q=%22アークスダッフルＦ%22+pso2&tbm=isch) |
 
-# Fresh Finds Cost Table
+## 3/15/2021
 
-| Type of Cosmetic | Price Range|
-| ------------- | ------------- |
-| Outfit | 400 |
-| Hair | 160 |
-| Emotes | 160 - 200 |
-| Accessories | 60 - 160 |
-| Eyes | 60 - 80 |
-| Makeup | 80 |
-
-# Previous Fresh Finds
-
-[Click here to view 2020's previous Fresh Finds](https://github.com/SynthSy/PSO2-Dictionary/wiki/Fresh-Finds-Archive-(2020-Edition))
-
-[Click here to view 2020's previous SG Sale Packages](https://github.com/SynthSy/PSO2-Dictionary/wiki/Previous-SG-Sale-Packages-(2020-Edition))
-
-<details>
-  <summary>Click to view previous Fresh Finds</summary>
-
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Noble Long Coat: Madder | Noble Long Coat Madder | ノーブルロングコート茜 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ノーブルロングコート茜%22+pso2&tbm=isch) |
+| Yoshino Tefura: Night | Yoshino Tefura Night | ヨシノテフラ夜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ヨシノテフラ夜%22+pso2&tbm=isch) |
+| Shawl: Pink | Pink Shawl | ピンクショール | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ピンクショール%22+pso2&tbm=isch) |
+| Chiffon Corsage: Water | Aqua Chiffon Corsage | シフォンコサージュ　水 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シフォンコサージュ水%22+pso2&tbm=isch) |
+| Lower Wings: Black | Black Under Wings | アンダーウィング　黒 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22アンダーウィング黒%22+pso2&tbm=isch) |
+| Dark Eyes (S) | Dark Eyes S | ダークアイ 小 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22ダークアイ小%22+pso2&tbm=isch) |
 
 ## 3/14/2021
 
