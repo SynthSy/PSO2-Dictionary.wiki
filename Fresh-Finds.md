@@ -8,16 +8,17 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * Fresh Finds items other than outfits can be bought twice and used twice to become available on all characters
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
-## 3/15/2021
+## 3/16/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Noble Long Coat: Madder | Noble Long Coat Madder | ノーブルロングコート茜 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ノーブルロングコート茜%22+pso2&tbm=isch) |
-| Yoshino Tefura: Night | Yoshino Tefura Night | ヨシノテフラ夜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ヨシノテフラ夜%22+pso2&tbm=isch) |
-| Shawl: Pink | Pink Shawl | ピンクショール | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ピンクショール%22+pso2&tbm=isch) |
-| Chiffon Corsage: Water | Aqua Chiffon Corsage | シフォンコサージュ　水 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シフォンコサージュ水%22+pso2&tbm=isch) |
-| Lower Wings: Black | Black Under Wings | アンダーウィング　黒 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22アンダーウィング黒%22+pso2&tbm=isch) |
-| Dark Eyes (S) | Dark Eyes S | ダークアイ 小 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22ダークアイ小%22+pso2&tbm=isch) |
+| Boss Scarf: Red | Red Boss Scarf | 首領マフラー　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22首領マフラー赤%22+pso2&tbm=isch) |
+| Reading Eye: Green | Green Reading Eye | リーディングアイ　緑 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22リーディングアイ緑%22+pso2&tbm=isch) |
+| Sid Schraedel: Enigma | Sid Schraedel Mysterious | シッドスクレデル玄 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22シッドスクレデル玄%22+pso2&tbm=isch) |
+| Winged Long Hair | Outward Curls Long | 外ハネロング | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22外ハネロング%22+pso2&tbm=isch) |
+| Kizika Hair | Kizika Hair | キジカヘアー | Hairstyle | 160| [Click here](https://www.google.com/search?q=%22キジカヘアー%22+pso2&tbm=isch) |
+| Kizika Headgear | Kizika Headgear | キジカヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22キジカヘッドギア%22+pso2&tbm=isch) |
+| Kizika Glasses | Kizika Glasses | キジカメガネ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22キジカメガネ%22+pso2&tbm=isch) |
 
 
 <!---
