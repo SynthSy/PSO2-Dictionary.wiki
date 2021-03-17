@@ -41,7 +41,7 @@ This purchase includes the following item(s):
 | Kizika Headgear | Kizika Headgear | キジカヘッドギア | Accessory | [Click here](https://www.google.com/search?q=%22キジカヘッドギア%22+pso2&tbm=isch) |
 | Kizika Glasses | Kizika Glasses | キジカメガネ | Accessory | [Click here](https://www.google.com/search?q=%22キジカメガネ%22+pso2&tbm=isch) |
 
-### Eri Set (??) [?? SG]
+### Eri Set (Packages) [640 SG]
 
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
@@ -51,7 +51,7 @@ This purchase includes the following item(s):
 | Eri Headgear | Ely Headgear | エリヘッドギア | Accessory | [Click here](https://www.google.com/search?q=%22エリヘッドギア%22+pso2&tbm=isch) |
 | Eri Tail | Ely Tails | エリテール | Accessory | [Click here](https://www.google.com/search?q=%22エリテール%22+pso2&tbm=isch) |
 
-### Nix Set (??) [?? SG]
+### Nix Set (Packages) [640 SG]
 
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
