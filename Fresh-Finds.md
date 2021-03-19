@@ -13,7 +13,7 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Nix Halden | Nix Harten | ニクスハルデン | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ニクスハルデン%22+pso2&tbm=isch) |
-| *Gallant Nix | en | jp | Type | 160| [Click here](https://www.google.com/search?q=%22??%22+pso2&tbm=isch) |
+| *Gallant Nix | Galannix | ギャランニクス | Camo | 160| [Click here](https://www.google.com/search?q=%22ギャランニクス%22+pso2&tbm=isch) |
 | Lorette Beldia: Night | Lorette Beldia Night | ロレットベルディア夜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ロレットベルディア夜%22+pso2&tbm=isch) |
 | Cursed Hood | Cursed Hood | カースドフード | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ミッドチークライン%22+pso2&tbm=isch) |
 | Nix Hair | Nix Hair | ニクスヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ニクスヘアー%22+pso2&tbm=isch) |
