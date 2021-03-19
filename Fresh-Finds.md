@@ -12,13 +12,13 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Eri Silence | Elysilance | エリシランス | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エリシランス%22+pso2&tbm=isch) |
-| *Eri Accordi | ＊Ely Accordi | ＊エリアコーディ | Camo | 160| [Click here](https://www.google.com/search?q=%22＊エリアコーディ%22+pso2&tbm=isch) |
-| Snow Garter: White | White Snow Garter Ring | スノーガーターリング　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22スノーガーターリング白%22+pso2&tbm=isch) |
-| 25: Show off Legs | 25 "Leg Pride" | 25「脚自慢」 | Emote | 100| [Click here](https://www.google.com/search?q=%2225「脚自慢」%22+pso2&tbm=isch) |
-| Eri Hair | Ely Hair | エリヘアー | Hairstyle | 160| [Click here](https://www.google.com/search?q=%22エリヘアー%22+pso2&tbm=isch) |
-| Eri Headgear | Ely Headgear | エリヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22エリヘッドギア%22+pso2&tbm=isch) |
-| Eri Tail | Ely Tails | エリテール | Accessory | 80 | [Click here](https://www.google.com/search?q=%22エリテール%22+pso2&tbm=isch) |
+| Nix Halden | Nix Harten | ニクスハルデン | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ニクスハルデン%22+pso2&tbm=isch) |
+| *Gallant Nix | en | jp | Type | 160| [Click here](https://www.google.com/search?q=%22??%22+pso2&tbm=isch) |
+| Lorette Beldia: Night | Lorette Beldia Night | ロレットベルディア夜 | [GENDER] Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ロレットベルディア夜%22+pso2&tbm=isch) |
+| Cursed Hood | Mid-Cheek Lines | ミッドチークライン | [GENDER] Outfit ([DYEABLE?]) | 160 | [Click here](https://www.google.com/search?q=%22ミッドチークライン%22+pso2&tbm=isch) |
+| Nix Hair | Nix Hair | ニクスヘアー | [GENDER] Outfit ([DYEABLE?]) | 160 | [Click here](https://www.google.com/search?q=%22ニクスヘアー%22+pso2&tbm=isch) |
+| Nix Headgear | Nix Headgear | ニクスヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ニクスヘッドギア%22+pso2&tbm=isch) |
+| Nix Eyepatch | Nix Eye Patch | ニクスアイパッチ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ニクスアイパッチ%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
