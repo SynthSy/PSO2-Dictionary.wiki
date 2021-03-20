@@ -16,7 +16,7 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 | Chiffon Corsage: Pink | Peach Chiffon Corsage | シフォンコサージュ　桃 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シフォンコサージュ桃%22+pso2&tbm=isch) |
 | Decorative Roses: Red | Red Decorative Roses | デコレーションローズ　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22デコレーションローズ赤%22+pso2&tbm=isch) |
 | 153: Dance 31 | 153 "Dance 31" | 153「ダンス３１」 | Emote | 200| [Click here](https://www.google.com/search?q=%22153「ダンス３１」%22+pso2&tbm=isch) |
-| Kizika Hair | Kizika Hair | キジカヘアー | Type | 160| [Click here](https://www.google.com/search?q=%22キジカヘアー%22+pso2&tbm=isch) |
+| Kizika Hair | Kizika Hair | キジカヘアー | Hair | 160| [Click here](https://www.google.com/search?q=%22キジカヘアー%22+pso2&tbm=isch) |
 | Kizika Headgear | Kizika Headgear | キジカヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22キジカヘッドギア%22+pso2&tbm=isch) |
 | Kizika Glasses | Kizika Glasses | キジカメガネ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22キジカメガネ%22+pso2&tbm=isch) |
 
