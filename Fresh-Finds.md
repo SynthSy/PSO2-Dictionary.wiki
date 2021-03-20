@@ -8,17 +8,19 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * Fresh Finds items other than outfits can be bought twice and used twice to become available on all characters
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
-## 3/18/2021
+## 3/20/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Nix Halden | Nix Harten | ニクスハルデン | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ニクスハルデン%22+pso2&tbm=isch) |
-| *Gallant Nix | Galannix | ギャランニクス | Camo | 160| [Click here](https://www.google.com/search?q=%22ギャランニクス%22+pso2&tbm=isch) |
-| Lorette Beldia: Night | Lorette Beldia Night | ロレットベルディア夜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ロレットベルディア夜%22+pso2&tbm=isch) |
-| Cursed Hood | Cursed Hood | カースドフード | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ミッドチークライン%22+pso2&tbm=isch) |
-| Nix Hair | Nix Hair | ニクスヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ニクスヘアー%22+pso2&tbm=isch) |
-| Nix Headgear | Nix Headgear | ニクスヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ニクスヘッドギア%22+pso2&tbm=isch) |
-| Nix Eyepatch | Nix Eye Patch | ニクスアイパッチ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ニクスアイパッチ%22+pso2&tbm=isch) |
+| Capital Clara: Ruby | Edomachi Clara Crimson | エドマチクララ紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エドマチクララ紅%22+pso2&tbm=isch) |
+| Chiffon Corsage: Pink | Peach Chiffon Corsage | シフォンコサージュ　桃 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シフォンコサージュ桃%22+pso2&tbm=isch) |
+| Decorative Roses: Red | Red Decorative Roses | デコレーションローズ　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22デコレーションローズ赤%22+pso2&tbm=isch) |
+| 153: Dance 31 | 153 "Dance 31" | 153「ダンス３１」 | Emote | 200| [Click here](https://www.google.com/search?q=%22153「ダンス３１」%22+pso2&tbm=isch) |
+| Kizika Hair | Kizika Hair | キジカヘアー | Type | 160| [Click here](https://www.google.com/search?q=%22キジカヘアー%22+pso2&tbm=isch) |
+| Kizika Headgear | Kizika Headgear | キジカヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22キジカヘッドギア%22+pso2&tbm=isch) |
+| Kizika Glasses | Kizika Glasses | キジカメガネ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22キジカメガネ%22+pso2&tbm=isch) |
+
+
 
 <!---
 Default weekly:
@@ -80,6 +82,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 3/19/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Nix Halden | Nix Harten | ニクスハルデン | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ニクスハルデン%22+pso2&tbm=isch) |
+| *Gallant Nix | Galannix | ギャランニクス | Camo | 160| [Click here](https://www.google.com/search?q=%22ギャランニクス%22+pso2&tbm=isch) |
+| Lorette Beldia: Night | Lorette Beldia Night | ロレットベルディア夜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ロレットベルディア夜%22+pso2&tbm=isch) |
+| Cursed Hood | Cursed Hood | カースドフード | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ミッドチークライン%22+pso2&tbm=isch) |
+| Nix Hair | Nix Hair | ニクスヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ニクスヘアー%22+pso2&tbm=isch) |
+| Nix Headgear | Nix Headgear | ニクスヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ニクスヘッドギア%22+pso2&tbm=isch) |
+| Nix Eyepatch | Nix Eye Patch | ニクスアイパッチ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ニクスアイパッチ%22+pso2&tbm=isch) |
 
 ## 3/18/2021
 
