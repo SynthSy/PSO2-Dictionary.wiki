@@ -10,7 +10,7 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 
 ## 3/21/2021
 
-Fresh Finds today has 6 boosters/triggers + 3 fashion items instead of the normal 7 fashion items + 2 others. Dunno why. ¯\\_(ツ)_/¯
+For some reason, FF today has 6 boosters/triggers + 3 fashion items instead of the normal 7 fashion items + 2 others. ¯\\_(ツ)_/¯
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
