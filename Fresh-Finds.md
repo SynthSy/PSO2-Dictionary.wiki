@@ -8,15 +8,17 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * Fresh Finds items other than outfits can be bought twice and used twice to become available on all characters
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
-## 3/22/2021
-
-For some reason, FF today has 6 boosters/triggers + 3 fashion items instead of the normal 7 fashion items + 2 others. ¯\\_(ツ)_/¯
+## 3/23/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Nix Hair | Nix Hair | ニクスヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ニクスヘアー%22+pso2&tbm=isch) |
-| Nix Headgear | Nix Headgear | ニクスヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ニクスヘッドギア%22+pso2&tbm=isch) |
-| Nix Eyepatch | Nix Eye Patch | ニクスアイパッチ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ニクスアイパッチ%22+pso2&tbm=isch) |
+| ＊Kizika Narukami | ＊Kizika Narukami | ＊キジカナルカミ | Camo | 160 | [Click here](https://www.google.com/search?q=%22＊キジカナルカミ%22+pso2&tbm=isch) |
+| Ribbon Braid R: Pink | Peach Ribbon Braid R | リボンおさげＲ　桃 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22リボンおさげＲ桃%22+pso2&tbm=isch) |
+| Hook Hand | Hook Arm | フックアーム | Accessory | 80 | [Click here](https://www.google.com/search?q=%22フックアーム%22+pso2&tbm=isch) |
+| Medium Cool | Medium Cool | ミディアムクール | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ミディアムクール%22+pso2&tbm=isch) |
+| Kizika Hair | Kizika Hair | キジカヘアー | Hair | 160| [Click here](https://www.google.com/search?q=%22キジカヘアー%22+pso2&tbm=isch) |
+| Kizika Headgear | Kizika Headgear | キジカヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22キジカヘッドギア%22+pso2&tbm=isch) |
+| Kizika Glasses | Kizika Glasses | キジカメガネ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22キジカメガネ%22+pso2&tbm=isch) |
 
 
 
@@ -80,6 +82,16 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 3/22/2021
+
+For some reason, FF today has 6 boosters/triggers + 3 fashion items instead of the normal 7 fashion items + 2 others. ¯\\_(ツ)_/¯
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Nix Hair | Nix Hair | ニクスヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ニクスヘアー%22+pso2&tbm=isch) |
+| Nix Headgear | Nix Headgear | ニクスヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ニクスヘッドギア%22+pso2&tbm=isch) |
+| Nix Eyepatch | Nix Eye Patch | ニクスアイパッチ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ニクスアイパッチ%22+pso2&tbm=isch) |
 
 ## 3/21/2021
 
