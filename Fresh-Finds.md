@@ -16,7 +16,7 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 | Ribbon Braid R: Pink | Peach Ribbon Braid R | リボンおさげＲ　桃 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22リボンおさげＲ桃%22+pso2&tbm=isch) |
 | Hook Hand | Hook Arm | フックアーム | Accessory | 80 | [Click here](https://www.google.com/search?q=%22フックアーム%22+pso2&tbm=isch) |
 | Medium Cool | Medium Cool | ミディアムクール | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ミディアムクール%22+pso2&tbm=isch) |
-| Kizika Hair | Kizika Hair | キジカヘアー | Hair | 160| [Click here](https://www.google.com/search?q=%22キジカヘアー%22+pso2&tbm=isch) |
+| Kizika Hair | Kizika Hair | キジカヘアー | Hairstyle | 160| [Click here](https://www.google.com/search?q=%22キジカヘアー%22+pso2&tbm=isch) |
 | Kizika Headgear | Kizika Headgear | キジカヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22キジカヘッドギア%22+pso2&tbm=isch) |
 | Kizika Glasses | Kizika Glasses | キジカメガネ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22キジカメガネ%22+pso2&tbm=isch) |
 
