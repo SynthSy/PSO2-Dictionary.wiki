@@ -8,17 +8,18 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * Fresh Finds items other than outfits can be bought twice and used twice to become available on all characters
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
-## 3/24/2021
+## 3/25/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Eri Silence: Ruby | Elysilance Crimson | エリシランス紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エリシランス紅%22+pso2&tbm=isch) |
-| * Eri Accordi | ＊Ely Accordi | ＊エリアコーディ | Weapon Camo | 160 | [Click here](https://www.google.com/search?q=%22＊エリアコーディ%22+pso2&tbm=isch) |
-| Lorette Beldia: Ruby | Lorette Beldia Crimson | ロレットベルディア紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ロレットベルディア紅%22+pso2&tbm=isch) |
-| 26: Dance 3 | 26 "Dance 3" | 26「ダンス３」 | Emote | 160| [Click here](https://www.youtube.com/watch?v=e8MGbDt72os) |
-| Eri Hair | Ely Hair | エリヘアー | Hairstyle | 160| [Click here](https://www.google.com/search?q=%22エリヘアー%22+pso2&tbm=isch) |
-| Eri Headgear | Ely Headgear | エリヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22エリヘッドギア%22+pso2&tbm=isch) |
-| Eri Tail | Ely Tails | エリテール | Accessory | 80 | [Click here](https://www.google.com/search?q=%22エリテール%22+pso2&tbm=isch) |
+| Macata Quina: Steel | Makata Quina Steel | マカタクイナ鋼 | [GENDER] Outfit ([DYEABLE?]) | 400 | [Click here](https://www.google.com/search?q=%22マカタクイナ鋼%22+pso2&tbm=isch) |
+| * Quina Spica | ＊Quina Spica | ＊クイナスピカ | Camo | 160| [Click here](https://www.google.com/search?q=%22＊クイナスピカ%22+pso2&tbm=isch) |
+| Nix Halden: Shadow | Nix Harten Shadow | ニクスハルデン影 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ニクスハルデン影%22+pso2&tbm=isch) |
+| Belted Tome: Black | Strapped Old Book Black | 古書ストラップ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22古書ストラップ黒%22+pso2&tbm=isch) |
+| Nix Hair | Nix Hair | ニクスヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ニクスヘアー%22+pso2&tbm=isch) |
+| Nix Headgear | Nix Headgear | ニクスヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ニクスヘッドギア%22+pso2&tbm=isch) |
+| Nix Eyepatch | Nix Eye Patch | ニクスアイパッチ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ニクスアイパッチ%22+pso2&tbm=isch) |
+
 
 <!---
 Default weekly:
@@ -80,6 +81,19 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 3/24/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Eri Silence: Ruby | Elysilance Crimson | エリシランス紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エリシランス紅%22+pso2&tbm=isch) |
+| * Eri Accordi | ＊Ely Accordi | ＊エリアコーディ | Weapon Camo | 160 | [Click here](https://www.google.com/search?q=%22＊エリアコーディ%22+pso2&tbm=isch) |
+| Lorette Beldia: Ruby | Lorette Beldia Crimson | ロレットベルディア紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ロレットベルディア紅%22+pso2&tbm=isch) |
+| 26: Dance 3 | 26 "Dance 3" | 26「ダンス３」 | Emote | 160| [Click here](https://www.youtube.com/watch?v=e8MGbDt72os) |
+| Eri Hair | Ely Hair | エリヘアー | Hairstyle | 160| [Click here](https://www.google.com/search?q=%22エリヘアー%22+pso2&tbm=isch) |
+| Eri Headgear | Ely Headgear | エリヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22エリヘッドギア%22+pso2&tbm=isch) |
+| Eri Tail | Ely Tails | エリテール | Accessory | 80 | [Click here](https://www.google.com/search?q=%22エリテール%22+pso2&tbm=isch) |
+
 
 ## 3/23/2021
 
