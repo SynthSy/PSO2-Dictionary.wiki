@@ -12,7 +12,7 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Macata Quina: Steel | Makata Quina Steel | マカタクイナ鋼 | [GENDER] Outfit ([DYEABLE?]) | 400 | [Click here](https://www.google.com/search?q=%22マカタクイナ鋼%22+pso2&tbm=isch) |
+| Macata Quina: Steel | Makata Quina Steel | マカタクイナ鋼 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22マカタクイナ鋼%22+pso2&tbm=isch) |
 | * Quina Spica | ＊Quina Spica | ＊クイナスピカ | Camo | 160| [Click here](https://www.google.com/search?q=%22＊クイナスピカ%22+pso2&tbm=isch) |
 | Nix Halden: Shadow | Nix Harten Shadow | ニクスハルデン影 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ニクスハルデン影%22+pso2&tbm=isch) |
 | Belted Tome: Black | Strapped Old Book Black | 古書ストラップ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22古書ストラップ黒%22+pso2&tbm=isch) |
