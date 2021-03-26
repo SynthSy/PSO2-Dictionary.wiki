@@ -8,17 +8,17 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * Fresh Finds items other than outfits can be bought twice and used twice to become available on all characters
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
-## 3/25/2021
+## 3/26/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Macata Quina: Steel | Makata Quina Steel | マカタクイナ鋼 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22マカタクイナ鋼%22+pso2&tbm=isch) |
-| * Quina Spica | ＊Quina Spica | ＊クイナスピカ | Camo | 160| [Click here](https://www.google.com/search?q=%22＊クイナスピカ%22+pso2&tbm=isch) |
-| Nix Halden: Shadow | Nix Harten Shadow | ニクスハルデン影 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ニクスハルデン影%22+pso2&tbm=isch) |
-| Belted Tome: Black | Strapped Old Book Black | 古書ストラップ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22古書ストラップ黒%22+pso2&tbm=isch) |
-| Nix Hair | Nix Hair | ニクスヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ニクスヘアー%22+pso2&tbm=isch) |
-| Nix Headgear | Nix Headgear | ニクスヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ニクスヘッドギア%22+pso2&tbm=isch) |
-| Nix Eyepatch | Nix Eye Patch | ニクスアイパッチ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ニクスアイパッチ%22+pso2&tbm=isch) |
+| Chinese Dress: Winter | China Dress Winter | チャイナドレス冬 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22チャイナドレス冬%22+pso2&tbm=isch) |
+| Decorative Roses: White | White Decorative Roses | デコレーションローズ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22デコレーションローズ白%22+pso2&tbm=isch) |
+| Chomp-Torch: Blue | Bitten Torch Blue | くわえ松明　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22くわえ松明青%22+pso2&tbm=isch) |
+| Bratty Cheek Makeup | Mischievous Cheeks | やんちゃほっぺ | Makeup | 60| [Click here](https://www.google.com/search?q=%22やんちゃほっぺ%22+pso2&tbm=isch) |
+| Kizika Hair | Kizika Hair | キジカヘアー | Hairstyle | 160| [Click here](https://www.google.com/search?q=%22キジカヘアー%22+pso2&tbm=isch) |
+| Kizika Headgear | Kizika Headgear | キジカヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22キジカヘッドギア%22+pso2&tbm=isch) |
+| Kizika Glasses | Kizika Glasses | キジカメガネ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22キジカメガネ%22+pso2&tbm=isch) |
 
 
 <!---
@@ -81,6 +81,19 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 3/25/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Macata Quina: Steel | Makata Quina Steel | マカタクイナ鋼 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22マカタクイナ鋼%22+pso2&tbm=isch) |
+| * Quina Spica | ＊Quina Spica | ＊クイナスピカ | Camo | 160| [Click here](https://www.google.com/search?q=%22＊クイナスピカ%22+pso2&tbm=isch) |
+| Nix Halden: Shadow | Nix Harten Shadow | ニクスハルデン影 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ニクスハルデン影%22+pso2&tbm=isch) |
+| Belted Tome: Black | Strapped Old Book Black | 古書ストラップ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22古書ストラップ黒%22+pso2&tbm=isch) |
+| Nix Hair | Nix Hair | ニクスヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ニクスヘアー%22+pso2&tbm=isch) |
+| Nix Headgear | Nix Headgear | ニクスヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ニクスヘッドギア%22+pso2&tbm=isch) |
+| Nix Eyepatch | Nix Eye Patch | ニクスアイパッチ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ニクスアイパッチ%22+pso2&tbm=isch) |
+
 
 ## 3/24/2021
 
