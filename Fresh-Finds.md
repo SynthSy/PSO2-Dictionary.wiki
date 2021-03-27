@@ -8,17 +8,17 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * Fresh Finds items other than outfits can be bought twice and used twice to become available on all characters
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
-## 3/26/2021
+## 3/27/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Chinese Dress: Winter | China Dress Winter | チャイナドレス冬 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22チャイナドレス冬%22+pso2&tbm=isch) |
-| Decorative Roses: White | White Decorative Roses | デコレーションローズ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22デコレーションローズ白%22+pso2&tbm=isch) |
-| Chomp-Torch: Blue | Bitten Torch Blue | くわえ松明　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22くわえ松明青%22+pso2&tbm=isch) |
-| Bratty Cheek Makeup | Mischievous Cheeks | やんちゃほっぺ | Makeup | 60| [Click here](https://www.google.com/search?q=%22やんちゃほっぺ%22+pso2&tbm=isch) |
-| Kizika Hair | Kizika Hair | キジカヘアー | Hairstyle | 160| [Click here](https://www.google.com/search?q=%22キジカヘアー%22+pso2&tbm=isch) |
-| Kizika Headgear | Kizika Headgear | キジカヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22キジカヘッドギア%22+pso2&tbm=isch) |
-| Kizika Glasses | Kizika Glasses | キジカメガネ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22キジカメガネ%22+pso2&tbm=isch) |
+| Capital Clara: Shadow | Edomachi Clara Shadow | エドマチクララ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エドマチクララ影%22+pso2&tbm=isch) |
+| * Clara's Reaver | ＊Clara Rendan | ＊クララレンダン | Camo (Twin Dagger, Dual Blade) | 160| [Click here](https://www.google.com/search?q=%22＊クララレンダン%22+pso2&tbm=isch) |
+| Eri Silence: Snow | Elysilance Snow | エリシランス雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エリシランス雪%22+pso2&tbm=isch) |
+| 65: Boxing | 65 "Boxing" | 65「ボクシング」 | Emote | 100| [Click here](https://www.google.com/search?q=%22??%22+pso2&tbm=isch) |
+| Eri Hair | Ely Hair | エリヘアー | Hairstyle | 160| [Click here](https://www.google.com/search?q=%22エリヘアー%22+pso2&tbm=isch) |
+| Eri Headgear | Ely Headgear | エリヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22エリヘッドギア%22+pso2&tbm=isch) |
+| Eri Tail | Ely Tails | エリテール | Accessory | 80 | [Click here](https://www.youtube.com/watch?v=p3ik_a9cPGU) |
 
 
 <!---
@@ -81,6 +81,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 3/26/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Chinese Dress: Winter | China Dress Winter | チャイナドレス冬 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22チャイナドレス冬%22+pso2&tbm=isch) |
+| Decorative Roses: White | White Decorative Roses | デコレーションローズ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22デコレーションローズ白%22+pso2&tbm=isch) |
+| Chomp-Torch: Blue | Bitten Torch Blue | くわえ松明　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22くわえ松明青%22+pso2&tbm=isch) |
+| Bratty Cheek Makeup | Mischievous Cheeks | やんちゃほっぺ | Makeup | 60| [Click here](https://www.google.com/search?q=%22やんちゃほっぺ%22+pso2&tbm=isch) |
+| Kizika Hair | Kizika Hair | キジカヘアー | Hairstyle | 160| [Click here](https://www.google.com/search?q=%22キジカヘアー%22+pso2&tbm=isch) |
+| Kizika Headgear | Kizika Headgear | キジカヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22キジカヘッドギア%22+pso2&tbm=isch) |
+| Kizika Glasses | Kizika Glasses | キジカメガネ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22キジカメガネ%22+pso2&tbm=isch) |
 
 ## 3/25/2021
 
