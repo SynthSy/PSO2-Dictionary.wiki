@@ -8,17 +8,17 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * Fresh Finds items other than outfits can be bought twice and used twice to become available on all characters
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
-## 3/27/2021
+## 3/28/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Capital Clara: Shadow | Edomachi Clara Shadow | エドマチクララ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エドマチクララ影%22+pso2&tbm=isch) |
-| * Clara's Reaver | ＊Clara Rendan | ＊クララレンダン | Camo (Twin Dagger, Dual Blade) | 160| [Click here](https://www.google.com/search?q=%22＊クララレンダン%22+pso2&tbm=isch) |
-| Eri Silence: Snow | Elysilance Snow | エリシランス雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エリシランス雪%22+pso2&tbm=isch) |
-| 65: Boxing | 65 "Boxing" | 65「ボクシング」 | Emote | 100| [Click here](https://www.google.com/search?q=%22??%22+pso2&tbm=isch) |
-| Eri Hair | Ely Hair | エリヘアー | Hairstyle | 160| [Click here](https://www.google.com/search?q=%22エリヘアー%22+pso2&tbm=isch) |
-| Eri Headgear | Ely Headgear | エリヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22エリヘッドギア%22+pso2&tbm=isch) |
-| Eri Tail | Ely Tails | エリテール | Accessory | 80 | [Click here](https://www.youtube.com/watch?v=p3ik_a9cPGU) |
+| Nix Halden: Sky | Nix Harten Sky | ニクスハルデン空 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ニクスハルデン空%22+pso2&tbm=isch) |
+| *Gallant Nix | Galannix | ギャランニクス | Camo | 160| [Click here](https://www.google.com/search?q=%22ギャランニクス%22+pso2&tbm=isch) |
+| Easter Bunny Hat B | Easter Bunny Hat B | イースターバニーハットＢ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22イースターバニーハットＢ%22+pso2&tbm=isch) |
+| Round Earrings B | Hoop Earrings B | フープピアスＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22フープピアスＢ%22+pso2&tbm=isch) |
+| Nix Hair | Nix Hair | ニクスヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ニクスヘアー%22+pso2&tbm=isch) |
+| Nix Headgear | Nix Headgear | ニクスヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ニクスヘッドギア%22+pso2&tbm=isch) |
+| Nix Eyepatch | Nix Eye Patch | ニクスアイパッチ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ニクスアイパッチ%22+pso2&tbm=isch) |
 
 
 <!---
@@ -81,6 +81,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 3/27/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Capital Clara: Shadow | Edomachi Clara Shadow | エドマチクララ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エドマチクララ影%22+pso2&tbm=isch) |
+| * Clara's Reaver | ＊Clara Rendan | ＊クララレンダン | Camo (Twin Dagger, Dual Blade) | 160| [Click here](https://www.google.com/search?q=%22＊クララレンダン%22+pso2&tbm=isch) |
+| Eri Silence: Snow | Elysilance Snow | エリシランス雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エリシランス雪%22+pso2&tbm=isch) |
+| 65: Boxing | 65 "Boxing" | 65「ボクシング」 | Emote | 100| [Click here](https://www.google.com/search?q=%22??%22+pso2&tbm=isch) |
+| Eri Hair | Ely Hair | エリヘアー | Hairstyle | 160| [Click here](https://www.google.com/search?q=%22エリヘアー%22+pso2&tbm=isch) |
+| Eri Headgear | Ely Headgear | エリヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22エリヘッドギア%22+pso2&tbm=isch) |
+| Eri Tail | Ely Tails | エリテール | Accessory | 80 | [Click here](https://www.youtube.com/watch?v=p3ik_a9cPGU) |
 
 ## 3/26/2021
 
