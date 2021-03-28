@@ -13,7 +13,7 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Nix Halden: Sky | Nix Harten Sky | ニクスハルデン空 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ニクスハルデン空%22+pso2&tbm=isch) |
-| *Gallant Nix | Galannix | ギャランニクス | Camo | 160| [Click here](https://www.google.com/search?q=%22ギャランニクス%22+pso2&tbm=isch) |
+| *Gallant Nix | Galannix | ギャランニクス | Camo (TMG) | 160| [Click here](https://www.google.com/search?q=%22ギャランニクス%22+pso2&tbm=isch) |
 | Easter Bunny Hat B | Easter Bunny Hat B | イースターバニーハットＢ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22イースターバニーハットＢ%22+pso2&tbm=isch) |
 | Round Earrings B | Hoop Earrings B | フープピアスＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22フープピアスＢ%22+pso2&tbm=isch) |
 | Nix Hair | Nix Hair | ニクスヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ニクスヘアー%22+pso2&tbm=isch) |
