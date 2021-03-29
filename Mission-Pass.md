@@ -115,6 +115,51 @@ Default Mission Pass Layout Table:
 -->
 # Current Mission Pass
 
+## Season 14 (March 3rd, 2021 - March 31st, 2021)
+
+| Tier | Normal Rewards | Gold Rewards |
+| ------------- | ------------- | ------------- | 
+| 01 | 500,000 EXP Ticket | Infernal Horns: Red, Infernal Horns: Purple, Half Scape Doll x2, Izane Crystal x4 <br><b>or</b><br>Mission Badge x2, Triboost +100% x2, Half Scape Doll x2, Izane Crystal x4 |
+| 02 | Rising Weapons Badge x3 | Rising Weapons Badge x5 |
+| 03 | Undereye Beauty Mark A, Undereye Beauty Mark B, Hunter EX-Cube x10, 1 other | Mission Badge x2, Triboost + 100% x2, Hunter EX-Cube x10, 1 other
+| 04 | * Sakurablade Pulchra Cuse | Triboost +50% x3 |
+| 05 | None | Revaia Female Cast Set, EX-Cube, Photon Sphere x3<br><b>or</b><br>Mission Badge x4, Triboost + 100% x2, EX-Cube, Photon Sphere x3 |
+| 06 | SG 5 Ticket x5 | Nyau Head-Mount, Angelic Raiment Sash, SG 5 Ticket x5 <br><b>or</b><br>Mission Badge x2, Triboost +100% x2, SG 5 Ticket x5 |
+| 07 | Ex-Cube x25 | Great Enhancement Aid +50% x2 |
+| 08 | Mission Badge x10 | Final Argon, Mission Badge x10<br><b>or</b><br>Triboost +100% x2, Mission Badge x(10 + The amount of cosmetics in the other group)  |
+| 09 | Photon Chair (Rappy) | Augmentation Aid + 10% x2 |
+| 10 | Rising Weapons Badge/2 x3 | Nemethyst Male Cast Set, Salon Free Pass, Rising Weapnos Badge 2 x5<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Salon Free Pass, Rising Weapons Badge x 5 |
+| 11 | None | Half Scape Doll x2, Izane Crystal x2 |
+| 12 | Dudu Mat | Deep-Layered Long Hair, White Lion Head, Triboost +50% x3 |
+| 13 | None | Lambda Grinder, Grinder x5 |
+| 14 | SG 5 Ticket x5 | SG 5 Ticket x5 |
+| 15 | Darkstone Deimos x30 | Affix Augment (Melee), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Ranged), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Technique), EX-Cube, Photon Sphere x3|
+| 16 | Mission Badge x 10 | * Siegmund, Mission Badge x 10 |
+| 17 | None | Spiked Wristband, Spiked Collar, Great Enhancement Aid +50% x2 |
+| 18 | Rising Weapons Badge x3 | Seras Alicia, Alicia Circlet, Rising Weapons Badge x5,<br><b>or</b><br>Mission Badge x(The amount of cosmetics in the other group), Triboost +100% x2, Rising Weapons Badge x5 |
+| 19 | Granida Cape A, Granida Cape B, Granida Cape A CV, 2 others | Augmentation Aid +10% x2 |
+| 20 | * Bladebastion Loylotto, Judgment Coat, Color-Change Pass | * Bladebastion Loylotto, Color-Change Pass, Triboost +50% x3 |
+| 21 | 500,000 EXP Ticket | Ilois Alcuria, Alcuria Long Hair, Alcuria Beret, 2 others<br><b>or</b><br>Mission Badge x3, Triboost +100% x2, Half Scape Doll x2 |
+| 22 | SG 5 Ticket x5 | Granida Male Cast Set, SG 5 Ticket x5 <br><b>or</b><br> Mission Badge x4, Triboost +100% x2, SG 5 Ticket x5 |
+| 23 | Monica Mat | Nono Schwantz Sensors, Nono Schwantz Body, Nono Schwantz Arms, Nono Schwantz Legs, Lambda Grinder, Ginder x5 <br><b>or</b><br> Mission Badge x4, Triboost +100% x2, Phantom EX-Cube x10 |
+| 24 | 517: Final Performance | Evolution Device: Miltori, Mission Badge x10 |
+| 25 | None | EX-Cube, Photon Sphere x3 |
+| 26 | Rising Weapons Badge x3 | * First Approach, Rising Weapons Badge x5<br><b>or</b><br>Mission Badge, Triboost +100% x2, Rising Weapons Badge x5|
+| 27 | None | Vohu Manah, Manah Headgear, Great Enhancement Aid +50% x2<br><b>or</b><br>Mission Badge, Triboost +100% x2, Great Enhancement Aid +50% x2 |
+| 28 | Triboost +50% | Alph Lyla, Alph Mask, Triboost +50% x3<br><b>or</b><br>Mission Badge, Triboost +100% x2, Triboost +50% x3 |
+| 29 | None | Arao Male Cast Set, Augmentation Aid +10% x2<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
+| 30 | Powerstone Graeae | Helma Female Cast Set<br><b>or</b><br>Mission Badge x4, Triboost +100% x2 |
+| 31 | EXP Earned +100% x3 | Tier 8 cosmetics, Mission Badge x(4 - number of cosmetics)<br><b>or</b><br>Tier 18 cosmetics, Mission Badge x2<br><b>or</b><br>Tier 10 Cast Set<br><b>or</b><br>Tier 5 Cast Set |
+| 32 | SG 5 Ticket x5 | Tier 6 cosmetic (Choose one), SG 5 Ticket x5, Salon Free Pass |
+| 33 | Triboost +50% x3 | Affix Augment (Melee)<br><b>or</b><br>Affix Augment (Ranged)<br><b>or</b><br>Affix Augment (Technique) |
+| 34 | Mission Badge x10 | Tier 1 cosmetic (Choose one), Mission Badge x10, Color-Change Pass |
+| 35 | Rare Drop Rate +250% x3 | Tier 27 outfit, Mission Badge x3<br><b>or</b><br>Tier 28 outfit, Mission Badge x3<br><b>or</b><br>Tier 29 Cast Set<br><b>or</b><br>Tier 30 Cast Set |
+
+
+# Previous Mission Passes
+
+<details>
+  <summary>Click to view previous mission passes</summary>
 
 ## Season 13 (February 3rd - March 2nd)
 
@@ -155,11 +200,6 @@ Default Mission Pass Layout Table:
 | 33 | Triboost +50% x3 | Affix Augment (Melee)<br><b>or</b><br>Affix Augment (Ranged)<br><b>or</b><br>Affix Augment (Technique) |
 | 34 | Mission Badge x10 | Tier 1 cosmetic (Choose one), Mission Badge x10, Color-Change Pass |
 | 35 | Rare Drop Rate +250% x3 | Tier 27 outfit, Mission Badge x3<br><b>or</b><br>Tier 28 outfit, Mission Badge x3<br><b>or</b><br>Tier 29 Cast Set<br><b>or</b><br>Tier 30 Cast Set |
-
-# Previous Mission Passes
-
-<details>
-  <summary>Click to view previous mission passes</summary>
 
 ## Season 12 (January 7th - February 2nd)
 
