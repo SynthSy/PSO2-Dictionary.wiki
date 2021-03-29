@@ -8,18 +8,16 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * Fresh Finds items other than outfits can be bought twice and used twice to become available on all characters
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
-## 3/28/2021
+## 3/29/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Nix Halden: Sky | Nix Harten Sky | ニクスハルデン空 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ニクスハルデン空%22+pso2&tbm=isch) |
-| *Gallant Nix | Galannix | ギャランニクス | Camo (TMG) | 160| [Click here](https://www.google.com/search?q=%22ギャランニクス%22+pso2&tbm=isch) |
-| Easter Bunny Hat B | Easter Bunny Hat B | イースターバニーハットＢ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22イースターバニーハットＢ%22+pso2&tbm=isch) |
-| Round Earrings B | Hoop Earrings B | フープピアスＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22フープピアスＢ%22+pso2&tbm=isch) |
-| Nix Hair | Nix Hair | ニクスヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ニクスヘアー%22+pso2&tbm=isch) |
-| Nix Headgear | Nix Headgear | ニクスヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ニクスヘッドギア%22+pso2&tbm=isch) |
-| Nix Eyepatch | Nix Eye Patch | ニクスアイパッチ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ニクスアイパッチ%22+pso2&tbm=isch) |
-
+| Qilin Kizika: Snow | Kirin Kizika Snow | キリンキジカ雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22キリンキジカ雪%22+pso2&tbm=isch) |
+| ＊Kizika Narukami | ＊Kizika Narukami | ＊キジカナルカミ | Camo | 160 | [Click here](https://www.google.com/search?q=%22＊キジカナルカミ%22+pso2&tbm=isch) |
+| Decorative Roses: Blue | Blue Decorative Roses | デコレーションローズ　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22デコレーションローズ青%22+pso2&tbm=isch) |
+| Kizika Hair | Kizika Hair | キジカヘアー | Hairstyle | 160| [Click here](https://www.google.com/search?q=%22キジカヘアー%22+pso2&tbm=isch) |
+| Kizika Headgear | Kizika Headgear | キジカヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22キジカヘッドギア%22+pso2&tbm=isch) |
+| Kizika Glasses | Kizika Glasses | キジカメガネ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22キジカメガネ%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -81,6 +79,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 3/28/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Nix Halden: Sky | Nix Harten Sky | ニクスハルデン空 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ニクスハルデン空%22+pso2&tbm=isch) |
+| *Gallant Nix | Galannix | ギャランニクス | Camo (TMG) | 160| [Click here](https://www.google.com/search?q=%22ギャランニクス%22+pso2&tbm=isch) |
+| Easter Bunny Hat B | Easter Bunny Hat B | イースターバニーハットＢ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22イースターバニーハットＢ%22+pso2&tbm=isch) |
+| Round Earrings B | Hoop Earrings B | フープピアスＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22フープピアスＢ%22+pso2&tbm=isch) |
+| Nix Hair | Nix Hair | ニクスヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ニクスヘアー%22+pso2&tbm=isch) |
+| Nix Headgear | Nix Headgear | ニクスヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ニクスヘッドギア%22+pso2&tbm=isch) |
+| Nix Eyepatch | Nix Eye Patch | ニクスアイパッチ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ニクスアイパッチ%22+pso2&tbm=isch) |
 
 ## 3/27/2021
 
