@@ -8,17 +8,18 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * Fresh Finds items other than outfits can be bought twice and used twice to become available on all characters
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
-## 3/30/2021
+## 3/31/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Eri Silence: Shadow | Elysilance Shadow | エリシランス影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エリシランス影%22+pso2&tbm=isch) |
-| Macata Quina: Snow | Makata Quina Snow | マカタクイナ雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22マカタクイナ雪%22+pso2&tbm=isch) |
-| Chomp-Torch: Red | Bitten Torch Red | くわえ松明　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22くわえ松明赤%22+pso2&tbm=isch) |
-| Morning Glory Corsage | Asagao Corsage | アサガオコサージュ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22アサガオコサージュ%22+pso2&tbm=isch) |
-| Eri Hair | Ely Hair | エリヘアー | Hairstyle | 160| [Click here](https://www.google.com/search?q=%22エリヘアー%22+pso2&tbm=isch) |
-| Eri Headgear | Ely Headgear | エリヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22エリヘッドギア%22+pso2&tbm=isch) |
-| Eri Tail | Ely Tails | エリテール | Accessory | 80 | [Click here](https://www.youtube.com/watch?v=p3ik_a9cPGU) |
+| Boss Scarf: Red | Red Boss Scarf | 首領マフラー　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22首領マフラー赤%22+pso2&tbm=isch) |
+| Reading Eye: Green | Green Reading Eye | リーディングアイ　緑 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22リーディングアイ緑%22+pso2&tbm=isch) |
+| Sid Schraedel: Enigma | Sid Schraedel Mysterious | シッドスクレデル玄 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22シッドスクレデル玄%22+pso2&tbm=isch) |
+| Winged Long Hair | Outward Curls Long | 外ハネロング | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22外ハネロング%22+pso2&tbm=isch) |
+| Nix Hair | Nix Hair | ニクスヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ニクスヘアー%22+pso2&tbm=isch) |
+| Nix Headgear | Nix Headgear | ニクスヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ニクスヘッドギア%22+pso2&tbm=isch) |
+| Nix Eyepatch | Nix Eye Patch | ニクスアイパッチ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ニクスアイパッチ%22+pso2&tbm=isch) |
+
 
 <!---
 Default weekly:
@@ -80,6 +81,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 3/30/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Eri Silence: Shadow | Elysilance Shadow | エリシランス影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エリシランス影%22+pso2&tbm=isch) |
+| Macata Quina: Snow | Makata Quina Snow | マカタクイナ雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22マカタクイナ雪%22+pso2&tbm=isch) |
+| Chomp-Torch: Red | Bitten Torch Red | くわえ松明　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22くわえ松明赤%22+pso2&tbm=isch) |
+| Morning Glory Corsage | Asagao Corsage | アサガオコサージュ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22アサガオコサージュ%22+pso2&tbm=isch) |
+| Eri Hair | Ely Hair | エリヘアー | Hairstyle | 160| [Click here](https://www.google.com/search?q=%22エリヘアー%22+pso2&tbm=isch) |
+| Eri Headgear | Ely Headgear | エリヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22エリヘッドギア%22+pso2&tbm=isch) |
+| Eri Tail | Ely Tails | エリテール | Accessory | 80 | [Click here](https://www.youtube.com/watch?v=p3ik_a9cPGU) |
 
 ## 3/29/2021
 
