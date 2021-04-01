@@ -8,17 +8,18 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * Fresh Finds items other than outfits can be bought twice and used twice to become available on all characters
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
-## 3/31/2021
+## 4/1/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Boss Scarf: Red | Red Boss Scarf | 首領マフラー　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22首領マフラー赤%22+pso2&tbm=isch) |
-| Reading Eye: Green | Green Reading Eye | リーディングアイ　緑 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22リーディングアイ緑%22+pso2&tbm=isch) |
-| Sid Schraedel: Enigma | Sid Schraedel Mysterious | シッドスクレデル玄 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22シッドスクレデル玄%22+pso2&tbm=isch) |
-| Winged Long Hair | Outward Curls Long | 外ハネロング | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22外ハネロング%22+pso2&tbm=isch) |
-| Nix Hair | Nix Hair | ニクスヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ニクスヘアー%22+pso2&tbm=isch) |
-| Nix Headgear | Nix Headgear | ニクスヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ニクスヘッドギア%22+pso2&tbm=isch) |
-| Nix Eyepatch | Nix Eye Patch | ニクスアイパッチ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ニクスアイパッチ%22+pso2&tbm=isch) |
+| Eri Silence | Elysilance | エリシランス | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22エリシランス%22+pso2&tbm=isch) |
+| * Eri Accordi | ＊Ely Accordi | ＊エリアコーディ | Weapon Camo | 160 | [Click here](https://www.google.com/search?q=%22＊エリアコーディ%22+pso2&tbm=isch) |
+| Snow Garter: White | White Snow Garter Ring | スノーガーターリング　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22スノーガーターリング白%22+pso2&tbm=isch) |
+| 25: Show off Legs | 25 "Leg Pride" | 25「脚自慢」 | Emote | 100| [Click here](https://www.google.com/search?q=%2225「脚自慢」%22+pso2&tbm=isch) |
+| Kizika Hair | Kizika Hair | キジカヘアー | Hairstyle | 160| [Click here](https://www.google.com/search?q=%22キジカヘアー%22+pso2&tbm=isch) |
+| Kizika Headgear | Kizika Headgear | キジカヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22キジカヘッドギア%22+pso2&tbm=isch) |
+| Kizika Glasses | Kizika Glasses | キジカメガネ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22キジカメガネ%22+pso2&tbm=isch) |
+
 
 
 <!---
@@ -81,6 +82,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 3/31/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Boss Scarf: Red | Red Boss Scarf | 首領マフラー　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22首領マフラー赤%22+pso2&tbm=isch) |
+| Reading Eye: Green | Green Reading Eye | リーディングアイ　緑 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22リーディングアイ緑%22+pso2&tbm=isch) |
+| Sid Schraedel: Enigma | Sid Schraedel Mysterious | シッドスクレデル玄 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22シッドスクレデル玄%22+pso2&tbm=isch) |
+| Winged Long Hair | Outward Curls Long | 外ハネロング | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22外ハネロング%22+pso2&tbm=isch) |
+| Nix Hair | Nix Hair | ニクスヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ニクスヘアー%22+pso2&tbm=isch) |
+| Nix Headgear | Nix Headgear | ニクスヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ニクスヘッドギア%22+pso2&tbm=isch) |
+| Nix Eyepatch | Nix Eye Patch | ニクスアイパッチ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ニクスアイパッチ%22+pso2&tbm=isch) |
 
 ## 3/30/2021
 
