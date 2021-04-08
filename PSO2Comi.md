@@ -15,15 +15,11 @@ Enter these codes at the Visiphone under ``Item Codes``.
 |1YDE J6YK 3EN3 5R6T | 1/19/2021|
 |1WD5 C5BW 9HHV 7TK9 | 1/27/2021|
 |1UYT A7BP QBLY 67DX | 2/1/2021 |
-
-<!-- ## Comics/Episodes
-
-Originally, PSO2Comi was released as a web comic and then adapted into an anime series. We've listed the comics and corresponding episodes here. (Will be done once all comics are released)
-
-| Comic | Episode |
-| ------------- | ------------- |
-| [Comic 1](https://www.pso2.com/media/comic/episode-1) | [Episode 1 (Part 1)](https://www.youtube.com/watch?v=tsTOLczxfnA) |
-| [Comic 2](https://www.pso2.com/media/comic/episode-2) | [Episode 1 (Part 2)](https://youtu.be/tsTOLczxfnA?t=132) | -->
+|1PVR NYAF W387 JNU4 | 2/8/2021 |
+|1T6Q B9MK JY36 7CDS | 2/16/2021|
+|1YD6 DPMU RAAV L2RN | 2/22/21  |
+|1Y64 PRWT BE3E X75C | 3/1/21   |
+|1Y5W CE6B 7D9A 4SCA | 3/8/21   |
 
 ## Trade in items
 
