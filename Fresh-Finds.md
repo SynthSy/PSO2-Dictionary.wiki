@@ -19,17 +19,17 @@ This purchase includes the following item(s):
 
 --> 
 
-## 4/8/2021
+## 4/9/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Macata Quina: Steel | Makata Quina Steel | マカタクイナ鋼 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22マカタクイナ鋼%22+pso2&tbm=isch) |
-| * Quina Spica | ＊Quina Spica | ＊クイナスピカ | Camo | 160| [Click here](https://www.google.com/search?q=%22＊クイナスピカ%22+pso2&tbm=isch) |
-| Nix Halden: Shadow | Nix Harten Shadow | ニクスハルデン影 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ニクスハルデン影%22+pso2&tbm=isch) |
-| Belted Tome: Black | Strapped Old Book Black | 古書ストラップ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22古書ストラップ黒%22+pso2&tbm=isch) |
-| Eri Hair | Ely Hair | エリヘアー | Hairstyle | 160| [Click here](https://www.google.com/search?q=%22エリヘアー%22+pso2&tbm=isch) |
-| Eri Headgear | Ely Headgear | エリヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22エリヘッドギア%22+pso2&tbm=isch) |
-| Eri Tail | Ely Tails | エリテール | Accessory | 80 | [Click here](https://www.google.com/search?q=%22エリテール%22+pso2&tbm=isch) |
+| Chinese Dress: Winter | China Dress Winter | チャイナドレス冬 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22チャイナドレス冬%22+pso2&tbm=isch) |
+| Decorative Roses: White | White Decorative Roses | デコレーションローズ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22デコレーションローズ白%22+pso2&tbm=isch) |
+| Chomp-Torch: Blue | Bitten Torch Blue | くわえ松明　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22くわえ松明青%22+pso2&tbm=isch) |
+| Bratty Cheek Makeup | Mischievous Cheeks | やんちゃほっぺ | Makeup | 60| [Click here](https://www.google.com/search?q=%22やんちゃほっぺ%22+pso2&tbm=isch) |
+| Nix Hair | Nix Hair | ニクスヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ニクスヘアー%22+pso2&tbm=isch) |
+| Nix Headgear | Nix Headgear | ニクスヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ニクスヘッドギア%22+pso2&tbm=isch) |
+| Nix Eyepatch | Nix Eye Patch | ニクスアイパッチ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ニクスアイパッチ%22+pso2&tbm=isch) |
 
 ### Kizika Set (Packages) [640 SG]
 
@@ -80,6 +80,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 4/8/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Macata Quina: Steel | Makata Quina Steel | マカタクイナ鋼 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22マカタクイナ鋼%22+pso2&tbm=isch) |
+| * Quina Spica | ＊Quina Spica | ＊クイナスピカ | Camo | 160| [Click here](https://www.google.com/search?q=%22＊クイナスピカ%22+pso2&tbm=isch) |
+| Nix Halden: Shadow | Nix Harten Shadow | ニクスハルデン影 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ニクスハルデン影%22+pso2&tbm=isch) |
+| Belted Tome: Black | Strapped Old Book Black | 古書ストラップ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22古書ストラップ黒%22+pso2&tbm=isch) |
+| Eri Hair | Ely Hair | エリヘアー | Hairstyle | 160| [Click here](https://www.google.com/search?q=%22エリヘアー%22+pso2&tbm=isch) |
+| Eri Headgear | Ely Headgear | エリヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22エリヘッドギア%22+pso2&tbm=isch) |
+| Eri Tail | Ely Tails | エリテール | Accessory | 80 | [Click here](https://www.google.com/search?q=%22エリテール%22+pso2&tbm=isch) |
 
 ## 4/7/2021
 
