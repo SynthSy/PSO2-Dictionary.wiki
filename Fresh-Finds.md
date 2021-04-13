@@ -42,7 +42,7 @@ This purchase includes the following item(s):
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Refined Maiden’s Kimono | en | jp | Type | [Click here](https://www.google.com/search?q=%22??%22+pso2&tbm=isch) |
+| Refined Maiden’s Kimono | Refined Maiden's Kimono | ミヤビフリソデ | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22ミヤビフリソデ%22+pso2&tbm=isch) |
 | Peony Corsage | Botan Corsage | ぼたんコサージュ | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-1089.html) |
 
 
