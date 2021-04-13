@@ -28,6 +28,32 @@ This purchase includes the following item(s):
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
 
+### Refined School Uniform Set (??) [?? SG]
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Refined School Uniform | Refined School Uniform | 風雅学生服 | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22風雅学生服%22+pso2&tbm=isch) |
+| Elegant Student Cap | Refined School Cap | 風雅学生帽 | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-567.html) |
+
+
+### Refined Maiden’s Kimono Set (??) [?? SG]
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Refined Maiden’s Kimono | en | jp | Type | [Click here](https://www.google.com/search?q=%22??%22+pso2&tbm=isch) |
+| Peony Corsage | Botan Corsage | ぼたんコサージュ | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-1089.html) |
+
+
+### Little Devil Maid Set (??) [?? SG]
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Little Devil Maid Dress | Devilish Maid Dress | 小悪魔風メイドドレス | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22小悪魔風メイドドレス%22+pso2&tbm=isch) |
+| Little Devil Maid Headwear | Devilish Maid Brim | 小悪魔風メイドブリム | Accessory | [Click here](https://www.google.com/search?q=%22小悪魔風メイドブリム%22+pso2&tbm=isch) |
+
 --> 
 
 ### Kizika Set (Packages) [640 SG]
