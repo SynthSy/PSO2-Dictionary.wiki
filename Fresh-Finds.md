@@ -8,16 +8,16 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * Fresh Finds items other than outfits can be bought twice and used twice to become available on all characters
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
-## 4/12/2021
+## 4/14/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Qilin Kizika: Snow | Kirin Kizika Snow | キリンキジカ雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22キリンキジカ雪%22+pso2&tbm=isch) |
-| ＊Kizika Narukami | ＊Kizika Narukami | ＊キジカナルカミ | Camo | 160 | [Click here](https://www.google.com/search?q=%22＊キジカナルカミ%22+pso2&tbm=isch) |
-| Decorative Roses: Blue | Blue Decorative Roses | デコレーションローズ　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22デコレーションローズ青%22+pso2&tbm=isch) |
-| Nix Hair | Nix Hair | ニクスヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ニクスヘアー%22+pso2&tbm=isch) |
-| Nix Headgear | Nix Headgear | ニクスヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ニクスヘッドギア%22+pso2&tbm=isch) |
-| Nix Eyepatch | Nix Eye Patch | ニクスアイパッチ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ニクスアイパッチ%22+pso2&tbm=isch) |
+| Refined School Uniform: Enigma | Refined School Uniform Mysterious | 風雅学生服玄 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22風雅学生服玄%22+pso2&tbm=isch) |
+| Count's Vestment: Snow | Count's Coat Snow | カウンタコート雪 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カウンタコート雪%22+pso2&tbm=isch) |
+| Elegant Student Cap B | Refined School Cap B | 風雅学生帽Ｂ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1304.html) |
+| Elegant Student Cap | Refined School Cap | 風雅学生帽 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-567.html) |
+| Bar Lodos Tattoo | Bal Rodos Tattoo | バル・ロドスタトゥー | Tattoo | 60 | [Click here](https://www.google.com/search?q=%22バル・ロドスタトゥー%22+pso2&tbm=isch) |
+| Silver Crown | Silver Crown | シルバークラウン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1236.html) |
 
 <!---
 Default weekly:
@@ -27,6 +27,8 @@ This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
+
+--> 
 
 ### Refined School Uniform Set (??) [?? SG]
 
@@ -54,7 +56,25 @@ This purchase includes the following item(s):
 | Little Devil Maid Dress | Devilish Maid Dress | 小悪魔風メイドドレス | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22小悪魔風メイドドレス%22+pso2&tbm=isch) |
 | Little Devil Maid Headwear | Devilish Maid Brim | 小悪魔風メイドブリム | Accessory | [Click here](https://www.google.com/search?q=%22小悪魔風メイドブリム%22+pso2&tbm=isch) |
 
---> 
+# Fresh Finds Cost Table
+
+| Type of Cosmetic | Price Range|
+| ------------- | ------------- |
+| Outfit | 400 |
+| Hair | 160 |
+| Emotes | 160 - 200 |
+| Accessories | 60 - 160 |
+| Eyes | 60 - 80 |
+| Makeup | 80 |
+
+# Previous Fresh Finds
+
+[Click here to view 2020's previous Fresh Finds](https://github.com/SynthSy/PSO2-Dictionary/wiki/Fresh-Finds-Archive-(2020-Edition))
+
+[Click here to view 2020's previous SG Sale Packages](https://github.com/SynthSy/PSO2-Dictionary/wiki/Previous-SG-Sale-Packages-(2020-Edition))
+
+<details>
+  <summary>Click to view previous Fresh Finds</summary>
 
 ### Kizika Set (Packages) [640 SG]
 
@@ -86,25 +106,20 @@ This purchase includes the following item(s):
 | Nix Headgear | Nix Headgear | ニクスヘッドギア | Accessory | [Click here](https://www.google.com/search?q=%22ニクスヘッドギア%22+pso2&tbm=isch) |
 | Nix Eyepatch | Nix Eye Patch | ニクスアイパッチ | Accessory | [Click here](https://www.google.com/search?q=%22ニクスアイパッチ%22+pso2&tbm=isch) |
 
-# Fresh Finds Cost Table
+## 4/13/2021
 
-| Type of Cosmetic | Price Range|
-| ------------- | ------------- |
-| Outfit | 400 |
-| Hair | 160 |
-| Emotes | 160 - 200 |
-| Accessories | 60 - 160 |
-| Eyes | 60 - 80 |
-| Makeup | 80 |
+Unknown
 
-# Previous Fresh Finds
+## 4/12/2021
 
-[Click here to view 2020's previous Fresh Finds](https://github.com/SynthSy/PSO2-Dictionary/wiki/Fresh-Finds-Archive-(2020-Edition))
-
-[Click here to view 2020's previous SG Sale Packages](https://github.com/SynthSy/PSO2-Dictionary/wiki/Previous-SG-Sale-Packages-(2020-Edition))
-
-<details>
-  <summary>Click to view previous Fresh Finds</summary>
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Qilin Kizika: Snow | Kirin Kizika Snow | キリンキジカ雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22キリンキジカ雪%22+pso2&tbm=isch) |
+| ＊Kizika Narukami | ＊Kizika Narukami | ＊キジカナルカミ | Camo | 160 | [Click here](https://www.google.com/search?q=%22＊キジカナルカミ%22+pso2&tbm=isch) |
+| Decorative Roses: Blue | Blue Decorative Roses | デコレーションローズ　青 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22デコレーションローズ青%22+pso2&tbm=isch) |
+| Nix Hair | Nix Hair | ニクスヘアー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ニクスヘアー%22+pso2&tbm=isch) |
+| Nix Headgear | Nix Headgear | ニクスヘッドギア | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ニクスヘッドギア%22+pso2&tbm=isch) |
+| Nix Eyepatch | Nix Eye Patch | ニクスアイパッチ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ニクスアイパッチ%22+pso2&tbm=isch) |
 
 ## 4/11/2021
 
