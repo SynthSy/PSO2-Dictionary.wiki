@@ -30,7 +30,7 @@ This purchase includes the following item(s):
 
 --> 
 
-### Refined School Uniform Set (??) [?? SG]
+### Refined School Uniform Set (Packages) [460 SG]
 
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
@@ -39,7 +39,7 @@ This purchase includes the following item(s):
 | Elegant Student Cap | Refined School Cap | 風雅学生帽 | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-567.html) |
 
 
-### Refined Maiden’s Kimono Set (??) [?? SG]
+### Refined Maiden’s Kimono Set (Packages) [460 SG]
 
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
@@ -48,7 +48,7 @@ This purchase includes the following item(s):
 | Peony Corsage | Botan Corsage | ぼたんコサージュ | Accessory | [Click here](http://renge7777.blog.fc2.com/blog-entry-1089.html) |
 
 
-### Little Devil Maid Set (??) [?? SG]
+### Little Devil Maid Set (Packages) [460 SG]
 
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
