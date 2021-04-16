@@ -8,16 +8,17 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * Fresh Finds items other than outfits can be bought twice and used twice to become available on all characters
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
-## 4/14/2021
+## 4/16/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Refined School Uniform: Enigma | Refined School Uniform Mysterious | 風雅学生服玄 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22風雅学生服玄%22+pso2&tbm=isch) |
-| Count's Vestment: Snow | Count's Coat Snow | カウンタコート雪 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カウンタコート雪%22+pso2&tbm=isch) |
-| Elegant Student Cap B | Refined School Cap B | 風雅学生帽Ｂ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1304.html) |
-| Elegant Student Cap | Refined School Cap | 風雅学生帽 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-567.html) |
-| Bar Lodos Tattoo | Bal Rodos Tattoo | バル・ロドスタトゥー | Tattoo | 60 | [Click here](https://www.google.com/search?q=%22バル・ロドスタトゥー%22+pso2&tbm=isch) |
-| Silver Crown | Silver Crown | シルバークラウン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1236.html) |
+| Little Devil Maid Dress: Snow | Devilish Maid Dress Snow | 小悪魔風メイドドレス雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22小悪魔風メイドドレス雪%22+pso2&tbm=isch) |
+| Little Devil Maid Headwear B | Devilish Maid Brim B | 小悪魔風メイドブリムＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22小悪魔風メイドブリムＢ%22+pso2&tbm=isch) |
+| Tiger Scarf: Yellow | Yellow Tiger Scarf | タイガーマフラー　黄 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22タイガーマフラー黄%22+pso2&tbm=isch) |
+| Little Devil Maid Headwear | Devilish Maid Brim | 小悪魔風メイドブリム | Accessory | 80 | [Click here](https://www.google.com/search?q=%22小悪魔風メイドブリム%22+pso2&tbm=isch) |
+| High-Laced Sock Set: White | White Gloves and Laced Socks | 編み上げソックス＆手袋白 | Body Paint | 60| [Click here](https://www.google.com/search?q=%22編み上げソックス＆手袋白%22+pso2&tbm=isch) |
+| Big Butterfly Wings B | Big Butterfly B | ビッグバタフライＢ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-2000.html) |
+
 
 <!---
 Default weekly:
@@ -75,6 +76,21 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 4/15/2021
+
+Unknown
+
+## 4/14/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Refined School Uniform: Enigma | Refined School Uniform Mysterious | 風雅学生服玄 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22風雅学生服玄%22+pso2&tbm=isch) |
+| Count's Vestment: Snow | Count's Coat Snow | カウンタコート雪 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カウンタコート雪%22+pso2&tbm=isch) |
+| Elegant Student Cap B | Refined School Cap B | 風雅学生帽Ｂ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1304.html) |
+| Elegant Student Cap | Refined School Cap | 風雅学生帽 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-567.html) |
+| Bar Lodos Tattoo | Bal Rodos Tattoo | バル・ロドスタトゥー | Tattoo | 60 | [Click here](https://www.google.com/search?q=%22バル・ロドスタトゥー%22+pso2&tbm=isch) |
+| Silver Crown | Silver Crown | シルバークラウン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1236.html) |
 
 ### Kizika Set (Packages) [640 SG]
 
