@@ -12,13 +12,12 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Little Devil Maid Dress: Snow | Devilish Maid Dress Snow | 小悪魔風メイドドレス雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22小悪魔風メイドドレス雪%22+pso2&tbm=isch) |
-| Little Devil Maid Headwear B | Devilish Maid Brim B | 小悪魔風メイドブリムＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22小悪魔風メイドブリムＢ%22+pso2&tbm=isch) |
-| Tiger Scarf: Yellow | Yellow Tiger Scarf | タイガーマフラー　黄 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22タイガーマフラー黄%22+pso2&tbm=isch) |
-| Little Devil Maid Headwear | Devilish Maid Brim | 小悪魔風メイドブリム | Accessory | 80 | [Click here](https://www.google.com/search?q=%22小悪魔風メイドブリム%22+pso2&tbm=isch) |
-| High-Laced Sock Set: White | White Gloves and Laced Socks | 編み上げソックス＆手袋白 | Body Paint | 60| [Click here](https://www.google.com/search?q=%22編み上げソックス＆手袋白%22+pso2&tbm=isch) |
-| Big Butterfly Wings B | Big Butterfly B | ビッグバタフライＢ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-2000.html) |
-
+| Chinese Dress: Ruby | China Dress Crimson | チャイナドレス紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22チャイナドレス紅%22+pso2&tbm=isch) |
+| Jinbebaoli: Leaf | Jinvebaori Leaf | ジンヴェバオリ葉 | Male Outfit (Not Dyeable) | 400| [Click here](https://www.google.com/search?q=%22ジンヴェバオリ葉%22+pso2&tbm=isch) |
+| Restraint Mask: Black | Black Restraint Mask | 拘束マスク　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22拘束マスク黒%22+pso2&tbm=isch) |
+| Elegant Student Cap | Refined School Cap | 風雅学生帽 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-567.html) |
+| Agnis Tattoo M B | Aginis Tattoo M B | アギニスタトゥーＭ　Ｂ| Body Paint | 60| [Click here](https://www.google.com/search?q=%22アギニスタトゥーＭＢ%22+pso2&tbm=isch) |
+| Agnis Tattoo F B | Aginis Tattoo F B | アギニスタトゥーＦ　Ｂ| Body Paint | 60| [Click here](https://www.google.com/search?q=%22アギニスタトゥーＦＢ%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -76,6 +75,17 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 4/16/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Little Devil Maid Dress: Snow | Devilish Maid Dress Snow | 小悪魔風メイドドレス雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22小悪魔風メイドドレス雪%22+pso2&tbm=isch) |
+| Little Devil Maid Headwear B | Devilish Maid Brim B | 小悪魔風メイドブリムＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22小悪魔風メイドブリムＢ%22+pso2&tbm=isch) |
+| Tiger Scarf: Yellow | Yellow Tiger Scarf | タイガーマフラー　黄 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22タイガーマフラー黄%22+pso2&tbm=isch) |
+| Little Devil Maid Headwear | Devilish Maid Brim | 小悪魔風メイドブリム | Accessory | 80 | [Click here](https://www.google.com/search?q=%22小悪魔風メイドブリム%22+pso2&tbm=isch) |
+| High-Laced Sock Set: White | White Gloves and Laced Socks | 編み上げソックス＆手袋白 | Body Paint | 60| [Click here](https://www.google.com/search?q=%22編み上げソックス＆手袋白%22+pso2&tbm=isch) |
+| Big Butterfly Wings B | Big Butterfly B | ビッグバタフライＢ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-2000.html) |
 
 ## 4/15/2021
 
