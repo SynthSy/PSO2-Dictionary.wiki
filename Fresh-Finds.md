@@ -8,16 +8,16 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * Fresh Finds items other than outfits can be bought twice and used twice to become available on all characters
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
-## 4/16/2021
+## 4/18/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Chinese Dress: Ruby | China Dress Crimson | チャイナドレス紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22チャイナドレス紅%22+pso2&tbm=isch) |
-| Jinbebaoli: Leaf | Jinvebaori Leaf | ジンヴェバオリ葉 | Male Outfit (Not Dyeable) | 400| [Click here](https://www.google.com/search?q=%22ジンヴェバオリ葉%22+pso2&tbm=isch) |
-| Restraint Mask: Black | Black Restraint Mask | 拘束マスク　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22拘束マスク黒%22+pso2&tbm=isch) |
-| Elegant Student Cap | Refined School Cap | 風雅学生帽 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-567.html) |
-| Agnis Tattoo M B | Aginis Tattoo M B | アギニスタトゥーＭ　Ｂ| Body Paint | 60| [Click here](https://www.google.com/search?q=%22アギニスタトゥーＭＢ%22+pso2&tbm=isch) |
-| Agnis Tattoo F B | Aginis Tattoo F B | アギニスタトゥーＦ　Ｂ| Body Paint | 60| [Click here](https://www.google.com/search?q=%22アギニスタトゥーＦＢ%22+pso2&tbm=isch) |
+| Elegant Maiden's Kimono | Yuubi Furisode | ユウビフリソデ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユウビフリソデ%22+pso2&tbm=isch) |
+| Count's Vestment: Night | Count's Coat Night | カウンタコート夜 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カウンタコート夜%22+pso2&tbm=isch) |
+| Jumbo Lily: Pink | Peach Large Lily | 大きなユリ　桃 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22大きなユリ桃%22+pso2&tbm=isch) |
+| Peony Corsage | Botan Corsage | ぼたんコサージュ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1089.html) |
+| Half-Up Loose Ponytail | Half Up Loose Pony | ハーフアップルーズポニー | Hairstyle | 160| [Click here](https://www.google.com/search?q=%22ハーフアップルーズポニー%22+pso2&tbm=isch) |
+| Active Camisole: Shadow | Active Camisole Shadow | アクティブキャミ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アクティブキャミ影%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -75,6 +75,17 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 4/17/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Chinese Dress: Ruby | China Dress Crimson | チャイナドレス紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22チャイナドレス紅%22+pso2&tbm=isch) |
+| Jinbebaoli: Leaf | Jinvebaori Leaf | ジンヴェバオリ葉 | Male Outfit (Not Dyeable) | 400| [Click here](https://www.google.com/search?q=%22ジンヴェバオリ葉%22+pso2&tbm=isch) |
+| Restraint Mask: Black | Black Restraint Mask | 拘束マスク　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22拘束マスク黒%22+pso2&tbm=isch) |
+| Elegant Student Cap | Refined School Cap | 風雅学生帽 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-567.html) |
+| Agnis Tattoo M B | Aginis Tattoo M B | アギニスタトゥーＭ　Ｂ| Body Paint | 60| [Click here](https://www.google.com/search?q=%22アギニスタトゥーＭＢ%22+pso2&tbm=isch) |
+| Agnis Tattoo F B | Aginis Tattoo F B | アギニスタトゥーＦ　Ｂ| Body Paint | 60| [Click here](https://www.google.com/search?q=%22アギニスタトゥーＦＢ%22+pso2&tbm=isch) |
 
 ## 4/16/2021
 
