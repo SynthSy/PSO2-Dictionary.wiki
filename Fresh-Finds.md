@@ -8,16 +8,16 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * Fresh Finds items other than outfits can be bought twice and used twice to become available on all characters
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
-## 4/19/2021
+## 4/20/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Little Devil Maid Dress: Ruby | Devilish Maid Dress Crimson | 小悪魔風メイドドレス紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22小悪魔風メイドドレス紅%22+pso2&tbm=isch) |
-| Sid Schraedel: Winter | Sid Schraedel Winter | シッドスクレデル冬 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22シッドスクレデル冬%22+pso2&tbm=isch) |
-| Power Chords - Hip: White | White Waist Energy Pipe | 動力パイプ腰　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22動力パイプ腰白%22+pso2&tbm=isch) |
-| Little Devil Maid Headwear | Devilish Maid Brim | 小悪魔風メイドブリム | Accessory | 80 | [Click here](https://www.google.com/search?q=%22小悪魔風メイドブリム%22+pso2&tbm=isch) |
-| Sports Sunglasses B | Sports Sunglasses B | スポーツサングラスＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1903.html) |
-| Cat Head-Mount: Tabby | Head-Riding Tabby Cat | 頭乗りキジネコ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22頭乗りキジネコ%22+pso2&tbm=isch) |
+| Refined School Uniform: Winter | Refined School Uniform Winter | 風雅学生服　冬 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22風雅学生服冬%22+pso2&tbm=isch) |
+| Pastry Apron: Shadow | Shadow Pastry Apron | シャドウパティシエプロン | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22シャドウパティシエプロン%22+pso2&tbm=isch) |
+| Tiger Ribbon: Yellow | Yellow Tiger Ribbon | タイガーリボン　黄 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22タイガーリボン黄%22+pso2&tbm=isch) |
+| Elegant Student Cap | Refined School Cap | 風雅学生帽 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-567.html) |
+| Leather Collar: White | White Leather Collar | ホワイトレザーカラー | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ホワイトレザーカラー%22+pso2&tbm=isch) |
+| Leather Collar: Black | Black Leather Collar | ブラックレザーカラー | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブラックレザーカラー%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -75,6 +75,17 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 4/19/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Little Devil Maid Dress: Ruby | Devilish Maid Dress Crimson | 小悪魔風メイドドレス紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22小悪魔風メイドドレス紅%22+pso2&tbm=isch) |
+| Sid Schraedel: Winter | Sid Schraedel Winter | シッドスクレデル冬 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22シッドスクレデル冬%22+pso2&tbm=isch) |
+| Power Chords - Hip: White | White Waist Energy Pipe | 動力パイプ腰　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22動力パイプ腰白%22+pso2&tbm=isch) |
+| Little Devil Maid Headwear | Devilish Maid Brim | 小悪魔風メイドブリム | Accessory | 80 | [Click here](https://www.google.com/search?q=%22小悪魔風メイドブリム%22+pso2&tbm=isch) |
+| Sports Sunglasses B | Sports Sunglasses B | スポーツサングラスＢ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1903.html) |
+| Cat Head-Mount: Tabby | Head-Riding Tabby Cat | 頭乗りキジネコ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22頭乗りキジネコ%22+pso2&tbm=isch) |
 
 ## 4/18/2021
 
