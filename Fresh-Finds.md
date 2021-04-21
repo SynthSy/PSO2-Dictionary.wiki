@@ -13,7 +13,7 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Refined Maiden's Kimono: Snow | Miyabi Furisode Snow | ミヤビフリソデ雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ミヤビフリソデ雪%22+pso2&tbm=isch) |
-| Lorette Beldia: Snow | Lorette Beldia Snow | ロレットベルディア雪 | [GENDER] Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ロレットベルディア雪%22+pso2&tbm=isch) |
+| Lorette Beldia: Snow | Lorette Beldia Snow | ロレットベルディア雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ロレットベルディア雪%22+pso2&tbm=isch) |
 | Power Chords - Legs: Grey | Gray Leg Energy Pipes | 動力パイプ脚　灰 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22動力パイプ脚灰%22+pso2&tbm=isch) |
 | Peony Corsage | Botan Corsage | ぼたんコサージュ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1089.html) |
 | Cross Eyes: White (S) | White Cross Eye Small | ホワイトクロスアイ　小 | Eyes | 60| [Click here](https://www.google.com/search?q=%22ホワイトクロスアイ小%22+pso2&tbm=isch) |
