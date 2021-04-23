@@ -8,16 +8,17 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * Fresh Finds items other than outfits can be bought twice and used twice to become available on all characters
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
-## 4/22/2021
+## 4/23/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Little Devil Maid Dress: Shadow | Devilish Maid Dress Shadow | 小悪魔風メイドドレス影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22小悪魔風メイドドレス影%22+pso2&tbm=isch) |
-| Elegant Maiden's Kimono: Shadow | Yuubi Furisode Shadow | ユウビフリソデ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユウビフリソデ影%22+pso2&tbm=isch) |
-| Tiger Skirt: Yellow | Yellow Tiger Skirt | タイガースカート　黄 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22タイガースカート黄%22+pso2&tbm=isch) |
-| Little Devil Maid Headwear | Devilish Maid Brim | 小悪魔風メイドブリム | Accessory | 80 | [Click here](https://www.google.com/search?q=%22小悪魔風メイドブリム%22+pso2&tbm=isch) |
-| Vertical Curl Extensions | Winding Rolls Extensions | 縦巻きロールエクステ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22縦巻きロールエクステ%22+pso2&tbm=isch) |
-| Laced Leggings: Brown | Brown Lace Leggings | レースレギンス茶 | Body Paint | 60| [Click here](https://www.google.com/search?q=%22レースレギンス茶%22+pso2&tbm=isch) |
+| Refined Maiden's Kimono: Enigma | Miyabi Furisode Mysterious | ミヤビフリソデ玄 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ミヤビフリソデ玄%22+pso2&tbm=isch) |
+| Thin Belt: White | White Small Belt | 細ベルト　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22細ベルト白%22+pso2&tbm=isch) |
+| Puppy Head-Mount: Black | Black Head-Riding Puppy | 頭乗り子犬　黒 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22頭乗り子犬黒%22+pso2&tbm=isch) |
+| Elegant Student Cap | Refined School Cap | 風雅学生帽 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-567.html) |
+| Celeb Hat: Black | Black Celebrity Hat | ブラックセレブハット | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1289.html) |
+| Active Cap A | Active Cap A | アクティブキャップＡ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1681.html) |
+
 
 
 
@@ -77,6 +78,17 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 4/22/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Little Devil Maid Dress: Shadow | Devilish Maid Dress Shadow | 小悪魔風メイドドレス影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22小悪魔風メイドドレス影%22+pso2&tbm=isch) |
+| Elegant Maiden's Kimono: Shadow | Yuubi Furisode Shadow | ユウビフリソデ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユウビフリソデ影%22+pso2&tbm=isch) |
+| Tiger Skirt: Yellow | Yellow Tiger Skirt | タイガースカート　黄 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22タイガースカート黄%22+pso2&tbm=isch) |
+| Little Devil Maid Headwear | Devilish Maid Brim | 小悪魔風メイドブリム | Accessory | 80 | [Click here](https://www.google.com/search?q=%22小悪魔風メイドブリム%22+pso2&tbm=isch) |
+| Vertical Curl Extensions | Winding Rolls Extensions | 縦巻きロールエクステ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22縦巻きロールエクステ%22+pso2&tbm=isch) |
+| Laced Leggings: Brown | Brown Lace Leggings | レースレギンス茶 | Body Paint | 60| [Click here](https://www.google.com/search?q=%22レースレギンス茶%22+pso2&tbm=isch) |
 
 ## 4/21/2021
 
