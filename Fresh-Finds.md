@@ -8,16 +8,20 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * Fresh Finds items other than outfits can be bought twice and used twice to become available on all characters
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
-## 4/23/2021
+## 4/25/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Refined School Uniform: Calm | Refined School Uniform Tranquil | 風雅学生服　静 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22風雅学生服静%22+pso2&tbm=isch) |
-| Pastry Apron: Black | Black Pastry Apron | ブラックパティシエプロン | Accessory | 400| [Click here](https://www.google.com/search?q=%22ブラックパティシエプロン%22+pso2&tbm=isch) |
-| 80: Dance 17 | 80 "Dance 17" | 80「ダンス１７」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=ZKvaWf7pF38) |
-| Peony Corsage | Botan Corsage | ぼたんコサージュ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1089.html) |
-| Drone | Drone | ドローン | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ドローン%22+pso2&tbm=isch) |
-| Long Sidelock Extensions | Long Sidelock Extensions | ロングもみあげエクステ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ロングもみあげエクステ%22+pso2&tbm=isch) |
+| Little Devil Maid Dress: Madder | Devilish Maid Dress Madder | 小悪魔風メイドドレス茜 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22小悪魔風メイドドレス茜%22+pso2&tbm=isch) |
+| Elegant Maiden's Kimono: Enigma | Yuubi Furisode Mysterious | ユウビフリソデ玄 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユウビフリソデ玄%22+pso2&tbm=isch) |
+| Pudding Head-Mount | Head Pudding | 頭乗せプリン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22頭乗せプリン%22+pso2&tbm=isch) |
+| Little Devil Maid Headwear | Devilish Maid Brim | 小悪魔風メイドブリム | Accessory | 80 | [Click here](https://www.google.com/search?q=%22小悪魔風メイドブリム%22+pso2&tbm=isch) |
+| Simple Ribbon | Simple Ribbon | シンプルリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シンプルリボン%22+pso2&tbm=isch) |
+| Blaster Barrel | Blaster Barrels | ブラスターバレル | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ブラスターバレル%22+pso2&tbm=isch) |
+
+
+
+
 
 
 <!---
@@ -76,6 +80,17 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 4/24/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Refined School Uniform: Calm | Refined School Uniform Tranquil | 風雅学生服　静 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22風雅学生服静%22+pso2&tbm=isch) |
+| Pastry Apron: Black | Black Pastry Apron | ブラックパティシエプロン | Accessory | 400| [Click here](https://www.google.com/search?q=%22ブラックパティシエプロン%22+pso2&tbm=isch) |
+| 80: Dance 17 | 80 "Dance 17" | 80「ダンス１７」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=ZKvaWf7pF38) |
+| Peony Corsage | Botan Corsage | ぼたんコサージュ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1089.html) |
+| Drone | Drone | ドローン | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ドローン%22+pso2&tbm=isch) |
+| Long Sidelock Extensions | Long Sidelock Extensions | ロングもみあげエクステ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ロングもみあげエクステ%22+pso2&tbm=isch) |
 
 ## 4/23/2021
 
