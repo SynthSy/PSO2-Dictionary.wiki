@@ -8,18 +8,17 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * Fresh Finds items other than outfits can be bought twice and used twice to become available on all characters
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
-## 4/25/2021
+## 4/26/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Little Devil Maid Dress: Madder | Devilish Maid Dress Madder | 小悪魔風メイドドレス茜 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22小悪魔風メイドドレス茜%22+pso2&tbm=isch) |
-| Elegant Maiden's Kimono: Enigma | Yuubi Furisode Mysterious | ユウビフリソデ玄 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユウビフリソデ玄%22+pso2&tbm=isch) |
-| Pudding Head-Mount | Head Pudding | 頭乗せプリン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22頭乗せプリン%22+pso2&tbm=isch) |
-| Little Devil Maid Headwear | Devilish Maid Brim | 小悪魔風メイドブリム | Accessory | 80 | [Click here](https://www.google.com/search?q=%22小悪魔風メイドブリム%22+pso2&tbm=isch) |
-| Simple Ribbon | Simple Ribbon | シンプルリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シンプルリボン%22+pso2&tbm=isch) |
-| Blaster Barrel | Blaster Barrels | ブラスターバレル | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ブラスターバレル%22+pso2&tbm=isch) |
-
-
+| Jinbebaoli: Ruby | Jinvebaori Crimson | ジンヴェバオリ紅 | Male Outfit (Not Dyeable) | 400| [Click here](https://www.google.com/search?q=%22ジンヴェバオリ紅%22+pso2&tbm=isch) |
+| Short Chinese Dress: Winter | Sexy China Winter | セクシーチャイナ冬 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22セクシーチャイナ冬%22+pso2&tbm=isch) |
+| Jumbo Lily: Yellow | Yellow Large Lily | 大きなユリ　黄 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22大きなユリ黄%22+pso2&tbm=isch) |
+| Elegant Student Cap | Refined School Cap | 風雅学生帽 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-567.html) |
+| Teary Shoujo Manga Eyes (S) | Shojo-Style Teary Eyes S | 少女漫画風涙目　小 | [GENDER] Outfit ([DYEABLE?]) | 60 | [Click here](https://www.google.com/search?q=%22少女漫画風涙目小%22+pso2&tbm=isch) |
+| Young Student's Hate: Navy | en | jp | Type | 80| [Click here](https://www.google.com/search?q=%22??%22+pso2&tbm=isch) |
+| Young Student's Hat: Navy | Blue School Commute Cap | 紺色通学帽 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22紺色通学帽%22+pso2&tbm=isch) |
 
 
 
@@ -80,6 +79,17 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 4/25/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Little Devil Maid Dress: Madder | Devilish Maid Dress Madder | 小悪魔風メイドドレス茜 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22小悪魔風メイドドレス茜%22+pso2&tbm=isch) |
+| Elegant Maiden's Kimono: Enigma | Yuubi Furisode Mysterious | ユウビフリソデ玄 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユウビフリソデ玄%22+pso2&tbm=isch) |
+| Pudding Head-Mount | Head Pudding | 頭乗せプリン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22頭乗せプリン%22+pso2&tbm=isch) |
+| Little Devil Maid Headwear | Devilish Maid Brim | 小悪魔風メイドブリム | Accessory | 80 | [Click here](https://www.google.com/search?q=%22小悪魔風メイドブリム%22+pso2&tbm=isch) |
+| Simple Ribbon | Simple Ribbon | シンプルリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シンプルリボン%22+pso2&tbm=isch) |
+| Blaster Barrel | Blaster Barrels | ブラスターバレル | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ブラスターバレル%22+pso2&tbm=isch) |
 
 ## 4/24/2021
 
