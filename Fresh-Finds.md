@@ -17,7 +17,6 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 | Jumbo Lily: Yellow | Yellow Large Lily | 大きなユリ　黄 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22大きなユリ黄%22+pso2&tbm=isch) |
 | Elegant Student Cap | Refined School Cap | 風雅学生帽 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-567.html) |
 | Teary Shoujo Manga Eyes (S) | Shojo-Style Teary Eyes S | 少女漫画風涙目　小 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22少女漫画風涙目小%22+pso2&tbm=isch) |
-| Young Student's Hate: Navy | en | jp | Accessory | 80| [Click here](https://www.google.com/search?q=%22??%22+pso2&tbm=isch) |
 | Young Student's Hat: Navy | Blue School Commute Cap | 紺色通学帽 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22紺色通学帽%22+pso2&tbm=isch) |
 
 
