@@ -13,7 +13,7 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Jinbebaoli: Ruby | Jinvebaori Crimson | ジンヴェバオリ紅 | Male Outfit (Not Dyeable) | 400| [Click here](https://www.google.com/search?q=%22ジンヴェバオリ紅%22+pso2&tbm=isch) |
-| Short Chinese Dress: Winter | Sexy China Winter | セクシーチャイナ冬 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22セクシーチャイナ冬%22+pso2&tbm=isch) |
+| Short Chinese Dress: Winter | Sexy China Winter | セクシーチャイナ冬 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22セクシーチャイナ冬%22+pso2&tbm=isch) |
 | Jumbo Lily: Yellow | Yellow Large Lily | 大きなユリ　黄 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22大きなユリ黄%22+pso2&tbm=isch) |
 | Elegant Student Cap | Refined School Cap | 風雅学生帽 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-567.html) |
 | Teary Shoujo Manga Eyes (S) | Shojo-Style Teary Eyes S | 少女漫画風涙目　小 | [GENDER] Outfit ([DYEABLE?]) | 60 | [Click here](https://www.google.com/search?q=%22少女漫画風涙目小%22+pso2&tbm=isch) |
