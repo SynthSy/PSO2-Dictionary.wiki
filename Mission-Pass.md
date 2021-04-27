@@ -115,6 +115,51 @@ Default Mission Pass Layout Table:
 -->
 # Current Mission Pass
 
+## Season 15 (April 1st - April 27th)
+
+| Tier | Normal Rewards | Gold Rewards |
+| ------------- | ------------- | ------------- | 
+| 01 | EXP 500,000 Ticket | Wood-Carved Bear Hairpin, Gold Shachi Hairpin, Takoyaki Hairpin, and 4 others<br><b>or</b><br>Mission Badge x5, Triboost +100% x2, Half Scape Doll x2, Izane Crystal x4 |
+| 02 | Rising Weapons Badge x3 | Rising Weapons Badge x5 |
+| 03 | None | Short Perm|
+| 04 | * Board Gray | Triboost +50% x3 |
+| 05 | None | Illusion Female Cast Set, EX-Cube, Photon Sphere x3<br><b>or</b><br>Mission Badge x(The amount of cosmetics in the other group), Triboost + 100% x2, EX-Cube, Photon Sphere x3 |
+| 06 | SG 5 Ticket x5 | Multi Wing Blade L, Multi Wing Blade R, SG 5 Ticket x5 <br><b>or</b><br>Mission Badge x2, Triboost +100% x2, SG 5 Ticket x5 |
+| 07 | None | Great Enhancement Aid +50% x2 |
+| 08 | Mission Badge x10 | Pure Ambition Plate, Pure Ambition Helm, Pure Prestige Eyepatch, Mission Badge x10<br><b>or</b><br>Triboost +100% x2, Mission Badge x13  |
+| 09 | 17: Bed 2 | Augmentation Aid + 10% x2 |
+| 10 | Rising Weapons Badge/2 x3 | Magius Male Cast Set, Salon Free Pass, Rising Weapons Badge 2 x5<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Salon Free Pass, Rising Weapons Badge x 5 |
+| 11 | None | Rappy Knit Cap, Half Scape Doll x2, Izane Crystal x2 |
+| 12 | Heart Rappy | Bear Lantern, Triboost +50% x3 |
+| 13 | None | Lambda Grinder, Grinder x5 |
+| 14 | SG 5 Ticket x5 | SG 5 Ticket x5 |
+| 15 | Darkstone Deimos x30 | Affix Augment (Melee), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Ranged), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Technique), EX-Cube, Photon Sphere x3|
+| 16 | Mission Badge x 10 | *Fresh Candy, Mission Badge x 10 |
+| 17 | None | Sidelock Extensions, Profound Darkness Doll, Great Enhancement Aid +50% x2 |
+| 18 | Rising Weapons Badge x3 | Pure Devotion Plate, Symmetrical Winged Short, Pure Devotion Headpiece, Rising Weapons Badge x5,<br><b>or</b><br>Mission Badge x3, Triboost +100% x2, Rising Weapons Badge x5 |
+| 19 | None | Gold Crescent, Gold Crescent B, Augmentation Aid +10% x2 |
+| 20 | Triboost +50% | * Exacronov, Daybreak Defender, Daybreak Helmet, Daybreak Mask, Color-Change Pass, Triboost +50% x3 |
+| 21 |EXP 500,000 Ticket | Daybreak Warrior, Daybreak Long Hair, Daybreak Hairband, Half Scape Doll x2, Izane Crystal x2 |
+| 22 | SG 5 Ticket x5 | Ancient Plate Head, Ancient Plate Body, Ancient Plate Arms, SG 5 Ticket x5 |
+| 23 | None | Rejelan Female Cast Set, Lambda Grinder, Ginder x5 |
+| 24 | 247: Hug | Evolution Device: Chibi Rela, Mission Badge x10 |
+| 25 | None | EX-Cube, Photon Sphere x3 |
+| 26 | Rising Weapons Badge x3 | * Arroid, Rising Weapons Badge x5<br><b>or</b><br>Mission Badge, Triboost +100% x2, Rising Weapons Badge x5|
+| 27 | None | GH470 Ossoria, GH470 Headphones, Great Enhancement Aid +50% x2<br><b>or</b><br>Mission Badge, Triboost +100% x2, Great Enhancement Aid +50% x2 |
+| 28 | Triboost +50% | GH410 Ossoria, GH410 Bun, GH410 Headwear, Triboost +50% x3<br><b>or</b><br>Mission Badge, Triboost +100% x2, Triboost +50% x3 |
+| 29 | None | Gigante Male Cast Set, Augmentation Aid +10% x2<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
+| 30 | Mission Badge x10 | Ronia Lady Female Cast Set<br><b>or</b><br>Mission Badge x4, Triboost +100% x2 |
+| 31 | EXP Earned +100% x3 | Tier 8 cosmetics, Mission Badge x(4 - number of cosmetics)<br><b>or</b><br>Tier 18 cosmetics, Mission Badge x(4 - number of cosmetics)<br><b>or</b><br>Tier 10 Cast Set<br><b>or</b><br>Tier 5 Cast Set |
+| 32 | SG 5 Ticket x5 | Tier 6 cosmetic (Choose one), SG 5 Ticket x5, Salon Free Pass |
+| 33 | Triboost +50% x3 | Affix Augment (Melee)<br><b>or</b><br>Affix Augment (Ranged)<br><b>or</b><br>Affix Augment (Technique) |
+| 34 | Mission Badge x10 | Tier 1 cosmetic (Choose one), Mission Badge x10, Color-Change Pass |
+| 35 | Rare Drop Rate +250% x3 | Tier 27 outfit, Mission Badge x3<br><b>or</b><br>Tier 28 outfit, Mission Badge x3<br><b>or</b><br>Tier 29 Cast Set<br><b>or</b><br>Tier 30 Cast Set |
+
+# Previous Mission Passes
+
+<details>
+  <summary>Click to view previous mission passes</summary>
+
 ## Season 14 (March 3rd, 2021 - March 31st, 2021)
 
 | Tier | Normal Rewards | Gold Rewards |
@@ -155,11 +200,6 @@ Default Mission Pass Layout Table:
 | 34 | Mission Badge x10 | Tier 1 cosmetic (Choose one), Mission Badge x10, Color-Change Pass |
 | 35 | Rare Drop Rate +250% x3 | Tier 27 outfit, Mission Badge x3<br><b>or</b><br>Tier 28 outfit, Mission Badge x3<br><b>or</b><br>Tier 29 Cast Set<br><b>or</b><br>Tier 30 Cast Set |
 
-
-# Previous Mission Passes
-
-<details>
-  <summary>Click to view previous mission passes</summary>
 
 ## Season 13 (February 3rd - March 2nd)
 
