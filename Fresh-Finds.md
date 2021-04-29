@@ -8,19 +8,16 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * Fresh Finds items other than outfits can be bought twice and used twice to become available on all characters
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
-## 4/26/2021
+## 4/29/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Jinbebaoli: Ruby | Jinvebaori Crimson | ジンヴェバオリ紅 | Male Outfit (Not Dyeable) | 400| [Click here](https://www.google.com/search?q=%22ジンヴェバオリ紅%22+pso2&tbm=isch) |
-| Short Chinese Dress: Winter | Sexy China Winter | セクシーチャイナ冬 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22セクシーチャイナ冬%22+pso2&tbm=isch) |
-| Jumbo Lily: Yellow | Yellow Large Lily | 大きなユリ　黄 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22大きなユリ黄%22+pso2&tbm=isch) |
-| Elegant Student Cap | Refined School Cap | 風雅学生帽 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-567.html) |
-| Teary Shoujo Manga Eyes (S) | Shojo-Style Teary Eyes S | 少女漫画風涙目　小 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22少女漫画風涙目小%22+pso2&tbm=isch) |
-| Young Student's Hat: Navy | Blue School Commute Cap | 紺色通学帽 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22紺色通学帽%22+pso2&tbm=isch) |
-
-
-
+| Refined Maiden's Kimono: Shadow | Miyabi Furisode Shadow | ミヤビフリソデ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ミヤビフリソデ影%22+pso2&tbm=isch) |
+| Pastry Apron: Red | Red Pastry Apron | レッドパティシエプロン | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22レッドパティシエプロン%22+pso2&tbm=isch) |
+| Forward Wings Hairclip | Frontal Hair Wings | 前羽髪飾り | Accessory | 80 | [Click here](https://www.google.com/search?q=%22前羽髪飾り%22+pso2&tbm=isch) |
+| Refined School Cap | Refined School Cap | 風雅学生帽 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-567.html) |
+| Flappy Butterflies: Yellow | Yellow Flapping Butterflies | 羽ばたき蝶々　黄 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22羽ばたき蝶々黄%22+pso2&tbm=isch) |
+| Frilly Garter: Black | Black Cat Garter | ブラックキャットガーター | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1399.html) |
 
 <!---
 Default weekly:
@@ -78,6 +75,23 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 4/28/2021
+Covid is a real jerk. Was incapacitated most of the day.
+
+## 4/27/2021
+Covid is a real jerk. Was incapacitated most of the day.
+
+## 4/26/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Jinbebaoli: Ruby | Jinvebaori Crimson | ジンヴェバオリ紅 | Male Outfit (Not Dyeable) | 400| [Click here](https://www.google.com/search?q=%22ジンヴェバオリ紅%22+pso2&tbm=isch) |
+| Short Chinese Dress: Winter | Sexy China Winter | セクシーチャイナ冬 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22セクシーチャイナ冬%22+pso2&tbm=isch) |
+| Jumbo Lily: Yellow | Yellow Large Lily | 大きなユリ　黄 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22大きなユリ黄%22+pso2&tbm=isch) |
+| Elegant Student Cap | Refined School Cap | 風雅学生帽 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-567.html) |
+| Teary Shoujo Manga Eyes (S) | Shojo-Style Teary Eyes S | 少女漫画風涙目　小 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22少女漫画風涙目小%22+pso2&tbm=isch) |
+| Young Student's Hat: Navy | Blue School Commute Cap | 紺色通学帽 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22紺色通学帽%22+pso2&tbm=isch) |
 
 ## 4/25/2021
 
