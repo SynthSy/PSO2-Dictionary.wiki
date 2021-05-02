@@ -8,16 +8,18 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * Fresh Finds items other than outfits can be bought twice and used twice to become available on all characters
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
-## 4/30/2021
+## 5/2/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Little Devil Maid Dress: Snow | Devilish Maid Dress Snow | 小悪魔風メイドドレス雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22小悪魔風メイドドレス雪%22+pso2&tbm=isch) |
-| Little Devil Maid Headwear B | Devilish Maid Brim B | 小悪魔風メイドブリムＢ | Accessory | 400 | [Click here](https://www.google.com/search?q=%22小悪魔風メイドブリムＢ%22+pso2&tbm=isch) |
-| Tiger Scarf: Yellow | Yellow Tiger Scarf | タイガーマフラー　黄 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22タイガーマフラー黄%22+pso2&tbm=isch) |
-| Peony Corsage | Botan Corsage | ぼたんコサージュ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1089.html) |
-| High-Laced Sock Set: White | White Gloves and Laced Socks | 編み上げソックス＆手袋白 | Body Paint | 60| [Click here](https://www.google.com/search?q=%22編み上げソックス＆手袋白%22+pso2&tbm=isch) |
-| Big Butterfly Wings B | Big Butterfly B | ビッグバタフライＢ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-2000.html) |
+| Elegant Maiden's Kimono | Yuubi Furisode | ユウビフリソデ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユウビフリソデ%22+pso2&tbm=isch) |
+| Count's Vestment: Night | Count's Coat Night | カウンタコート夜 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カウンタコート夜%22+pso2&tbm=isch) |
+| Jumbo Lily: Pink | Peach Large Lily | 大きなユリ　桃 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22大きなユリ桃%22+pso2&tbm=isch) |
+| Refined School Cap | Refined School Cap | 風雅学生帽 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-567.html) |
+| Half-Up Loose Ponytail | Half Up Loose Pony | ハーフアップルーズポニー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ハーフアップルーズポニー%22+pso2&tbm=isch) |
+| Active Camisole: Shadow | Active Camisole Shadow | アクティブキャミ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アクティブキャミ影%22+pso2&tbm=isch) |
+
+
 
 
 <!---
@@ -76,6 +78,17 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 4/30/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Little Devil Maid Dress: Snow | Devilish Maid Dress Snow | 小悪魔風メイドドレス雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22小悪魔風メイドドレス雪%22+pso2&tbm=isch) |
+| Little Devil Maid Headwear B | Devilish Maid Brim B | 小悪魔風メイドブリムＢ | Accessory | 400 | [Click here](https://www.google.com/search?q=%22小悪魔風メイドブリムＢ%22+pso2&tbm=isch) |
+| Tiger Scarf: Yellow | Yellow Tiger Scarf | タイガーマフラー　黄 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22タイガーマフラー黄%22+pso2&tbm=isch) |
+| Peony Corsage | Botan Corsage | ぼたんコサージュ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1089.html) |
+| High-Laced Sock Set: White | White Gloves and Laced Socks | 編み上げソックス＆手袋白 | Body Paint | 60| [Click here](https://www.google.com/search?q=%22編み上げソックス＆手袋白%22+pso2&tbm=isch) |
+| Big Butterfly Wings B | Big Butterfly B | ビッグバタフライＢ | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-2000.html) |
 
 ## 4/29/2021
 
