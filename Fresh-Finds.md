@@ -8,18 +8,16 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * Fresh Finds items other than outfits can be bought twice and used twice to become available on all characters
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
-## 5/2/2021
+## 5/4/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Elegant Maiden's Kimono | Yuubi Furisode | ユウビフリソデ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユウビフリソデ%22+pso2&tbm=isch) |
-| Count's Vestment: Night | Count's Coat Night | カウンタコート夜 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カウンタコート夜%22+pso2&tbm=isch) |
-| Jumbo Lily: Pink | Peach Large Lily | 大きなユリ　桃 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22大きなユリ桃%22+pso2&tbm=isch) |
-| Refined School Cap | Refined School Cap | 風雅学生帽 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-567.html) |
-| Half-Up Loose Ponytail | Half Up Loose Pony | ハーフアップルーズポニー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ハーフアップルーズポニー%22+pso2&tbm=isch) |
-| Active Camisole: Shadow | Active Camisole Shadow | アクティブキャミ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アクティブキャミ影%22+pso2&tbm=isch) |
-
-
+| Refined School Uniform: Winter | Refined School Uniform Winter | 風雅学生服　冬 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22風雅学生服冬%22+pso2&tbm=isch) |
+| Pastry Apron: Shadow | Shadow Pastry Apron | シャドウパティシエプロン | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22シャドウパティシエプロン%22+pso2&tbm=isch) |
+| Tiger Ribbon: Yellow | Yellow Tiger Ribbon | タイガーリボン　黄 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22タイガーリボン黄%22+pso2&tbm=isch) |
+| Little Devil Maid Headwear | Devilish Maid Brim | 小悪魔風メイドブリム | Accessory | 80 | [Click here](https://www.google.com/search?q=%22小悪魔風メイドブリム%22+pso2&tbm=isch) |
+| Leather Collar: White | White Leather Collar | ホワイトレザーカラー | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ホワイトレザーカラー%22+pso2&tbm=isch) |
+| Leather Collar: Black | Black Leather Collar | ブラックレザーカラー | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブラックレザーカラー%22+pso2&tbm=isch) |
 
 
 <!---
@@ -78,6 +76,22 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 5/3/2021
+
+## 5/2/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Elegant Maiden's Kimono | Yuubi Furisode | ユウビフリソデ | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユウビフリソデ%22+pso2&tbm=isch) |
+| Count's Vestment: Night | Count's Coat Night | カウンタコート夜 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カウンタコート夜%22+pso2&tbm=isch) |
+| Jumbo Lily: Pink | Peach Large Lily | 大きなユリ　桃 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22大きなユリ桃%22+pso2&tbm=isch) |
+| Refined School Cap | Refined School Cap | 風雅学生帽 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-567.html) |
+| Half-Up Loose Ponytail | Half Up Loose Pony | ハーフアップルーズポニー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22ハーフアップルーズポニー%22+pso2&tbm=isch) |
+| Active Camisole: Shadow | Active Camisole Shadow | アクティブキャミ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22アクティブキャミ影%22+pso2&tbm=isch) |
+
+## 5/1/2021
+
 
 ## 4/30/2021
 
