@@ -8,16 +8,16 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * Fresh Finds items other than outfits can be bought twice and used twice to become available on all characters
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
-## 5/5/2021
+## 5/6/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Refined Maiden's Kimono: Snow | Miyabi Furisode Snow | ミヤビフリソデ雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ミヤビフリソデ雪%22+pso2&tbm=isch) |
-| Lorette Beldia: Snow | Lorette Beldia Snow | ロレットベルディア雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ロレットベルディア雪%22+pso2&tbm=isch) |
-| Power Chords - Legs: Grey | Gray Leg Energy Pipes | 動力パイプ脚　灰 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22動力パイプ脚灰%22+pso2&tbm=isch) |
-| Peony Corsage | Botan Corsage | ぼたんコサージュ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1089.html) |
-| Cross Eyes: White (S) | White Cross Eye Small | ホワイトクロスアイ　小 | Eyes | 60| [Click here](https://www.google.com/search?q=%22ホワイトクロスアイ小%22+pso2&tbm=isch) |
-| Short Cape: White | White Short Cloak | ホワイトショートマント | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ホワイトショートマント%22+pso2&tbm=isch) |
+| Little Devil Maid Dress: Shadow | Devilish Maid Dress Shadow | 小悪魔風メイドドレス影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22小悪魔風メイドドレス影%22+pso2&tbm=isch) |
+| Elegant Maiden's Kimono: Shadow | Yuubi Furisode Shadow | ユウビフリソデ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユウビフリソデ影%22+pso2&tbm=isch) |
+| Tiger Skirt: Yellow | Yellow Tiger Skirt | タイガースカート　黄 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22タイガースカート黄%22+pso2&tbm=isch) |
+| Little Devil Maid Headwear | Devilish Maid Brim | 小悪魔風メイドブリム | Accessory | 80 | [Click here](https://www.google.com/search?q=%22小悪魔風メイドブリム%22+pso2&tbm=isch) |
+| Vertical Curl Extensions | Winding Rolls Extensions | 縦巻きロールエクステ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22縦巻きロールエクステ%22+pso2&tbm=isch) |
+| Laced Leggings: Brown | Brown Lace Leggings | レースレギンス茶 | Body Paint | 60| [Click here](https://www.google.com/search?q=%22レースレギンス茶%22+pso2&tbm=isch) |
 
 
 <!---
@@ -76,6 +76,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 5/5/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Refined Maiden's Kimono: Snow | Miyabi Furisode Snow | ミヤビフリソデ雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ミヤビフリソデ雪%22+pso2&tbm=isch) |
+| Lorette Beldia: Snow | Lorette Beldia Snow | ロレットベルディア雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ロレットベルディア雪%22+pso2&tbm=isch) |
+| Power Chords - Legs: Grey | Gray Leg Energy Pipes | 動力パイプ脚　灰 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22動力パイプ脚灰%22+pso2&tbm=isch) |
+| Peony Corsage | Botan Corsage | ぼたんコサージュ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1089.html) |
+| Cross Eyes: White (S) | White Cross Eye Small | ホワイトクロスアイ　小 | Eyes | 60| [Click here](https://www.google.com/search?q=%22ホワイトクロスアイ小%22+pso2&tbm=isch) |
+| Short Cape: White | White Short Cloak | ホワイトショートマント | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ホワイトショートマント%22+pso2&tbm=isch) |
+
 
 ## 5/4/2021
 
