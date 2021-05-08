@@ -8,16 +8,16 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * Fresh Finds items other than outfits can be bought twice and used twice to become available on all characters
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
-## 5/7/2021
+## 5/8/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Refined Maiden's Kimono: Enigma | Miyabi Furisode Mysterious | ミヤビフリソデ玄 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ミヤビフリソデ玄%22+pso2&tbm=isch) |
-| Thin Belt: White | White Small Belt | 細ベルト　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22細ベルト白%22+pso2&tbm=isch) |
-| Puppy Head-Mount: Black | Black Head-Riding Puppy | 頭乗り子犬　黒 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22頭乗り子犬黒%22+pso2&tbm=isch) |
-| Elegant Student Cap | Refined School Cap | 風雅学生帽 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-567.html) |
-| Celeb Hat: Black | Black Celebrity Hat | ブラックセレブハット | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1289.html) |
-| Active Cap A | Active Cap A | アクティブキャップＡ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1681.html) |
+| Refined School Uniform: Calm | Refined School Uniform Tranquil | 風雅学生服　静 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22風雅学生服静%22+pso2&tbm=isch) |
+| Pastry Apron: Black | Black Pastry Apron | ブラックパティシエプロン | Accessory | 400| [Click here](https://www.google.com/search?q=%22ブラックパティシエプロン%22+pso2&tbm=isch) |
+| 80: Dance 17 | 80 "Dance 17" | 80「ダンス１７」 | Emote | 200 | [Click here](https://www.youtube.com/watch?v=ZKvaWf7pF38) |
+| Peony Corsage | Botan Corsage | ぼたんコサージュ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1089.html) |
+| Drone | Drone | ドローン | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ドローン%22+pso2&tbm=isch) |
+| Long Sidelock Extensions | Long Sidelock Extensions | ロングもみあげエクステ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ロングもみあげエクステ%22+pso2&tbm=isch) |
 
 
 <!---
@@ -76,6 +76,17 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 5/7/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Refined Maiden's Kimono: Enigma | Miyabi Furisode Mysterious | ミヤビフリソデ玄 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ミヤビフリソデ玄%22+pso2&tbm=isch) |
+| Thin Belt: White | White Small Belt | 細ベルト　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22細ベルト白%22+pso2&tbm=isch) |
+| Puppy Head-Mount: Black | Black Head-Riding Puppy | 頭乗り子犬　黒 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22頭乗り子犬黒%22+pso2&tbm=isch) |
+| Elegant Student Cap | Refined School Cap | 風雅学生帽 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-567.html) |
+| Celeb Hat: Black | Black Celebrity Hat | ブラックセレブハット | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1289.html) |
+| Active Cap A | Active Cap A | アクティブキャップＡ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1681.html) |
 
 ## 5/6/2021
 
