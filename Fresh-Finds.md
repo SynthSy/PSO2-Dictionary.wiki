@@ -17,7 +17,7 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 | Jumbo Lily: White | White Large Lily | 大きなユリ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22大きなユリ白%22+pso2&tbm=isch) |
 | Ta'clidya Hat | Tacridia Hat | タクリディアハット | Accessory | 80 | [Click here](https://www.google.com/search?q=%22タクリディアハット%22+pso2&tbm=isch) |
 | Ta'clidya Earrings | Tacridia Earrings | タクリディアイヤリング | Accessory | 80 | [Click here](https://www.google.com/search?q=%22タクリディアイヤリング%22+pso2&tbm=isch) |
-| Colored Contacts: Red (L) | Color Contacts Red L | カラーコンタクト赤　大 | [GENDER] Outfit ([DYEABLE?]) | 60 | [Click here](https://www.google.com/search?q=%22カラーコンタクト赤大%22+pso2&tbm=isch) |
+| Colored Contacts: Red (L) | Color Contacts Red L | カラーコンタクト赤　大 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22カラーコンタクト赤大%22+pso2&tbm=isch) |
 
 
 <!---
