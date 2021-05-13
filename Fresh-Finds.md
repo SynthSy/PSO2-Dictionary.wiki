@@ -8,16 +8,17 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * Fresh Finds items other than outfits can be bought twice and used twice to become available on all characters
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
-## 5/11/2021
+## 5/13/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Little Devil Maid Dress: Night | Devilish Maid Dress Night | 小悪魔風メイドドレス夜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22小悪魔風メイドドレス夜%22+pso2&tbm=isch) |
-| Sid Schraedel: Ruby | Sid Schraedel Crimson | シッドスクレデル紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22シッドスクレデル紅%22+pso2&tbm=isch) |
-| Power Chords - Legs: White | White Leg Energy Pipes | 動力パイプ脚　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22動力パイプ脚白%22+pso2&tbm=isch) |
-| Refined School Cap | Refined School Cap | 風雅学生帽 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-567.html) |
-| Black Airy Ribbon | Black Airy Ribbon | ブラックエアリーリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブラックエアリーリボン%22+pso2&tbm=isch) |
-| Reading Eye: Green | Green Reading Eye | リーディングアイ　緑 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22リーディングアイ緑%22+pso2&tbm=isch) |
+| Ta'clidya Robe: Snow | Tacridia Robe Snow | タクリディアローブ雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22タクリディアローブ雪%22+pso2&tbm=isch) |
+| Kam'dirahm Robe: Snow | Camdilam Robe Snow | カムディラムローブ雪 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カムディラムローブ雪%22+pso2&tbm=isch) |
+| Jumbo Lily: White | White Large Lily | 大きなユリ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22大きなユリ白%22+pso2&tbm=isch) |
+| Ta'clidya Hat | Tacridia Hat | タクリディアハット | Accessory | 80 | [Click here](https://www.google.com/search?q=%22タクリディアハット%22+pso2&tbm=isch) |
+| Ta'clidya Earrings | Tacridia Earrings | タクリディアイヤリング | Accessory | 80 | [Click here](https://www.google.com/search?q=%22タクリディアイヤリング%22+pso2&tbm=isch) |
+| Colored Contacts: Red (L) | Color Contacts Red L | カラーコンタクト赤　大 | [GENDER] Outfit ([DYEABLE?]) | 60 | [Click here](https://www.google.com/search?q=%22カラーコンタクト赤大%22+pso2&tbm=isch) |
+
 
 <!---
 Default weekly:
@@ -29,6 +30,58 @@ This purchase includes the following item(s):
 | ?? | ?? | ?? | ?? | [Click here](https://www.google.com/search?q="??"+pso2&tbm=isch) |
 
 --> 
+
+### Kam'dirahm Robe Set (Packages) [460 SG]
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Kam'dirahm Robe | Camdilam Robe | カムディラムローブ | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q="カムディラムローブ"+pso2&tbm=isch) |
+| Kam'dirahm Hat | Camdilam Hat | カムディラムハット | Accessory | [Click here](https://www.google.com/search?q=%22カムディラムハット%22+pso2&tbm=isch) |
+
+### Ta'clidya Robe Set (??) [?? SG]
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Ta'clidya Robe | Tacridia Robe | タクリディアローブ | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22タクリディアローブ%22+pso2&tbm=isch) |
+| Shoulder Long Wavy Hair | Shoulder Draped Long Wave | 肩垂らしロングウェーブ | Hairstyle | [Click here](https://www.google.com/search?q=%22肩垂らしロングウェーブ%22+pso2&tbm=isch) |
+| Ta'clidya Hat | Tacridia Hat | タクリディアハット | Accessory | [Click here](https://www.google.com/search?q=%22タクリディアハット%22+pso2&tbm=isch) |
+| Ta'clidya Earrings | Tacridia Earrings | タクリディアイヤリング | Accessory | [Click here](https://www.google.com/search?q=%22タクリディアイヤリング%22+pso2&tbm=isch) |
+
+### Sweet Mary Set (??) [?? SG]
+
+This purchase includes the following item(s):
+| Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Sweet Mary | Sweet Merry | スイートメリー | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22スイートメリー%22+pso2&tbm=isch) |
+| Merry Pigtails | Merry Tails | メリーツインテール | Hairstyle | [Click here](https://www.google.com/search?q=%22メリーツインテール%22+pso2&tbm=isch) |
+
+# Fresh Finds Cost Table
+
+| Type of Cosmetic | Price Range|
+| ------------- | ------------- |
+| Outfit | 400 |
+| Hair | 160 |
+| Emotes | 160 - 200 |
+| Accessories | 60 - 160 |
+| Eyes | 60 - 80 |
+| Makeup | 80 |
+
+# Previous Fresh Finds
+
+[Click here to view 2020's previous Fresh Finds](https://github.com/SynthSy/PSO2-Dictionary/wiki/Fresh-Finds-Archive-(2020-Edition))
+
+[Click here to view 2020's previous SG Sale Packages](https://github.com/SynthSy/PSO2-Dictionary/wiki/Previous-SG-Sale-Packages-(2020-Edition))
+
+<details>
+  <summary>Click to view previous Fresh Finds</summary>
+
+## 5/12/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+
 
 ### Refined School Uniform Set (Packages) [460 SG]
 
@@ -56,25 +109,17 @@ This purchase includes the following item(s):
 | Little Devil Maid Dress | Devilish Maid Dress | 小悪魔風メイドドレス | Female Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q=%22小悪魔風メイドドレス%22+pso2&tbm=isch) |
 | Little Devil Maid Headwear | Devilish Maid Brim | 小悪魔風メイドブリム | Accessory | [Click here](https://www.google.com/search?q=%22小悪魔風メイドブリム%22+pso2&tbm=isch) |
 
-# Fresh Finds Cost Table
 
-| Type of Cosmetic | Price Range|
-| ------------- | ------------- |
-| Outfit | 400 |
-| Hair | 160 |
-| Emotes | 160 - 200 |
-| Accessories | 60 - 160 |
-| Eyes | 60 - 80 |
-| Makeup | 80 |
+## 5/11/2021
 
-# Previous Fresh Finds
-
-[Click here to view 2020's previous Fresh Finds](https://github.com/SynthSy/PSO2-Dictionary/wiki/Fresh-Finds-Archive-(2020-Edition))
-
-[Click here to view 2020's previous SG Sale Packages](https://github.com/SynthSy/PSO2-Dictionary/wiki/Previous-SG-Sale-Packages-(2020-Edition))
-
-<details>
-  <summary>Click to view previous Fresh Finds</summary>
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Little Devil Maid Dress: Night | Devilish Maid Dress Night | 小悪魔風メイドドレス夜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22小悪魔風メイドドレス夜%22+pso2&tbm=isch) |
+| Sid Schraedel: Ruby | Sid Schraedel Crimson | シッドスクレデル紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22シッドスクレデル紅%22+pso2&tbm=isch) |
+| Power Chords - Legs: White | White Leg Energy Pipes | 動力パイプ脚　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22動力パイプ脚白%22+pso2&tbm=isch) |
+| Refined School Cap | Refined School Cap | 風雅学生帽 | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-567.html) |
+| Black Airy Ribbon | Black Airy Ribbon | ブラックエアリーリボン | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ブラックエアリーリボン%22+pso2&tbm=isch) |
+| Reading Eye: Green | Green Reading Eye | リーディングアイ　緑 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22リーディングアイ緑%22+pso2&tbm=isch) |
 
 ## 5/10/2021
 
