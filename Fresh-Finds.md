@@ -8,16 +8,18 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * Fresh Finds items other than outfits can be bought twice and used twice to become available on all characters
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
-## 5/15/2021
+## 5/16/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Sweet Mary: Snow | Sweet Merry Snow | スイートメリー雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22スイートメリー雪%22+pso2&tbm=isch) |
-| Noble Athena: Shadow | Noble Athena Shadow | ノーブルアーティナ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ノーブルアーティナ影%22+pso2&tbm=isch) |
-| Fairy Earrings | Fairy Earrings | フェアリーピアス | Accessory | 80 | [Click here](https://www.google.com/search?q=%22フェアリーピアス%22+pso2&tbm=isch) |
-| Kam'dirahm Hat | Camdilam Hat | カムディラムハット | Accessory | [Click here](https://www.google.com/search?q=%22カムディラムハット%22+pso2&tbm=isch) |
-| Sealed Piercing Gaze B | Sealed Eye of Truth B | 封印されし真眼Ｂ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1910.html) |
-| Hiking Boots: Brown | Brown Trekking Boots | トレッキングブーツ　茶 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22トレッキングブーツ茶%22+pso2&tbm=isch) |
+| Bunny Suit: Ruby | Bunny Suit Crimson | バニースーツ紅 | Female Outfit (Not Dyeable) | 400| [Click here](https://www.google.com/search?q=%22バニースーツ紅%22+pso2&tbm=isch) |
+| Tea House Uniform: Calm | Tea House Uniform Tranquil | 和風茶屋制服　静 | Female Outfit (Not Dyeable) | 400| [Click here](https://www.google.com/search?q=%22和風茶屋制服静%22+pso2&tbm=isch) |
+| Bite-o'-Candy | Bitten Candy | くわえキャンディー | Accessory | 80 | [Click here](https://www.google.com/search?q=%22くわえキャンディー%22+pso2&tbm=isch) |
+| Ta'clidya Hat | Tacridia Hat | タクリディアハット | Accessory | 80 | [Click here](https://www.google.com/search?q=%22タクリディアハット%22+pso2&tbm=isch) |
+| Ta'clidya Earrings | Tacridia Earrings | タクリディアイヤリング | Accessory | 80 | [Click here](https://www.google.com/search?q=%22タクリディアイヤリング%22+pso2&tbm=isch) |
+| 103: Cartwheel | 103 "Cartwheel" | 103「側転」 | Emote | 200| [Click here](https://www.youtube.com/watch?v=fwSJl8zmiFY) |
+| Metal Knuckles L | Metal Knuckle L | メタルナックルＬ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22メタルナックルＬ%22+pso2&tbm=isch) |
+
 
 <!---
 Default weekly:
@@ -76,6 +78,16 @@ This purchase includes the following item(s):
 <details>
   <summary>Click to view previous Fresh Finds</summary>
 
+## 5/15/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Sweet Mary: Snow | Sweet Merry Snow | スイートメリー雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22スイートメリー雪%22+pso2&tbm=isch) |
+| Noble Athena: Shadow | Noble Athena Shadow | ノーブルアーティナ影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ノーブルアーティナ影%22+pso2&tbm=isch) |
+| Fairy Earrings | Fairy Earrings | フェアリーピアス | Accessory | 80 | [Click here](https://www.google.com/search?q=%22フェアリーピアス%22+pso2&tbm=isch) |
+| Kam'dirahm Hat | Camdilam Hat | カムディラムハット | Accessory | [Click here](https://www.google.com/search?q=%22カムディラムハット%22+pso2&tbm=isch) |
+| Sealed Piercing Gaze B | Sealed Eye of Truth B | 封印されし真眼Ｂ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1910.html) |
+| Hiking Boots: Brown | Brown Trekking Boots | トレッキングブーツ　茶 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22トレッキングブーツ茶%22+pso2&tbm=isch) |
 
 ## 5/14/2021
 
