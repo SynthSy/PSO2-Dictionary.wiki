@@ -8,18 +8,17 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * Fresh Finds items other than outfits can be bought twice and used twice to become available on all characters
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
-## 5/16/2021
+## 5/17/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Bunny Suit: Ruby | Bunny Suit Crimson | バニースーツ紅 | Female Outfit (Not Dyeable) | 400| [Click here](https://www.google.com/search?q=%22バニースーツ紅%22+pso2&tbm=isch) |
-| Tea House Uniform: Calm | Tea House Uniform Tranquil | 和風茶屋制服　静 | Female Outfit (Not Dyeable) | 400| [Click here](https://www.google.com/search?q=%22和風茶屋制服静%22+pso2&tbm=isch) |
-| Bite-o'-Candy | Bitten Candy | くわえキャンディー | Accessory | 80 | [Click here](https://www.google.com/search?q=%22くわえキャンディー%22+pso2&tbm=isch) |
-| Ta'clidya Hat | Tacridia Hat | タクリディアハット | Accessory | 80 | [Click here](https://www.google.com/search?q=%22タクリディアハット%22+pso2&tbm=isch) |
-| Ta'clidya Earrings | Tacridia Earrings | タクリディアイヤリング | Accessory | 80 | [Click here](https://www.google.com/search?q=%22タクリディアイヤリング%22+pso2&tbm=isch) |
-| 103: Cartwheel | 103 "Cartwheel" | 103「側転」 | Emote | 200| [Click here](https://www.youtube.com/watch?v=fwSJl8zmiFY) |
-| Metal Knuckles L | Metal Knuckle L | メタルナックルＬ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22メタルナックルＬ%22+pso2&tbm=isch) |
-
+| Ta'clidya Robe: Enigma | Tacridia Robe Mysterious | タクリディアローブ玄 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22タクリディアローブ玄%22+pso2&tbm=isch) |
+| Ta'clidya Hat B | Tacridia Hat B | タクリディアハットＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22タクリディアハットＢ%22+pso2&tbm=isch) |
+| Tiger Skirt: White | White Tiger Skirt | タイガースカート　白 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22タイガースカート白%22+pso2&tbm=isch) |
+| Merry Pigtails | Merry Tails | メリーツインテール" | Hairstyle | 160| [Click here](https://www.google.com/search?q=%22メリーツインテール"%22+pso2&tbm=isch) |
+| Fishnet Lillipan Tights | Fishnet Lillipa Tights | 網リリーパタイツ | Body Paint | 60| [Click here](https://www.google.com/search?q=%22網リリーパタイツ%22+pso2&tbm=isch) |
+| Rabbit Shoulder-Mount: White | Shoulder Riding Rabbit White | 肩乗りうさぎ　白 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22肩乗りうさぎ白%22+pso2&tbm=isch) |
+| Metal Knuckles R | Metal Knuckle R | メタルナックルＲ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22メタルナックルＲ%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -77,6 +76,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 5/16/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Bunny Suit: Ruby | Bunny Suit Crimson | バニースーツ紅 | Female Outfit (Not Dyeable) | 400| [Click here](https://www.google.com/search?q=%22バニースーツ紅%22+pso2&tbm=isch) |
+| Tea House Uniform: Calm | Tea House Uniform Tranquil | 和風茶屋制服　静 | Female Outfit (Not Dyeable) | 400| [Click here](https://www.google.com/search?q=%22和風茶屋制服静%22+pso2&tbm=isch) |
+| Bite-o'-Candy | Bitten Candy | くわえキャンディー | Accessory | 80 | [Click here](https://www.google.com/search?q=%22くわえキャンディー%22+pso2&tbm=isch) |
+| Ta'clidya Hat | Tacridia Hat | タクリディアハット | Accessory | 80 | [Click here](https://www.google.com/search?q=%22タクリディアハット%22+pso2&tbm=isch) |
+| Ta'clidya Earrings | Tacridia Earrings | タクリディアイヤリング | Accessory | 80 | [Click here](https://www.google.com/search?q=%22タクリディアイヤリング%22+pso2&tbm=isch) |
+| 103: Cartwheel | 103 "Cartwheel" | 103「側転」 | Emote | 200| [Click here](https://www.youtube.com/watch?v=fwSJl8zmiFY) |
+| Metal Knuckles L | Metal Knuckle L | メタルナックルＬ | Accessory | 160 | [Click here](https://www.google.com/search?q=%22メタルナックルＬ%22+pso2&tbm=isch) |
 
 ## 5/15/2021
 
