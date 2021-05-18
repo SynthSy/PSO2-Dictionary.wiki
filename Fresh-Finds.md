@@ -16,7 +16,7 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 | Wedding Dress: Enigma | Marriage Dress Mysterious | マリアージュドレス玄 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22マリアージュドレス玄%22+pso2&tbm=isch) |
 | Simple Ribbon: Black | Black Simple Ribbon | シンプルリボン　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シンプルリボン黒%22+pso2&tbm=isch) |
 | Kam'dirahm Hat | Camdilam Hat | カムディラムハット | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カムディラムハット%22+pso2&tbm=isch) |
-| Hime Cut Long Hair | Helga Makeup | ヘルガメイク | [GENDER] Outfit ([DYEABLE?]) | 160 | [Click here](https://www.google.com/search?q=%22ヘルガメイク%22+pso2&tbm=isch) |
+| Hime Cut Long Hair | Princess Cut Long | 姫カットロング | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22姫カットロング%22+pso2&tbm=isch) |
 | Lillipack | Lillipan Backpack | リリーパリュック | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-536.html) |
 
 
