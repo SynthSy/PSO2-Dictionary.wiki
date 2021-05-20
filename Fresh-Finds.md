@@ -12,12 +12,13 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Sweet Mary: Shadow | Sweet Merry Shadow | スイートメリー影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22スイートメリー影%22+pso2&tbm=isch) |
-| Worldly Maiden: Night | Himenagi Seikai Night | ヒメナギセイカイ夜 | Female Outfit (Not Dyeable) | 400| [Click here](https://www.google.com/search?q=%22ヒメナギセイカイ夜%22+pso2&tbm=isch) |
-| Tiger Scarf: White | White Tiger Scarf | タイガーマフラー　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22タイガーマフラー白%22+pso2&tbm=isch) |
-| Ta'clidya Hat | Tacridia Hat | タクリディアハット | Accessory | 80 | [Click here](https://www.google.com/search?q=%22タクリディアハット%22+pso2&tbm=isch) |
-| Ta'clidya Earrings | Tacridia Earrings | タクリディアイヤリング | Accessory | 80 | [Click here](https://www.google.com/search?q=%22タクリディアイヤリング%22+pso2&tbm=isch) |
-| Leg Devil Wings: Black | Black L Devil Wings | ブラックＬデビルウィング | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ブラックＬデビルウィング%22+pso2&tbm=isch) |
+| Dragon Yukata F: Madder | Yukata Grythis F Madder | ユカタグリシスＦ茜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユカタグリシスＦ茜%22+pso2&tbm=isch) |
+| Dragon Yukata M: Madder | Yukata Grythis M Madder | ユカタグリシスＭ茜 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユカタグリシスＭ茜%22+pso2&tbm=isch) |
+| Forward Wings Hairclip: Water | Aqua Frontal Hair Wings | 前羽髪飾り　水 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22前羽髪飾り水%22+pso2&tbm=isch) |
+| Merry Pigtails | Merry Tails | メリーツインテール" | Hairstyle | 160| [Click here](https://www.google.com/search?q=%22メリーツインテール"%22+pso2&tbm=isch) |
+| Feather Ear Cuff R: White | White Feather Ear Cuff R | フェザーイヤーカフＲ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22フェザーイヤーカフＲ白%22+pso2&tbm=isch) |
+| Feather Ear Cuff L: White | White Feather Ear Cuff L | フェザーイヤーカフＬ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22フェザーイヤーカフＬ白%22+pso2&tbm=isch) |
+| Nurse Dress | Nurse Dress | ナースドレス | Female Outfit (Not Dyeable) | 400| [Click here](https://www.google.com/search?q=%22ナースドレス%22+pso2&tbm=isch) |
 
 
 <!---
@@ -76,6 +77,17 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 5/19/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Sweet Mary: Shadow | Sweet Merry Shadow | スイートメリー影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22スイートメリー影%22+pso2&tbm=isch) |
+| Worldly Maiden: Night | Himenagi Seikai Night | ヒメナギセイカイ夜 | Female Outfit (Not Dyeable) | 400| [Click here](https://www.google.com/search?q=%22ヒメナギセイカイ夜%22+pso2&tbm=isch) |
+| Tiger Scarf: White | White Tiger Scarf | タイガーマフラー　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22タイガーマフラー白%22+pso2&tbm=isch) |
+| Ta'clidya Hat | Tacridia Hat | タクリディアハット | Accessory | 80 | [Click here](https://www.google.com/search?q=%22タクリディアハット%22+pso2&tbm=isch) |
+| Ta'clidya Earrings | Tacridia Earrings | タクリディアイヤリング | Accessory | 80 | [Click here](https://www.google.com/search?q=%22タクリディアイヤリング%22+pso2&tbm=isch) |
+| Leg Devil Wings: Black | Black L Devil Wings | ブラックＬデビルウィング | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ブラックＬデビルウィング%22+pso2&tbm=isch) |
 
 ## 5/18/2021
 
