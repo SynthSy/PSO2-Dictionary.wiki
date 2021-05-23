@@ -39,7 +39,7 @@ This purchase includes the following item(s):
 | Kam'dirahm Robe | Camdilam Robe | カムディラムローブ | Male Outfit (Not Dyeable) | [Click here](https://www.google.com/search?q="カムディラムローブ"+pso2&tbm=isch) |
 | Kam'dirahm Hat | Camdilam Hat | カムディラムハット | Accessory | [Click here](https://www.google.com/search?q=%22カムディラムハット%22+pso2&tbm=isch) |
 
-### Ta'clidya Robe Set (??) [?? SG]
+### Ta'clidya Robe Set (Packages) [640 SG]
 
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
@@ -49,7 +49,7 @@ This purchase includes the following item(s):
 | Ta'clidya Hat | Tacridia Hat | タクリディアハット | Accessory | [Click here](https://www.google.com/search?q=%22タクリディアハット%22+pso2&tbm=isch) |
 | Ta'clidya Earrings | Tacridia Earrings | タクリディアイヤリング | Accessory | [Click here](https://www.google.com/search?q=%22タクリディアイヤリング%22+pso2&tbm=isch) |
 
-### Sweet Mary Set (??) [?? SG]
+### Sweet Mary Set (Packages) [520 SG]
 
 This purchase includes the following item(s):
 | Official Translation  | Fan Translation | Japanese Name | Type | Link to more pictures |
