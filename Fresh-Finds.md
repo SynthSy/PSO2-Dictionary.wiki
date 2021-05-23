@@ -8,17 +8,17 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * Fresh Finds items other than outfits can be bought twice and used twice to become available on all characters
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
-## 5/22/2021
+## 5/23/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Ta'clidya Robe: Sea | Tacridia Robe Sea | タクリディアローブ海 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22タクリディアローブ海%22+pso2&tbm=isch) |
-| Kam'dirahm Robe: Sea | Camdilam Robe Sea | カムディラムローブ海 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カムディラムローブ海%22+pso2&tbm=isch) |
-| Puppy Head-Mount: White | White Head-Riding Puppy | 頭乗り子犬　白 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22頭乗り子犬白%22+pso2&tbm=isch) |
-| Ta'clidya Hat | Tacridia Hat | タクリディアハット | Accessory | 80 | [Click here](https://www.google.com/search?q=%22タクリディアハット%22+pso2&tbm=isch) |
-| Ta'clidya Earrings | Tacridia Earrings | タクリディアイヤリング | Accessory | 100 | [Click here](https://www.google.com/search?q=%22タクリディアイヤリング%22+pso2&tbm=isch) |
-| 72:Dance 15 | 75 "Dance 15" | 75「ダンス１５」 | Emote | 100| [Click here](https://www.youtube.com/watch?v=Mp-16RYw5Hc) |
-| Horse Tail | Horse Tail | ウマのしっぽ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1077.html) |
+| Divine Priest: Shadow | Kanagi Seikai Shadow | カナギセイカイ影 | Male Outfit (Not Dyeable) | 400| [Click here](https://www.google.com/search?q=%22カナギセイカイ影%22+pso2&tbm=isch) |
+| Divine Dancer: Sakura | Kanagi Maihime Sakura | ふさふさ二重まつげ茶 | Female Outfit (Not Dyeable) | 400| [Click here](https://www.google.com/search?q=%22ふさふさ二重まつげ茶%22+pso2&tbm=isch) |
+| Tiger Ribbon: White | White Tiger Ribbon | タイガーリボン　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22タイガーリボン白%22+pso2&tbm=isch) |
+| Merry Pigtails | Merry Tails | メリーツインテール" | Hairstyle | 160| [Click here](https://www.google.com/search?q=%22メリーツインテール%22%22+pso2&tbm=isch) |
+| Tail Keychain | Tail Key Chain | しっぽキーホルダー | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1588.html) |
+| Body Circle F: Purple | Purple Body Circle F | ボディサークルＦ紫 | Body Paint| 60| [Click here](https://www.google.com/search?q=%22ボディサークルＦ紫%22+pso2&tbm=isch) |
+| Fringe Boots: Black | Black Fringe Boots | フリンジブーツ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22フリンジブーツ黒%22+pso2&tbm=isch) |
 
 <!---
 Default weekly:
@@ -76,6 +76,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 5/22/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Ta'clidya Robe: Sea | Tacridia Robe Sea | タクリディアローブ海 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22タクリディアローブ海%22+pso2&tbm=isch) |
+| Kam'dirahm Robe: Sea | Camdilam Robe Sea | カムディラムローブ海 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カムディラムローブ海%22+pso2&tbm=isch) |
+| Puppy Head-Mount: White | White Head-Riding Puppy | 頭乗り子犬　白 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22頭乗り子犬白%22+pso2&tbm=isch) |
+| Ta'clidya Hat | Tacridia Hat | タクリディアハット | Accessory | 80 | [Click here](https://www.google.com/search?q=%22タクリディアハット%22+pso2&tbm=isch) |
+| Ta'clidya Earrings | Tacridia Earrings | タクリディアイヤリング | Accessory | 100 | [Click here](https://www.google.com/search?q=%22タクリディアイヤリング%22+pso2&tbm=isch) |
+| 72:Dance 15 | 75 "Dance 15" | 75「ダンス１５」 | Emote | 100| [Click here](https://www.youtube.com/watch?v=Mp-16RYw5Hc) |
+| Horse Tail | Horse Tail | ウマのしっぽ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1077.html) |
 
 ## 5/21/2021
 
