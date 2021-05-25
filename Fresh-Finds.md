@@ -8,17 +8,19 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * Fresh Finds items other than outfits can be bought twice and used twice to become available on all characters
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
-## 5/23/2021
+## 5/24/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Divine Priest: Shadow | Kanagi Seikai Shadow | カナギセイカイ影 | Male Outfit (Not Dyeable) | 400| [Click here](https://www.google.com/search?q=%22カナギセイカイ影%22+pso2&tbm=isch) |
-| Divine Dancer: Sakura | Kanagi Maihime Sakura | ふさふさ二重まつげ茶 | Female Outfit (Not Dyeable) | 400| [Click here](https://www.google.com/search?q=%22ふさふさ二重まつげ茶%22+pso2&tbm=isch) |
-| Tiger Ribbon: White | White Tiger Ribbon | タイガーリボン　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22タイガーリボン白%22+pso2&tbm=isch) |
-| Merry Pigtails | Merry Tails | メリーツインテール" | Hairstyle | 160| [Click here](https://www.google.com/search?q=%22メリーツインテール%22%22+pso2&tbm=isch) |
-| Tail Keychain | Tail Key Chain | しっぽキーホルダー | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1588.html) |
-| Body Circle F: Purple | Purple Body Circle F | ボディサークルＦ紫 | Body Paint| 60| [Click here](https://www.google.com/search?q=%22ボディサークルＦ紫%22+pso2&tbm=isch) |
-| Fringe Boots: Black | Black Fringe Boots | フリンジブーツ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22フリンジブーツ黒%22+pso2&tbm=isch) |
+| Sweet Mary: Ruby | Sweet Merry Crimson | スイートメリー紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22スイートメリー紅%22+pso2&tbm=isch) |
+| Dragon Yukata M: Winter | Yukata Grythis M Winter | ユカタグリシスＭ冬 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユカタグリシスＭ冬%22+pso2&tbm=isch) |
+| Droplet Earrings: Red | Red Rain Earrings | レインイヤリング　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22レインイヤリング赤%22+pso2&tbm=isch) |
+| Kam'dirahm Hat | Camdilam Hat | カムディラムハット | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カムディラムハット%22+pso2&tbm=isch) |
+| Eternal Form Layered | Eternal Form Layer | エターナルＦレイヤー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22エターナルＦレイヤー%22+pso2&tbm=isch) |
+| Silk Hat | Silk Hat | シルクハット | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-557.html) |
+
+
+
 
 <!---
 Default weekly:
@@ -76,6 +78,18 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 5/23/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Divine Priest: Shadow | Kanagi Seikai Shadow | カナギセイカイ影 | Male Outfit (Not Dyeable) | 400| [Click here](https://www.google.com/search?q=%22カナギセイカイ影%22+pso2&tbm=isch) |
+| Divine Dancer: Sakura | Kanagi Maihime Sakura | ふさふさ二重まつげ茶 | Female Outfit (Not Dyeable) | 400| [Click here](https://www.google.com/search?q=%22ふさふさ二重まつげ茶%22+pso2&tbm=isch) |
+| Tiger Ribbon: White | White Tiger Ribbon | タイガーリボン　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22タイガーリボン白%22+pso2&tbm=isch) |
+| Merry Pigtails | Merry Tails | メリーツインテール" | Hairstyle | 160| [Click here](https://www.google.com/search?q=%22メリーツインテール%22%22+pso2&tbm=isch) |
+| Tail Keychain | Tail Key Chain | しっぽキーホルダー | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1588.html) |
+| Body Circle F: Purple | Purple Body Circle F | ボディサークルＦ紫 | Body Paint| 60| [Click here](https://www.google.com/search?q=%22ボディサークルＦ紫%22+pso2&tbm=isch) |
+| Fringe Boots: Black | Black Fringe Boots | フリンジブーツ　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22フリンジブーツ黒%22+pso2&tbm=isch) |
 
 ## 5/22/2021
 
