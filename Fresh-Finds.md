@@ -8,17 +8,17 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * Fresh Finds items other than outfits can be bought twice and used twice to become available on all characters
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
-## 5/24/2021
+## 5/25/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Sweet Mary: Ruby | Sweet Merry Crimson | スイートメリー紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22スイートメリー紅%22+pso2&tbm=isch) |
-| Dragon Yukata M: Winter | Yukata Grythis M Winter | ユカタグリシスＭ冬 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユカタグリシスＭ冬%22+pso2&tbm=isch) |
-| Droplet Earrings: Red | Red Rain Earrings | レインイヤリング　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22レインイヤリング赤%22+pso2&tbm=isch) |
-| Kam'dirahm Hat | Camdilam Hat | カムディラムハット | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カムディラムハット%22+pso2&tbm=isch) |
-| Eternal Form Layered | Eternal Form Layer | エターナルＦレイヤー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22エターナルＦレイヤー%22+pso2&tbm=isch) |
-| Silk Hat | Silk Hat | シルクハット | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-557.html) |
-
+| Ta'clidya Robe: Summer | Tacridia Robe Summer | タクリディアローブ夏 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22タクリディアローブ夏%22+pso2&tbm=isch) |
+| Kam'dirahm Robe: Winter | Camdilam Robe Winter | カムディラムローブ冬 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カムディラムローブ冬%22+pso2&tbm=isch) |
+| Shoulder Long Wavy Hair | Shoulder Draped Long Wave | 肩垂らしロングウェーブ | [GENDER] Outfit ([DYEABLE?]) | 160 | [Click here](https://www.google.com/search?q=%22肩垂らしロングウェーブ%22+pso2&tbm=isch) |
+| Ta'clidya Hat | Tacridia Hat | タクリディアハット | Accessory | 80 | [Click here](https://www.google.com/search?q=%22タクリディアハット%22+pso2&tbm=isch) |
+| Ta'clidya Earrings | Tacridia Earrings | タクリディアイヤリング | Accessory | 80 | [Click here](https://www.google.com/search?q=%22タクリディアイヤリング%22+pso2&tbm=isch) |
+| Short Cape: Red | Red Short Cloak | レッドショートマント | Accessory | 80 | [Click here](https://www.google.com/search?q=%22レッドショートマント%22+pso2&tbm=isch) |
+| Concentric Eyes (L) | Concentric Eyes Large | 同心円瞳大 | Eyes | 60| [Click here](https://www.google.com/search?q=%22同心円瞳大%22+pso2&tbm=isch) |
 
 
 
@@ -78,6 +78,17 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 5/24/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Sweet Mary: Ruby | Sweet Merry Crimson | スイートメリー紅 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22スイートメリー紅%22+pso2&tbm=isch) |
+| Dragon Yukata M: Winter | Yukata Grythis M Winter | ユカタグリシスＭ冬 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユカタグリシスＭ冬%22+pso2&tbm=isch) |
+| Droplet Earrings: Red | Red Rain Earrings | レインイヤリング　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22レインイヤリング赤%22+pso2&tbm=isch) |
+| Kam'dirahm Hat | Camdilam Hat | カムディラムハット | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カムディラムハット%22+pso2&tbm=isch) |
+| Eternal Form Layered | Eternal Form Layer | エターナルＦレイヤー | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22エターナルＦレイヤー%22+pso2&tbm=isch) |
+| Silk Hat | Silk Hat | シルクハット | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-557.html) |
 
 ## 5/23/2021
 
