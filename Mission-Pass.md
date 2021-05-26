@@ -115,6 +115,51 @@ Default Mission Pass Layout Table:
 -->
 # Current Mission Pass
 
+## Season 16 (April 28th - May 26th)
+
+| Tier | Normal Rewards | Gold Rewards |
+| ------------- | ------------- | ------------- | 
+| 01 | None | Bite-o'-Macaron: Water, Bite-o'-Macaron: Yellow, Half Scape Doll x2, Izane Crystal x4 <br><b>or</b><br>Mission Badge x2, Triboost +100% x2, Half Scape Doll x2, Izane Crystal x4 |
+| 02 | Rising Weapons Badge x3 | Rising Weapons Badge x5 |
+| 03 | None | Odango Style Hair |
+| 04 | * Lumigalak | Triboost +50% x3 |
+| 05 | None | Female Wigner Cast Set, EX-Cube, Photon Sphere x3<br><b>or</b><br>Mission Badge x4, Triboost + 100% x2, EX-Cube, Photon Sphere x3 |
+| 06 | SG 5 Ticket x5 | Crescent Head, Crescent Head B, SG 5 Ticket x5 <br><b>or</b><br>Mission Badge x2, Triboost +100% x2, SG 5 Ticket x5 |
+| 07 | None | Great Enhancement Aid +50% x2 |
+| 08 | Mission Badge x10 | Decorated Haori, Mission Badge x10<br><b>or</b><br>Triboost +100% x2, Mission Badge x(10 + The amount of cosmetics in the other group)  |
+| 09 | Flight Goggles | Blaster Unit |
+| 10 | Rising Weapons Badge/2 x3 | Male Baldur Cast Set, Salon Free Pass, Rising Weapnos Badge 2 x5<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Salon Free Pass, Rising Weapons Badge x 5 |
+| 11 | None | Supplementary Sword Arm L, Supplementary Sword Arm R, Half Scape Doll x2, Izane Crystal x2 |
+| 12 | Cherry Blossom Tree | Winged Hair, Triboost +50% x3 |
+| 13 | None | Lambda Grinder, Grinder x5 |
+| 14 | SG 5 Ticket x5 | SG 5 Ticket x5 |
+| 15 | Darkstone Deimos x 30 | Affix Augment (Melee), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Ranged), EX-Cube, Photon Sphere x3<br><b>or</b><br>Affix Augment (Technique), EX-Cube, Photon Sphere x3|
+| 16 | * PB Saber, Mission Badge x 10 | Mission Badge x 10 |
+| 17 | Rice Makeup, Squid Hat | Great Enhancement Aid +50% x2 |
+| 18 | Rising Weapons Badge x3 | Modern Haori, Modern Hairpins, Rising Weapons Badge x5,<br><b>or</b><br>Mission Badge x(The amount of cosmetics in the other group), Triboost +100% x2, Rising Weapons Badge x5 |
+| 19 | * Tri Dango | Luther Penna, Luther Felz, Luther Derota, Augmentation Aid +10% x2 |
+| 20 | Triboost +50% | * Lumipuryon, Street Smart Style, Dreadlocks, Color-Change Pass, Triboost +50% x3 |
+| 21 | None | Angel Perfume, Perfume Pigtails Updo, Perfume Headset, Half Scape Doll x2, Izane Crystal x2 |
+| 22 | SG 5 Ticket x5 | Male Divine Kaiser Cast Set, SG 5 Ticket x5 |
+| 23 | Cherry Blossom Afro | Alice Braids, Female Alice Reaper Cast Set, Lambda Grinder, Ginder x5 |
+| 24 | 352: Kendama | Evolution Device: Tamahime 2, Mission Badge x10 |
+| 25 | None | EX-Cube, Photon Sphere x3 |
+| 26 | Rising Weapons Badge x3 | * Sakura Kagura, Rising Weapons Badge x5<br><b>or</b><br>Mission Badge, Triboost +100% x2, Rising Weapons Badge x5|
+| 27 | None | Viras Robe M, Great Enhancement Aid +50% x2<br><b>or</b><br>Mission Badge, Triboost +100% x2, Great Enhancement Aid +50% x2 |
+| 28 | Triboost +50% | Viras Robe F, Triboost +50% x3<br><b>or</b><br>Mission Badge, Triboost +100% x2, Triboost +50% x3 |
+| 29 | None | Male Rowlock Cast Set, Augmentation Aid +10% x2<br><b>or</b><br>Mission Badge x4, Triboost +100% x2, Augmentation Aid +10% x2 |
+| 30 | Mission Badge x10 | Female Dista Lady Cast Set<br><b>or</b><br>Mission Badge x4, Triboost +100% x2 |
+| 31 | EXP Earned +100% x3 | Tier 8 cosmetics, Mission Badge x(4 - number of cosmetics)<br><b>or</b><br>Tier 18 cosmetics, Mission Badge x(4 - number of cosmetics)<br><b>or</b><br>Tier 10 Cast Set<br><b>or</b><br>Tier 5 Cast Set |
+| 32 | SG 5 Ticket x5 | Tier 6 cosmetic (Choose one), SG 5 Ticket x5, Salon Free Pass |
+| 33 | Triboost +50% x3 | Affix Augment (Melee)<br><b>or</b><br>Affix Augment (Ranged)<br><b>or</b><br>Affix Augment (Technique) |
+| 34 | Mission Badge x10 | Tier 1 cosmetic (Choose one), Mission Badge x10, Color-Change Pass |
+| 35 | Rare Drop Rate +250% x3 | Tier 27 outfit, Mission Badge x3<br><b>or</b><br>Tier 28 outfit, Mission Badge x3<br><b>or</b><br>Tier 29 Cast Set<br><b>or</b><br>Tier 30 Cast Set |
+
+# Previous Mission Passes
+
+<details>
+  <summary>Click to view previous mission passes</summary>
+
 ## Season 15 (April 1st - April 27th)
 
 | Tier | Normal Rewards | Gold Rewards |
@@ -154,11 +199,6 @@ Default Mission Pass Layout Table:
 | 33 | Triboost +50% x3 | Affix Augment (Melee)<br><b>or</b><br>Affix Augment (Ranged)<br><b>or</b><br>Affix Augment (Technique) |
 | 34 | Mission Badge x10 | Tier 1 cosmetic (Choose one), Mission Badge x10, Color-Change Pass |
 | 35 | Rare Drop Rate +250% x3 | Tier 27 outfit, Mission Badge x3<br><b>or</b><br>Tier 28 outfit, Mission Badge x3<br><b>or</b><br>Tier 29 Cast Set<br><b>or</b><br>Tier 30 Cast Set |
-
-# Previous Mission Passes
-
-<details>
-  <summary>Click to view previous mission passes</summary>
 
 ## Season 14 (March 3rd, 2021 - March 31st, 2021)
 
