@@ -8,16 +8,16 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * Fresh Finds items other than outfits can be bought twice and used twice to become available on all characters
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
-## 5/26/2021
+## 5/27/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Sweet Mary: Sakura | Sweet Merry Sakura | スイートメリー桜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22スイートメリー桜%22+pso2&tbm=isch) |
-| Sagacious Waistcoat: Shadow | Karakazura Shadow | カラカズラ影 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カラカズラ影%22+pso2&tbm=isch) |
-| Power Chords - Hip: Red | Red Waist Energy Pipe | 動力パイプ腰　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22動力パイプ腰赤%22+pso2&tbm=isch) |
-| Merry Pigtails | Merry Tails | メリーツインテール" | Hairstyle | 160| [Click here](https://www.google.com/search?q=%22メリーツインテール%22%22+pso2&tbm=isch) |
-| Pink Ribbon | Pink Ribbon | ピンクリボン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-375.html) |
-| Lilli-Pal | Mr. Lillipan | リリーパさん | Accessory | 80 | [Click here](https://www.google.com/search?q=%22リリーパさん%22+pso2&tbm=isch) |
+| Ta'clidya Robe: Snow | Tacridia Robe Snow | タクリディアローブ雪 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22タクリディアローブ雪%22+pso2&tbm=isch) |
+| Kam'dirahm Robe: Snow | Camdilam Robe Snow | カムディラムローブ雪 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カムディラムローブ雪%22+pso2&tbm=isch) |
+| Jumbo Lily: White | White Large Lily | 大きなユリ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22大きなユリ白%22+pso2&tbm=isch) |
+| Ta'clidya Hat | Tacridia Hat | タクリディアハット | Accessory | 80 | [Click here](https://www.google.com/search?q=%22タクリディアハット%22+pso2&tbm=isch) |
+| Ta'clidya Earrings | Tacridia Earrings | タクリディアイヤリング | Accessory | 80 | [Click here](https://www.google.com/search?q=%22タクリディアイヤリング%22+pso2&tbm=isch) |
+| Colored Contacts: Red (L) | Color Contacts Red L | カラーコンタクト赤　大 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22カラーコンタクト赤大%22+pso2&tbm=isch) |
 
 
 <!---
@@ -76,6 +76,17 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 5/26/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Sweet Mary: Sakura | Sweet Merry Sakura | スイートメリー桜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22スイートメリー桜%22+pso2&tbm=isch) |
+| Sagacious Waistcoat: Shadow | Karakazura Shadow | カラカズラ影 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カラカズラ影%22+pso2&tbm=isch) |
+| Power Chords - Hip: Red | Red Waist Energy Pipe | 動力パイプ腰　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22動力パイプ腰赤%22+pso2&tbm=isch) |
+| Merry Pigtails | Merry Tails | メリーツインテール" | Hairstyle | 160| [Click here](https://www.google.com/search?q=%22メリーツインテール%22%22+pso2&tbm=isch) |
+| Pink Ribbon | Pink Ribbon | ピンクリボン | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-375.html) |
+| Lilli-Pal | Mr. Lillipan | リリーパさん | Accessory | 80 | [Click here](https://www.google.com/search?q=%22リリーパさん%22+pso2&tbm=isch) |
 
 ## 5/25/2021
 
