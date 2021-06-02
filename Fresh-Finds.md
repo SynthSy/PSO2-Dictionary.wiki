@@ -8,17 +8,16 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * Fresh Finds items other than outfits can be bought twice and used twice to become available on all characters
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
-## 6/1/2021
+## 6/2/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Bridal Dress: Ruby | Bridal Dress Crimson | ブライダルドレス紅 | Female Outfit (Not Dyeable) | 400| [Click here](https://www.google.com/search?q=%22ブライダルドレス紅%22+pso2&tbm=isch) |
-| Wedding Dress: Enigma | Marriage Dress Mysterious | マリアージュドレス玄 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22マリアージュドレス玄%22+pso2&tbm=isch) |
-| Simple Ribbon: Black | Black Simple Ribbon | シンプルリボン　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シンプルリボン黒%22+pso2&tbm=isch) |
-| Kam'dirahm Hat | Camdilam Hat | カムディラムハット | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カムディラムハット%22+pso2&tbm=isch) |
-| Hime Cut Long Hair | Princess Cut Long | 姫カットロング | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22姫カットロング%22+pso2&tbm=isch) |
-| Lillipack | Lillipan Backpack | リリーパリュック | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-536.html) |
-| Frog Hat | Frog Hat | カエルハット | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カエルハット%22+pso2&tbm=isch) |
+| Sweet Mary: Shadow | Sweet Merry Shadow | スイートメリー影 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22スイートメリー影%22+pso2&tbm=isch) |
+| Worldly Maiden: Night | Himenagi Seikai Night | ヒメナギセイカイ夜 | Female Outfit (Not Dyeable) | 400| [Click here](https://www.google.com/search?q=%22ヒメナギセイカイ夜%22+pso2&tbm=isch) |
+| Tiger Scarf: White | White Tiger Scarf | タイガーマフラー　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22タイガーマフラー白%22+pso2&tbm=isch) |
+| Ta'clidya Hat | Tacridia Hat | タクリディアハット | Accessory | 80 | [Click here](https://www.google.com/search?q=%22タクリディアハット%22+pso2&tbm=isch) |
+| Ta'clidya Earrings | Tacridia Earrings | タクリディアイヤリング | Accessory | 80 | [Click here](https://www.google.com/search?q=%22タクリディアイヤリング%22+pso2&tbm=isch) |
+| Leg Devil Wings: Black | Black L Devil Wings | ブラックＬデビルウィング | Accessory | 160 | [Click here](https://www.google.com/search?q=%22ブラックＬデビルウィング%22+pso2&tbm=isch) |
 
 
 <!---
@@ -77,6 +76,19 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 6/1/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Bridal Dress: Ruby | Bridal Dress Crimson | ブライダルドレス紅 | Female Outfit (Not Dyeable) | 400| [Click here](https://www.google.com/search?q=%22ブライダルドレス紅%22+pso2&tbm=isch) |
+| Wedding Dress: Enigma | Marriage Dress Mysterious | マリアージュドレス玄 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22マリアージュドレス玄%22+pso2&tbm=isch) |
+| Simple Ribbon: Black | Black Simple Ribbon | シンプルリボン　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22シンプルリボン黒%22+pso2&tbm=isch) |
+| Kam'dirahm Hat | Camdilam Hat | カムディラムハット | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カムディラムハット%22+pso2&tbm=isch) |
+| Hime Cut Long Hair | Princess Cut Long | 姫カットロング | Hairstyle | 160 | [Click here](https://www.google.com/search?q=%22姫カットロング%22+pso2&tbm=isch) |
+| Lillipack | Lillipan Backpack | リリーパリュック | Accessory | 160 | [Click here](http://renge7777.blog.fc2.com/blog-entry-536.html) |
+| Frog Hat | Frog Hat | カエルハット | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カエルハット%22+pso2&tbm=isch) |
+
 
 ## 5/31/2021
 
