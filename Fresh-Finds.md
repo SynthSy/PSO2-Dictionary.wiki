@@ -8,17 +8,17 @@ Please keep in mind the following when purchasing items from Fresh Finds:
 * Fresh Finds items other than outfits can be bought twice and used twice to become available on all characters
 * When you purchase a package (the big 3 ones), you will typically **not** receive everything in the picture. Please keep that in mind and make sure you understand what you're getting (you can check below) so you don't waste SG.
 
-## 6/3/2021
+## 6/5/2021
 
 | Official Name | Fan Name | JP Name | Type of item | SG | Preview |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Dragon Yukata F: Madder | Yukata Grythis F Madder | ユカタグリシスＦ茜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユカタグリシスＦ茜%22+pso2&tbm=isch) |
-| Dragon Yukata M: Madder | Yukata Grythis M Madder | ユカタグリシスＭ茜 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユカタグリシスＭ茜%22+pso2&tbm=isch) |
-| Forward Wings Hairclip: Water | Aqua Frontal Hair Wings | 前羽髪飾り　水 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22前羽髪飾り水%22+pso2&tbm=isch) |
-| Merry Pigtails | Merry Tails | メリーツインテール" | Hairstyle | 160| [Click here](https://www.google.com/search?q=%22メリーツインテール"%22+pso2&tbm=isch) |
-| Feather Ear Cuff R: White | White Feather Ear Cuff R | フェザーイヤーカフＲ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22フェザーイヤーカフＲ白%22+pso2&tbm=isch) |
-| Feather Ear Cuff L: White | White Feather Ear Cuff L | フェザーイヤーカフＬ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22フェザーイヤーカフＬ白%22+pso2&tbm=isch) |
-| Nurse Dress | Nurse Dress | ナースドレス | Female Outfit (Not Dyeable) | 400| [Click here](https://www.google.com/search?q=%22ナースドレス%22+pso2&tbm=isch) |
+| Ta'clidya Robe: Sea | Tacridia Robe Sea | タクリディアローブ海 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22タクリディアローブ海%22+pso2&tbm=isch) |
+| Kam'dirahm Robe: Sea | Camdilam Robe Sea | カムディラムローブ海 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カムディラムローブ海%22+pso2&tbm=isch) |
+| Puppy Head-Mount: White | White Head-Riding Puppy | 頭乗り子犬　白 | Accessory | 160 | [Click here](https://www.google.com/search?q=%22頭乗り子犬白%22+pso2&tbm=isch) |
+| Ta'clidya Hat | Tacridia Hat | タクリディアハット | Accessory | 80 | [Click here](https://www.google.com/search?q=%22タクリディアハット%22+pso2&tbm=isch) |
+| Ta'clidya Earrings | Tacridia Earrings | タクリディアイヤリング | Accessory | 100 | [Click here](https://www.google.com/search?q=%22タクリディアイヤリング%22+pso2&tbm=isch) |
+| 72:Dance 15 | 75 "Dance 15" | 75「ダンス１５」 | Emote | 100| [Click here](https://www.youtube.com/watch?v=Mp-16RYw5Hc) |
+| Horse Tail | Horse Tail | ウマのしっぽ | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1077.html) |
 
 
 <!---
@@ -77,6 +77,31 @@ This purchase includes the following item(s):
 
 <details>
   <summary>Click to view previous Fresh Finds</summary>
+
+## 6/4/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Kam'dirahm Robe: Enigma | Camdilam Robe Mysterious | カムディラムローブ玄 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22カムディラムローブ玄%22+pso2&tbm=isch) |
+| Kam'dirahm Hat B | Camdilam Hat B | カムディラムハットＢ | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カムディラムハットＢ%22+pso2&tbm=isch) |
+| Power Chords - Legs: Red | Red Leg Energy Pipes | 動力パイプ脚　赤 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22動力パイプ脚赤%22+pso2&tbm=isch) |
+| Kam'dirahm Hat | Camdilam Hat | カムディラムハット | Accessory | 80 | [Click here](https://www.google.com/search?q=%22カムディラムハット%22+pso2&tbm=isch) |
+| Colored Contacts: Red (S) | Color Contacts Red S | カラーコンタクト赤　小 | Eyes | 60 | [Click here](https://www.google.com/search?q=%22カラーコンタクト赤小%22+pso2&tbm=isch) |
+| Fur Pompom Hat: Black | Black Pom-pom Fur Cap | ポンポン付きファー帽　黒 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22ポンポン付きファー帽黒%22+pso2&tbm=isch) |
+| Knotted Scarf: Black | Black Cross Scarf | ブラッククロスマフラー | Accessory | 80 | [Click here](http://renge7777.blog.fc2.com/blog-entry-1394.html) |
+
+
+## 6/3/2021
+
+| Official Name | Fan Name | JP Name | Type of item | SG | Preview |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Dragon Yukata F: Madder | Yukata Grythis F Madder | ユカタグリシスＦ茜 | Female Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユカタグリシスＦ茜%22+pso2&tbm=isch) |
+| Dragon Yukata M: Madder | Yukata Grythis M Madder | ユカタグリシスＭ茜 | Male Outfit (Not Dyeable) | 400 | [Click here](https://www.google.com/search?q=%22ユカタグリシスＭ茜%22+pso2&tbm=isch) |
+| Forward Wings Hairclip: Water | Aqua Frontal Hair Wings | 前羽髪飾り　水 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22前羽髪飾り水%22+pso2&tbm=isch) |
+| Merry Pigtails | Merry Tails | メリーツインテール" | Hairstyle | 160| [Click here](https://www.google.com/search?q=%22メリーツインテール"%22+pso2&tbm=isch) |
+| Feather Ear Cuff R: White | White Feather Ear Cuff R | フェザーイヤーカフＲ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22フェザーイヤーカフＲ白%22+pso2&tbm=isch) |
+| Feather Ear Cuff L: White | White Feather Ear Cuff L | フェザーイヤーカフＬ　白 | Accessory | 80 | [Click here](https://www.google.com/search?q=%22フェザーイヤーカフＬ白%22+pso2&tbm=isch) |
+| Nurse Dress | Nurse Dress | ナースドレス | Female Outfit (Not Dyeable) | 400| [Click here](https://www.google.com/search?q=%22ナースドレス%22+pso2&tbm=isch) |
 
 ## 6/2/2021
 
