@@ -1,6 +1,6 @@
 # Please note: Fresh Finds will no longer be updated after the June 7th maintenance. It will be replaced with the Treasure Shop.
 
-# Last Fresh Finds
+# Fresh Finds
 
 Please note: Although this repo was created initially in SynthSy's name, it is updated only by Aida Enna#0001. Please DM her (me!) on discord with any questions/comments/corrections/etc. Thanks!
 
