@@ -1,3 +1,5 @@
+# Please note: The Mission Pass no longer exists as of the May 26th update to PSO2, which brought up PSO2: New Genesis! 
+
 Notes on Mission Pass:
 * You unlock tiers in the mission pass by completing weekly "tier missions" or paying 25SG per tier. Each one will give you a certain amount of points, and once you earn 10 points, you advance a tier and gain that reward (if it has one).
 * You can unlock the bottom level (gold level) of the Mission Pass by paying either 200 SG or using a "Mission Pass Gold Ticket". You get one of these for free when you purchase premium.
@@ -113,7 +115,7 @@ Default Mission Pass Layout Table:
 | 35 | Rare Drop Rate +250% x3 | Tier 27 outfit, Mission Badge x3<br><b>or</b><br>Tier 28 outfit, Mission Badge x3<br><b>or</b><br>Tier 29 Cast Set<br><b>or</b><br>Tier 30 Cast Set |
 
 -->
-# Current Mission Pass
+# Last Mission Pass
 
 ## Season 16 (April 28th - May 26th)
 
