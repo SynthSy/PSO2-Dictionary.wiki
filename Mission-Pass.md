@@ -1,4 +1,4 @@
-# Please note: The Mission Pass no longer exists as of the May 26th update to PSO2, which brought up PSO2: New Genesis! 
+# Please note: The Mission Pass no longer exists as of the May 26th update to PSO2.
 
 Notes on Mission Pass:
 * You unlock tiers in the mission pass by completing weekly "tier missions" or paying 25SG per tier. Each one will give you a certain amount of points, and once you earn 10 points, you advance a tier and gain that reward (if it has one).
